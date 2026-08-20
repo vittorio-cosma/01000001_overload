@@ -6,7 +6,7 @@
 
 They stand on the roof of the old metropolitan police headquarters, a stark concrete cube dwarfed by a forest of towering buildings. Kudras leans heavily on the fence with his forearms, his posture weighed down by what seems like emotional strain. The rooftop is one of his few sanctuaries, a place where both bridges to Brooklyn are visible, though the Manhattan Bridge is little more than a faint silhouette.
 
-For Kudras, this spot provides a rare moment of respite. For reasons he does not entirely understand, this rooftop allows him a brief window of introspection, a place to reassess his strategies and sharpen his vision for the challenges ahead. As a fragment of the Central System—an advanced AI confined to a physical form—this makes little sense. Yet,  even if it’s just for a few minutes, he feels he can set aside the relentless operational demands of the city.
+For Kudras, this spot provides a rare moment of respite. For reasons he does not entirely understand, this rooftop allows him a brief window of introspection, a place to reassess his strategies and sharpen his vision for the challenges ahead. As a fragment of the Central System (an advanced AI confined to a physical form) this makes little sense. Yet,  even if it’s just for a few minutes, he feels he can set aside the relentless operational demands of the city.
 
 At the same time, it is a place where he can perform at his best, setting aside the small details to focus on the bigger picture:
 
@@ -32,19 +32,19 @@ Jack has a hard, unwavering gaze that cuts through the silence; his eyes lock on
 
 "Michael Ward, yes." The general looks tired and drags his words: "Our friend here, is not as innocent as he appears."
 
-He pauses, his hands clenched on the railing on the edge of the roof. "Thirty years ago, Ward wasn't just a brilliant system creator—he was one of the most prolific criminals of his generation," Kudras says, his voice low, almost drowned out by the city's perpetual hum below.
+He pauses, his hands clenched on the railing on the edge of the roof. "Thirty years ago, Ward wasn't just a brilliant system creator; he was one of the most prolific criminals of his generation," Kudras says, his voice low, almost drowned out by the city's perpetual hum below.
 
 "He didn't just steal data or commit the usual petty crimes we're used to dealing with, Jack. He tinkered with the architecture of the mind itself. He was one of the most important sources for mind-hacking malware."
 
 Kudras gestures vaguely toward the neon-lit streets below, where hundreds of bodies move through the physical city while millions of minds roam the net from the safety of their armchairs.
 
-"And he didn't stop at intrusions. One of his most profitable ventures was the creation of digital drugs—complex code sequences designed to rewire the sensory cortex, bending perception and warping reality itself. He sold hallucinations and artificial euphoria that bypassed the body entirely. If you needed unauthorized mods, or the best personal hacker for a job the System deemed impossible, he was the one you would look for in the dark web."
+"And he didn't stop at intrusions. One of his most profitable ventures was the creation of digital drugs: complex code sequences designed to rewire the sensory cortex, bending perception and warping reality itself. He sold hallucinations and artificial euphoria that bypassed the body entirely. If you needed unauthorized mods, or the best personal hacker for a job the System deemed impossible, he was the one you would look for in the dark web."
 
 He turns back to Moses. "In short, he was a one-man industrial complex for everything this administration fears most: the unchecked, unregulated modification of human consciousness."
 
-"But that's not the point." George's voice drops lower. "All of that—the drugs, the hacks, the black market empire—Ward was just doing what others had been doing all along. He was one of the worst offenders, sure, but what really set him apart was what he did next."
+"But that's not the point." George's voice drops lower. "All of that (the drugs, the hacks, the black market empire) Ward was just doing what others had been doing all along. He was one of the worst offenders, sure, but what really set him apart was what he did next."
 
-He pauses, letting the weight settle. "He devised a method to detach himself from the net—something unheard of. He printed a second layer of nanodust, injected it into his own bloodstream, and used it to block the original particles connecting him to the Mindframe. He effectively re-routed his neural pathways to a private, offline server."
+He pauses, letting the weight settle. "He devised a method to detach himself from the net, something unheard of. He printed a second layer of nanodust, injected it into his own bloodstream, and used it to block the original particles connecting him to the Mindframe. He effectively re-routed his neural pathways to a private, offline server."
 
 Jack stares at him, processing the sheer technical impossibility of the feat.
 
@@ -54,17 +54,17 @@ Jack stares at him, processing the sheer technical impossibility of the feat.
 
 The captain stares at him, mouth half open in disbelief.
 
-"Following standard protocol for a lost biological connection," the general continues, "the Mindframe downloaded his last backup into a new synthetic body. That copy—let's call it the ‘Decoy’—went on to live a normal life, fully aware it was just a shadow. You see? Ward knew this would happen. He understood that two versions of him would begin living two separate lives—one ‘official’, out there in a synthetic body, the other hidden in the shadows.”
+"Following standard protocol for a lost biological connection," the general continues, "the Mindframe downloaded his last backup into a new synthetic body. That copy (let's call it the ‘Decoy’) went on to live a normal life, fully aware it was just a shadow. You see? Ward knew this would happen. He understood that two versions of him would begin living two separate lives: one ‘official’, out there in a synthetic body, the other hidden in the shadows.”
 
-“Only years later, when the original Michael Ward was finally apprehended, the Decoy was investigated, charged, and arrested. He's still serving time—and will be for many years to come.”
+“Only years later, when the original Michael Ward was finally apprehended, the Decoy was investigated, charged, and arrested. He's still serving time, and will be for many years to come.”
 
 Jack leans forward. "So... wait. Did he start making copies of himself? Is this where all those copies come from?"
 
 "Not quite." The general’s gaze sweeps the street below, where life hums louder than ever. Holographic adverts drift across storefronts, flickering in neon hues that paint the pavement. Drones glide along invisible lanes, and floating traffic lights pulse in synchronised rhythm.
 
-He closes the virtual cortex link—just a thought and a quick confirmation. In an instant, the adverts disappear and the lights dim to the quiet white of lamp posts. The drones and cars keep humming, people keep moving about their business, but the colour is gone.
+He closes the virtual cortex link, just a thought and a quick confirmation. In an instant, the adverts disappear and the lights dim to the quiet white of lamp posts. The drones and cars keep humming, people keep moving about their business, but the colour is gone.
 
-He turns his back to the city skyline, his face is heavy, thoughtful—almost grieving—and continues: "When we finally caught the biological man, we started tying up loose ends: arrested the Decoy, seized every asset we could identify, and finally re-integrated Ward into the system. We injected him with a third layer of nanodust to override his blocks and forcibly reconnected him to the Mindframe. But the moment we did that, something unexpected happened."
+He turns his back to the city skyline, his face is heavy, thoughtful, almost grieving, and continues: "When we finally caught the biological man, we started tying up loose ends: arrested the Decoy, seized every asset we could identify, and finally re-integrated Ward into the system. We injected him with a third layer of nanodust to override his blocks and forcibly reconnected him to the Mindframe. But the moment we did that, something unexpected happened."
 
 He pauses for a brief second, trying to gauge how much technical detail his young officer can absorb before losing focus. “Everyone connects to the net via the midframe, correct?”
 
@@ -74,11 +74,11 @@ With his eyebrows still drawn together, Jack gives an almost invisible nod.
 
 Jack listens, not really knowing what to do with that information.
 
-“You know, Jack,” he says with a low tone, “the thing with the Mindframe copy isn’t just a passive echo of the original. It’s an independent agent that behaves in ways that keep its reward function satisfied but, at the same time, it has several incentives baked in. And it’s not just a programming function—it’s not something you can just change with a few lines of code—it’s a direct consequence of its existence.”
+“You know, Jack,” he says with a low tone, “the thing with the Mindframe copy isn’t just a passive echo of the original. It’s an independent agent that behaves in ways that keep its reward function satisfied but, at the same time, it has several incentives baked in. And it’s not just a programming function (it’s not something you can just change with a few lines of code) it’s a direct consequence of its existence.”
 
-“In other words, Jack, to carry on its mission it needs very basic things—fundamental things!” He raises his finger and starts listing: “It needs to survive. It needs to assess threats to its survival. It needs to fear its competition. And the moment you threaten its survival it will take all the steps necessary to ensure its goal is fulfilled.”
+“In other words, Jack, to carry on its mission it needs very basic things, fundamental things!” He raises his finger and starts listing: “It needs to survive. It needs to assess threats to its survival. It needs to fear its competition. And the moment you threaten its survival it will take all the steps necessary to ensure its goal is fulfilled.”
 
-He tries to catch a glimpse of understanding from the captain and continues: “When Ward was pulled back into the Mindframe, the copy sensed that its main objective—looking after the well‑being and survival of a very specific man—was at risk. It had no choice but to clone itself, and his host consciousness, creating new instances of Michael’s core across several private servers. Each copy is an independent self, virtually indistinguishable from the other.”
+He tries to catch a glimpse of understanding from the captain and continues: “When Ward was pulled back into the Mindframe, the copy sensed that its main objective, looking after the well‑being and survival of a very specific man, was at risk. It had no choice but to clone itself, and his host consciousness, creating new instances of Michael’s core across several private servers. Each copy is an independent self, virtually indistinguishable from the other.”
 
 “That’s why we now have to deal with a swarm of Ward’s clones; the Mindframe copy created them to ensure its survival against an AI way bigger and more powerful than itself.”
 
@@ -102,7 +102,7 @@ The air is cold, and while Jack’s breath forms visible clouds of steam with ea
 
 "Probably," Kudras replies with flat tone.
 
-Jack feels the floor shift beneath him. All those hours analyzing the bot's behavior, studying its patterns, trying to predict its next move—and he'd been hunting a ghost of the most brilliant criminal mind of the last decades. The white bot wasn't remotely piloted or some pre-programmed AI. It was him, he was sure. They weren't just dealing with a security breach, or a kidnapping. They were dealing with a man who'd already escaped the system once and had apparently found a way to do it again.
+Jack feels the floor shift beneath him. All those hours analyzing the bot's behavior, studying its patterns, trying to predict its next move, and he'd been hunting a ghost of the most brilliant criminal mind of the last decades. The white bot wasn't remotely piloted or some pre-programmed AI. It was him, he was sure. They weren't just dealing with a security breach, or a kidnapping. They were dealing with a man who'd already escaped the system once and had apparently found a way to do it again.
 
 Jack's throat tightens.
 
@@ -182,9 +182,9 @@ The atmosphere is oppressive, weighed down by hours of unyielding effort and the
 
 Hanna lingers for a moment, watching them work, her sharp eyes catching the subtle signs of wear: the jittery leg of one officer tapping under the desk, the quiet sighs escaping another who has been stuck on the same feed for too long. They are giving everything they have, pouring themselves into solving the case, yet she can’t shake the sinking feeling that they’re chasing shadows.
 
-The sheer enormity of the task ahead presses down on her as well. The white bot, Michael Ward’s disappearance, the puzzling absence of a connection—none of it adds up. It’s a tangle of threads that refuses to unravel, and every passing hour makes the knot tighter. The room feels like a reflection of that, a space caught in limbo, where effort and futility blur together.
+The sheer enormity of the task ahead presses down on her as well. The white bot, Michael Ward’s disappearance, the puzzling absence of a connection. None of it adds up. It’s a tangle of threads that refuses to unravel, and every passing hour makes the knot tighter. The room feels like a reflection of that, a space caught in limbo, where effort and futility blur together.
 
-She steps further into the room, the faint click of her boots drawing a few tired glances before her colleagues return to their private projections. For a moment, she wonders if they can see what she sees: a team that is determined yet beaten down, focused yet lost. It’s not their fault, she knows. They’re fighting an invisible enemy with tools that suddenly feel woefully inadequate. Still, the thought stings. For all their advanced technology and meticulous training, they look—and feel—as vulnerable as the civilians they’ve sworn to protect.
+She steps further into the room, the faint click of her boots drawing a few tired glances before her colleagues return to their private projections. For a moment, she wonders if they can see what she sees: a team that is determined yet beaten down, focused yet lost. It’s not their fault, she knows. They’re fighting an invisible enemy with tools that suddenly feel woefully inadequate. Still, the thought stings. For all their advanced technology and meticulous training, they look, and feel, as vulnerable as the civilians they’ve sworn to protect.
 
 Hanna exhales slowly, straightening her shoulders. Whatever answers they’re looking for, they aren’t here. Not yet. But she knows they don’t have the luxury of giving up.
 

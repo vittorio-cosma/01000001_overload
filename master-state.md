@@ -60,3 +60,10 @@ story bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   un-migrated repos).
 - **2026-08-20** — Chapters 1–5 are treated as **canonical**; 6–12 are the right
   direction but need alignment.
+- **2026-08-20** — New house rule **`style/07-avoiding-ai-tells.md`**: keep the prose
+  human, strip the em dash and avoid AI-tell patterns. The heavy em-dash density in the
+  early chapters (~8–15 per 1,000 words) is an **AI-rewrite artifact, not a voice
+  feature** — those chapters were rewritten with AI. This **reverses** the earlier
+  "em dash is a core part of the voice" line. Action: replace narrative aside-dashes
+  with commas / semicolons / colons / full stops / parens across all chapters; keep an
+  em dash only for genuinely interrupted *dialogue*. Sweep run 2026-08-20 (ch 1–6, 8).

@@ -124,6 +124,11 @@ timeline. For us this cross-references the bible in
   (*he smiled*, *she shrugged* as tags).
 - **Overwriting** — Stein's test: would a reader pause to admire the writing? If so, the
   prose has stepped in front of the story.
+- **AI tells** — the post-2024 machine-prose signatures a modern reader pattern-matches and
+  distrusts: over-frequent **em dashes**, "not X, but Y" negative parallelism, autopilot
+  tricolons, hollow self-answered rhetorical questions, aphoristic closers, "tapestry"/
+  "delve" abstractions, reflexive hedging and relentless positivity. Hunt each; the house
+  rule and the full pass are in [`../style/07-avoiding-ai-tells.md`](../style/07-avoiding-ai-tells.md).
 
 ---
 
@@ -229,6 +234,7 @@ story happens).
 - [ ] -ing constructions physically possible; sequence clear
 - [ ] RUE applied — nothing explained that the prose already showed
 - [ ] No purple prose stepping in front of the story
+- [ ] AI tells hunted (em-dash frequency, "not X but Y", tricolons, hollow questions, "tapestry"/"delve" words, hedging) — see `../style/07-avoiding-ai-tells.md`
 - [ ] Every line of dialogue read aloud
 
 ### (c) Copyedit / consistency pass

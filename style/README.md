@@ -13,7 +13,8 @@ voice. When rewriting the later chapters (`01000006`+), make them match these.
 > read-outs appear in **[square brackets]**; transmitted/system content uses the
 > **`<angle-tag>` markup** catalogued in the pseudocode registry. Long, flowing,
 > sensory sentences are cut with short, sharp ones. The narrator occasionally steps
-> back to ask a quiet philosophical question or foreshadow what's to come.
+> back to ask a quiet philosophical question or foreshadow what's to come. The prose
+> is kept deliberately **human** — em dashes rationed, AI-tell patterns avoided.
 
 ## Files
 
@@ -25,6 +26,7 @@ voice. When rewriting the later chapters (`01000006`+), make them match these.
 | [04-naming-canon-and-terminology.md](04-naming-canon-and-terminology.md) | Chapter codes, character names, term usage, numbers |
 | [05-redraft-checklist.md](05-redraft-checklist.md) | A pass/fail checklist for every chapter |
 | [06-inworld-markup-and-pseudocode.md](06-inworld-markup-and-pseudocode.md) | The `<angle-tag>` markup registry: tag namespace, attribute grammar, worked examples |
+| [07-avoiding-ai-tells.md](07-avoiding-ai-tells.md) | Keeping the prose human: ration the em dash, avoid AI-tell constructions, words and rhythms |
 
 **Style vs craft:** this folder is the **house rulebook** — *what we do* in this book. The
 **[`../craft`](../craft/README.md)** folder is the **craft manual** — *how and why*: the

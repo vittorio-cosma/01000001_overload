@@ -14,7 +14,12 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Dialogue in straight double quotes; new speaker → new paragraph.
 - [ ] Internal thoughts / system read-outs in **[brackets]**, used sparingly;
       thoughts italicised, consistent within the scene.
-- [ ] Sentence rhythm varied (long sensory ↔ short punchy); em-dashes for asides.
+- [ ] Sentence rhythm varied (long sensory ↔ short punchy); **em dashes stripped**
+      from narration (comma / semicolon / colon / full stop / parens), kept only for
+      genuinely interrupted *dialogue* — the early-chapter dashes are an AI artifact.
+- [ ] **AI-tell pass done** (`07-avoiding-ai-tells.md`): no "not X, but Y" pivots,
+      autopilot tricolons, hollow rhetorical questions, fortune-cookie closers, or
+      "tapestry"/"delve" words; voice stays opinionated, not hedged or over-neutral.
 - [ ] Any `<slan>`-style AR/net overlays are intentional and the prose reads fine
       without them; tags and attributes match the registry in
       [`06-inworld-markup-and-pseudocode.md`](06-inworld-markup-and-pseudocode.md)

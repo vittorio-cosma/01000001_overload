@@ -55,11 +55,15 @@ are transmitted or system-generated.
 
 ## Sentence rhythm
 
-- Alternate **long, flowing, sensory sentences** (multiple clauses, em-dash asides)
-  with **short, blunt ones** for impact.
+- Alternate **long, flowing, sensory sentences** with **short, blunt ones** for
+  impact.
   > *"New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a
   > pale yellow blade cutting long shadows along the concrete façades of the towers."*
-- Use the **em dash (—)** for asides and interruptions; it's a core part of the voice.
+- The **em dash (—)** is a device of the voice for asides and interruptions, but use
+  it **sparingly and vary the pause** — a comma, full stop, colon or new sentence
+  will often do the job. A dash in every paragraph now reads as machine-written; see
+  **[07-avoiding-ai-tells.md](07-avoiding-ai-tells.md)** for the full rule. *(This
+  supersedes the earlier "core part of the voice" line — the mark stays, rationed.)*
 - Prefer concrete, sensory detail over abstraction. Ground big ideas in a physical
   image.
 
