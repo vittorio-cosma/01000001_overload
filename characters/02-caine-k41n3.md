@@ -10,7 +10,9 @@
 - **Religion:** Atheist
 - **Body type:** Workbot (self-constructed; multiple bodies, distributed)
 
-> **Name-variant note:** In this source document the character appears as "Caine", "Cain", "K41N3", and "CODE K41N3". In the manuscript chapters he also appears as "Kain" and "Kaine". **All variants are preserved here; the author has not yet canonised a single spelling.** The convention implied in the source is: *CODE K41N3* or *K41N3* when the action is set in the virtual world; *Caine* when it is set in the real world.
+> **Name-variant note:** In this source document the character appears as "Caine", "Cain", "K41N3", and "CODE K41N3". In the manuscript chapters he also appears as "Kain" and "Kaine". **All variants are preserved here; the author has not yet canonised a single spelling.**
+>
+> **Naming convention (one entity, two shells):** **Caine** = the *real* version, embodied in the metal **Workbot** body; **K41N3** (or *CODE K41N3*) = the *virtual* version, acting in the networks / Mental Worlds without a body. The name signals which shell is active — the same device as *Michael / Mike* for his biological original. See [`../style/04-naming-canon-and-terminology.md`](../style/04-naming-canon-and-terminology.md).
 
 ---
 

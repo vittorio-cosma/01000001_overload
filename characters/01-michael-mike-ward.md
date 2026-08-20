@@ -11,6 +11,7 @@
 - **Religion:** Agnostic
 - **Origin:** Earth (later relocates off-world to be with Megs)
 - **Job:** Architect; employee at one of the largest infrastructure firms, responsible for analysing the hardware-node network that constitutes the main Mindframe.
+- **Name convention (state flag):** **Michael** while brainwashed and oblivious to his past (opening → the amnesiac years); **Mike** once his memories return, from the flood of consciousnesses onward. The name signals which version is on the page — see [`../style/04-naming-canon-and-terminology.md`](../style/04-naming-canon-and-terminology.md).
 
 ---
 

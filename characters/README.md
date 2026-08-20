@@ -20,8 +20,8 @@ Reference index for all characters in *01000001 Overload*, a science-fiction nov
 | 06 | Captain Jack Moses | Jack Moses | [06-captain-jack-moses.md](06-captain-jack-moses.md) | Bad-tempered but capable Bio/Synth officer; killed in the line of duty |
 | 07 | Director George Kudras | Lieutenant General Kudras, Chief Kudras | [07-director-george-kudras.md](07-director-george-kudras.md) | Head of the Defence Cabinet; Synth extension of the Central System |
 | 08 | Lieutenant Hanna Herrera | Hanna Herrera | [08-lieutenant-hanna-herrera.md](08-lieutenant-hanna-herrera.md) | Veteran Synth officer, 147 years old; suffers from body dysmorphia |
-| 09 | The Thera | MichaelWard00064235 | [09-the-thera.md](09-the-thera.md) | One of Mike's copies; became a Thera — template mostly empty, awaiting development |
-| 10 | The Violent | MichaelWard00050973 | [10-the-violent.md](10-the-violent.md) | One of Mike's copies; imprisoned in the worst Mental World; radicalised by captivity |
-| 11 | The Paranoid | MichaelWard00203635 | [11-the-paranoid.md](11-the-paranoid.md) | One of Mike's copies; the real husband of Megs — template mostly empty, awaiting development |
+| 09 | The Thera | MichaelWard00064235 | [09-mike-the-thera.md](09-mike-the-thera.md) | One of Mike's copies; became a Thera — template mostly empty, awaiting development |
+| 10 | The Violent | MichaelWard00050973 | [10-mike-the-violent.md](10-mike-the-violent.md) | One of Mike's copies; imprisoned in the worst Mental World; radicalised by captivity |
+| 11 | The Paranoid | MichaelWard00203635 | [11-mike-the-paranoid.md](11-mike-the-paranoid.md) | One of Mike's copies; the real husband of Megs — template mostly empty, awaiting development |
 | 12 | Other Mikes | — | [12-other-mikes.md](12-other-mikes.md) | The remaining consciousness copies of Michael Ward; varied and often damaged personalities |
 | 13 | Other Characters | Jason Kohrapli, Doctor Wen | [13-other-characters.md](13-other-characters.md) | Minor named characters without developed profiles yet |

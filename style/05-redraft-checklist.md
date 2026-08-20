@@ -29,6 +29,10 @@ Run this against **every chapter**, especially when bringing the later chapters
 ## Canon & continuity
 - [ ] Invented terms match `../dictionary/glossary.md`; any new coinage added there.
 - [ ] Character names/spellings match `../characters` (⚠️ resolve **Kain vs Caine**).
+- [ ] **Name-as-signal respected:** the protagonist is **Michael** pre-reunion
+      (brainwashed, no memories) and **Mike** post-reunion (memories regained); the
+      hacker copy is **Caine** in the metal body and **K41N3** in the virtual world.
+      See [`04-naming-canon-and-terminology.md`](04-naming-canon-and-terminology.md).
 - [ ] Chapter code + title formatted `0100000X: Title Case`.
 - [ ] Facts (ages, places, tech rules, timeline) agree with the character, world and
       dictionary files — log any change back to those files.

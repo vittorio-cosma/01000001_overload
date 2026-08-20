@@ -22,16 +22,54 @@ Title Case).
 
 ## Character names
 
-Use one canonical spelling per character in the prose. Current state:
+Use one canonical spelling per character in the prose — but note that **two
+characters change name by design**. For them the name the narration uses is a
+deliberate signal of *which version* of the person is on the page. These are **not
+inconsistencies to "fix"**; they are load-bearing.
 
-- **Michael "Mike" Ward** — "Michael" in full/formal narration, "Mike" in casual use
-  and dialogue. (Colleagues call the reset, downtrodden version "Michael".)
-- **The hacker copy — NAME UNRESOLVED.** The notes use *Caine / Cain / K41N3 / CODE
-  K41N3*; the manuscript chapters use *Kain / Kaine*. The intended in-world convention
-  is: **the real-world name** (Caine *or* Kain) in physical scenes, and **`CODE C41N3`
-  / `C41N3`** in the virtual world.
-  > ⚠️ **Decide the real-world spelling (Kain vs Caine) and apply it everywhere.**
-  > Until then, don't "fix" either form silently — track it.
+### Michael → Mike — the name tracks his memory
+
+The protagonist is addressed by **two names that mark the two halves of his arc**:
+
+- **Michael** — the **reset, brainwashed self, oblivious to his past**. This is the
+  name from the opening of the novel through the amnesiac years: the downtrodden
+  office "loser" everyone calls *Michael* (see
+  [`../characters/01-michael-mike-ward.md`](../characters/01-michael-mike-ward.md)).
+- **Mike** — the **recovered self, after he regains his memories**. The switch is
+  pinned to a concrete beat: the moment he steps out of the shielded room and the
+  flood of erased consciousnesses reunites in him. From that reunion onward the
+  narration calls him **Mike**.
+
+So the name is a **state flag**: *Michael* = hollowed-out and unaware, *Mike* = whole
+and remembering. Narrate the pre-reunion man as **Michael** and the post-reunion man
+as **Mike**; let dialogue follow whoever is speaking (an old colleague who never
+learns the truth keeps saying *Michael*). Don't smooth this into one name.
+
+### Caine (real) vs K41N3 (virtual) — the name tracks the body
+
+The radicalised hacker copy exists in **two instantiations**, and each has its own
+name:
+
+- **Caine** — the **real-world** version, the one **embodied in the metal Workbot
+  body** he built for himself. Use *Caine* in physical scenes.
+- **K41N3** (also *CODE K41N3*) — the **virtual** version, acting inside the
+  networks / Mental Worlds without a physical body. Use *K41N3* in virtual scenes.
+
+Treat this as **one entity, two shells**: the name tells the reader which shell is
+active (metal bot vs. pure virtual), the same way *Michael / Mike* tells them which
+memory-state is active.
+
+> ⚠️ **Two spellings still unresolved (author):**
+> 1. **Real-world form — Kain vs Caine.** The manuscript chapters use *Kain / Kaine*;
+>    the notes use *Caine / Cain*. Pick one and apply it everywhere.
+> 2. **Virtual leet form — K41N3 vs C41N3.** This file previously logged the virtual
+>    form as *C41N3*; the author's latest note uses **K41N3**. Confirm the letter
+>    (K or C) so the leet form matches the chosen real-world spelling.
+>
+> Until both are settled, **don't silently "fix" either form — track it.**
+
+The rest of the roster uses one plain canonical name:
+
 - **Mina Sarkar** — usually just **Mina**.
 - **Margaret "Megs" Ward** — also **Maggie**; "Cindy" is a private nickname used in
   one relationship only.
