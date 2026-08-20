@@ -26,6 +26,13 @@ voice. When rewriting the later chapters (`01000006`+), make them match these.
 | [05-redraft-checklist.md](05-redraft-checklist.md) | A pass/fail checklist for every chapter |
 | [06-inworld-markup-and-pseudocode.md](06-inworld-markup-and-pseudocode.md) | The `<angle-tag>` markup registry: tag namespace, attribute grammar, worked examples |
 
+**Style vs craft:** this folder is the **house rulebook** — *what we do* in this book. The
+**[`../craft`](../craft/README.md)** folder is the **craft manual** — *how and why*: the
+best-practice principles behind these rules and a working method for writing and editing.
+Reach for `craft/` to learn or decide; reach for `style/` to check the ruling. When the
+two seem to conflict, **`style/` wins here** (log the tension).
+
 Related: canonical terms live in [`../dictionary`](../dictionary/glossary.md);
 characters in [`../characters`](../characters/README.md); places in
-[`../worldbuilding`](../worldbuilding/README.md).
+[`../worldbuilding`](../worldbuilding/README.md); craft principles & the editing method in
+[`../craft`](../craft/README.md).

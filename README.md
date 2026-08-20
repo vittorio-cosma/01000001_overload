@@ -22,6 +22,7 @@ Markdown source of truth.
 | [`worldbuilding/`](worldbuilding/README.md) | Places — solar system, Earth, Moon, Mars, the frontier — with maps. | [index](worldbuilding/README.md) |
 | [`ideas/`](ideas/README.md) | The author's systematised ideas, by theme, plus open research questions. | [index](ideas/README.md) |
 | [`style/`](style/README.md) | House writing rules: voice, mechanics, worldbuilding, naming, a redraft checklist. | [index](style/README.md) |
+| [`craft/`](craft/README.md) | The **craft manual** — best-practice guides for writing, worldbuilding, literary-SF technique, and a multi-pass **editing** method (rooted in cited authorities). | [index](craft/README.md) |
 | [`narrative arc and progression/`](narrative%20arc%20and%20progression/README.md) | The arc, chapter beats, character arcs, open threads, and the **living progression tracker**. | [index](narrative%20arc%20and%20progression/README.md) |
 
 ## Where we are
