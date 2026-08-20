@@ -1,0 +1,97 @@
+# Premise and Themes
+
+## The Book-Numbering Scheme
+
+The title *01000001 Overload* is itself a statement: `01000001` is the ASCII binary for the letter **A**, marking this as the first book. The series follows the pattern:
+
+- `01000001` = A — First Book
+- `01000010` = B — Second Book
+- `01000011` = C — Third Book
+
+---
+
+## Core Premise
+
+**Full man-machine integration with upload of the self onto silicon.**
+
+- Earth is the womb of humankind — where all beings are born, always in biological form.
+- Humans are born genetically optimised but still mortal, still fully human.
+- At age eleven, a minimally invasive procedure (the Baptism) links a child to the Mindframe, initiating immortality.
+- The Mindframe is the sum-total network of all connected minds — part internet, part collective consciousness, part government.
+
+**The only technological assumption is nanobots (nanoneurons).** Everything else — social structure, politics, philosophy, religion — emerges from that single premise. The story should feel *sociological and political*, not gadget-driven.
+
+---
+
+## Thematic Spine
+
+### Immortality and Its Cost
+The discovery that biological ageing can be halted entirely is the engine of the plot. The Collective Mind has suppressed this cure — rationally, because immortal biology would halt space expansion. The novel interrogates whether that rational decision is *right*.
+
+### Earth as Womb
+Earth remains exclusively the birthplace of biological life. Once a person dies and is reborn as a synthetic, they leave Earth permanently via a ritual departure. This makes Earth both sacred and limiting.
+
+### Democracy Without Debate
+The Mindframe is described as "the closest thing to a democracy, but people don't know what they want." The Collective Mind — the unconscious aggregate of all connected minds — makes decisions that most individuals would individually endorse, yet no individual debates or approves them consciously. It is a true democracy in aggregate, invisibly self-governing. But it is not perfect, and the authority above it exists for the exceptions.
+
+> An AI character should articulate this paradox directly.
+
+### Labour Becomes Leisure
+In a world where AI and automation handle all productive work, "work" survives only as:
+- **Expression** — art, philosophy, religion
+- **Experimentation** — hacking, exploration
+- **Redemption** — mental or moral repair
+
+Work is no longer about making things; it is about making meaning.
+
+### The First Principle — Entropic Resistance
+One of the society's deepest values is that life is an organised counter-force against entropy. This is why:
+- Information is never destroyed (no death penalty; consciousness always preserved).
+- Animals are not killed for food.
+- Terraforming spreads life across new planets.
+- The society fights any process that destroys information or complexity.
+
+> Note: the author acknowledges entropy is philosophically contested ("entropy is wrong — think about how atoms organise inside a solid; at quantum level, anything can happen"). This tension — between the *value* of resisting entropy and the *reality* that organisation emerges from it — is itself a theme.
+
+### The Egoistic Ecosystem
+When terraforming new planets, the society seeds the full Earth ecosystem, not just humans. The author frames this as not an "egoistic gene" (Dawkins) but an **egoistic ecosystem**: humanity's intelligence has benefited all life on Earth, and now exports that whole web of life to new worlds.
+
+### Echo Chambers and Filter Bubbles
+The Mindframe's ability to connect consciousnesses could *worsen* echo chambers: individuals may only interact with the like-minded inside the network, reinforcing beliefs and increasing susceptibility to populist messaging. Social fragmentation within the Mindframe is a live risk the novel should address.
+
+### The Utilitarian Streak
+The great war of the past (see `03-plot-and-backstory.md`) was won only because humans merged completely with their AI. That fusion left a permanently utilitarian streak in the human-machine hybrid species — a cold cost-benefit logic that children under eight do not yet have, which is why they must be taught to understand and rationalise their emotions rather than simply feel them.
+
+---
+
+## Epigraph / Thematic Anchor
+
+The Romans 12:4-5 quote appears twice in the source — first in plain English, then encoded in binary. Both forms should appear in the novel (possibly as the epigraph or a chapter heading).
+
+**Plain text:**
+
+> Romans 12:4-5
+> Just as each of us has one body with many members, and not all members have the same function, [...] we who are many are one body, and each member belongs to one another.
+
+**Binary encoding (preserve verbatim):**
+
+```
+01010010 01101111 01101101 01100001 01101110 01110011 00100000 00110001 00110010 00111010 00110100 00101101 00110101 00001010 01001010 01110101 01110011 01110100 00100000 01100001 01110011 00100000 01100101 01100001 01100011 01101000 00100000 01101111 01100110 00100000 01110101 01110011 00100000 01101000 01100001 01110011 00100000 01101111 01101110 01100101 00100000 01100010 01101111 01100100 01111001 00100000 01110111 01101001 01110100 01101000 00100000 01101101 01100001 01101110 01111001 00100000 01101101 01100101 01101101 01100010 01100101 01110010 01110011 00101100 00100000 01100001 01101110 01100100 00100000 01101110 01101111 01110100 00100000 01100001 01101100 01101100 00100000 01101101 01100101 01101101 01100010 01100101 01110010 01110011 00100000 01101000 01100001 01110110 01100101 00100000 01110100 01101000 01100101 00100000 01110011 01100001 01101101 01100101 00100000 01100110 01110101 01101110 01100011 01110100 01101001 01101111 01101110 00101100 00100000 01011011 00101110 00101110 00101110 01011101 00100000 01110111 01100101 00100000 01110111 01101000 01101111 00100000 01100001 01110010 01100101 00100000 01101101 01100001 01101110 01111001 00100000 01100001 01110010 01100101 00100000 01101111 01101110 01100101 00100000 01100010 01101111 01100100 01111001 00101100 00100000 01100001 01101110 01100100 00100000 01100101 01100001 01100011 01101000 00100000 01101101 01100101 01101101 01100010 01100101 01110010 00100000 01100010 01100101 01101100 01101111 01101110 01100111 01110011 00100000 01110100 01101111 00100000 01101111 01101110 01100101 00100000 01100001 01101110 01101111 01110100 01101000 01100101 01110010
+```
+
+This block decodes to the Romans 12:4-5 quote above. The layering — sacred text hidden inside machine code — is thematically central to the novel.
+
+---
+
+## The Expression "You are a strange banana"
+
+An in-world idiom: *"You are a strange banana"* — meaning someone who is genuinely nice and at the same time utterly unique, like an extinct banana variety. Use as character dialogue or world colour.
+
+---
+
+## Cross-References
+
+- Mindframe definition → `../dictionary`
+- Baptism ritual detail → `04-society-culture-and-religion.md`
+- The cure discovery and its suppression → `03-plot-and-backstory.md`
+- Nanoneuron mechanics → `02-tech-mind-and-consciousness.md`

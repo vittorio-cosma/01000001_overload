@@ -1,0 +1,42 @@
+# 01000001 · Overload
+
+A literary science-fiction novel by **Vittorio Cosma** — first book of a planned
+trilogy (`01000001`=A, `01000010`=B, `01000011`=C).
+
+> A downtrodden man with holes in his memory is really the solar system's greatest
+> hacker, fragmented by the State into a thousand exiled copies to bury the one truth he
+> uncovered — a cure for death. When those thousand minds crash back into his body at
+> once, he has to survive his own multitude.
+
+This repository holds the **manuscript** and a complete **story bible**. The `.docx`
+files in `old files/` are the original archive; everything else is the editable,
+Markdown source of truth.
+
+## Map of the project
+
+| Folder | What's inside | Start here |
+|--------|---------------|-----------|
+| [`chapters/`](chapters/README.md) | The manuscript — one Markdown file per chapter (11 + front matter). Ch. 1–5 canonical, 6–12 draft. | [index](chapters/README.md) |
+| [`characters/`](characters/README.md) | Character bible — one file per character, with visual references. | [index](characters/README.md) |
+| [`dictionary/`](dictionary/README.md) | The worldbuilding glossary (73 terms) + A–Z index. | [glossary](dictionary/glossary.md) |
+| [`worldbuilding/`](worldbuilding/README.md) | Places — solar system, Earth, Moon, Mars, the frontier — with maps. | [index](worldbuilding/README.md) |
+| [`ideas/`](ideas/README.md) | The author's systematised ideas, by theme, plus open research questions. | [index](ideas/README.md) |
+| [`style/`](style/README.md) | House writing rules: voice, mechanics, worldbuilding, naming, a redraft checklist. | [index](style/README.md) |
+| [`narrative arc and progression/`](narrative%20arc%20and%20progression/README.md) | The arc, chapter beats, character arcs, open threads, and the **living progression tracker**. | [index](narrative%20arc%20and%20progression/README.md) |
+
+## Where we are
+
+The first half (chapters 1–5) is settled prose and sets the house voice; the second
+half (6–12) is the right direction but needs to be brought into line and drafted out of
+outline form. Full status: **[progression tracker](narrative%20arc%20and%20progression/progression.md)**.
+
+## Working conventions
+
+- **Language:** British English throughout (the notes have been translated from the
+  author's original Italian/English).
+- **Source of truth:** edit the Markdown here; `old files/*.docx` are archive only.
+- **Canon is single-sourced:** invented terms live in `dictionary/`, people in
+  `characters/`, places in `worldbuilding/`. If you coin something while writing, add it
+  there in the same pass.
+- **Resuming:** `/sync` reads [`docs/architecture/master-state.md`](docs/architecture/master-state.md)
+  and [`TODOS.md`](TODOS.md). Update the progression tracker at the end of each session.

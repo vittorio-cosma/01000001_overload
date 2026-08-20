@@ -1,0 +1,66 @@
+# Prose mechanics & formatting
+
+## Spelling — British English
+
+The manuscript uses **British English** throughout. Keep it consistent:
+
+`colour`, `favourite`, `realise` / `realisation`, `organise`, `centre`, `defence`,
+`grey`, `towards`, `neighbour`, `cosier`, `analyse`, `travelling`.
+
+Not `color`, `favorite`, `realize`, `center`, `defense`, `gray`, `toward`.
+
+## Dialogue
+
+- Spoken dialogue uses **straight double quotes**: `"Hello, adventurer," she murmurs.`
+- New speaker → new paragraph.
+- Keep speech tags simple (`says`, `asks`, `murmurs`); let the words and action carry
+  the emotion rather than adverb-laden tags.
+
+## Internal thoughts & diegetic read-outs — [square brackets]
+
+A signature device. **Square brackets** wrap two related things:
+
+1. **Internal thought** — a character's private, verbatim thought, usually in a lower,
+   wry register, often *italicised*:
+   > *[wow, that's desperate]* · *[she may be our only solution, but…]* ·
+   > *[i need her]*
+
+2. **Diegetic system text** — what the character literally sees/receives from the net,
+   an app, a HUD, or a lock state (kept terse, sometimes machine-like):
+   > *[locked]* · *[a portal?]* · *[svewR-d43kew!%sK43ftyRfsd4_9821e]*
+
+Guidelines:
+- Keep bracketed thoughts short and in the character's voice.
+- Italicise thoughts; system read-outs may be italic or plain (plain reads more
+  "machine"). Be consistent within a scene.
+- Don't overuse — brackets are seasoning. If a whole paragraph is interior, write it
+  as close narration instead.
+
+## In-world markup / overlays
+
+The author sometimes renders augmented-reality overlays as literal pseudo-tags in the
+text, e.g. `<slan src="…" query="…">…</slan>`. These are **intentional** (a HUD/AR
+layer the character perceives), not stray code. Keep the convention if used, but use it
+deliberately and sparingly, and make sure the surrounding prose still reads cleanly if
+a reader skips the tag.
+
+## Sentence rhythm
+
+- Alternate **long, flowing, sensory sentences** (multiple clauses, em-dash asides)
+  with **short, blunt ones** for impact.
+  > *"New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a
+  > pale yellow blade cutting long shadows along the concrete façades of the towers."*
+- Use the **em dash (—)** for asides and interruptions; it's a core part of the voice.
+- Prefer concrete, sensory detail over abstraction. Ground big ideas in a physical
+  image.
+
+## Paragraphing
+
+- One idea / beat per paragraph; let white space breathe.
+- Open scenes on a sensory or spatial anchor before moving into thought.
+
+## Punctuation notes
+
+- Apostrophes/quotes render as typographic (curly) in the prose — that's fine.
+- Ellipses `…` are used for trailing thoughts and hesitation; don't overdo them
+  outside dialogue and interior voice.
