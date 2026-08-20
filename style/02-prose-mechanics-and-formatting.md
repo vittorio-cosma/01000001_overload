@@ -38,11 +38,20 @@ Guidelines:
 
 ## In-world markup / overlays
 
-The author sometimes renders augmented-reality overlays as literal pseudo-tags in the
-text, e.g. `<slan src="…" query="…">…</slan>`. These are **intentional** (a HUD/AR
-layer the character perceives), not stray code. Keep the convention if used, but use it
-deliberately and sparingly, and make sure the surrounding prose still reads cleanly if
-a reader skips the tag.
+The author renders network traffic, system output, and augmented-reality overlays as
+literal pseudo-tags in the text, e.g. `<slan src="…" query="…">…</slan>`. These are
+**intentional** (a HUD/AR/net layer the character perceives), not stray code. Keep the
+convention deliberate and sparing, and make sure the prose still reads cleanly if a
+reader skips the tag.
+
+The full tag namespace (`<cbu> <ads> <lan> <slan> <net> <alert> <strm>`), the
+attribute grammar (`src`, `query`, `output`, `core`, `target`, `style`, `gps`, `ads`,
+…), and the worked examples are catalogued in
+**[06-inworld-markup-and-pseudocode.md](06-inworld-markup-and-pseudocode.md)** — the
+canonical registry. **Always use the same pseudocode for the same eventuality**: check
+that file before coining anything new, and add genuinely new constructs there first.
+Note the split — **[brackets]** are private interior thought/read-outs; **`<tags>`**
+are transmitted or system-generated.
 
 ## Sentence rhythm
 

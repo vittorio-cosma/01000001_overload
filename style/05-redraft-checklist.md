@@ -15,8 +15,10 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Internal thoughts / system read-outs in **[brackets]**, used sparingly;
       thoughts italicised, consistent within the scene.
 - [ ] Sentence rhythm varied (long sensory ↔ short punchy); em-dashes for asides.
-- [ ] Any `<slan>`-style AR overlays are intentional and the prose reads fine without
-      them.
+- [ ] Any `<slan>`-style AR/net overlays are intentional and the prose reads fine
+      without them; tags and attributes match the registry in
+      [`06-inworld-markup-and-pseudocode.md`](06-inworld-markup-and-pseudocode.md)
+      (same pseudocode for the same eventuality).
 
 ## Worldbuilding
 - [ ] No info-dumps — the world is shown through use.
