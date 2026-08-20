@@ -6,6 +6,7 @@
 
 **Key facts:**
 - **Age:** Unknown
+- **MBTI:** ENTJ — The Fieldmarshal (Rational). The System's executive will: **E** (commands, projects authority), **N** (thinks at whole-system, strategic scale), **T** (cold logical calculus), **J** (imposes order and control). Te + Ni: the grand commander. (Distinct from Ferguson's ESTJ, who *enforces* rules where Kudras *sets strategy*.)
 - **Body type:** Synth / AI — an extension of the Central System (CIS).
 
 ---
@@ -18,4 +19,4 @@ Director Kudras holds the position of Head of the Defence Cabinet. He is a Synth
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): No MBTI, religion, age, goal, motivation, risks, obstacles, breaking points, or biographical detail defined yet — all fields left blank or set to "unknown" in source.
+> ❓ Open (author): MBTI assigned above (ENTJ, inferred from role/personality) — confirm. Religion, age, goal, motivation, risks, obstacles, breaking points, and biographical detail still undefined (blank or "unknown" in source).

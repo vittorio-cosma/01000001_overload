@@ -8,6 +8,7 @@
 
 **Key facts:**
 - **Age:** 47
+- **MBTI:** ISTP — The Crafter (Artisan). A cool, hands-on tactician who is brilliant in the field and impatient with everything around it: **I** (gruff, not people-fuelled), **S** (concrete, practical), **T** (blunt, unsentimental), **P** (chafes at rules — he hates the uniform, drinks, improvises). Ti + Se: superb in the moment, allergic to protocol.
 - **Body type:** Bio/Synth (hybrid — partially biological, partially synthetic)
 
 ---
@@ -24,5 +25,5 @@ He jokes — presumably in his last moments or in a post-Welding context — tha
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): No MBTI, religion, goal, motivation, risks, obstacles, or breaking-point events defined yet — all fields left blank in source.
+> ❓ Open (author): MBTI assigned above (ISTP, inferred from personality) — confirm. Religion, goal, motivation, risks, obstacles, and breaking-point events still undefined (blank in source).
 > ❓ Open (author): Circumstances and scene of his death not yet specified beyond "killed in the line of duty."

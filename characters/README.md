@@ -4,6 +4,8 @@ Reference index for all characters in *01000001 Overload*, a science-fiction nov
 
 > **Note on portrait images:** All images in the `images/` folder are casting or mood references — mostly stock photographs or film stills. They are not canonical in-world depictions of the characters; they are working aids for the author to anchor visual tone and physicality.
 
+> **Personality key:** every character is built on a **Myers-Briggs type** — the main character-creation reference. The framework, the sixteen types, and the full cast map live in **[00-personality-reference-myers-briggs.md](00-personality-reference-myers-briggs.md)** (source: `old files/Myers-Briggs-personality-reference.jpg`). Keep each character's behaviour readable back to their four letters.
+
 ---
 
 ## Character Index

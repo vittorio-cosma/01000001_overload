@@ -33,11 +33,27 @@ Each tag names the **channel / layer** the content travels on:
 | `<slan>`  | Messages and all transmission over a **private, secured LAN** (a *secure* LAN). |
 | `<net>`   | Queries and visits to other servers on the **net**. |
 | `<alert>` | Intrusive alarms and public communications. |
-| `<strm>`  | A direct **stream of thought** (transmitted, not private). |
+| `<strm>`  | A direct **stream of thought** — one mind streaming raw consciousness/memory into another (transmitted, not private). Long-form spelling `<stream>` also appears. |
 
 The content between the tags is the human-readable payload (spoken/transmitted text,
 or a stage-direction describing what the system does); the **attributes** on the
 opening tag configure *how* it is sourced, queried, and rendered.
+
+### Extended tags (defined from manuscript usage)
+
+These appear in the drafted chapters but not in the `Coding.docx` source; their meaning
+is fixed here from how they behave in the text.
+
+| Tag | Channel — what it carries | Seen in |
+|-----|---------------------------|---------|
+| `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Kain → Mina), ch7 (Mina → Kain) |
+| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. | ch2 |
+| `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
+| `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `brit_accent_pk`. | ch9 |
+
+The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
+transmission); extend it as `<sys_…>` for other automated channels rather than coining
+unrelated names.
 
 ### The `!override` operator
 
@@ -187,10 +203,19 @@ own; see the notes below.)
 - **Rendering.** In Markdown these tags must be written inside backticks or a code
   block, or the renderer will swallow them as HTML. In the Word master and the
   finished prose they appear as literal, styled text.
-- **Manuscript tags not yet in this spec.** The drafted chapters also use
-  `<sys>` and `<stream>` (probably a synonym of `<strm>`), plus one-off `<download>`
-  and `<code>`. These aren't defined in the source registry — **reconcile**: either
-  fold them in here with a definition or normalise them to an existing tag.
+- **Manuscript tags now folded into the canon (§1).** `<sys_log>`, `<sys_chat>`,
+  `<stream>` (= `<strm>`) and `<download>` are defined above from their manuscript
+  usage. Two irregular constructs remain to **normalise, not adopt**:
+  - **`<code?>`** (ch10, `01000010-saving-meg.md:95`) is an **authoring placeholder**,
+    not an in-world tag — it marks where the poll-construction markup belongs, right
+    before the `<slan query="poll:instant;">` that follows. Replace it with the real
+    markup or delete it.
+  - **Bare angle-bracket utterances** — `<did you turn your public feed on?>` /
+    `<are you seeing this?>` (ch4, `01000004-new-and-old.md:331`) — are transmitted
+    feed dialogue written **without a channel tag**. Normalise to the channel actually
+    used (two synths over a shared feed → `<lan>` or `<slan>`).
+- **`<alert>` bare attribute.** Ch2 writes `<alert priority=critical>`; the canonical
+  form is quoted and colon-delimited — `style="priority:emergency;"`. Reconcile.
 - **Draft typos to confirm (kept verbatim above).** `taxy` → *taxi*; `navigato` →
   *navigate to*; `wakefullness` → *wakefulness*; `!ovverride` → `!override`;
   inconsistent `FOV` vs `fov`. Decide the canonical spelling of each token, then make

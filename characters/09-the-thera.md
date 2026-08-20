@@ -7,6 +7,7 @@
 **Key facts:**
 - **Age:** 43
 - **Eyes:** Blue
+- **MBTI (suggested):** INFJ — The Counselor (Idealist). Proposed for this empty template: a Thera is a contemplative "technologist of the spirit," so **Ni + Fe** (deep insight paired with care for others' inner growth) fits the vocation — a plausible drift from Michael's INTP substrate along the mystic path. Contrast Mina, whose parallel mystic role sits on an INTJ base.
 - **Body type:** Copy of Michael Ward; Thera
 
 ---
@@ -29,6 +30,6 @@
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): MBTI type — not yet assigned.
+> ❓ Open (author): MBTI type — INFJ *suggested* above (empty template); confirm once developed.
 > ❓ Open (author): Religion — not yet assigned.
 > ❓ Open (author): All narrative fields (bio, goal, motivation, risks, obstacles, breaking points) are blank in the source. This character is an empty template awaiting development.

@@ -9,6 +9,7 @@
 **Key facts:**
 - **Age:** 147
 - **Height:** 185 cm
+- **MBTI:** ESTP — The Promoter (Artisan). A 147-year veteran who still fights on the front line and lives in the now: **E** (quick, sociable banter — she ribs Moses about seniority), **S** (intensely physical and image-conscious, to the point of body dysmorphia and endless upgrades), **T** (pragmatic), **P** (adaptable, spontaneous). Se-dominant: bold, body-focused, present-tense. *(If the author leans on her long service instead, ISTJ "Inspector" is the alternative reading.)*
 - **Body type:** Synth
 
 ---
@@ -33,4 +34,4 @@ She suffers from body dysmorphia and spends all her money upgrading her body.
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): No MBTI, religion, goal, motivation, risks, obstacles, or breaking-point events defined yet — all fields left blank in source.
+> ❓ Open (author): MBTI assigned above (ESTP, inferred from personality; ISTJ alternative noted) — confirm. Religion, goal, motivation, risks, obstacles, and breaking-point events still undefined (blank in source).
