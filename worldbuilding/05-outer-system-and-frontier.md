@@ -1,22 +1,22 @@
 # Outer System and the Frontier
 
-Beyond Mars, settlements thin out and the reach of the Central System / CIS weakens. This is Kain's operational territory and the domain of the Jumpers — those who push further still.
+Beyond Mars, settlements thin out and the reach of the Central System / CIS weakens. This is Caine's operational territory and the domain of the Jumpers — those who push further still.
 
 For societal and legal context on the frontier, see `../ideas`.
 
 ---
 
-## Kain's Outer Bases
+## Caine's Outer Bases
 
 ### Ceres (Asteroid Belt)
 
-Kain maintains a base on **Ceres**, the largest body in the asteroid belt. Details beyond its existence as a base have not yet been specified.
+Caine maintains a base on **Ceres**, the largest body in the asteroid belt. Details beyond its existence as a base have not yet been specified.
 
 > ❓ Open (author): Function, size, and strategic role of the Ceres base not yet recorded.
 
 ### Kuiper Belt
 
-Kain has outposts in the **Kuiper Belt**, including on:
+Caine has outposts in the **Kuiper Belt**, including on:
 
 - **Makemake**
 - **Eris**
@@ -26,7 +26,7 @@ Kain has outposts in the **Kuiper Belt**, including on:
 
 ### Titan (Saturn's Moon)
 
-Kain operates **one large base** on **Titan**, Saturn's largest moon.
+Caine operates **one large base** on **Titan**, Saturn's largest moon.
 
 > ❓ Open (author): No further detail on the Titan base (function, population, strategic significance) is recorded in the geography notes. See `../ideas` for any working notes.
 

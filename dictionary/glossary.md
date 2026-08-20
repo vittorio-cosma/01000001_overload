@@ -262,7 +262,7 @@ realities are normally full field.
 Accessing the net with all senses, as an embodied being.
 
 ### Lucid Dream
-When a hacker (e.g. Kain) hijacks someone's body, the victim normally experiences it
+When a hacker (e.g. Caine) hijacks someone's body, the victim normally experiences it
 as a dream: they perceive everything but have little or no control over their actions.
 
 ---

@@ -13,7 +13,7 @@ Reference index for all characters in *01000001 Overload*, a science-fiction nov
 | # | Character | Aliases | File | One-line role |
 |---|-----------|---------|------|---------------|
 | 01 | Michael Ward | Mike Ward | [01-michael-mike-ward.md](01-michael-mike-ward.md) | Protagonist; architect and unwitting host to over a hundred erased copies of his own consciousness |
-| 02 | Caine | K41N3, CODE K41N3, Cain, Kain, Kaine, MichaelWard1001 | [02-caine-k41n3.md](02-caine-k41n3.md) | Radicalised hacker copy of Michael Ward; dark-web legend operating from a self-built Workbot body |
+| 02 | Caine | C41N3, CODE C41N3, MichaelWard1001 | [02-caine-c41n3.md](02-caine-c41n3.md) | Radicalised hacker copy of Michael Ward; dark-web legend operating from a self-built Workbot body |
 | 03 | Mina Sarkar | Mina | [03-mina-sarkar.md](03-mina-sarkar.md) | Former Master of the Collective Mind; renegade mystic with a hidden door into the Inner System |
 | 04 | Margaret Ward | Megs, Maggie | [04-margaret-megs-ward.md](04-margaret-megs-ward.md) | Mike's wife; partially recovered consciousness in a damaged artificial body, also the ship's interface |
 | 05 | Colonel Ferguson | Judy Ferguson, Richard Ferguson, Chad, Fergie, Fergot, "Cindy" (Megs only) | [05-colonel-ferguson.md](05-colonel-ferguson.md) | Undercover agent from an external star system; transgender; sacrifices himself to save Mike |

@@ -53,7 +53,7 @@ Everything is triggered by a sudden voltage drop in the appliance where Mike is 
 
 ### Caine — The Machine Copy ("Virgil")
 
-Before any of this happened, Mike had already split his own consciousness and sent the backup to the furthest frontier of explored space, with a falsified identity built from scratch. This copy is Caine (**Caine** — note: the manuscript also spells this *Kain* or *Kaine*; use "Caine" consistently and flag if found differently).
+Before any of this happened, Mike had already split his own consciousness and sent the backup to the furthest frontier of explored space, with a falsified identity built from scratch. This copy is Caine (**Caine** — note: the manuscript also spells this *Caine* or *Caine*; use "Caine" consistently and flag if found differently).
 
 Caine is entirely machine — no biological body. He will become Mike's **Virgil**: the guide who already knows the story and will reveal it to the confused, memory-fragmented Mike.
 

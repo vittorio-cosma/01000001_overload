@@ -22,7 +22,7 @@ He is the biological original — copy 000 — which gives him symbolic primacy,
 
 ## Caine — The Machine Copy (Copy 001)
 
-*Note: the manuscript also spells this character Kain and Kaine. The canonical spelling here is **Caine**. Flag any inconsistency found in the manuscript.*
+*Note: the manuscript also spells this character Caine and Caine. The canonical spelling here is **Caine**. Flag any inconsistency found in the manuscript.*
 
 Caine is the copy Mike sent to the frontier of space before the information-retrieval process. He is the **most complete and intact** version of Mike — sent away before the fragmentation, with full hacker capabilities preserved.
 

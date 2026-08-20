@@ -10,22 +10,22 @@ For society-level detail on Earth's governance and the role of the CIS, see `../
 
 **Michael "Mike" Ward** was born and raised in New York. It is where he spent most of his life, and it serves as the primary ground-level setting for his story.
 
-New York is also home to two of the novel's most important institutional locations: Kain's HQ and the CIS headquarters.
+New York is also home to two of the novel's most important institutional locations: Caine's HQ and the CIS headquarters.
 
 ---
 
-## Kain's HQ — West Village, New York
+## Caine's HQ — West Village, New York
 
-Kain's New York headquarters is situated in the **West Village**, near the Hudson waterfront.
+Caine's New York headquarters is situated in the **West Village**, near the Hudson waterfront.
 
-> **Note on spelling:** The geography notes spell this character "Kain". Other manuscript files use "Caine" or "K41N3". This file preserves the geography-notes spelling; treat all three as the same character.
+> **Note on spelling:** The geography notes spell this character "Caine". Other manuscript files use "Caine" or "C41N3". This file preserves the geography-notes spelling; treat all three as the same character.
 
 **Reference maps (real-world anchor):**
 
-![Kain's NY HQ — aerial view of West Village and Hudson waterfront](maps/kain-ny-hq-west-village-1.png)
+![Caine's NY HQ — aerial view of West Village and Hudson waterfront](maps/kain-ny-hq-west-village-1.png)
 *Aerial view — West Village and Hudson waterfront*
 
-![Kain's NY HQ — street-level context, West Village](maps/kain-ny-hq-west-village-2.png)
+![Caine's NY HQ — street-level context, West Village](maps/kain-ny-hq-west-village-2.png)
 *Street-level context — West Village*
 
 > ❓ Open (author): The exact building or address within the West Village has not been specified. Add when confirmed.
@@ -48,9 +48,9 @@ The choice of the old police building signals the CIS's inheritance of (and tran
 
 ---
 
-## Kain's Other Earth Bases
+## Caine's Other Earth Bases
 
-Beyond New York, Kain maintains bases in:
+Beyond New York, Caine maintains bases in:
 
 - **London**
 - **Seoul**

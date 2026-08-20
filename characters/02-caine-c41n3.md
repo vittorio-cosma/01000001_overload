@@ -1,4 +1,4 @@
-# Caine (K41N3 / CODE K41N3 / MichaelWard1001)
+# Caine (C41N3 / CODE C41N3 / MichaelWard1001)
 
 ![Caine — white armoured combat robot standing among ranks of identical bots, fits his Workbot body](images/caine.jpg)
 
@@ -10,9 +10,9 @@
 - **Religion:** Atheist
 - **Body type:** Workbot (self-constructed; multiple bodies, distributed)
 
-> **Name-variant note:** In this source document the character appears as "Caine", "Cain", "K41N3", and "CODE K41N3". In the manuscript chapters he also appears as "Kain" and "Kaine". **All variants are preserved here; the author has not yet canonised a single spelling.**
+> **Name-variant note:** **Canonical spelling settled (2026-08-20): _Caine_ for the real-world version and _C41N3_ for the virtual version — both with a C.** Earlier drafts varied the spelling (K-forms and others); every instance has been standardised to these two forms across the repo.
 >
-> **Naming convention (one entity, two shells):** **Caine** = the *real* version, embodied in the metal **Workbot** body; **K41N3** (or *CODE K41N3*) = the *virtual* version, acting in the networks / Mental Worlds without a body. The name signals which shell is active — the same device as *Michael / Mike* for his biological original. See [`../style/04-naming-canon-and-terminology.md`](../style/04-naming-canon-and-terminology.md).
+> **Naming convention (one entity, two shells):** **Caine** = the *real* version, embodied in the metal **Workbot** body; **C41N3** (or *CODE C41N3*) = the *virtual* version, acting in the networks / Mental Worlds without a body. The name signals which shell is active — the same device as *Michael / Mike* for his biological original. See [`../style/04-naming-canon-and-terminology.md`](../style/04-naming-canon-and-terminology.md).
 
 ---
 
@@ -20,7 +20,7 @@
 
 - **Goal:** To take revenge on the System; to have fun.
 - **Motivation:** He lost an important game when his biological self was captured. He is not accustomed to losing and wants his revenge — it is almost a matter of professional pride: he is the best hacker in the world.
-- **Risks:** His entire life is a risk. If it were discovered that he is, in effect, a copy of Mike, they would throw away the key. But even the mere discovery that K41N3 is responsible for some of the most powerful cyber-attacks of recent years would have a similar outcome.
+- **Risks:** His entire life is a risk. If it were discovered that he is, in effect, a copy of Mike, they would throw away the key. But even the mere discovery that C41N3 is responsible for some of the most powerful cyber-attacks of recent years would have a similar outcome.
 - **Obstacles:** The police are his main obstacle — but without a challenge he would simply be bored. His true obstacle is his own arrogance, which constantly lands him in trouble.
 - **Breaking points:** He falls in love with Mina.
 
@@ -30,7 +30,7 @@
 
 ### The only Caine
 
-While all the other Mikes have lived as Mikes over the past fifteen years, Caine is the only one to have lived as Caine. He is therefore the only version to have remained intact and faithful to the original. K41N3 is a star on the dark web: responsible for many attacks on governmental infrastructure, he also runs a small string of illegal operations. If you need something that is supposedly impossible, you go to K41N3 — he is the best personal hacker in circulation.
+While all the other Mikes have lived as Mikes over the past fifteen years, Caine is the only one to have lived as Caine. He is therefore the only version to have remained intact and faithful to the original. C41N3 is a star on the dark web: responsible for many attacks on governmental infrastructure, he also runs a small string of illegal operations. If you need something that is supposedly impossible, you go to C41N3 — he is the best personal hacker in circulation.
 
 ### His body
 
@@ -52,5 +52,5 @@ Where Mike and Caine seek maximum mental clarity and efficiency (an implicit par
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): Spelling of name not canonised — "Caine", "Cain", "Kain", "Kaine", "K41N3", "CODE K41N3" all appear. Author to decide on a canonical form.
+> ✅ Resolved (2026-08-20): canonical spelling is **Caine** (real) / **C41N3** (virtual), both with a C. Standardised across the repo.
 > ❓ Open (author): Does Caine share Michael's irrational fear?

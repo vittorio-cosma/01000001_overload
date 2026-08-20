@@ -37,8 +37,8 @@ story bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 [`03-open-threads-and-continuity.md`](narrative%20arc%20and%20progression/03-open-threads-and-continuity.md).*
 
 - **Priority 1 — Lock the arc.** Settle Act III shape, the missing `01000011`, the
-  **Kain vs Caine** spelling, the copy count (on-page **1,473 vs 2,207**), and the
-  Kain-awareness / Mina-Core / timeline continuity contradictions.
+  copy count (on-page **1,473 vs 2,207**), and the Caine-awareness / Mina-Core /
+  timeline continuity contradictions. *(Caine / C41N3 spelling: settled.)*
 - **Priority 2 — Align the draft half.** Rewrite chapters **6–12** into the house voice,
   consistent with 1–5 (start at `01000006: Artificial Friendship`).
 - **Priority 3 — Fill bible gaps as the rewrite needs them** (empty character templates,

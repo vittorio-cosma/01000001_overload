@@ -29,7 +29,7 @@ closest thing to a democracy — except people don't know what they want.
 **Michael "Mike" Ward** opens the novel as a mocked, mediocre infrastructure architect
 with a savant's photographic memory and blank patches in his brain, ignorant of his own
 past. In truth he was **the best personal hacker alive** (dark-web handle **C41N3 /
-Kain**). Hired to breach a "peripheral" government node, he found it was a core
+Caine**). Hired to breach a "peripheral" government node, he found it was a core
 Mindframe node and uncovered a suppressed truth: a **cure for ageing — biological
 immortality** — kept secret by the Collective Mind so humanity keeps expanding into
 space. He was caught and put through the **information-retrieval process** that
@@ -48,11 +48,11 @@ hacking genius restored, his mind dangerously **overloaded** (the title).
 
 ## The multitude & the allies (Act II)
 
-- **Kain / K41N3** — the first fallback instance, a machine copy (a **Workbot**) Mike
+- **Caine / C41N3** — the first fallback instance, a machine copy (a **Workbot**) Mike
   had prepared, activated into a physical body; the only copy to escape quarantine.
   Radicalised, an anarchist who wants to bring down the System. Mike does not agree.
 - **Mina Sarkar** — a 323-year-old Taoist **Thera**, exiled from the Council for
-  fighting the **Tetride** ban, who keeps secret access to the inner net. She and Kain
+  fighting the **Tetride** ban, who keeps secret access to the inner net. She and Caine
   **split Mike's overloaded consciousness into streams** to stop it destroying him —
   with side effects (bleed-through memories: Mike becomes convinced he has a wife).
 - **Margaret "Megs" / Maggie** — that wife, from one copy's life; now an incomplete
@@ -71,7 +71,7 @@ confrontation in which **Mike streams the suppressed immortality truth and the
 authority's brutality to all humanity**; public sentiment shifts; from inside the
 Collective Mind a Master (Mina / a fallen master) plus the private ASI (**"Coolaid"**)
 force a **reboot** that realigns the System to the changed will of the people.
-*Long-term dream of Mike & Kain:* a colonisation "truck" laying a highway of colonies
+*Long-term dream of Mike & Caine:* a colonisation "truck" laying a highway of colonies
 into the void.
 
 ---
@@ -99,7 +99,7 @@ into the void.
 | Act | Chapters | Job |
 |-----|----------|-----|
 | I — The break | `01`–`03` | Establish Mike, world, the reset life; the meteorite/influx; first therapy |
-| II — The multitude | `04`–`07` | The past resurfaces; Kain; the CIS threat; the mind-splitting; allies & enemies |
+| II — The multitude | `04`–`07` | The past resurfaces; Caine; the CIS threat; the mind-splitting; allies & enemies |
 | III — The rebellion *(draft)* | `08`–`12`+ | The copies organise; the wife; toward streaming the truth and the reboot |
 
 > ⚠️ This map is provisional and the Act III chapters are still **draft/outline**. See

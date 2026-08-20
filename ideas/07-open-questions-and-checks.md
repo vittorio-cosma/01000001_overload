@@ -32,7 +32,7 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 - [ ] **Coolaid — clarify identity.** Is "Coolaid" the same entity later referred to as the private ASI or mini-Mindframe? The source introduces Coolaid as the ASI that re-splits Mike's mind and assigns the numbering scheme (identifier 1001), then later references a "private ASI / mini-Mindframe" in a potentially distinct context. Resolve whether these are one entity.
 
-- [ ] **Caine spelling:** The manuscript uses *Kain*, *Kaine*, and *Caine* for the same character. The canonical spelling adopted in these working documents is **Caine**. Standardise throughout the manuscript.
+- [x] **Caine / C41N3 spelling (settled 2026-08-20):** canonical forms are **Caine** (real) and **C41N3** (virtual), both with a C. Standardised throughout the manuscript and bible.
 
 - [ ] **Kapituleism cornerstones:** The seven cornerstones are listed with a "?" — the author is uncertain of the exact number (seven is tentative) and the precise list. Finalise. *(Source: "7(?)")*
 

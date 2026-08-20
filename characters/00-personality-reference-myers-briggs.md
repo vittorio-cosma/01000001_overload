@@ -74,7 +74,7 @@ here for an under-developed character, for the author to confirm.
 | Character | Type | Temperament · Keirsey name |
 |-----------|------|----------------------------|
 | Michael Ward | **INTP** | Rational · Architect (file: "Problem Solver") |
-| Caine / K41N3 | **ENTP** | Rational · Inventor |
+| Caine / C41N3 | **ENTP** | Rational · Inventor |
 | Mina Sarkar | **INTJ** | Rational · Mastermind (file: "Architect") |
 | Margaret / Megs | **ENFP** | Idealist · Champion |
 | Colonel Ferguson | **ESTJ** | Guardian · Supervisor (file: "Executive") |

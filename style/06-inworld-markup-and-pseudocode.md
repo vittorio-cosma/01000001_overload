@@ -46,7 +46,7 @@ is fixed here from how they behave in the text.
 
 | Tag | Channel — what it carries | Seen in |
 |-----|---------------------------|---------|
-| `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Kain → Mina), ch7 (Mina → Kain) |
+| `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina), ch7 (Mina → Caine) |
 | `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. | ch2 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `brit_accent_pk`. | ch9 |

@@ -14,11 +14,11 @@ The far side's isolation from Earth line-of-sight makes it the natural launch ba
 
 For the significance of the 1001 duplicates and the Brainfarm's role in the story, see `../ideas`.
 
-### Kain's Dark-Side Warehouse
+### Caine's Dark-Side Warehouse
 
-Kain maintains a warehouse on the far side of the Moon, which he uses as a private launch point when departing into space.
+Caine maintains a warehouse on the far side of the Moon, which he uses as a private launch point when departing into space.
 
-> ❓ Open (author): No precise location within the far side is specified for Kain's warehouse. Is it in or near the Fermi Planes, or elsewhere on the far side?
+> ❓ Open (author): No precise location within the far side is specified for Caine's warehouse. Is it in or near the Fermi Planes, or elsewhere on the far side?
 
 ---
 

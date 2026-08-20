@@ -25,7 +25,7 @@ getting everything into clean, editable Markdown and mapping the story.
 
 1. Read the beat sheet ([`01-chapter-beats.md`](01-chapter-beats.md)) and settle the
    **Act III shape** + the `01000011` gap.
-2. Resolve the **Kain vs Caine** spelling and the **copy count** (1,000 vs millions).
+2. Resolve the **copy count** (1,000 vs millions). *(Caine / C41N3 spelling: settled.)*
 3. Begin the alignment rewrite at **`01000006: Artificial Friendship`**, using
    [`../style`](../style/README.md).
 
@@ -62,7 +62,7 @@ getting everything into clean, editable Markdown and mapping the story.
 
 - [x] **M0 — Repo & conversion.** Connect to GitHub; convert all `.docx` to Markdown;
       build the story bible. *(done 2026-08-20)*
-- [ ] **M1 — Lock the arc.** Settle Act III, the `01000011` gap, Kain/Caine, copy count.
+- [ ] **M1 — Lock the arc.** Settle Act III, the `01000011` gap, copy count. *(Caine / C41N3 spelling: settled.)*
 - [ ] **M2 — Align the draft half.** Rewrite chapters 6–12 into the house voice,
       consistent with 1–5.
 - [ ] **M3 — Fill the gaps.** Complete empty character/glossary/world items as the

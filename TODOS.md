@@ -11,13 +11,12 @@ Mark finished items `— DONE (YYYY-MM-DD)`.
 ## Story decisions (blocking the arc)
 
 - [ ] **Resolve the `01000011` gap** — missing chapter or mis-numbering?
-- [ ] **Kain vs Caine** — choose the real-world spelling (keep `C41N3` for virtual
-      scenes) and normalise across chapters + bible.
-      *How to apply:* pick one, then grep chapters/ and characters/ and update.
+- [x] **Caine / C41N3 spelling** — settled 2026-08-20: **Caine** (real) / **C41N3**
+      (virtual), both with a C; normalised across chapters + bible.
 - [ ] **Copy count** — contradictory on the page: **1,473** (ch. 7) vs **2,207**
       (ch. 10 Arena poll); notes say up to millions. Fix the number (or justify the
       jump in-world) and its knock-on effects (Brainfarm, Arena, the 1→1001 numbering).
-- [ ] **Did Kain know about the duplication?** ch. 4/7 (aware) vs ch. 8 (unaware) —
+- [ ] **Did Caine know about the duplication?** ch. 4/7 (aware) vs ch. 8 (unaware) —
       changes his motivation; resolve.
 - [ ] **Mina's destroyed Core** (ch. 10) — dropped thread; develop or cut.
 - [ ] **Rebel-system name** — blanked in ch. 7–8, dropped in as "Vega" in ch. 12;
@@ -49,7 +48,7 @@ Mark finished items `— DONE (YYYY-MM-DD)`.
 - [ ] Define the **❓** glossary stubs (Identity Code, Nanoneurons, Baptism short def,
       Collective Mind, Qi, Meditation, Consciousness, etc.) in `dictionary/glossary.md`.
 - [ ] Work through the 14 **worldbuilding** open items (interstellar comms mechanics,
-      Kain's exact NY building, Plato/Proxima population types, etc.).
+      Caine's exact NY building, Plato/Proxima population types, etc.).
 - [ ] Work through the author's research **CHECKS**
       (`ideas/07-open-questions-and-checks.md`): neuron vs nanoparticle size,
       conductivity-altering drinks, nearest real star systems, two-layer-thought

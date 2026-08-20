@@ -45,28 +45,25 @@ and remembering. Narrate the pre-reunion man as **Michael** and the post-reunion
 as **Mike**; let dialogue follow whoever is speaking (an old colleague who never
 learns the truth keeps saying *Michael*). Don't smooth this into one name.
 
-### Caine (real) vs K41N3 (virtual) — the name tracks the body
+### Caine (real) vs C41N3 (virtual) — the name tracks the body
 
 The radicalised hacker copy exists in **two instantiations**, and each has its own
 name:
 
 - **Caine** — the **real-world** version, the one **embodied in the metal Workbot
   body** he built for himself. Use *Caine* in physical scenes.
-- **K41N3** (also *CODE K41N3*) — the **virtual** version, acting inside the
-  networks / Mental Worlds without a physical body. Use *K41N3* in virtual scenes.
+- **C41N3** (also *CODE C41N3*) — the **virtual** version, acting inside the
+  networks / Mental Worlds without a physical body. Use *C41N3* in virtual scenes.
 
 Treat this as **one entity, two shells**: the name tells the reader which shell is
 active (metal bot vs. pure virtual), the same way *Michael / Mike* tells them which
 memory-state is active.
 
-> ⚠️ **Two spellings still unresolved (author):**
-> 1. **Real-world form — Kain vs Caine.** The manuscript chapters use *Kain / Kaine*;
->    the notes use *Caine / Cain*. Pick one and apply it everywhere.
-> 2. **Virtual leet form — K41N3 vs C41N3.** This file previously logged the virtual
->    form as *C41N3*; the author's latest note uses **K41N3**. Confirm the letter
->    (K or C) so the leet form matches the chosen real-world spelling.
->
-> Until both are settled, **don't silently "fix" either form — track it.**
+> ✅ **Spelling settled (2026-08-20):** the canonical forms are **Caine** (real-world)
+> and **C41N3** (virtual) — **both with a C**. Earlier drafts used assorted K-spellings
+> and a leet K-form; these have been standardised across the whole repo. If an old
+> draft ever surfaces with a K-spelling, treat it as **Caine / C41N3** and correct it —
+> the two C-forms are now canon.
 
 The rest of the roster uses one plain canonical name:
 
