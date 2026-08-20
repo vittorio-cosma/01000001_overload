@@ -15,11 +15,10 @@ we are in writing it.
 
 ## Resuming work (with `/sync`)
 
-`/sync` is a global skill used across repositories; **it is not modified for this
-project**. Instead, this repo provides the files `/sync` reads so it can track *this*
-work:
+`/sync` is a global skill used across repositories. It reads the files this repo
+provides so it can track *this* work:
 
-- [`../docs/architecture/master-state.md`](../docs/architecture/master-state.md) — the
+- [`../master-state.md`](../master-state.md) — the
   concise snapshot `/sync` scoped-reads (Current State / Priorities / Decisions).
 - [`../TODOS.md`](../TODOS.md) — the backlog.
 

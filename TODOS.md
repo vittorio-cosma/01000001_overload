@@ -1,7 +1,7 @@
 # TODOS — 01000001 Overload
 
 Deferred backlog for the novel. Active priorities live in
-[`docs/architecture/master-state.md`](docs/architecture/master-state.md) §3; the living
+[`master-state.md`](master-state.md) §3; the living
 status board is
 [`narrative arc and progression/progression.md`](narrative%20arc%20and%20progression/progression.md).
 Mark finished items `— DONE (YYYY-MM-DD)`.

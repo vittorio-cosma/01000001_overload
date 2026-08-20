@@ -38,5 +38,5 @@ outline form. Full status: **[progression tracker](narrative%20arc%20and%20progr
 - **Canon is single-sourced:** invented terms live in `dictionary/`, people in
   `characters/`, places in `worldbuilding/`. If you coin something while writing, add it
   there in the same pass.
-- **Resuming:** `/sync` reads [`docs/architecture/master-state.md`](docs/architecture/master-state.md)
+- **Resuming:** `/sync` reads [`master-state.md`](master-state.md)
   and [`TODOS.md`](TODOS.md). Update the progression tracker at the end of each session.

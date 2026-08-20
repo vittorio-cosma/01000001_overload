@@ -2,7 +2,7 @@
 
 The living status board for the novel — **update this at the end of every working
 session** so we can always resume from the right spot. A concise machine-readable
-snapshot for `/sync` also lives at [`../docs/architecture/master-state.md`](../docs/architecture/master-state.md);
+snapshot for `/sync` also lives at [`../master-state.md`](../master-state.md);
 keep the two in step (this file is the detailed human view).
 
 **Last updated:** 2026-08-20
@@ -74,5 +74,5 @@ getting everything into clean, editable Markdown and mapping the story.
 1. Move any chapter/bible items whose status changed.
 2. Rewrite **Where we are now** (1–3 sentences) and **Next up** (1–3 bullets).
 3. Bump **Last updated**.
-4. Mirror the headline into `../docs/architecture/master-state.md` §2/§3 and log new
+4. Mirror the headline into `../master-state.md` §2/§3 and log new
    tasks in `../TODOS.md` so `/sync` stays accurate.

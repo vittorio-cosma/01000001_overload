@@ -43,4 +43,4 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Re-read once for **rhythm** (read the openings and closings aloud).
 - [ ] Update the progression tracker in
       [`../narrative arc and progression`](../narrative%20arc%20and%20progression/)
-      and, if scope changed, `../../docs/architecture/master-state.md` + `../../TODOS.md`.
+      and, if scope changed, `../../master-state.md` + `../../TODOS.md`.

@@ -5,8 +5,8 @@
 > filled with book content. Read "PIV loops" as **writing/rewriting iterations**.
 >
 > The detailed, human-facing status board is
-> [`narrative arc and progression/progression.md`](../../narrative%20arc%20and%20progression/progression.md);
-> keep it and this file in step. Deferred backlog lives in [`TODOS.md`](../../TODOS.md).
+> [`narrative arc and progression/progression.md`](narrative%20arc%20and%20progression/progression.md);
+> keep it and this file in step. Deferred backlog lives in [`TODOS.md`](TODOS.md).
 
 ## 1. Project Overview
 
@@ -33,8 +33,8 @@ story bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 
 ## 3. Current Priorities (WIP for Next PIV Loops)
 
-*One-line pointers; full detail in [`TODOS.md`](../../TODOS.md) and the arc's
-[`03-open-threads-and-continuity.md`](../../narrative%20arc%20and%20progression/03-open-threads-and-continuity.md).*
+*One-line pointers; full detail in [`TODOS.md`](TODOS.md) and the arc's
+[`03-open-threads-and-continuity.md`](narrative%20arc%20and%20progression/03-open-threads-and-continuity.md).*
 
 - **Priority 1 — Lock the arc.** Settle Act III shape, the missing `01000011`, the
   **Kain vs Caine** spelling, the copy count (on-page **1,473 vs 2,207**), and the
@@ -54,7 +54,9 @@ story bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **2026-08-20** — Geography and world lore live in a new **`worldbuilding/`** folder.
 - **2026-08-20** — Embedded images are **extracted and visually identified**, not left in
   the `.docx`.
-- **2026-08-20** — **`/sync` is a global skill and must not be modified.** Instead this
-  repo provides the files it reads (`this file` + `TODOS.md`).
+- **2026-08-20** — **`master-state.md` lives at the repo root** (not `docs/architecture/`).
+  `/sync` and its `~/skills/_shared/project-state.md` contract were updated to resolve the
+  root path first (legacy `docs/architecture/master-state.md` kept as a fallback for
+  un-migrated repos).
 - **2026-08-20** — Chapters 1–5 are treated as **canonical**; 6–12 are the right
   direction but need alignment.
