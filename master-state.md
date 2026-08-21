@@ -59,6 +59,14 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 
 ## 4. Decisions & Preferences
 
+- **2026-08-21** — **Caste naming resolved (session 4).** The contemplative order is named in
+  plain words (author rule: invent as little language as possible): **Monks** (the order —
+  tech-Buddhist meditation-teachers) → **Elders** (senior monks; the rank licensed to dive the
+  Mindframe) → **Council of Elders** (the governing body that monitors the Collective Mind and can
+  move public opinion). **Retired:** *Thera, Philosopher, Observer, Guardian*, and *Master* as a
+  rank-name. Mina = a **former Elder** cast out of the Council. Normalised across the bible +
+  chapter drafts; canon in `style/04-naming-canon-and-terminology.md`; character file
+  `09-mike-the-thera.md` renamed `09-mike-the-elder.md`.
 - **2026-08-21** — **Specific climax issue resolved (session 3).** The Act III payload is the
   System's **monism** — one Mindframe, one rule-set on every mind and world, a state that
   **accreted by organic drift** (no founding war) and **closed the one-and-many question**. The
@@ -84,8 +92,8 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   **Fixed anchors:** meteorite influx, the Arena of Mikes, the public broadcast →
   recalibration. The **wife/Meg thread is KEPT as a real relationship** (reconceived from
   scratch). Three old-plot "story decisions" (Meg's husband, Mina's core, Ferguson's
-  minority) **dropped**; the "implanted prejudices against the Masters" idea **retired**. Two
-  content decisions deferred to dedicated sessions: **caste naming** (Master/Thera) and the
+  minority) **dropped**; the "implanted prejudices against the Monks" idea **retired**. Two
+  content decisions deferred to dedicated sessions: **caste naming** (now resolved) and the
   **specific climax issue** (`TODOS.md` → Arc-design sessions).
 - **2026-08-21** — **AI-war mechanics resolved (the linchpin).** Written into
   `story-charter.md` §5. **Coolaid** = Mike's private mini-Mindframe (a fork of the
@@ -156,7 +164,7 @@ cascade in which the Mindframe, as identity custodian, spawns the caged multitud
 memory gradient with bio-Mike emptiest; the accidental reset, erasure by Coolaid not the
 System). The **2b** detection rule, the **15-year timeline** (swept across manuscript +
 bible), and the **four nanobot layers** are settled. Compensation-years (→ Herrera),
-memory-as-evidence + the memory taboo, and Theras-only diving added to the bible.
+memory-as-evidence + the memory taboo, and Elders-only diving added to the bible.
 
 **Update 2026-08-21 (narrative-arc rebuild).** With the mechanics settled, the **arc was
 rebuilt top-down** (`story-charter.md` §5, "The present-day arc"): braided **Mike + Caine**
@@ -179,6 +187,14 @@ a policy**. **Caine stays independent; Mike becomes a legal exile.** The book is
 B). New follow-on tasks logged (`TODOS.md`): retire the deep-past **Great War**, rework the
 **influx** (Caine re-directs copies from surviving backups), trim **Mina's Tetride** cause. The
 one remaining arc-design session is the **caste naming**; then the **beat-by-beat** rebuild.
+
+**Update 2026-08-21 (caste-naming — session 4).** The contemplative caste is canonised in plain
+words — **Monks** (the order) → **Elders** (senior monks; the only rank that may dive the
+Mindframe) → **Council of Elders** (governs; monitors the Collective Mind; moves public opinion).
+*Thera, Philosopher, Observer, Guardian,* and *Master*-as-a-rank are **retired**; Mina is a
+**former Elder**. Swept across the bible and the chapter drafts (canon in
+`style/04-naming-canon-and-terminology.md`). **Both** deferred arc-design decisions are now
+closed — the next build step is the **beat-by-beat** rebuild of `chapters/beat-sheet.md`.
 
 ### Chapter status
 

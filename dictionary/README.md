@@ -35,7 +35,7 @@ be filled in are under *§8 Reference lists*.
 - [Consciousness](glossary.md#consciousness)
 - [Containment Facility](glossary.md#containment-facility)
 - [Core](glossary.md#core)
-- [Council of Theras](glossary.md#council-of-theras)
+- [Council of Elders](glossary.md#council-of-elders)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)
 
@@ -94,7 +94,7 @@ be filled in are under *§8 Reference lists*.
 
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
-- [Philosophers](glossary.md#philosophers)
+- [Monks](glossary.md#monks)
 - [Pre-speech](glossary.md#pre-speech)
 - [Principle of Entropic Resistance](glossary.md#principle-of-entropic-resistance)
 - [Pupp Bots](glossary.md#pupp-bots)
@@ -116,7 +116,7 @@ be filled in are under *§8 Reference lists*.
 - [The System](glossary.md#the-system)
 - [The Temple — a place of disconnection and introspection](glossary.md#the-temple--a-place-of-disconnection-and-introspection)
 - [The Welding](glossary.md#the-welding)
-- [Theras](glossary.md#theras)
+- [Elders](glossary.md#elders)
 
 ### U
 

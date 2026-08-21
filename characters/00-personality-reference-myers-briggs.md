@@ -81,14 +81,14 @@ here for an under-developed character, for the author to confirm.
 | Captain Jack Moses | **ISTP** | Artisan · Crafter |
 | Director Kudras | **ENTJ** | Rational · Fieldmarshal |
 | Lt. Hanna Herrera | **ESTP** | Artisan · Promoter |
-| The Thera | **INFJ** *(suggested)* | Idealist · Counselor |
+| The Elder | **INFJ** *(suggested)* | Idealist · Counselor |
 | The Violent | **ENTP** | Rational · Inventor |
 | The Paranoid | **INTJ** *(suggested)* | Rational · Mastermind |
 | Jason Kohrapli | **ESFP** *(tentative)* | Artisan · Performer |
 | Doctor Wen | **ISFJ** *(tentative)* | Guardian · Protector |
 
 **On the Mike-copies:** every copy of Michael Ward (Caine, the Violent, the Paranoid,
-the Thera, the Other Mikes) starts from Michael's **INTP** substrate (Ti · Ne). Each
+the Elder, the Other Mikes) starts from Michael's **INTP** substrate (Ti · Ne). Each
 one's type is that substrate after specific brain regions were erased or a function ran
 unchecked — which is why Caine and the Violent read as ENTP (the same wit turned
 outward and adversarial), while damaged copies drift further. See

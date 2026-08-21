@@ -136,6 +136,6 @@ The ID of this message is not showing up. [I’m in a room full of hackers after
 
 "What?!" Mike exclaims turning abruptly towards Caine, "He wants out?!"
 
-The Thera contacts Caine and explains what they were doing: there is a way to get everyone out of there.
+The Elder contacts Caine and explains what they were doing: there is a way to get everyone out of there.
 
 One of the guy he’s with is the actual husband of Mag.

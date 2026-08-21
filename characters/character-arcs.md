@@ -54,7 +54,7 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 ## Mina Sarkar ◐
 
-**Where she starts (ch. 3):** A centuries-old former member of the Council of Theras (Philosophers), now working as a private counsellor on Mars. She was expelled from the Council after she tried to stop the majority overriding her home world's right to its own rules — an early stand for the off-world self-determination she will champion again at the book's end. She is brilliant, empathic, spiritually centred, and quietly adrift. She is on the verge of retreating to the Kuiper Belt (she mentions Makemake) to escape what she sees as an increasingly broken System.
+**Where she starts (ch. 3):** A centuries-old former member of the Council of Elders, now working as a private counsellor on Mars. She was expelled from the Council after she tried to stop the majority overriding her home world's right to its own rules — an early stand for the off-world self-determination she will champion again at the book's end. She is brilliant, empathic, spiritually centred, and quietly adrift. She is on the verge of retreating to the Kuiper Belt (she mentions Makemake) to escape what she sees as an increasingly broken System.
 
 **Key turn 1 (ch. 4):** Caine's intrusions — first into her virtual meditation room, then via a hijacked garbage bot at her office door — force her into engagement rather than retreat. His raw transparency (the direct mind-stream) and his evident desperation reach something in her that pure professional obligation would not.
 
@@ -128,9 +128,9 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 ---
 
-## The Thera-Copy ("Ti") 🚧
+## The Elder-Copy ("Ti") 🚧
 
-**Spelling note:** Addressed only as "Ti" by his old friend in chapter 8; the "Ti" nickname is not explained. He is described as a Michael-copy with a Thera's tattoo in metallic green (a mark of the monks' order but in a non-standard colour, signalling his continued rebelliousness).
+**Spelling note:** Addressed only as "Ti" by his old friend in chapter 8; the "Ti" nickname is not explained. He is described as a Michael-copy with an Elder's tattoo in metallic green (a mark of the monks' order but in a non-standard colour, signalling his continued rebelliousness).
 
 **What the chapters show (ch. 7–8, ch. 10 outline):** He managed to slip between isolated virtual worlds during imprisonment, connected seventeen copies, and was planning a mass jailbreak before the meteorite strike pre-empted it. He is calm, methodical, and commands natural authority in the Arena. He is confirmed in chapter 10's outline to know a way to get copies out of the mental facilities. He is also implied to be in contact with the actual husband of Meg.
 

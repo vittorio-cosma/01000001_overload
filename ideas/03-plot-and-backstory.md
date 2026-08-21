@@ -44,11 +44,11 @@ He lives at the edges of the network — technically sophisticated, socially iso
 overloaded brain from multiple layers of nanoneuron injections (see
 `02-tech-mind-and-consciousness.md`).
 
-He is also a prodigy at the meditation colour-litmus test — far better than any Master —
-though he keeps his distance from the Masters and from meditation practice.
+He is also a prodigy at the meditation colour-litmus test — far better than any Elder —
+though he keeps his distance from the Monks and from meditation practice.
 
 > **Retired idea (2026-08-21).** An earlier draft explained that distance by having *the
-> authorities implant prejudices against the Masters when they captured him.* Cut: it
+> authorities implant prejudices against the Monks when they captured him.* Cut: it
 > contradicts the settled canon, in which the System only **reads** a mind (memory is
 > evidence) and never rewrites one — all of Mike's memory damage is accidental war-fallout or
 > Coolaid's own doing (`../story-charter.md` §3–§5). His avoidance of those circles needs no
@@ -158,7 +158,7 @@ secret technology to reveal**; the payload is political.
 He is nearly overwhelmed, but the stream shifts public sentiment. The authority halts its
 attack in response to the changed will.
 
-Meanwhile, inside the Collective Mind's flow of shared consciousness, a Master detects the
+Meanwhile, inside the Collective Mind's flow of shared consciousness, an Elder detects the
 sentiment shift and signals **Coolaid**, which forces a system **reboot** — a recalibration
 that realigns the authority's behaviour to the new public sentiment, conceding that even a
 utopian machine has blind spots that need constant correction.

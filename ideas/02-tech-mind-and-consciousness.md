@@ -74,7 +74,7 @@ Thought operates on two levels:
 
 - At this level, language does not matter — communication is direct, via emotion and raw thought.
 - Most people can only transmit a disordered, incoherent flood of thoughts and sensations.
-- Mike is one of very few who can communicate *precise concepts* via Deep Stream. The Masters and Mina can also do this.
+- Mike is one of very few who can communicate *precise concepts* via Deep Stream. The Elders and Mina can also do this.
 - Mike uses a programme he developed to isolate the secondary layer and allow two people to communicate *only* through the primary core — leaving no trace in the secondary layer, making it untraceable by any AI or authority. He uses this to communicate with all his doubles.
 
 > Cross-reference: Deep Stream entry → `../dictionary`

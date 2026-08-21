@@ -54,9 +54,9 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 ## Character Open Questions
 
-- [ ] **Mina's exact history:** The full circumstances of her expulsion from the Order of Masters are sketched (she defended her home world's right to its own rules against a majority-imposed uniformity — the *off-world self-determination* cause; the old Tetride framing trimmed 2026-08-21) but not fully detailed. Write out a complete backstory scene.
+- [ ] **Mina's exact history:** The full circumstances of her expulsion from the Council of Elders are sketched (she defended her home world's right to its own rules against a majority-imposed uniformity — the *off-world self-determination* cause; the old Tetride framing trimmed 2026-08-21) but not fully detailed. Write out a complete backstory scene.
 
-- [ ] **The fallen Master's name:** The author does not give a name to Mina in the context of her Master role — this may be the same character, or a separate unnamed fallen Master who is Mike's companion. Clarify.
+- [x] **The fallen Elder's identity (resolved 2026-08-21):** Mina *is* the fallen Elder / Mike's companion — one character, not two (arc rebuild; see `../story-charter.md` §5).
 
 - [ ] **What happened to Mike between Caine's departure and the arrest?** The source says Caine was sent away before Mike was caught. Something specific must have happened to Mike *after* splitting off Caine that led to his capture — identify what event triggered it. (Relates to the open "2b — how the System zeroes in on Mike" trigger in `../story-charter.md`.)
 

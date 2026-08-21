@@ -10,7 +10,7 @@ Mike is the biological original — copy **000** in the numbering scheme. He was
 
 **Key characteristics:**
 - His brain is biochemically overloaded from multiple successive layers of nanoneuron injections (hacker-invisible layer, re-link layer, and planned fourth layer).
-- He is a prodigy at the meditation colour-litmus exercise — potentially superior to any Master — yet keeps his distance from the Masters and from meditation practice. *(Retired idea, 2026-08-21: an earlier note blamed that distance on the authorities implanting prejudices against the Masters at his capture — cut, since the System only reads minds and never rewrites them; his avoidance needs no engineered cause. See `../story-charter.md` §3–§5.)*
+- He is a prodigy at the meditation colour-litmus exercise — potentially superior to any Elder — yet keeps his distance from the Monks and from meditation practice. *(Retired idea, 2026-08-21: an earlier note blamed that distance on the authorities implanting prejudices against the Monks at his capture — cut, since the System only reads minds and never rewrites them; his avoidance needs no engineered cause. See `../story-charter.md` §3–§5.)*
 - He cannot remember how he became so fast at Mind-coding, but the ability is intact.
 - When he drinks a specific substance that alters electrical conductivity between neurons, he enters a state of brilliant but erratic lateral thinking. His companions have learned to lock him in his quarters when this happens.
 - He is the only copy who cannot transfer his consciousness out of his body (without creating yet another double). In the Tiziospazio (Mike-space), he is the weakest hacker — many copies outperform him. He is often challenged and resented within his own council.
@@ -74,9 +74,9 @@ The Council of Ricks has internal factions, leaders, and political dynamics. The
 
 ---
 
-## Mina — The Fallen Master
+## Mina — The Fallen Elder
 
-Mina was expelled from the Order of Masters after she attempted to actively intervene in the Collective Mind to protect her **home world's right to live by its own rules** from a majority-imposed uniformity (see `04-society-culture-and-religion.md`). Since then she has lived in disgrace — and, at the book's end, becomes the champion of the **off-world pluralism** thread. *(The old banned-drug framing and the "Queen of Tetride" nickname are trimmed, 2026-08-21.)*
+Mina was expelled from the Council of Elders after she attempted to actively intervene in the Collective Mind to protect her **home world's right to live by its own rules** from a majority-imposed uniformity (see `04-society-culture-and-religion.md`). Since then she has lived in disgrace — and, at the book's end, becomes the champion of the **off-world pluralism** thread. *(The old banned-drug framing and the "Queen of Tetride" nickname are trimmed, 2026-08-21.)*
 
 **She is Mike's companion and ally.** She represents one pole of the Bios-to-Synth spectrum: she clings to emotional and physiological reactions, considering them the core of what makes a being human — though she is pragmatic enough to suppress certain functions when treating a patient.
 
@@ -104,23 +104,23 @@ Nobody knows exactly how many copies of this enemy exist. The copies exist on a 
 
 Mike half-understands and half-empathises with this enemy, recognising how easily his own story could have gone the same way.
 
-### Thera Mike — The Villain with Two Bodies
+### Elder Mike — The Villain with Two Bodies
 
-Thera Mike is a member of the Theras (Council of Theras). He is shaved bald with a green tattoo in the style of a Thera.
+Elder Mike is a member of the Elders (Council of Elders). He is shaved bald with a green tattoo in the style of an Elder.
 
-> *"Do you know that in Japan, blue and green were once the same colour?"* — the author notes this as a thematic detail associated with Thera Mike. Blue and green as once-undifferentiated is a metaphor for the boundary between human and machine being similarly artificial.
+> *"Do you know that in Japan, blue and green were once the same colour?"* — the author notes this as a thematic detail associated with Elder Mike. Blue and green as once-undifferentiated is a metaphor for the boundary between human and machine being similarly artificial.
 
-Thera Mike made a backup of himself in a second Brainfarm. This backup eventually **breaks free** and teams up with Thera Mike — creating two identical villains operating simultaneously.
+Elder Mike made a backup of himself in a second Brainfarm. This backup eventually **breaks free** and teams up with Elder Mike — creating two identical villains operating simultaneously.
 
-Later, Thera Mike links the two cores so that each always knows what the other is doing — effectively re-merging their minds while maintaining **two bodies**. He becomes one individual with two bodies.
+Later, Elder Mike links the two cores so that each always knows what the other is doing — effectively re-merging their minds while maintaining **two bodies**. He becomes one individual with two bodies.
 
 ---
 
-## The Philosopher-Masters (Theras) and the Council of Theras
+## The Elders and the Council of Elders
 
-The Masters are the highest rank in the governing hierarchy. In their post-mortem synthetic form, the most powerful are referred to as Philosophers or simply Masters. The Council of Theras is the assembly of the most senior and powerful Masters.
+The Elders are the highest rank in the governing hierarchy. The Council of Elders is the assembly of the most senior and powerful Elders; those who die persist as synthetic presences (the "saints" of the order).
 
-> Cross-reference: Theras, Council of Theras → `../dictionary`
+> Cross-reference: Elders, Council of Elders → `../dictionary`
 
 ---
 

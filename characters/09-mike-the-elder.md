@@ -1,14 +1,14 @@
-# The Thera (MichaelWard00064235)
+# The Elder (MichaelWard00064235)
 
 *(No image — no visual reference provided for this character.)*
 
-**Role:** One of Michael Ward's erased consciousness copies; the one who became a Thera (technologist of the spirit).
+**Role:** One of Michael Ward's erased consciousness copies; the one who became an Elder (a senior monk of the contemplative order).
 
 **Key facts:**
 - **Age:** 43
 - **Eyes:** Blue
-- **MBTI (suggested):** INFJ — The Counselor (Idealist). Proposed for this empty template: a Thera is a contemplative "technologist of the spirit," so **Ni + Fe** (deep insight paired with care for others' inner growth) fits the vocation — a plausible drift from Michael's INTP substrate along the mystic path. Contrast Mina, whose parallel mystic role sits on an INTJ base.
-- **Body type:** Copy of Michael Ward; Thera
+- **MBTI (suggested):** INFJ — The Counselor (Idealist). Proposed for this empty template: an Elder is a senior contemplative monk, so **Ni + Fe** (deep insight paired with care for others' inner growth) fits the vocation — a plausible drift from Michael's INTP substrate along the mystic path. Contrast Mina, whose parallel mystic role sits on an INTJ base.
+- **Body type:** Copy of Michael Ward; Elder
 
 ---
 
@@ -24,7 +24,7 @@
 
 ## Biography & notes
 
-> ❓ Open (author): Biography — not yet defined. The source entry is an empty template with no narrative content beyond the identifier MichaelWard00064235 and the designation "The Thera."
+> ❓ Open (author): Biography — not yet defined. The source entry is an empty template with no narrative content beyond the identifier MichaelWard00064235 and the designation "The Elder."
 
 ---
 

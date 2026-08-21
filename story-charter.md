@@ -77,9 +77,9 @@ Each of these is its **own** separate impossibility, so each is cut:
   minority. The failure is political and human, not a defect in the alignment.
   It runs across **all** networked machines in the solar system yet remains a **single,
   distinguishable software entity** — one that can be identified and, if permitted,
-  *dived into*. Only the **Theras** (the Council's philosopher-observers) are allowed to
+  *dived into*. Only the **Elders** (senior monks of the order) are allowed to
   dive into it; an unsanctioned dive is a trespass the Mindframe can feel. This is what
-  makes Mike detectable at all, and why only an ex-Thera can approach it for him (§5).
+  makes Mike detectable at all, and why only a former Elder can approach it for him (§5).
 - **Baptism.** At eleven, a child is linked to the Mindframe (the *first* nanodust
   layer). From then the mind is continuously backed up; on bodily death the person is
   restored on machine support. This is the ordinary texture of life, not a plot secret.
@@ -213,12 +213,12 @@ During that window the *receding* layer and the *advancing* layer **both** hold 
 access. That few-minute window of dual access is where the catastrophe happens.
 
 **Detection ("2b").** On the ordinary net, L2 keeps Mike invisible. But the Mindframe is a
-distinguishable entity that only **Theras** may dive into. When a job takes Mike into direct
+distinguishable entity that only **Elders** may dive into. When a job takes Mike into direct
 contact with a **Mindframe node** — an unsanctioned dive — the Mindframe **fingerprints
 Coolaid's architecture as a fork of its own** and flags him. That, not a "detected live
 instance," is what turns the System's focus onto an otherwise invisible outlaw. It also fixes
 the cast geometry: **Caine can never approach the Mindframe again**, so in Act III only
-**Mina** — an ex-Thera who keeps the right to dive — can go where Caine cannot.
+**Mina** — a former Elder who keeps the right to dive — can go where Caine cannot.
 
 **The cascade (how one man becomes a multitude).** CIS catches the biological body and
 injects **L3**. Across the permeation window, both AIs share the brain, and two opposite
@@ -286,8 +286,9 @@ irony beneath his ruined mind.
 The ladder above is the buried backstory, revealed across the book. The present-day arc was
 rebuilt from premise and theme in a dedicated session (superseding the old draft, which held
 through ch. 5 then lost coherence). Two content decisions are deferred to their own sessions
-(`TODOS.md`): the **caste naming** (Master/Thera) and the **specific issue** the climax
-rallies around. The structure below depends on neither.
+(`TODOS.md`): the **caste naming** — now resolved to plain words, **Monks → Elders →
+Council of Elders** (Thera/Philosopher/Observer/Guardian retired) — and the **specific
+issue** the climax rallies around (the System's monism). The structure below depends on neither.
 
 **The engine.** One man in three living pieces, at war with a System they want to *better*,
 not destroy:
@@ -296,7 +297,7 @@ not destroy:
   war, memory full of holes). Legally the real Mike; existentially a shell.
 - **Caine** — the off-grid insurance self: intact, competent, **the truer custodian of who
   Mike was meant to be**, and certain he is the *only* other self (wrong by thousands).
-- **Mina** — the exiled Thera, hiding in a therapy practice, still holding a secret key to
+- **Mina** — the exiled Elder, hiding in a therapy practice, still holding a secret key to
   the Inner System (her *Dent*) and the standing of one who may address the collective.
 
 The dramatic irony that powers the book: **the copy is more "Mike" than the original.** "Who
@@ -436,7 +437,7 @@ to become what Mina needs him to be. This seeds Book B.
 - **2b — how the System zeroes in on Mike.** ✅ **Resolved** — Mike is invisible on the
   ordinary net (L2), but touching a **Mindframe node** is an unsanctioned *dive*; the
   Mindframe fingerprints Coolaid as a fork of itself and flags him. Caine can never
-  approach the Mindframe; only Mina (ex-Thera) can. (§5.)
+  approach the Mindframe; only Mina (former Elder) can. (§5.)
 - **The single timeline.** ✅ **Resolved — 15 years.** Arrest-to-present collapsed to
   fifteen years across docs *and* manuscript (the ~30-year references were swept).
 - **Nanobot-layer count.** ✅ **Resolved — four layers**, in order: L1 Baptism link · L2

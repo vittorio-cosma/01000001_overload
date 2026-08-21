@@ -60,7 +60,7 @@ For a moment, this perfect copy of Michael stares into the void, motionless and 
 
 With renewed resolve, he initiates another search: Mina Sarkar.
 
-She is the only person he knows who was ever expelled from the Philosophers Council. What transgression could provoke such fury from the Council (the revered circle of councillors, monks and philosophers who safeguard the collective mind) remains a mystery. Yet, for him, her defiance is part of what draws him to her. He became a quiet admirer, drawn to her story after her expulsion.
+She is the only person he knows who was ever expelled from the Council of Elders. What transgression could provoke such fury from the Council (the revered circle of Elders and monks who safeguard the collective mind) remains a mystery. Yet, for him, her defiance is part of what draws him to her. He became a quiet admirer, drawn to her story after her expulsion.
 
 Mina Sarkar, unyielding in her beliefs, paid the price for speaking out, losing direct access to the unconscious stream that underpins the Central System’s regulations. She lives in near-total solitude now, much like him, forming only the faintest connections to the net and embracing a hermit’s existence. Over time, he developed a habit of observing her with one of his background programs, tracking her sparse digital footprint. An admirer, perhaps; though he sometimes wondered if his fascination edged into something less innocent. Still, he told himself it was nothing more than observation. For all his bravado in most interactions, when it came to someone he truly admired, a rare shyness overtook him. He limited himself to gathering fragments of her whereabouts and activities, keeping his distance. There wasn’t much to track, anyway. Her life seemed simple, almost monotonous: she saw her patients in her studio and rarely ventured beyond that.
 
@@ -574,7 +574,7 @@ It had been a desperate act: one that would cut him off from the rest of humanit
 
 Breaking away from the collective will was unthinkable for most; but for him, it had been the only option left. He knew exactly what it meant: masking his presence from the Central Intelligence System, becoming a glitch in the connective tissue of society, always one step out of view. Freedom, yes, but freedom at the cost of belonging. In his eyes, it was worth it. Living under the soft, persistent push of a system that decided what was acceptable simply because most people thought that way, that felt like the real tyranny.
 
-Mina studies him. Of all people, she understands where he’s coming from. Once tasked with watching the collective flow alongside the other philosophers in the Council, she had felt the weight of it herself: that slow, shaping pressure the mindframe exerted without anyone noticing. She had watched harmless ideas sharpen into prohibitions, and quiet disagreements collapse into rigid rules, simply because the majority had drifted a few degrees in one direction.
+Mina studies him. Of all people, she understands where he’s coming from. Once tasked with watching the collective flow alongside the other Elders in the Council, she had felt the weight of it herself: that slow, shaping pressure the mindframe exerted without anyone noticing. She had watched harmless ideas sharpen into prohibitions, and quiet disagreements collapse into rigid rules, simply because the majority had drifted a few degrees in one direction.
 
 "We’ve only made two copies," he says. "Three versions of us in total."
 

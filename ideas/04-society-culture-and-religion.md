@@ -85,7 +85,7 @@ In a world where AI and automation handle most productive work, the following pr
 | Profession | Description |
 |---|---|
 | **Doctor** | Effectively a programmer — physical health is managed by machines, so a doctor programmes and configures the health systems |
-| **Master** | Meditation teacher and ethical monitor of the Collective Mind; the highest rank in the governing hierarchy |
+| **Monk** | Meditation teacher and contemplative; the senior members (**Elders**) monitor the Collective Mind and form its governing **Council of Elders** |
 | **Architect** | Responsible for information architecture and hardware design — data volumes are so enormous that information preservation and redundant backups are a primary civilisational activity; classical architecture derives from this |
 | **Scientist** | Research and discovery |
 | **Explorer** | Goes beyond the known |
@@ -95,30 +95,30 @@ In a world where AI and automation handle most productive work, the following pr
 
 ---
 
-## The Meditation Masters — Tech-Buddhist Monks
+## The Monks — Tech-Buddhist Meditation Teachers
 
 Meditation is one of the most important subjects taught at school. Its teachers are a distinct class of specialist — dressed like Tibetan monks but with a strongly technological aesthetic. Think: **tech-Buddhist monks, with powers of a wizard or psychologist.**
 
 **The mood-colour tattoo:**
-- The Masters wear a permanent tattoo on their heads that changes colour and shape in real time to reflect their emotional state.
+- The Monks wear a permanent tattoo on their heads that changes colour and shape in real time to reflect their emotional state.
 - The concept derives from a tool used with children in classrooms — a simple piece of paper (like litmus paper) that makes children aware of their own mental states, for both self-knowledge and teacher evaluation.
-- Masters use a sophisticated version of this; it is tattooed permanently as a mark of their commitment — a monastic vow in material form.
-- A stable, **pale blue** form is the sign of a coherent master in control of their mind.
-- A Master who suffers trauma, or for any other reason loses coherent form and pale-blue colour, becomes an **outcast** — expelled from the order with disgrace.
+- Monks use a sophisticated version of this; it is tattooed permanently as a mark of their commitment — a monastic vow in material form.
+- A stable, **pale blue** form is the sign of a coherent monk in control of their mind.
+- A monk who suffers trauma, or for any other reason loses coherent form and pale-blue colour, becomes an **outcast** — expelled from the order with disgrace.
 
-**The fallen Master as Mike's ally:**
-Mike's companion is a fallen Master — disgraced and expelled. The exact nature of their fall is part of their backstory (see `05-characters-and-factions.md`).
+**The fallen Elder as Mike's ally:**
+Mike's companion is a fallen Elder — disgraced and expelled. The exact nature of their fall is part of their backstory (see `05-characters-and-factions.md`).
 
 **After death:**
-Masters who die continue to monitor the Collective Mind in their synthetic form. Some become legendary presences across centuries — the equivalent of saints or oracles.
+Elders who die continue to monitor the Collective Mind in their synthetic form. Some become legendary presences across centuries — the equivalent of saints or oracles.
 
 ---
 
-## The Masters and the Collective Mind
+## The Elders and the Collective Mind
 
 The Collective Mind is the unconscious aggregate of all connected minds — effectively the emergent will of humanity. It is not perfectly democratic (outliers exist, which is why authority exists above it), but it is its best approximation.
 
-The Masters are the only individuals who connect to the Collective Mind and monitor it directly. They do not intervene — they observe. Rarely, they release **statements** that carry interplanetary resonance, analogous to a Papal encyclical. These statements are intended to improve individual minds, and thereby improve the collective.
+The Elders are the only individuals who connect to the Collective Mind and monitor it directly. They do not intervene — they observe. Rarely, they release **statements** that carry interplanetary resonance, analogous to a Papal encyclical. These statements are intended to improve individual minds, and thereby improve the collective.
 
 ---
 
@@ -162,7 +162,7 @@ Voluntary death is treated with gravity but not illegality.
 
 ## The Expulsion — Mina's Backstory
 
-Mina was radiated (expelled) from the Council of Masters after attempting to *act on* the Collective Mind rather than merely observe it. She tried to block a majority ruling that overrode her **home world's right to live by its own rules** — the Collective Mind imposing a single, uniform restriction on a distant minority world that, in practice, harmed no one who kept to themselves. Mina held that a world should be free to differ; the majority held that one rule-set applies everywhere. Her intervention failed, and she was cast out (the mechanics — the failed motion, the virus, and the surviving *Dent* — are in `../characters/03-mina-sarkar.md`).
+Mina was radiated (expelled) from the Council of Elders after attempting to *act on* the Collective Mind rather than merely observe it. She tried to block a majority ruling that overrode her **home world's right to live by its own rules** — the Collective Mind imposing a single, uniform restriction on a distant minority world that, in practice, harmed no one who kept to themselves. Mina held that a world should be free to differ; the majority held that one rule-set applies everywhere. Her intervention failed, and she was cast out (the mechanics — the failed motion, the virus, and the surviving *Dent* — are in `../characters/03-mina-sarkar.md`).
 
 This makes her the natural champion, at the book's end, of the **off-world pluralism** thread — the growing wish (especially off Earth) to be governed by something other than the one Mindframe.
 

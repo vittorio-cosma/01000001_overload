@@ -1,7 +1,7 @@
 # Worldbuilding & exposition
 
 The world of *Overload* is dense — mind-uploading, the Mindframe, Bios and Synths,
-Theras, the Collective Mind. The craft challenge is to make it **felt, not
+Elders, the Collective Mind. The craft challenge is to make it **felt, not
 explained**.
 
 ## Reveal through use, not lecture

@@ -26,10 +26,10 @@ Deferred backlog for the novel. The story's design law is
       emptiest); the reset is **accidental**, the erasure **Coolaid's** (never the System's).
 - [x] **2b — how the System zeroes in on Mike.** — **DONE (2026-08-21).** On the ordinary
       net, L2 keeps Mike invisible; but the Mindframe is a distinguishable entity only
-      **Theras** may *dive into*. When a job puts Mike in direct contact with a **Mindframe
+      **Elders** may *dive into*. When a job puts Mike in direct contact with a **Mindframe
       node** (an unsanctioned dive), the Mindframe **fingerprints Coolaid as a fork of
       itself** and flags him — that is the "unauthorised access", not a detected live
-      instance. Caine can never approach the Mindframe again; only **Mina** (ex-Thera) can.
+      instance. Caine can never approach the Mindframe again; only **Mina** (former Elder) can.
       (`story-charter.md` §5.)
 - [x] **Timeline — collapse to one clock.** — **DONE (2026-08-21). Single clock = 15
       years** (arrest → present). Swept across the manuscript (20 arrest-clock references
@@ -53,8 +53,8 @@ Deferred backlog for the novel. The story's design law is
       off-grid self-injection (→ Coolaid) · **L3** CIS re-link on arrest (→ Mindframe;
       *reintegration*) · **L4** Caine's present-day emergency layer. Permeation takes a few
       minutes — the window in which the AI war happens. (`story-charter.md` §5.)
-- [x] **Fallen Master identity** — **Resolved (2026-08-21) by the arc rebuild:** Mina IS the
-      exiled Thera / "fallen Master", and she is a central protagonist — the voice that carries
+- [x] **Fallen Elder identity** — **Resolved (2026-08-21) by the arc rebuild:** Mina IS the
+      exiled Elder (the "fallen Elder"), and she is a central protagonist — the voice that carries
       the Act III broadcast to the majority. (Caste naming folded into its own session below.)
 - [ ] **Inciting cause** — meteorite strike, targeted hack, or both, for the influx.
 - [ ] **Who can upload** — reconcile the struck note "only Mike can upload" (in
@@ -94,12 +94,13 @@ System, and a **single self-contained book** whose climax is the public broadcas
 recalibration. Fixed anchors: the **meteorite influx**, the **Arena of Mikes**, the **public
 broadcast**. Two content decisions were deferred to their own sessions:*
 
-- [ ] **Caste naming (dedicated session).** Canonicalise the philosopher-caste terminology —
-      currently **Master / Thera / Philosopher / Observer / Guardian** are used
-      interchangeably. Pick one scheme (leading candidate: two-tier **Master** = contemplative
-      rank, **Thera** = the order permitted to dive the Mindframe + sit on the **Council of
-      Theras**; Mina = an exiled Thera). Then normalise across the bible. *(Absorbs the old
-      "Fallen Master identity" question.)*
+- [x] **Caste naming (dedicated session).** — **DONE (2026-08-21).** Resolved with the
+      plainest-words scheme (author rule: invent as little language as possible):
+      **Monks** (the contemplative order — tech-Buddhist meditation-teachers) → **Elders**
+      (senior monks; the rank licensed to dive the Mindframe) → **Council of Elders** (the
+      governing body that monitors the Collective Mind and can move public opinion). *Retired:*
+      Thera, Philosopher, Observer, Guardian, and "Master" as a rank-name. Mina = a **former
+      Elder** cast out of the Council. Normalised across the bible + chapter drafts.
 - [x] **The specific climax issue (dedicated session).** — **DONE (2026-08-21).** Resolved
       deeper than the a/b/c candidates: the issue is the System's **monism** — one Mindframe, one
       majority-derived rule-set imposed on every mind and world; its crime is having **closed the
@@ -179,7 +180,7 @@ broadcast**. Two content decisions were deferred to their own sessions:*
 
 ## Bible completion (as the rewrite demands)
 
-- [ ] Fill empty character templates: **The Thera**, **The Paranoid**; flesh out
+- [ ] Fill empty character templates: **The Elder**, **The Paranoid**; flesh out
       **Captain Moses** and **Director Kudras** (`characters/`).
 - [ ] Define the **❓** glossary stubs (Identity Code, Nanoneurons, Baptism short def,
       Collective Mind, Qi, Meditation, Consciousness, etc.) in `dictionary/glossary.md`,

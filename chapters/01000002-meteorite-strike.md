@@ -1,8 +1,8 @@
 # 01000002: Meteorite Strike
 
-The Council of Philosophers, responsible for monitoring and interpreting the collective stream of consciousness within the Mindframe, is in turmoil. They have gathered online, observing the chaotic flow of thoughts and emotions stirred by the imminent asteroid collision.
+The Council of Elders, responsible for monitoring and interpreting the collective stream of consciousness within the Mindframe, is in turmoil. They have gathered online, observing the chaotic flow of thoughts and emotions stirred by the imminent asteroid collision.
 
-A dozen substantial objects, each a few metres in diameter, lie scattered along a nearly hundred-metre line, flying towards the Moon. The philosophers watch in silence as millions of conscious feeds merge into the roiling current of the collective Mindframe. Tapping into the experiences of billions, they do not access specific memories or individual thoughts but gauge the broader pulse of society and its shifting direction. They observe how the collective will of society shapes government policy and community law, offering their insights as influential public voices, gently steering conversation towards the greater good.
+A dozen substantial objects, each a few metres in diameter, lie scattered along a nearly hundred-metre line, flying towards the Moon. The Elders watch in silence as millions of conscious feeds merge into the roiling current of the collective Mindframe. Tapping into the experiences of billions, they do not access specific memories or individual thoughts but gauge the broader pulse of society and its shifting direction. They observe how the collective will of society shapes government policy and community law, offering their insights as influential public voices, gently steering conversation towards the greater good.
 
 A current of apprehension ripples through the Collective Mind, threaded with questions:
 
@@ -26,7 +26,7 @@ In practice, though, no personnel are stationed at the lunar brainfarms. All mai
 
 When the swarm strikes, no minds will be lost: only hardware. The destruction will be deafening, blinding, and costly, yet every consciousness will survive, quietly resuming elsewhere in the network. Most won’t even notice their cores have been shattered; their awareness will continue uninterrupted, unaware their original CBUs were obliterated, until they see the news. Still, the event will unsettle many. It will serve as a stark reminder of how fragile the link remains between matter and mind: how a single fault could erase an entire self.
 
-"We can rebuild cores, but not souls," one philosopher murmurs across the network.
+"We can rebuild cores, but not souls," one Elder murmurs across the network.
 
 Much of the Council, as well as many other citizens, turns its gaze toward the projected impact zone: an isolated brainfarm on the Fermi Planes. The complex consists of vast warehouses, each around a hundred and fifty metres across, built from reinforced concrete and clad in a thin layer of black photovoltaic film. Precast beams break through the coating, giving the façades the look of half-buried Kubrick cubes. The black surfaces absorb sunlight, leaving the buildings to hang weightless and spectral against the dark lunar sky.
 
