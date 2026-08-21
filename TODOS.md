@@ -56,9 +56,18 @@ Deferred backlog for the novel. The story's design law is
 - [x] **Fallen Elder identity** — **Resolved (2026-08-21) by the arc rebuild:** Mina IS the
       exiled Elder (the "fallen Elder"), and she is a central protagonist — the voice that carries
       the Act III broadcast to the majority. (Caste naming folded into its own session below.)
-- [ ] **Inciting cause** — meteorite strike, targeted hack, or both, for the influx.
-- [ ] **Who can upload** — reconcile the struck note "only Mike can upload" (in
-      `chapters/01000012`) with the general rules in `dictionary`/`ideas`.
+- [x] **Inciting cause** — **DONE (2026-08-21). An accident.** The meteorite strike is a
+      genuine accident, *not* a targeted hack. (Consequence: the CIS's ch.5/6 suspicion that
+      it is "almost certainly not a coincidence" is now a **wrong suspicion / red herring** —
+      in-world paranoia, not the truth — to be softened in the ch.5/6 rewrite.)
+- [x] **Who can upload** — **DONE (2026-08-21). Wording fix, not a rules change.** Refers to
+      the struck line at `chapters/01000012:103` ("~~only mike can upload~~"). Canonical rule:
+      **everyone can upload a *whole* mind** (that is how travel + backup-continuity work);
+      the **taboo** is running *two* instances at once; **Mike/Caine's unique trick** (Caine's
+      invention) is *splitting* — uploading a **part** of the mind into a bot to run tasks in
+      parallel. So it is not "only Mike can upload," it is **"only Mike/Caine can split &
+      parallel-run."** Consistent with `ideas/04`, `ideas/06`, charter §5. Patch stray "only
+      Mike can upload" phrasings in the 6–12 rewrite.
 - [x] **Retire the deep-past "Great War"** (`ideas/03`). — **DONE (2026-08-21). There is no
       war.** Humanity's single Mindframe **accreted by organic drift** (no founding war). Retired
       the old *"The Great War: AI vs Connected Humans"* section in `ideas/03` and re-sourced the
@@ -167,16 +176,30 @@ broadcast**. Two content decisions were deferred to their own sessions:*
 - **Timeline:** **settled — 15 years** (arrest → present), applied across manuscript + bible
   (2026-08-21). Keep new prose consistent; watch for stray "thirty years / three decades".
 
-## Rewrite (align the draft half) — *blocked by the story decisions above*
+## Rewrite (align the draft half + write the two new chapters) — *beat map now in `chapters/beat-sheet.md`*
 
-- [ ] **Ch. 6 — Artificial Friendship**: first alignment rewrite into house voice.
-- [ ] **Ch. 7 — Splitting Selves**: rewrite to house voice.
-- [ ] **Ch. 8 — The Arena**: prose-out the outline (bold plot-mechanics second half).
-- [ ] **Ch. 9 — Pop-Ups Enabled**: reconcile the "wife" reveal with ch. 10.
-- [ ] **Ch. 10 — Saving Meg**: prose-out; land the emotional beat.
-- [ ] **Ch. 12 — Therapy Session #2**: heavy notes → full draft; drop the Vega reflection
-      (cut) and reframe Mina's brooding around the System's blind spots.
-- [ ] **Resolve the `01000011` gap** — missing chapter or mis-numbering? *(deferred)*
+*Per-chapter targets, deltas, and status (✅/🔧/🆕) are in the rebuilt
+[`chapters/beat-sheet.md`](chapters/beat-sheet.md). Gated on the enemy-copy roster + Meg
+reconception below.*
+
+- [ ] **Ch. 6 — Artificial Friendship** 🔧: cut the duplicate Kudras–Moses rehash; repurpose to
+      the Mike–Caine bond/rivalry + Herrera's advance + first Meg flicker.
+- [ ] **Ch. 7 — Splitting Selves** 🔧: expand the mind-split; make **Caine's discovery of the
+      multitude** the payload; seed Meg as a real bond; surplus copies intended.
+- [ ] **Ch. 8 — The Arena** 🔧: cut the bullet-mechanics dump; keep as a character set-piece
+      (factions, dangerous selves, the "husband" plea).
+- [ ] **Ch. 9 — Pop-Ups Enabled** 🔧: rescue setup; fix to the four-layer canon; write/cut the
+      flashback stub; land the chapter.
+- [ ] **Ch. 10 — Saving Meg** 🔧: data-extraction rescue; cut the dropped "Mina's core" stub;
+      land the emotional beat.
+- [ ] **Ch. 11 — The Realer Self** 🆕: *new chapter* — Mike↔Caine reconcile as one distributed
+      self; Caine refuses to come in; Mike decides to turn himself in. *(Fills the old gap.)*
+- [ ] **Ch. 12 — Therapy Session #2** 🔧: heavy notes → full draft; drop the Vega reflection (cut),
+      reframe Mina's brooding around the System's blind spots; end on her resolve to broadcast.
+- [ ] **Ch. 13 — Recalibration** 🆕: *new chapter* — the climax: turn-in → reintegration doomsday
+      → Mina's live broadcast → reopening (not victory) → off-world cliffhanger (seeds Book B).
+- [x] **The `01000011` gap** — **RESOLVED (2026-08-21) by the beat-sheet rebuild:** `11` is now a
+      real chapter (*The Realer Self*), and a new `13` (*Recalibration*) carries the climax.
 
 ## Bible completion (as the rewrite demands)
 

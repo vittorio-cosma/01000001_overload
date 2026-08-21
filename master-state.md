@@ -59,6 +59,16 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 
 ## 4. Decisions & Preferences
 
+- **2026-08-21** — **Beat-sheet rebuilt to the new arc (session 5).** `chapters/beat-sheet.md`
+  is now the **forward map** (not the old frozen-draft audit): a chapter-by-chapter beat map of
+  the charter §5 arc across **13 chapters** — `01`–`03` Act I, `04`–`07` Act II, `08`–`13`
+  Act III. Two chapters added to the old 12: **`11` The Realer Self** (Mike↔Caine reconcile → Mike
+  decides to turn himself in — fills the old `10`→`12` gap) and **`13` Recalibration** (the climax:
+  turn-in → Mina's live broadcast → reopening → off-world cliffhanger — the charter's "`08`–`12`+").
+  Status per chapter: `01`–`05` ✅ canonical (deltas noted), `06`–`10`/`12` 🔧 rewrite, `11`/`13` 🆕.
+  Also resolved this session: **inciting cause = accidental meteorite** (the CIS "not a coincidence"
+  suspicion becomes a red herring); **"who can upload" = wording fix** (everyone uploads whole minds;
+  only Mike/Caine *split & parallel-run*). Both logged in `TODOS.md`.
 - **2026-08-21** — **Caste naming resolved (session 4).** The contemplative order is named in
   plain words (author rule: invent as little language as possible): **Monks** (the order —
   tech-Buddhist meditation-teachers) → **Elders** (senior monks; the rank licensed to dive the
@@ -195,6 +205,17 @@ Mindframe) → **Council of Elders** (governs; monitors the Collective Mind; mov
 **former Elder**. Swept across the bible and the chapter drafts (canon in
 `style/04-naming-canon-and-terminology.md`). **Both** deferred arc-design decisions are now
 closed — the next build step is the **beat-by-beat** rebuild of `chapters/beat-sheet.md`.
+
+**Update 2026-08-21 (beat-sheet rebuild — session 5).** `chapters/beat-sheet.md` is **rebuilt to
+the new arc** — a forward chapter-by-chapter map (superseding the frozen-draft audit) of the
+charter §5 arc across **13 chapters**: `01`–`03` Act I, `04`–`07` Act II, `08`–`13` Act III. Two
+chapters added — **`11` The Realer Self** (reconciliation → Mike turns himself in) and **`13`
+Recalibration** (the climax + cliffhanger) — resolving the old `10`→`12` gap. Two small story
+decisions closed alongside: **inciting cause = accidental meteorite**, and **"who can upload"** =
+a wording fix (everyone uploads whole minds; only Mike/Caine *split & parallel-run*). With the arc
+now mapped beat-by-beat, the next build step is the **chapter-6→13 prose rewrite** (align the draft
+half + write the two new chapters), gated on the still-open **enemy-copy roster** and **Meg
+reconception** (`TODOS.md`).
 
 ### Chapter status
 
