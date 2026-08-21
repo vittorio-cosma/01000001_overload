@@ -473,7 +473,7 @@ Author placeholders kept as open items — each is a list to be developed:
 
 - [ ] List of unauthorised Mods
 - [ ] List of malware
-- [ ] List of drugs *(see **Tetride** in `../ideas`)*
+- [ ] List of drugs
 - [ ] List of weapons
 - [ ] List of ways to immobilise someone *(see `../ideas`: teaser; hacking the peripheral system)*
 - [ ] List of spaceships

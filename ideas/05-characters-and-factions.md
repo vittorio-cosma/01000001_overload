@@ -76,7 +76,7 @@ The Council of Ricks has internal factions, leaders, and political dynamics. The
 
 ## Mina — The Fallen Master
 
-Mina was expelled from the Order of Masters after she attempted to actively intervene in the Collective Mind to protect her home planet from a majority-imposed restriction (related to Tetride — see `04-society-culture-and-religion.md`). Since then she has lived in disgrace and is known informally as *Mina the Queen of Tetride*.
+Mina was expelled from the Order of Masters after she attempted to actively intervene in the Collective Mind to protect her **home world's right to live by its own rules** from a majority-imposed uniformity (see `04-society-culture-and-religion.md`). Since then she has lived in disgrace — and, at the book's end, becomes the champion of the **off-world pluralism** thread. *(The old banned-drug framing and the "Queen of Tetride" nickname are trimmed, 2026-08-21.)*
 
 **She is Mike's companion and ally.** She represents one pole of the Bios-to-Synth spectrum: she clings to emotional and physiological reactions, considering them the core of what makes a being human — though she is pragmatic enough to suppress certain functions when treating a patient.
 
@@ -162,4 +162,4 @@ Some AI entities were never born biologically and have never been baptised. They
 - Character bible → `../characters`
 - Tiziospazio mechanics → `02-tech-mind-and-consciousness.md`
 - The Council of Ricks / Mike-copies in plot context → `03-plot-and-backstory.md`
-- Mina's Tetride backstory → `04-society-culture-and-religion.md`
+- Mina's expulsion backstory → `04-society-culture-and-religion.md`

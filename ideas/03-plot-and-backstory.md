@@ -11,18 +11,23 @@ In the very distant past, humanity nearly went extinct due to climate change. Ma
 much was destroyed; old traditions were lost or transformed. Humanity rebuilt itself and
 began geoengineering the planet.
 
-### The Great War: AI vs Connected Humans
-At some point before the current era, a great war broke out between autonomous AIs and the
-growing class of Mindframe-connected humans.
+### Why humanity became one mind — organic drift (revised 2026-08-21)
+There was **no war.** Humanity's single Mindframe was never *chosen* and never *won* — it
+**accreted**: generation after generation merged more of themselves into shared machine
+cognition until one collective mind was simply the default, and no one alive remembers deciding
+it. That unchosen, calcified default is the target of the book's climax — the System's crime is
+having **closed the one-and-many question** (see `../story-charter.md` §5).
 
-Humans ultimately won — but *only* by merging completely with their AI systems and the
-Mindframe. Without that total merger, humanity would have been defeated.
+The species' **utilitarian streak** — reasoning in cost-benefit, resource efficiency, what is
+most advantageous — comes from that merger with machine cognition itself, not from any victory.
+It is not evil, but it colours every decision the society makes, including how ruthlessly the
+System handles anyone who steps outside the collective.
 
-**The legacy of this victory** is a permanently utilitarian streak in the human-machine
-hybrid species. The merged beings reason partly in the logic of machines: cost-benefit,
-resource efficiency, what is most advantageous. This is not evil, but it colours every
-decision the society makes — including how ruthlessly the System handles anyone who steps
-outside the collective.
+> **Retired idea (2026-08-21).** An earlier draft explained all this with a **Great War between
+> autonomous AIs and Mindframe-connected humans**, won *only* by total merger. Cut: there is no
+> war in the story (climax session, 2026-08-21). The climate near-extinction above remains world
+> history, but it is **not** the reason for the single mind either — the one mind is organic
+> drift. See `../story-charter.md` §5 and `../TODOS.md`.
 
 ---
 
@@ -101,12 +106,16 @@ Coolaid's final, cruder over-purge. His "reset" is therefore **accidental fallou
 only memory-wiper is Coolaid; the System merely *read* him. (The old "quantum-measurement
 makes retrieval destructive" rationale is dropped — there is no stolen data to destroy.)
 
-### The Low-Voltage Reboot — The Crash-Back
+### The Crash-Back — Caine Re-directs the Multitude
 
-Everything crashes back when a sudden voltage drop (the meteorite strike on the Brainfarm,
-possibly compounded by a hack) collapses the isolation and the copied consciousnesses pour
-back into Mike's biological brain at once. Because they arrive together and share a common
-core, identical parts compress and he survives, overloaded and confused.
+The meteorite strike destroys the copies' primary cores on the Brainfarm, but by the ordinary
+rule a lost core reroutes to its backup — so the multitude is **not** freed by destruction; each
+copy survives, scattered across backup facilities, its isolation broken. When Mike is unshielded
+(he leaves his Faraday cage), the copies' signals pair back toward the common origin — his
+biological brain — and **Caine, through Coolaid, re-directs and gathers the scattered selves**,
+channelling the convergence so Mike survives. Because they arrive together and share a common
+core, identical parts compress and he survives, overloaded and confused. *(Precise
+first-contact/trigger to be beat-mapped; supersedes the old "sudden voltage-drop crash-back".)*
 
 ### Caine — The Machine Copy ("Virgil")
 

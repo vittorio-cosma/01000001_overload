@@ -31,9 +31,9 @@
 
 ## Biography & notes
 
-### The Tetride law and the expulsion
+### The expulsion
 
-Mina once attempted to block a law that targeted her ethnic minority: legislation was passed restricting the synthesis and use of Tetride (a synthesised evolution of THC) because the majority considered it should be illegal. Mina, however, was raised with rites and teachings that regard Tetride as an aid to inner progress. In her view, the law distances humanity from introspection and accelerates a decline in morality and ethics.
+Mina once attempted to block a majority ruling that overrode her home world's right to live by its own rules. The Collective Mind, extrapolating the majority's values, imposed a single uniform restriction on a distant, minority world that — in practice — harmed no one who kept to themselves. Mina held that a world should be free to differ; the majority held that the one rule-set applies everywhere. *(This reframes her old cause — the banned-drug "Tetride" thread is trimmed as unconvincing, 2026-08-21; her cause is now off-world self-determination, which seeds the book's pluralism climax and her Mars-based stand. See `../story-charter.md` §5.)*
 
 She appealed to the Council of Theras — of which she was a member — to pass a motion that would activate the normal protocol by which the Masters influence the outside world. The motion failed by a narrow margin.
 

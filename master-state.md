@@ -43,21 +43,50 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 
 *One-line pointers; full detail in [`TODOS.md`](TODOS.md).*
 
-- **Priority 1 — Rewrite the back half (6–12), now unblocked.** The **AI-war mechanics
-  linchpin is resolved** (2026-08-21, `story-charter.md` §5): Coolaid, the four-layer
-  nanodust stack, the death-reboot exploit, the permeation-window cascade, the memory
-  gradient, the accidental reset. The **2b** detection, the **single 15-year timeline**,
-  and the **nanobot-layer count** are settled too. Chapters **6–12** can now be aligned to
-  the house voice and the charter.
-- **Priority 2 — Close the remaining story decisions.** Still open: **Meg's husband**,
-  **Mina's destroyed core**, **Ferguson's new minority/goal**. See `TODOS.md` §Story
-  decisions.
-- **Priority 3 — Bible plant.** Seed Coolaid / the nanodust layers / the multitude early
-  enough in the prose to pay off; fill the flagged empty character templates and glossary
-  stubs.
+- **Priority 1 — Revisit and establish the narrative arc.** The story holds through ch. 5,
+  then loses coherence. Before any prose rewrite, rework the arc from the ground up: fix the
+  **main moments / beats** and a coherent through-line for the whole book, now that the
+  underlying mechanics are settled (`story-charter.md` §5). This **gates** the rewrite.
+- **Priority 2 — Rewrite the back half (6–12)** into the house voice and the new arc —
+  *after* Priority 1. The mechanics linchpin, **2b**, the **15-year timeline**, and the
+  **nanobot-layer count** are already resolved (2026-08-21), so the rewrite is unblocked on
+  the design side; it now waits on the arc.
+- **Priority 3 — Bible plant + old-plot cleanup.** Seed Coolaid / the nanodust layers / the
+  multitude early enough in the prose to pay off. The old-plot **story decisions** (Meg's
+  husband, Mina's core, Ferguson's minority) are **dropped** with the arc revisit; Meg and
+  Ferguson may return as reconceived characters (`TODOS.md`). Fill the flagged empty
+  character templates and glossary stubs.
 
 ## 4. Decisions & Preferences
 
+- **2026-08-21** — **Specific climax issue resolved (session 3).** The Act III payload is the
+  System's **monism** — one Mindframe, one rule-set on every mind and world, a state that
+  **accreted by organic drift** (no founding war) and **closed the one-and-many question**. The
+  climax is **not** a broadcast-speech win: **Mike turns himself in**, the System moves to
+  reintegrate him (**certain** death by over-injection; **possible** shared-core cascade to all
+  Mikes), and **Mina publicises it live** so the System can't bury it as before. The
+  **recalibration is a reopening, not a victory** — the Mindframe readmits doubt; the question
+  stays open (a reflection on the human condition). **Caine stays independent** (shadows by
+  choice); **Mike is a now-legal exile** who can never rejoin the one mind. Ends on a
+  **cliffhanger**: an off-world **split** forming, Mina (a Mars bot) championing an alternative,
+  Mike ambivalent at its centre — seeding Book B. This revises the book to a **self-contained
+  personal arc + political cliffhanger** (not fully self-contained). Consequent tasks logged
+  (`TODOS.md`): retire the deep-past **Great War** (`ideas/03`; utilitarian streak re-sourced to
+  the merger), rework the **influx** (Caine re-directs copies from surviving backups), trim
+  **Mina's Tetride** cause. Write-up: `story-charter.md` §5.
+- **2026-08-21** — **Narrative arc rebuilt top-down (session 2).** The old plot was dropped
+  and the arc re-derived from premise/theme (`story-charter.md` §5, "The present-day arc").
+  Decisions: **braided Mike + Caine** as protagonist (the copy is the *truer* self; "who is
+  the real me?" is the engine); a **reckoning** spine carrying a Mike↔Caine
+  clash-and-reconciliation plus Caine's own discovery of the multitude; all three (Mike,
+  Caine, **Mina**) fight to **better** the System, Mina reclaiming her public voice to move
+  the majority; **one self-contained book** (maximum impact), full payload lands here.
+  **Fixed anchors:** meteorite influx, the Arena of Mikes, the public broadcast →
+  recalibration. The **wife/Meg thread is KEPT as a real relationship** (reconceived from
+  scratch). Three old-plot "story decisions" (Meg's husband, Mina's core, Ferguson's
+  minority) **dropped**; the "implanted prejudices against the Masters" idea **retired**. Two
+  content decisions deferred to dedicated sessions: **caste naming** (Master/Thera) and the
+  **specific climax issue** (`TODOS.md` → Arc-design sessions).
 - **2026-08-21** — **AI-war mechanics resolved (the linchpin).** Written into
   `story-charter.md` §5. **Coolaid** = Mike's private mini-Mindframe (a fork of the
   Mindframe's architecture, address **1001**, mirrored across hideouts + Brainfarms; name =
@@ -127,9 +156,29 @@ cascade in which the Mindframe, as identity custodian, spawns the caged multitud
 memory gradient with bio-Mike emptiest; the accidental reset, erasure by Coolaid not the
 System). The **2b** detection rule, the **15-year timeline** (swept across manuscript +
 bible), and the **four nanobot layers** are settled. Compensation-years (→ Herrera),
-memory-as-evidence + the memory taboo, and Theras-only diving added to the bible. The
-back-half rewrite is now unblocked; the open story decisions narrow to Meg's husband,
-Mina's core, and Ferguson.
+memory-as-evidence + the memory taboo, and Theras-only diving added to the bible.
+
+**Update 2026-08-21 (narrative-arc rebuild).** With the mechanics settled, the **arc was
+rebuilt top-down** (`story-charter.md` §5, "The present-day arc"): braided **Mike + Caine**
+(the copy is the truer self), a **reckoning** spine with a Mike↔Caine clash-and-reconciliation,
+all three (Mike, Caine, Mina) fighting to **better** the System, and **one self-contained
+book** whose climax is the public broadcast → recalibration. Fixed anchors: meteorite influx,
+the Arena, the broadcast. The **wife/Meg thread is kept as a real relationship**; the three
+old-plot decisions (Meg's husband, Mina's core, Ferguson) are **dropped**. Two decisions now
+sit in their own sessions: the **caste naming** and the **specific climax issue** (`TODOS.md`).
+The next build step is the **beat-by-beat** map — rebuild `chapters/beat-sheet.md` to the new
+arc — before any prose rewrite.
+
+**Update 2026-08-21 (specific climax issue — session 3).** The specific-issue decision is now
+resolved (`story-charter.md` §5, *Act III payload — the specific issue*): the climax turns on the
+System's **monism** (one mind, one rule-set, accreted by **organic drift**) and its **closing of
+the one-and-many question**. **Mike turns himself in** and **Mina publicises** the System's
+attempt to reintegrate/bury him, forcing a **recalibration that reopens doubt rather than winning
+a policy**. **Caine stays independent; Mike becomes a legal exile.** The book is now
+**self-contained on Mike's personal reckoning but ends on an off-world-split cliffhanger** (seeds
+B). New follow-on tasks logged (`TODOS.md`): retire the deep-past **Great War**, rework the
+**influx** (Caine re-directs copies from surviving backups), trim **Mina's Tetride** cause. The
+one remaining arc-design session is the **caste naming**; then the **beat-by-beat** rebuild.
 
 ### Chapter status
 

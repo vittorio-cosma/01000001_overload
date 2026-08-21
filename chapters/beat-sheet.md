@@ -29,7 +29,7 @@
 
 ## 01000003: Therapy Session ✅
 
-- **What happens:** Mina Sarkar, a former member of the Council of Philosophers now working as a counsellor, conducts a session with Jamie — a young man who catastrophically fell from a window and was forcibly transferred into a synthetic body. She guides him through discussions of shared versus subjective reality, using a shifting virtual landscape to illustrate her arguments, before ending the session with gentle practical advice. Afterwards, Mina reflects alone in the field: she has been drifting since her expulsion from the Council over the banning of synthetic ayahuasca, and she is quietly considering retreat to the outer solar system.
+- **What happens:** Mina Sarkar, a former member of the Council of Philosophers now working as a counsellor, conducts a session with Jamie — a young man who catastrophically fell from a window and was forcibly transferred into a synthetic body. She guides him through discussions of shared versus subjective reality, using a shifting virtual landscape to illustrate her arguments, before ending the session with gentle practical advice. Afterwards, Mina reflects alone in the field: she has been drifting since her expulsion from the Council over her stand for her home world's right to its own rules, and she is quietly considering retreat to the outer solar system.
 - **POV / key characters:** Mina Sarkar (sole POV); Jamie (patient).
 - **Function in the arc:** Introduces Mina and her therapeutic philosophy, establishes the thematic tension between virtual and physical reality, and signals her personal restlessness — which will make Caine's approach possible.
 - **Word-count feel:** Full prose.

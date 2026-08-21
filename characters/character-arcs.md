@@ -54,7 +54,7 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 ## Mina Sarkar ◐
 
-**Where she starts (ch. 3):** A centuries-old former member of the Council of Theras (Philosophers), now working as a private counsellor on Mars. She was expelled from the Council when synthetic ayahuasca was banned — a prohibition that destroyed a minority culture she belonged to. She is brilliant, empathic, spiritually centred, and quietly adrift. She is on the verge of retreating to the Kuiper Belt (she mentions Makemake) to escape what she sees as an increasingly broken System.
+**Where she starts (ch. 3):** A centuries-old former member of the Council of Theras (Philosophers), now working as a private counsellor on Mars. She was expelled from the Council after she tried to stop the majority overriding her home world's right to its own rules — an early stand for the off-world self-determination she will champion again at the book's end. She is brilliant, empathic, spiritually centred, and quietly adrift. She is on the verge of retreating to the Kuiper Belt (she mentions Makemake) to escape what she sees as an increasingly broken System.
 
 **Key turn 1 (ch. 4):** Caine's intrusions — first into her virtual meditation room, then via a hijacked garbage bot at her office door — force her into engagement rather than retreat. His raw transparency (the direct mind-stream) and his evident desperation reach something in her that pure professional obligation would not.
 

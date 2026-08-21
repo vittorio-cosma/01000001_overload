@@ -54,7 +54,7 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 ## Character Open Questions
 
-- [ ] **Mina's exact history:** The full circumstances of her expulsion from the Order of Masters are sketched (the Tetride/planetary-minority decision) but not fully detailed. Write out a complete backstory scene.
+- [ ] **Mina's exact history:** The full circumstances of her expulsion from the Order of Masters are sketched (she defended her home world's right to its own rules against a majority-imposed uniformity — the *off-world self-determination* cause; the old Tetride framing trimmed 2026-08-21) but not fully detailed. Write out a complete backstory scene.
 
 - [ ] **The fallen Master's name:** The author does not give a name to Mina in the context of her Master role — this may be the same character, or a separate unnamed fallen Master who is Mike's companion. Clarify.
 

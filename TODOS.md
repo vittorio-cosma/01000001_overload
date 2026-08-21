@@ -8,6 +8,12 @@ Deferred backlog for the novel. The story's design law is
 
 ## Story decisions (blocking the arc)
 
+> **Arc revisit in progress (2026-08-21).** The whole story arc is being reworked from the
+> ground up (the story holds through ch. 5, then loses coherence). Several items below are
+> **old-plot artifacts** and have been **dropped** — they'll be re-derived, reassigned, or
+> discarded once the new arc's main moments are fixed. Only the resolved-and-canon mechanics
+> (AI-war mechanics, 2b, timeline, nanobot layers) survive intact.
+
 - [x] **AI-war mechanics — the linchpin (dedicated session).** — **DONE (2026-08-21).**
       Fully resolved in `story-charter.md` §5 (*The AI-war mechanics*): **Coolaid** = a
       private mini-Mindframe (fork of the Mindframe's architecture, address **1001**,
@@ -29,23 +35,84 @@ Deferred backlog for the novel. The story's design law is
       years** (arrest → present). Swept across the manuscript (20 arrest-clock references
       flipped from ~30 years / three decades → 15) and the bible. Distances and Mina's own
       centuries-long timeline were left untouched.
-- [ ] **Meg's husband.** Which single copy truly married her, and how a copy could meet
-      and marry a fellow inmate given the isolation rules. (Reconcile with the old note
-      flagging **The Paranoid** as "the real husband of Meg.")
-- [ ] **Mina's destroyed core** (ch. 10) — develop into real personal stakes or cut.
-- [ ] **Ferguson's new minority, goal, and motivation.** He is reassigned as a second,
-      different minority within the solar system (no longer an off-world envoy). Define
-      which minority, and his new agenda around Mike.
+- [x] **Meg's husband.** — **DROPPED (2026-08-21): old-plot artifact**, retired with the
+      arc revisit. The "which copy married Meg / how inmates could marry given isolation"
+      tangle (and the old **The Paranoid = real husband** note) belonged to the earlier plot.
+      **Meg may be reused**, but likely as a substantially reconceived character.
+- [x] **Mina's destroyed core** (ch. 10). — **DROPPED (2026-08-21): old-plot artifact**,
+      retired with the arc revisit. *(For the record: a one-line stage note that Mina's own
+      primary core/CBU was at the Fermi Plains and destroyed in the meteorite strike, so she
+      woke in her backup — introduced at the top of ch. 10 and never developed. See
+      `chapters/beat-sheet.md` ch.10 notes.)*
+- [x] **Ferguson's new minority, goal, and motivation.** — **DROPPED (2026-08-21): old-plot
+      artifact**, retired with the arc revisit. The "second minority" reassignment is no
+      longer binding. **Ferguson may be reused**, but likely as a substantially reconceived
+      character.
 - [x] **Nanobot-layer count** — **DONE (2026-08-21). Four layers**, each blocking the one
       beneath and rerouting the link: **L1** Baptism link (→ Mindframe) · **L2** Mike's
       off-grid self-injection (→ Coolaid) · **L3** CIS re-link on arrest (→ Mindframe;
       *reintegration*) · **L4** Caine's present-day emergency layer. Permeation takes a few
       minutes — the window in which the AI war happens. (`story-charter.md` §5.)
-- [ ] **Fallen Master identity** — is Mina the "fallen Master" ally who detects the
-      sentiment shift, or a separate character? (flagged in `ideas/05`).
+- [x] **Fallen Master identity** — **Resolved (2026-08-21) by the arc rebuild:** Mina IS the
+      exiled Thera / "fallen Master", and she is a central protagonist — the voice that carries
+      the Act III broadcast to the majority. (Caste naming folded into its own session below.)
 - [ ] **Inciting cause** — meteorite strike, targeted hack, or both, for the influx.
 - [ ] **Who can upload** — reconcile the struck note "only Mike can upload" (in
       `chapters/01000012`) with the general rules in `dictionary`/`ideas`.
+- [x] **Retire the deep-past "Great War"** (`ideas/03`). — **DONE (2026-08-21). There is no
+      war.** Humanity's single Mindframe **accreted by organic drift** (no founding war). Retired
+      the old *"The Great War: AI vs Connected Humans"* section in `ideas/03` and re-sourced the
+      utilitarian streak to the **merger with machine cognition** (`ideas/01`, `ideas/03`). Bible
+      sweep clean — the only remaining `war` references are the **capture-era AI-war** (Coolaid vs
+      Mindframe, canon) and one *draft* ch.6 line ("interstellar war looming") that the ch.6
+      rewrite will clear. The climate near-extinction stays as world history, not the reason for
+      the one mind.
+- [x] **Rework the influx (Caine re-directs the copies).** — **DONE (2026-08-21).** The
+      lunar-Brainfarm strike destroys the copies' primary cores, but each **reroutes to a
+      surviving backup** (the ordinary ch.2 rule), so the multitude is **not** freed by
+      destruction; **Caine, through Coolaid, re-directs and gathers the scattered selves**,
+      channelling the influx so Mike survives. Written into `story-charter.md` §5 (Act I + the
+      caged-note) and `ideas/03` (*The Crash-Back — Caine Re-directs the Multitude*). Canonical
+      ch.2 prose already supports backup-survival; the **draft** ch.7/8/10 lines ("for some
+      reason your signal paired back", "steal the backups", Mina's destroyed CBU) reconcile in the
+      6–12 rewrite / beat-sheet rebuild.
+- [x] **Trim Mina's "Tetride" minority cause.** — **DONE (2026-08-21).** Reframed her expulsion
+      from a banned-drug (*Tetride* / "Queen of Tetride") cause to **off-world self-determination**
+      (defending her home world's right to its own rules against majority uniformity) — seeding the
+      pluralism climax and her Mars-based stand. Updated `ideas/04`, `characters/03`, `ideas/05`,
+      `characters/character-arcs.md`, `story-charter.md` §5, `ideas/07`; dropped the `glossary`
+      drug-stub pointer. Her **Dent** + the "protocol to move the outside world" (the broadcast
+      mechanism) are **preserved**. *(The coined word `Tetride` remains only in `style/04` naming
+      canon — harmless; remove if it never resurfaces.)*
+
+### Arc-design sessions (2026-08-21 — from the top-down rebuild)
+
+*The narrative arc was rebuilt top-down (`story-charter.md` §5, "The present-day arc"):
+braided **Mike + Caine** (the copy is the truer self), a **reckoning** spine with a
+Mike↔Caine clash-and-reconciliation, all three (Mike, Caine, Mina) fighting to **better** the
+System, and a **single self-contained book** whose climax is the public broadcast →
+recalibration. Fixed anchors: the **meteorite influx**, the **Arena of Mikes**, the **public
+broadcast**. Two content decisions were deferred to their own sessions:*
+
+- [ ] **Caste naming (dedicated session).** Canonicalise the philosopher-caste terminology —
+      currently **Master / Thera / Philosopher / Observer / Guardian** are used
+      interchangeably. Pick one scheme (leading candidate: two-tier **Master** = contemplative
+      rank, **Thera** = the order permitted to dive the Mindframe + sit on the **Council of
+      Theras**; Mina = an exiled Thera). Then normalise across the bible. *(Absorbs the old
+      "Fallen Master identity" question.)*
+- [x] **The specific climax issue (dedicated session).** — **DONE (2026-08-21).** Resolved
+      deeper than the a/b/c candidates: the issue is the System's **monism** — one Mindframe, one
+      majority-derived rule-set imposed on every mind and world; its crime is having **closed the
+      one-and-many question** (a state that merely *accreted* — organic drift, no founding war).
+      **Not** a broadcast-speech victory: **Mike turns himself in**, the System moves to
+      reintegrate him (**certain** death by over-injection; **possible** shared-core cascade to
+      all Mikes), and **Mina publicises it live** so the System can't bury it as before. The
+      **recalibration is a reopening, not a win** — the Mindframe readmits doubt; the question
+      stays open (a reflection on the human condition). **Caine stays independent** (shadows by
+      choice); **Mike is a now-legal exile** who can never rejoin the one mind. Ends on a
+      **cliffhanger**: an off-world **split** forming, Mina (a Mars bot) championing an
+      alternative, Mike ambivalent at its centre — seeding Book B. Write-up: `story-charter.md`
+      §5 (*Act III payload — the specific issue*).
 
 ### Resolved by the charter (2026-08-20)
 
@@ -67,10 +134,13 @@ Deferred backlog for the novel. The story's design law is
 
 ## Plot threads to plant & pay off
 
-- [ ] **The wife (Megs).** Bleed-through memories → "I have a wife" → the rescue ("Saving
-      Meg", a data extraction) → *(planned)* she becomes the ship interface. Make the
-      emotional throughline land. (Tangles above: which single copy married her; how a copy
-      could meet and marry a fellow inmate given the isolation rules.)
+- [ ] **The wife / the real bond — KEEP as a real relationship (decided 2026-08-21).** Meg is
+      **reconceived from scratch** as a genuine person Mike (or a copy) was truly bonded to:
+      the bleed-through "I have a wife" surfaces in Act II and builds to a rescue/reunion of
+      real stakes. A true relationship, not a delusion or a bare data-extraction MacGuffin.
+      *(The old "which copy married her / how inmates could marry given isolation" tangle is
+      **dropped** — see the retired "Meg's husband" decision above.)* Open: who she is in the
+      new arc, and how the bond survived the caging.
 - [ ] **The enemy copies** — The Violent, The Paranoid, the empathy-less Mike on the
       Council of Ricks, the rival who mass-copied himself. Decide which are book-1
       antagonists.

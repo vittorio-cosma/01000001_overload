@@ -160,13 +160,13 @@ Voluntary death is treated with gravity but not illegality.
 
 ---
 
-## The Tetride Incident — Mina's Backstory
+## The Expulsion — Mina's Backstory
 
-**Tetride** is the evolved synthetic descendant of THC — a substance that induces depth, immersion, and a revelatory clarity of perception at the cost of alertness and detail-awareness. Where Mike and Caine seek maximum mental clarity and efficiency (symbolised by *code caine* — cocaine), Mina seeks *depth and immersion* — the shut-down of alertness, the revelatory path at the expense of specificity.
+Mina was radiated (expelled) from the Council of Masters after attempting to *act on* the Collective Mind rather than merely observe it. She tried to block a majority ruling that overrode her **home world's right to live by its own rules** — the Collective Mind imposing a single, uniform restriction on a distant minority world that, in practice, harmed no one who kept to themselves. Mina held that a world should be free to differ; the majority held that one rule-set applies everywhere. Her intervention failed, and she was cast out (the mechanics — the failed motion, the virus, and the surviving *Dent* — are in `../characters/03-mina-sarkar.md`).
 
-Mina was radiated (expelled) from the Council of Masters after attempting to *act on* the Collective Mind rather than merely observe it. Specifically, she tried to block a decision that disadvantaged her home planet — a minority penalised by a majority decision. The decision involved restricting a freedom (possibly related to Tetride use) that, in practice, caused no harm when individuals minded their own business.
+This makes her the natural champion, at the book's end, of the **off-world pluralism** thread — the growing wish (especially off Earth) to be governed by something other than the one Mindframe.
 
-As a result of this attempted intervention, Mina became known as *Mina the Queen of Tetride* — both a title of infamy and, in certain circles, of honour.
+> **Trimmed (2026-08-21).** An earlier draft pinned her cause to a banned inner-practice drug (*Tetride* / "synthetic ayahuasca"), giving her the nickname *Queen of Tetride*. Cut as unconvincing and needless vocabulary; her cause is now off-world self-determination. See `../story-charter.md` §5 and `../TODOS.md`.
 
 > Cross-reference: Mina's character → `05-characters-and-factions.md`
 

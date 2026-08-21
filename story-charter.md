@@ -122,12 +122,12 @@ Each of these is its **own** separate impossibility, so each is cut:
    sessions.
 
 Carriers of the theme, to keep loaded:
-- **Mina's exile** — thrown off the Council for defending a banned minority practice
-  (synthetic ayahuasca / Tetride). A minority custom crushed by the majority's values.
+- **Mina's exile** — thrown off the Council for defending her **home world's right to live by
+  its own rules** against a majority-imposed uniformity; at the book's end she becomes the
+  champion of the **off-world pluralism** thread. *(The old banned-drug "Tetride" framing is
+  trimmed, 2026-08-21.)*
 - **Caine's radicalism** — the minority pushed to extremism because the majority left no
   room.
-- **Ferguson** — a second, *different* minority (see §6), to show the pattern is common,
-  not a one-off.
 - **Mike's fate** — the individual a majority-aligned System has no room for: hunted for
   what he *is*, caged in his own multitude, and left hollowed by the AI war his defiance
   triggered. His memory loss is **accidental war-fallout, not a State mind-wipe** — the
@@ -246,8 +246,9 @@ kindness (*no mind is ever let go*) turned into a flood.
 **The multitude is caged, not loose.** The copies are born **where the Mindframe put them** —
 on the Brainfarms. The Mindframe grasps at once that it cannot release thousands of
 near-identical Mikes into society without chaos, so it keeps them locked in **separate Mental
-Worlds**, isolated from one another and the world. (That cache is what a lunar meteorite later
-cracks open, triggering the influx.)
+Worlds**, isolated from one another and the world. (A lunar meteorite later destroys that
+cache's cores; the copies survive in their backups, and Caine re-directs the scattered selves —
+triggering the influx.)
 
 **The memory gradient (and why the original is emptiest).** Because each copy is snapshotted
 at a different point in Coolaid's *progressive* erasure, the copies form a gradient: the ones
@@ -280,46 +281,125 @@ irony beneath his ruined mind.
 | **Caine** (`MichaelWard1001`) | **Coolaid** (its one deliberate copy, pre-arrest) | The insurance self, off-grid, most intact, present-day protagonist — unaware of the multitude. |
 | **The multitude** (~thousands) | the **Mindframe** (one "new mind" per erasure-state) | The caged crowd, memory-graded, held in separate Mental Worlds until the influx. |
 
-### The present-day arc (Acts I–III)
+### The present-day arc (rebuilt top-down — 2026-08-21)
 
-The ladder above is the buried backstory, revealed across the book. The present-day plot:
+The ladder above is the buried backstory, revealed across the book. The present-day arc was
+rebuilt from premise and theme in a dedicated session (superseding the old draft, which held
+through ch. 5 then lost coherence). Two content decisions are deferred to their own sessions
+(`TODOS.md`): the **caste naming** (Master/Thera) and the **specific issue** the climax
+rallies around. The structure below depends on neither.
 
-- **Act I — the break.** Mike opens as a mocked, mediocre infrastructure architect with a
-  savant's memory and blank patches in his past. A **meteorite strike** on the far-side
-  lunar Brainfarm holding a cache of his duplicates (possibly compounded by a targeted hack
-  — *to settle*) sends those copied consciousnesses **flooding back into his body at once.**
-  They share a common core, so identical parts compress and he survives — overloaded, the
-  memory holes filled with an incoherent mix of divergent selves, his hacking genius
-  restored (the title).
-- **Act II — the multitude.** The past resurfaces. **Caine** (the insurance copy, off-grid,
-  unaware of the mass duplication) abducts and protects him; **Mina Sarkar** (an exiled
-  Thera whose sessions carry the post-truth theme) helps **split his overloaded mind into
-  streams** before it destroys him — a side effect leaves him convinced he has a wife,
-  **Megs**, whose core is then extracted ("Saving Meg", a data extraction, not a
-  spaceflight). The **System / CIS** — **Director Kudras**, **Captain Moses**, **Lt
-  Herrera** — closes in, and some of the copies (The Violent, The Paranoid, a rival who
-  mass-copied himself) become threats of their own.
-- **Act III — the recalibration.** The copies gather (the **Arena**) and organise, building
-  to the payload below.
+**The engine.** One man in three living pieces, at war with a System they want to *better*,
+not destroy:
+
+- **Bio-Mike** — the biological "original", but the **emptiest** self (hollowed by the AI
+  war, memory full of holes). Legally the real Mike; existentially a shell.
+- **Caine** — the off-grid insurance self: intact, competent, **the truer custodian of who
+  Mike was meant to be**, and certain he is the *only* other self (wrong by thousands).
+- **Mina** — the exiled Thera, hiding in a therapy practice, still holding a secret key to
+  the Inner System (her *Dent*) and the standing of one who may address the collective.
+
+The dramatic irony that powers the book: **the copy is more "Mike" than the original.** "Who
+is the real me?" is two men in a room who are the same person — and the better one has no body.
+
+**The spine.**
+
+- **Outward want — reckoning:** assemble the truth of who Mike was and what he did, a truth
+  literally *scattered across the copies*, so reconstructing the self and solving the mystery
+  are one act.
+- **Character arc — Mike ↔ Caine:** rivalry and mutual suspicion → the clash over which of
+  them is legitimate → reconciliation as **one person distributed**, not two claimants.
+- **Caine's private arc:** investigating what cracked Mike open, he discovers the multitude —
+  that "he" was mass-produced and caged — and his self-image shatters and reforms.
+- **The deeper level (all three vs the System):** correction, not vengeance. **Mina reclaims
+  her public voice**, using the sanctioned protocol by which the caste moves the majority's
+  moral compass (her own file's mechanism), to carry Mike & Caine's evidence to all humanity.
+
+**Act I — the break.** Mike's small, mocked life (savant memory, blank patches, the irrational
+fear, the Faraday-cage recitation). The **meteorite strike** destroys the far-side Brainfarm
+cores that hold his caged copies — but a lost core reroutes to its backup (the ordinary rule),
+so the copies are **not** killed: they survive, scattered across backup facilities, their caging
+broken. The moment Mike leaves his Faraday cage, their signals pair back to the common origin —
+him — and **Caine, through Coolaid, re-directs and channels that flood** so Mike survives the
+overload (common-core compression) rather than being torn apart; the holes fill with an
+incoherent mix of selves, **hacking genius restored** (the title). Caine's workbot takes him,
+and from here Caine keeps re-directing the scattered copies. *Ignition: who am I, and what did I
+do?*
+
+**Act II — the multitude.** Caine protects and restrains him (injects **L4**), thrown that he
+was never the only off-grid self. **Mina** is recruited by necessity to split his overloaded
+mind before it tears itself apart; the split shakes loose fragments — crimes, faces, the
+staged death, and a **real bond**: a person Mike (or a copy) genuinely loved (the reconceived
+"Meg"), whose thread becomes a true relationship and, later, a rescue/reunion of real stakes.
+Reconstructing the backstory, **Caine discovers the multitude** — thousands caged. The **CIS**
+(Kudras, Moses, Herrera) closes in; a move near a Mindframe node fingerprints Coolaid (**2b**);
+freed/leaking copies surface as threats (The Violent, the morally-hollow Mike, the two-bodied
+villain). *Midpoint: the System lawfully manufactured and caged thousands of people and
+hollowed the original — the mission flips from survive to expose-and-correct.*
+
+**Act III — the recalibration.** The **Arena** of Mikes gathers and organises — factions,
+dangerous selves, the "who is real / who leads" question multiplied by thousands, with
+bio-Mike (emptiest) before the crowd that remembers what he cannot. **Mike ↔ Caine reconcile**
+as one distributed self — but not identically. **Caine refuses to come in**, choosing to stay
+off-grid and independent; **Mike, moved by Mina, makes a stand and turns himself in.** That
+surrender is the detonator: standard procedure is to reintegrate the outlier onto the one
+Mindframe, and for Mike that is a doomsday button — **certain** to destroy him (over-injection)
+and **possibly** to cascade through the shared core into every other Mike (an untestable risk).
+As it happens, **Mina publicises it in real time** — her *Dent*, her right to dive, her standing
+to address the collective turned on the System mid-act, so it **cannot quietly bury the mess and
+hide it as it did before.** Caught in the open, unable to reintegrate him safely or erase the
+evidence, the Mindframe is forced to let **doubt** back in — a **recalibration** that reopens the
+**one-and-many question** it had silently closed. Not a policy won, not a System defeated: the
+sealed question simply cracks. *Resolution: Mike's reckoning completes (he chooses who to be
+now) and he & Caine are at peace as one self in two lives — **Caine in the shadows by choice,
+Mike a now-legal exile** who can never rejoin the one mind. The question then spreads — others
+want out, alternative minds to run their lives, **especially off-world**. A **split is on the
+horizon**: **Mina** (a bot on Mars) begins to champion the alternative, *not a rebellion yet*,
+and Mike, who wants only a quiet life, sits at the dead centre of it, quietly weighing whether to
+get more involved. **The book ends on that cliffhanger.***
 
 | Act | Chapters | Job |
 |-----|----------|-----|
 | I — The break | `01`–`03` | Establish Mike, the world, the reset life; the meteorite/influx; first therapy |
-| II — The multitude | `04`–`07` | The past resurfaces; Caine; the CIS threat; the mind-splitting; allies and enemies |
-| III — The recalibration *(draft)* | `08`–`12`+ | The copies organise; the wife; the stream of the System's brutality; the recalibration |
+| II — The multitude | `04`–`07` | Caine; Mina + the mind-split; the real bond; Caine finds the multitude; the CIS/2b; enemy copies |
+| III — The recalibration | `08`–`12`+ | The Arena; Mike↔Caine reconcile; Mina's protocol; the broadcast; the recalibration |
 
-> The act map is provisional and the Act III chapters are still draft/outline. The
-> beat-by-beat map of the current draft lives in
-> [`chapters/beat-sheet.md`](chapters/beat-sheet.md); the character arcs in
-> [`characters/character-arcs.md`](characters/character-arcs.md).
+> The high-level arc is settled; the beat-by-beat map (to be rebuilt to match) still lives in
+> [`chapters/beat-sheet.md`](chapters/beat-sheet.md), the character arcs in
+> [`characters/character-arcs.md`](characters/character-arcs.md). The book is **self-contained
+> at the level of Mike's personal reckoning** (it resolves — peace as one distributed self, the
+> brotherhood with Caine, the legal exile) but ends on a **deliberate political cliffhanger** —
+> the off-world split — that seeds `01000010` (B). `01000011` (C) remains a follow-on idea only.
 
-### Act III payload (political, not technological)
+### Act III payload — the specific issue (resolved 2026-08-21)
 
-There is no secret tech to reveal. The climax turns on Mike **streaming the System's own
-brutality to all of humanity** — the reality of the retrieval/reset process and how the
-majority-will tramples the minority. Public sentiment shifts; the System is forced into a
-**recalibration** (a reboot that realigns it to the changed will), acknowledging that
-even a utopian machine has blind spots that need constant correction.
+There is no secret tech to reveal, and the climax is **not** a rights charter won by a speech.
+The concrete issue is the System's **monism**: humanity runs on **one** Mindframe with **one**
+majority-derived rule-set, imposed identically on every mind and every world. Nobody *chose*
+this — it **accreted** (organic drift, no founding war) and calcified until no one thought to
+question it. Its real crime is having **closed the one-and-many question** and enforced a single
+answer — on the copies (plural selves it cages rather than tolerate), on the outliers (the
+reset), and on the off-world populations (Mars, the Moon, the frontier, all held to Earth's
+rules).
+
+**Delivery mechanism (revised).** Not Mike livestreaming brutality from hiding. **Mike turns
+himself in**; the System moves to reintegrate him — the routine fix that is, for him, lethal
+(over-injection, *certain*) and possibly catastrophic to all the Mikes (shared-core cascade,
+*untestable*). **Mina publicises the act in real time** (her *Dent*, her right to dive, her
+standing to address the collective), so the Mindframe **cannot bury it as it did before.** What
+the public sees is the System *caught mid-cover-up* — unable to safely process, or hide, one man
+it manufactured a multitude of.
+
+**The recalibration is a reopening, not a victory.** Forced into the open, the Mindframe has to
+readmit **doubt** — to concede it does not hold the final answer and must keep asking. No
+federation is declared, no monopoly abolished. The one-and-many question, sealed for
+generations, is simply cracked open again — and the book leaves it open, a **reflection on the
+human condition** rather than a thesis proved.
+
+**The cliffhanger.** The reopening spreads: others want out, alternative minds to run their
+lives, **especially off-world**. Mina (a bot on Mars) begins to champion that alternative — *not
+a rebellion yet*. Mike, who wants only a quiet life, is at its centre and quietly weighs whether
+to become what Mina needs him to be. This seeds Book B.
 
 ## 6. Cast deltas from the old arc
 
@@ -365,10 +445,11 @@ even a utopian machine has blind spots that need constant correction.
 
 ### Still open
 
-- **Meg's husband.** Which single copy truly married her, and how a copy could meet and
-  marry a fellow inmate given the isolation rules.
-- **Mina's destroyed core.** Develop into real stakes or cut.
-- **Ferguson's new minority, goal, and motivation** (per §6).
+*The three former "story decisions" — **Meg's husband**, **Mina's destroyed core**, and
+**Ferguson's minority** — were **dropped (2026-08-21)** as old-plot artifacts. The whole
+narrative arc is being rebuilt top-down (see `master-state.md` §3 and `TODOS.md`); Meg and
+Ferguson may return as substantially reconceived characters. New arc-level questions are
+logged here as the rebuild proceeds.*
 
 ## 8. What this supersedes
 

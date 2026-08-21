@@ -63,7 +63,7 @@ When terraforming new planets, the society seeds the full Earth ecosystem, not j
 The Mindframe's ability to connect consciousnesses could *worsen* echo chambers: individuals may only interact with the like-minded inside the network, reinforcing beliefs and increasing susceptibility to populist messaging. Social fragmentation within the Mindframe is a live risk the novel should address.
 
 ### The Utilitarian Streak
-The great war of the past (see `03-plot-and-backstory.md`) was won only because humans merged completely with their AI. That fusion left a permanently utilitarian streak in the human-machine hybrid species — a cold cost-benefit logic that children under eight do not yet have, which is why they must be taught to understand and rationalise their emotions rather than simply feel them.
+Over generations humanity merged ever more completely with its AI (see `03-plot-and-backstory.md` — organic drift, no war). That fusion with machine cognition left a permanently utilitarian streak in the human-machine hybrid species — a cold cost-benefit logic that children under eight do not yet have, which is why they must be taught to understand and rationalise their emotions rather than simply feel them.
 
 ---
 
