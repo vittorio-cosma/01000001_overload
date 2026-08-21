@@ -12,7 +12,7 @@
 - **Age:** 323
 - **MBTI:** INTJ — The Architect. Simultaneously a starry-eyed idealist and the bitterest of cynics; believes nothing is impossible with effort and intelligence, yet despairs at humanity's laziness and short-sightedness. Will not let cynicism stop her from pursuing goals she deems relevant.
 - **Religion:** Taoist
-- **Planet of origin:** Habitable planet in the Altair system
+- **Planet of origin:** A body within our solar system (specific world undecided — see `../story-charter.md`; there are no other star systems)
 - **Base:** Studio in the city of Arsia, on Mars
 
 > **Name note:** *Sarkar* — a person in a position of authority, especially one who owns land worked by tenant farmers (often used as a form of address). She is known as Mina Sarkar but today goes by Mina alone.
@@ -57,5 +57,5 @@ Mina loves the fact that Caine is highly capable, very much in control of his mi
 
 ## Open questions (author TODOs)
 
-> ❓ Open (author): Confirm planet of origin — "habitable planet in Altair?" is marked as uncertain.
+> ❓ Open (author): Confirm planet of origin — a solar-system body (undecided). No other star systems exist (see `../story-charter.md`).
 > ❓ Open (author): Confirm or rename the "Dent" virus inside the Inner System.

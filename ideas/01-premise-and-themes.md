@@ -16,17 +16,20 @@ The title *01000001 Overload* is itself a statement: `01000001` is the ASCII bin
 
 - Earth is the womb of humankind — where all beings are born, always in biological form.
 - Humans are born genetically optimised but still mortal, still fully human.
-- At age eleven, a minimally invasive procedure (the Baptism) links a child to the Mindframe, initiating immortality.
+- At age eleven, a minimally invasive procedure (the Baptism) links a child to the Mindframe; from then the mind is continuously backed up, so death becomes mundane (restore from backup) — **backup-continuity, not biological immortality**.
 - The Mindframe is the sum-total network of all connected minds — part internet, part collective consciousness, part government.
 
-**The only technological assumption is nanobots (nanoneurons).** Everything else — social structure, politics, philosophy, religion — emerges from that single premise. The story should feel *sociological and political*, not gadget-driven.
+**The only technological assumption is the nanodust brain–machine interface (nanoneurons).** Everything else — mind backup and copying, the Mindframe, social structure, politics, philosophy, religion — is a *consequence* of that single premise, or plain extrapolation of today's technology. The story should feel *sociological and political*, not gadget-driven. See [`../story-charter.md`](../story-charter.md).
 
 ---
 
 ## Thematic Spine
 
-### Immortality and Its Cost
-The discovery that biological ageing can be halted entirely is the engine of the plot. The Collective Mind has suppressed this cure — rationally, because immortal biology would halt space expansion. The novel interrogates whether that rational decision is *right*.
+### The Tyranny of the Majority
+The engine of the book's politics. The Mindframe is the best realistic case for AI alignment — it faithfully tracks and enacts the majority's aggregated values — and *even so* it tramples the minority: their customs, traditions, and ways of thinking are ground down by the aggregated will. A utopian machine is still a machine with blind spots that need constant recalibration. Carried by the ecosystem (Mina's exile, Caine's radicalism, Ferguson's minority, Mike's reset), never stated outright.
+
+### Post-Truth — The Real and the Virtual
+As bodies and worlds become optional, people increasingly cannot tell what is real. Already vivid today, pervasive tomorrow. Carried by **Mina's therapy sessions** (Jamie's forced transfer into a synthetic body; Fabiana's avatar-identity confusion).
 
 ### Earth as Womb
 Earth remains exclusively the birthplace of biological life. Once a person dies and is reborn as a synthetic, they leave Earth permanently via a ritual departure. This makes Earth both sacred and limiting.
@@ -93,5 +96,5 @@ An in-world idiom: *"You are a strange banana"* — meaning someone who is genui
 
 - Mindframe definition → `../dictionary`
 - Baptism ritual detail → `04-society-culture-and-religion.md`
-- The cure discovery and its suppression → `03-plot-and-backstory.md`
+- The taboo, the arrest, and the AI war → `03-plot-and-backstory.md`
 - Nanoneuron mechanics → `02-tech-mind-and-consciousness.md`

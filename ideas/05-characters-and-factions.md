@@ -29,7 +29,7 @@ Caine is the copy Mike sent to the frontier of space before the information-retr
 **Key characteristics:**
 - Entirely machine — no biological body. He chose a bot body immediately rather than an android form, precisely to detach from the emotional and physiological weaknesses of the flesh.
 - He is the most admired copy in the Council of Ricks — considered by many to be the most truly "Mike" of all the Mikes, including the original.
-- He holds the memory partition containing the stolen immortality-cure data.
+- He holds a partition of Mike's pre-arrest memories, carried off-grid before the information-retrieval process. (The old "stolen immortality-cure data" MacGuffin is cut per `../story-charter.md`; what, if anything, this partition now contains is an open thread — do not invent a replacement secret.)
 - He is the one who built and maintains the Tiziospazio (Mike-space) — a virtual space where only Mikes can access. Each of his rooms is a world; his apartment connects to multiple worlds.
 - He was sent as far out-of-range as possible to protect the data, and returns when he senses Mike is in trouble.
 - Before returning, he creates a secondary split with a failsafe avatar containing only clues that Mike/Caine would recognise.

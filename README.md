@@ -4,9 +4,11 @@ A literary science-fiction novel by **Vittorio Cosma** — first book of a plann
 trilogy (`01000001`=A, `01000010`=B, `01000011`=C).
 
 > A downtrodden man with holes in his memory is really the solar system's greatest
-> hacker, fragmented by the State into a thousand exiled copies to bury the one truth he
-> uncovered — a cure for death. When those thousand minds crash back into his body at
-> once, he has to survive his own multitude.
+> hacker, whose forbidden act — running a second, living copy of himself — set his own AI
+> at war with the world-governing Mindframe and fragmented him into a multitude of exiled
+> copies. When those minds crash back into his body at once, he has to survive his own
+> multitude, and face a System that serves the majority yet has no place for anyone outside
+> it.
 
 This repository holds the **manuscript** and a complete **story bible**. The `.docx`
 files in `old files/` are the original archive; everything else is the editable,
@@ -23,13 +25,18 @@ Markdown source of truth.
 | [`ideas/`](ideas/README.md) | The author's systematised ideas, by theme, plus open research questions. | [index](ideas/README.md) |
 | [`style/`](style/README.md) | House writing rules: voice, mechanics, worldbuilding, naming, a redraft checklist. | [index](style/README.md) |
 | [`craft/`](craft/README.md) | The **craft manual** — best-practice guides for writing, worldbuilding, literary-SF technique, and a multi-pass **editing** method (rooted in cited authorities). | [index](craft/README.md) |
-| [`narrative arc and progression/`](narrative%20arc%20and%20progression/README.md) | The arc, chapter beats, character arcs, open threads, and the **living progression tracker**. | [index](narrative%20arc%20and%20progression/README.md) |
+
+> **The control plane** lives in three root files: [`story-charter.md`](story-charter.md)
+> (the story's design law), [`master-state.md`](master-state.md) (live status board, §5),
+> and [`TODOS.md`](TODOS.md) (backlog). The arc overview now lives in the charter; the
+> chapter beat sheet in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); the character
+> arcs in [`characters/character-arcs.md`](characters/character-arcs.md).
 
 ## Where we are
 
 The first half (chapters 1–5) is settled prose and sets the house voice; the second
 half (6–12) is the right direction but needs to be brought into line and drafted out of
-outline form. Full status: **[progression tracker](narrative%20arc%20and%20progression/progression.md)**.
+outline form. Full status: **[master-state.md](master-state.md)** (§5 status board).
 
 ## Working conventions
 
@@ -40,4 +47,5 @@ outline form. Full status: **[progression tracker](narrative%20arc%20and%20progr
   `characters/`, places in `worldbuilding/`. If you coin something while writing, add it
   there in the same pass.
 - **Resuming:** `/sync` reads [`master-state.md`](master-state.md)
-  and [`TODOS.md`](TODOS.md). Update the progression tracker at the end of each session.
+  and [`TODOS.md`](TODOS.md). Update the status board (`master-state.md` §5) at the end of
+  each session.

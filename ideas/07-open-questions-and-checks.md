@@ -20,8 +20,6 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 ## World-Building Research Prompts
 
-- [ ] **Nearest real star systems:** Identify the real names and properties of star systems within ~25 light-years of Earth. Use these actual names in the novel rather than invented ones. *(Source: "quali sono I sistemi solari piu vicini? usa gli stessi nomi")*
-
 - [ ] **Mercury temperature and habitability:** Confirm Mercury's temperature ranges to verify whether a permanent base is viable on the surface or must be in orbit. *(Implied by the source's note: "cotrollare temperature di mercurio")*
 
 ---
@@ -60,7 +58,7 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 - [ ] **The fallen Master's name:** The author does not give a name to Mina in the context of her Master role — this may be the same character, or a separate unnamed fallen Master who is Mike's companion. Clarify.
 
-- [ ] **What happened to Mike between Caine's departure and the arrest?** The source says Caine was sent away before Mike was caught. Something specific must have happened to Mike *after* splitting off Caine that gave him the alien virus — identify what event caused the post-split infection.
+- [ ] **What happened to Mike between Caine's departure and the arrest?** The source says Caine was sent away before Mike was caught. Something specific must have happened to Mike *after* splitting off Caine that led to his capture — identify what event triggered it. (Relates to the open "2b — how the System zeroes in on Mike" trigger in `../story-charter.md`.)
 
 - [ ] **How many copies exactly?** The source gives both "1,000 copies" and "10 million copies via entanglement" in different passages. Decide on the canonical figure and whether these are different phases of the same process (first 1,000 sandbox copies, then 10M via entanglement, or the same event described loosely).
 
@@ -75,7 +73,6 @@ The author wrote the following items explicitly as checks to complete before/dur
 - [ ] *Doppio strato di pensiero: trova un neurologo o chiedi in rete* — Two-layer thought model: find a neurologist or search online.
 - [ ] *Perchè 1000 copie? riferimento biologico sul numero di "settori" presenti nel cervello* — Why 1,000 copies? Find the biological reference.
 - [ ] *How captcha work? "check if you are not a robot" > everybody is a robot…*
-- [ ] *Quali sono I sistemi solari piu vicini? usa gli stessi nomi* — Which are the nearest solar systems? Use their real names.
 - [ ] *Quanto è grande un neurone rispetto a una nanoparticella?* — How large is a neuron compared to a nanoparticle?
 - [ ] *Bevande che cambio la conducibilità elettrica tra I neuroni… esistono?* — Do beverages that alter electrical conductivity between neurons exist?
 - [ ] *LAVORO — Quali sono I tipi di lavoro che vengono fatti? si lavora? non fanno tutto le AI in automatico? perchè I bambini studiano meditazione? serve per aumentare le proprie capacità… ma per fare cosa?* — What kinds of work are done? Do people work? Don't AIs do everything? Why do children study meditation? It expands capabilities — but for what?
@@ -84,7 +81,7 @@ The author wrote the following items explicitly as checks to complete before/dur
 
 ## Miscellaneous / Loose Notes
 
-- [ ] **Blockchain:** The author mentions Blockchain as a heading but provides no detail. Determine whether the Mindframe uses a blockchain-like structure for data ownership, currency, or identity — or whether this is superseded by the Quben/entanglement infrastructure.
+- [ ] **Blockchain:** The author mentions Blockchain as a heading but provides no detail. Determine whether the Mindframe uses a blockchain-like structure for data ownership, currency, or identity.
 
 - [ ] **Darkweb:** Mentioned as a heading but not developed. Establish the nature of the Mindframe's underground network equivalent.
 

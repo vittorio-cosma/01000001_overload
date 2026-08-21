@@ -17,7 +17,7 @@ This folder contains the author's working ideas for the sci-fi novel *01000001 O
 | [03-plot-and-backstory.md](03-plot-and-backstory.md) | Main plot arc, Mike's hack, mind fragmentation, the cure, Caine as Virgil, final battle |
 | [04-society-culture-and-religion.md](04-society-culture-and-religion.md) | Baptism, population, reproduction, sex, food, animals, professions, Kapituleism, meditation masters |
 | [05-characters-and-factions.md](05-characters-and-factions.md) | The 1000 Mike-copies, Council of Ricks, Mina, enemies, Thera Mike, Caine's character |
-| [06-worldbuilding-space-and-comms.md](06-worldbuilding-space-and-comms.md) | Space rule ("die then leave"), outposts, Mercury/Moon/Mars/Venus/Titan, Quben comms, Jumpers, Oort Cloud, terraforming, alien life |
+| [06-worldbuilding-space-and-comms.md](06-worldbuilding-space-and-comms.md) | Space rule ("die then leave"), outposts, Mercury/Moon/Mars/Venus/Titan, light-speed comms, Jumpers, Oort Cloud, terraforming |
 | [07-open-questions-and-checks.md](07-open-questions-and-checks.md) | All author TODOs, open questions, research prompts, and the CHECKS section |
 | [08-technology-research-sources.md](08-technology-research-sources.md) | Real-world science grounding the speculative tech (artificial womb, memory download, imagination-to-image, e-tattoos) |
 

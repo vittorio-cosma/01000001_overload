@@ -81,7 +81,7 @@ See `../characters` for the full roster and alias notes.
 
 - Spell invented terms exactly as in the **glossary** (`../dictionary/glossary.md`):
   *Mindframe, Core, Brainfarm, Bios, Synths/Borgs, Theras, the System, CIS, Cold
-  Death, Quben, Monolyte, Tetride,* etc. Capitalise proper systems/institutions
+  Death, Monolyte, Tetride,* etc. Capitalise proper systems/institutions
   (the System, the Mindframe, the Council of Theras).
 - If you coin a new term while drafting, **add it to the glossary** in the same pass
   so canon stays single-sourced.
@@ -89,8 +89,9 @@ See `../characters` for the full roster and alias notes.
 ## Numbers, units & currency
 
 - Currency: **Terras**, symbol **Ŧ** (e.g. `20Ŧ`). Colloquial: *Coins, Dolla*.
-- Distances in light years (Vega 25 ly; Altair 16.7 ly); keep real astronomical names
-  (Arsia Mons, Tharsis, Shackleton Crater, Proxima Centauri).
+- Keep real astronomical names for solar-system bodies (Arsia Mons, Tharsis,
+  Shackleton Crater). Humanity is confined to our solar system; there are no other
+  star systems, so no interstellar distances or destinations.
 - Ages can be large (Mina 323, Herrera 147) — keep them consistent with each
   character sheet.
 

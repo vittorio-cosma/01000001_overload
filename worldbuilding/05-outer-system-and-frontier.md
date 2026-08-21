@@ -50,24 +50,9 @@ The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost re
 
 ## The Frontier and the Jumpers
 
-**Jumpers** are those who push beyond the known and settled territories — past the Kuiper Belt, past the Oort Cloud, into interstellar space. They represent the extreme edge of human (and post-human) expansion.
+**Jumpers** are those who push beyond the known and settled territories — out through the Kuiper Belt and into the Oort Cloud, to the very edge of the solar system. They represent the extreme edge of human (and post-human) expansion, which stops at the Sun's family: there is no propulsion beyond it (see `../story-charter.md`).
 
 For more on who the Jumpers are and what drives them, see `../dictionary` and `../ideas`.
-
----
-
-## Proxima Centauri ("Proxi")
-
-**Proxima Centauri** — referred to informally as **Proxi** — is an established but challenging base, roughly 4.2 light years from Earth.
-
-Key characteristics:
-- One side of the base's location is **always facing the star**, providing a reliable and abundant energy source.
-- The **opposite side** is in permanent shadow.
-- The star-facing side is subject to **magnetic storms and solar flares**, making it hazardous to operate there directly.
-
-Proxi is not a comfortable settlement — it is a **reliable base of operations**, valued for its energy supply and its position as a stepping stone.
-
-> ❓ Open (author): Is Proxi inhabited by Synths only (given the hostile radiation environment), or do Bios operate there in shielded facilities? Any named structures or factions?
 
 ---
 

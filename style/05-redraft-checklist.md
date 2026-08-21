@@ -48,11 +48,11 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Passages that lapse into bullet-point **outline/plot-mechanics** are rewritten as
       prose in the house voice.
 - [ ] Anything incongruent with chapters 1–5 (tone, tech, character behaviour) is
-      reconciled or flagged in `../narrative arc and progression`.
+      reconciled or flagged in `../TODOS.md` (continuity watch-list) and
+      `../chapters/beat-sheet.md`.
 - [ ] The `01000011` gap is resolved (missing vs mis-numbered).
 
 ## Before marking a chapter "done"
 - [ ] Re-read once for **rhythm** (read the openings and closings aloud).
-- [ ] Update the progression tracker in
-      [`../narrative arc and progression`](../narrative%20arc%20and%20progression/)
-      and, if scope changed, `../../master-state.md` + `../../TODOS.md`.
+- [ ] Update the **status board** in [`../master-state.md`](../master-state.md) (§5) and,
+      if scope changed, `../TODOS.md`.

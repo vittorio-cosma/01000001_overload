@@ -138,7 +138,10 @@ The connected substrate of this world. **❓ needs definition** (used throughout
 see **Mindframe**).
 
 ### Mindframe
-The physical infrastructure that powers and shapes the Internet.
+The physical infrastructure that powers and shapes the Internet, and the advanced AI
+that runs on it. Through everyone's nanodust link it continuously taps humanity's live
+collective stream of thought and extrapolates the values driving the majority's
+morality and ethics. *(See `../story-charter.md`.)*
 
 ### Subnet
 *Also: Darknet, Darkernet.*
@@ -349,12 +352,10 @@ The small, portable black transmitter (a little black monolith — a *2001* homa
 carried into territory not covered by the net, so the virtual mind stays connected.
 *(Defined in the author's idea notes; kept here for reference.)*
 
-### Quben
-*Also: QUBEN.*
-Cartridges of entangled qubits that enable instantaneous — but tiny — interstellar
-communication. Single-use (once used, the qubits are no longer entangled), so they
-must first be physically carried to their destination, like carrier pigeons. A
-cartridge can be worth a lot. *(Defined in the idea notes.)*
+### Communication (no FTL)
+There is no instantaneous or interstellar communication in this world. All
+communication travels at light-speed and is bounded by the solar system — minutes
+across the inner system, longer to the outer reaches. *(See `../story-charter.md`.)*
 
 ### Artificial Womb
 An environment for gestating an embryo outside the body. **❓ needs definition** (see
@@ -381,8 +382,8 @@ Dying is very difficult; it is usually voluntary. **❓ expand** (see Ways to Di
 A suspended-animation state: a person has their Core welded to a deep-space capsule and
 their consciousness suspended. Usually chosen by those with no interest in continuing;
 legal because it preserves information. **Jumpers** sometimes choose it after wandering
-the cosmos, pointing their capsule at a distant object and setting a proximity alarm to
-wake on arrival.
+the solar system, pointing their capsule at a distant body and setting a proximity alarm
+to wake on arrival.
 
 ### Principle of Entropic Resistance
 *Also: The First Principle.*
@@ -392,14 +393,14 @@ respected and protected even at basic levels — e.g. atoms lining up in specifi
 geometries as a simple example of matter creating order.
 
 ### Jumpers
-People who send their consciousness as a message and reach other solar systems in an
-instant (for them — while years pass for everyone else). Some make serial jumps a
-lifestyle, vanishing from loved ones' lives for decades or centuries, sometimes to
+People who send their consciousness as a message across the solar system, travelling as
+data at the speed of light (minutes across the inner system, longer to the outer
+reaches — never instant, never beyond the Sun's family). Some make serial jumps a
+lifestyle, vanishing from loved ones' lives, sometimes choosing Cold Death to
 "jump to the future" and see what awaits. *(Author flag: "find a better name".)*
 
 ### Alien Life
-No alien life discovered so far. Organic compounds found on some planets, but nothing
-more — as yet. *(See the alien-virus thread in `../ideas`.)*
+No alien life exists in this world.
 
 ### Containment Facility
 *Also: Prison, Jail.*

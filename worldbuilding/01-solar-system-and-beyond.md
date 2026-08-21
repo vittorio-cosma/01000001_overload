@@ -1,30 +1,40 @@
 # Solar System and Beyond
 
+> Governed by [`../story-charter.md`](../story-charter.md): humanity is **confined to the
+> solar system**. There is no interstellar travel and no FTL; there are **no other inhabited
+> star systems**. The old Vega / Altair material is cut.
+
 ## Humanity's Reach
 
-For the core population and civilisation statistics — 100 billion people, one solar system, seven inhabited bodies, and so on — see `../chapters/00-front-matter.md`.
+For the core population and civilisation statistics — roughly 100 billion people, one solar
+system, seven inhabited bodies, and so on — see `../chapters/00-front-matter.md`.
 
-The solar system is humanity's home and the stage for most of the novel's events. Expansion beyond it is possible but rare, costly, and legally murky the further out one travels. Earth is the womb of humankind; the logic of expansion is sometimes summarised as *die, then leave Earth* — you give up the comfort of the cradle to reach anything further.
+The solar system is humanity's home and its outer limit. **There is no foreseeable technology
+that can carry humanity beyond it**, so all of civilisation is bounded by the Sun's family.
+Earth is the womb of humankind; the logic of expansion is sometimes summarised as *die, then
+leave Earth* — you give up the comfort of the cradle to move out to the settlements.
 
-> ❓ Open (author): The precise mechanics of interstellar travel and communications have not yet been specified in the source notes. Expand here when those details are settled (see `../ideas` for any working notes).
-
----
-
-## Known Star Systems
-
-### Vega — The Rebel System
-- Distance from Earth: **25 light years**
-- Role: the Rebel system; the seat of organised opposition to the Central System / CIS.
-
-### Altair — Nearest Neighbour
-- Distance from Earth: **16.7 light years**
-- Relationship to Vega: Altair is the closest stellar neighbour to the Vega system.
-- Role in the story: not yet specified beyond its proximity to Vega.
-
-> ❓ Open (author): What is Altair's political or strategic significance? Is it a waypoint, a neutral zone, or something else?
+The defining fact of the geography is that **minds are cheap and fast while matter is slow and
+dear**: a full mind uploads between places at light speed (minutes across the inner system,
+longer outward), while atoms are rarely moved and colonisation is a slow material build-out.
+See `../ideas/06-worldbuilding-space-and-comms.md`.
 
 ---
 
-## Interstellar Travel and Communications
+## The Frontier
 
-> ❓ Open (author): No specific details on faster-than-light (or slower-than-light) travel, communication lag, or jump technology are recorded in the geography notes. See `../ideas` for any draft thinking on this.
+There are no neighbouring star systems to reach. The **frontier** is the outer edge of the
+solar system itself — the Kuiper Belt and the **Oort Cloud** — a vast, liminal, legally grey
+zone at the limit of what humanity can settle. Beyond it there is nowhere to go. See
+[`05-outer-system-and-frontier.md`](05-outer-system-and-frontier.md).
+
+---
+
+## Communications Within the System
+
+Communication travels at the speed of light, so distance is felt as delay: minutes to the
+Moon and inner planets, up to hours to the outer system, but **never years** — everything is
+within one solar system. For real-time conversation across large distances, both parties'
+consciousnesses are uploaded to a shared node partway between them; the light-delay is the
+"travel time" of the conversation. There is **no instantaneous (FTL) channel**. See
+`../ideas/06-worldbuilding-space-and-comms.md`.

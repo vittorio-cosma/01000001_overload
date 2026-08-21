@@ -103,7 +103,6 @@ be filled in are under *§8 Reference lists*.
 ### Q
 
 - [Qi](glossary.md#qi)
-- [Quben](glossary.md#quben)
 
 ### S
 

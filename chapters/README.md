@@ -4,6 +4,12 @@ Working markdown copy of the manuscript, one file per chapter, split from
 `old files/01000001 Overload.docx`. This is the editable source of truth going
 forward — the `.docx` is the archived original.
 
+> **🔒 Protected manuscript.** These chapter files are the **prose draft** and are
+> **frozen during bible / vision work** — they are *not* edited when the story charter or
+> the rest of the bible changes. The manuscript is aligned to the charter only in a
+> **dedicated prose pass**, not during charter/bible work. The story's design law is
+> [`../story-charter.md`](../story-charter.md).
+
 ## Contents
 
 | # | File | Title | Words | Status |
@@ -23,6 +29,11 @@ forward — the `.docx` is the archived original.
 | 12 | [01000012-therapy-session-2.md](01000012-therapy-session-2.md) | Therapy Session #2 | 3,056 | 🚧 Draft / notes |
 
 **Total: ~59,150 words** — Canonical (ch. 1–5): ~37,998 · Draft (ch. 6–12): ~21,152
+
+> **Companion:** [`beat-sheet.md`](beat-sheet.md) is a living beat-by-beat map of the
+> current draft (what happens in each chapter + continuity flags). It is a reference doc,
+> not manuscript prose — the freeze above applies to the chapter files, not to this
+> companion.
 
 ## Status key
 

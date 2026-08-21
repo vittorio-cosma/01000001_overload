@@ -97,8 +97,9 @@ between scenes; a run of "and then" means the plot lacks causality.
 
 **Arc & timeline tracking.** Keep a document for each major character's start-state,
 turning point, end-state; each subplot's setup→complication→resolution; and an in-world
-timeline. For us this cross-references the bible in
-[`../narrative arc and progression/`](../narrative%20arc%20and%20progression/README.md).
+timeline. For us this cross-references [`../master-state.md`](../master-state.md) (§5 status
+board), [`../chapters/beat-sheet.md`](../chapters/beat-sheet.md), and
+[`../characters/character-arcs.md`](../characters/character-arcs.md).
 
 ---
 

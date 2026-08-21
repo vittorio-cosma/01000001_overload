@@ -2,6 +2,11 @@
 
 **Legend:** ✅ Canonical polished prose | 🚧 Draft — needs alignment with the first half
 
+> The "what happens" entries describe the **current (frozen) draft as-is**; the manuscript
+> is not edited this pass. Which of these facts survive, change, or are cut is governed by
+> [`../story-charter.md`](../story-charter.md) — see the updated **Continuity Flags** at the
+> foot of this file.
+
 ---
 
 ## 01000001: A Monotonous Life ✅
@@ -106,14 +111,31 @@
 
 ## Continuity Flags
 
-1. **Copy count inconsistency.** Chapter 7 states Caine separates exactly 1,473 copies from Michael's brain. Chapter 10's Arena poll returns 2,207 respondents (357 + 1,200 + 650). Either additional copies survived the Fermi brainfarm destruction independently, or the numbers have not been reconciled.
+*Updated against [`../story-charter.md`](../story-charter.md). ✅ = resolved · ✂️ = cut ·
+◻️ = still open.*
 
-2. **Caine's awareness of the mass duplication.** Chapter 4 implies Caine orchestrated or at least knew about the mass duplication as part of his plan. Chapter 8's bullet-point outline explicitly states "Caine remains unaware of the mass duplication." These cannot both be true and need a definitive decision.
+1. ✅ **Copy count (was: 1,473 vs 2,207).** Resolved by the charter: **more copies exist
+   than the batch freed by the lunar strike.** The surplus is intended, and explains why the
+   ch. 10 Arena poll (2,207) is larger than the 1,473 Caine separated in ch. 7. The rewrite
+   should make the surplus explicit rather than treat it as an error.
 
-3. **Nanobot layer count.** The text loses track of how many layers of nanobots Michael carries. Chapter 4 references "the fourth layer of smartdust"; chapter 9 has Mina counting three layers, then immediately discussing adding a fourth. The layers need a clear, consistently numbered chronology: (1) birth injection linking Michael to Mindframe; (2) Michael's own self-injection to go off-grid; (3) CIS re-injection on arrest; (4) Caine's emergency injection in the safe house. If these are the intended four, chapters 4 and 9 should align on the count.
+2. ✅ **Caine's awareness of the mass duplication.** Resolved: **Caine is unaware.** He is
+   the first copy, made before the arrest; the mass duplication is post-capture AI-war
+   fallout he only learns of now. Chapter 8's "Caine remains unaware" becomes canonical, and
+   the chapter 4/7 impression that he knew should be corrected in the rewrite.
 
-4. **Mina's CBU at the Fermi Plains.** Chapter 10 opens with the revelation that Mina's own core was destroyed in the meteorite strike and she has woken in her backup — a potentially major personal stakes-raiser for her character. It is then entirely dropped. Given that chapter 3 places Mina's body in Arsia, Mars, and chapter 12 shows her back there apparently untroubled, the significance of this event needs to be either developed (what does losing a primary core mean for Mina personally?) or removed if it was a discarded idea.
+3. ◻️ **Nanobot layer count.** Still open. The text loses track of how many layers Michael
+   carries (ch. 4 "fourth layer of smartdust"; ch. 9 counts three, then adds a fourth). Keep
+   one consistent chronology: (1) birth link; (2) Michael's off-grid self-injection; (3) CIS
+   re-injection on arrest; (4) Caine's emergency injection in the safe house.
 
-5. **The "Vega system" / "_____ system."** Chapters 7 and 8 leave the name of the rebel AI system blank. Chapter 12 names it "Vega" without ceremony, as if Mina always knew. If the blanks in 7–8 represent Caine's deliberate concealment (which the prose implies), then the reveal of the name in chapter 12 needs to be treated as a narrative event, not an aside.
+4. ◻️ **Mina's CBU at the Fermi Plains.** Still open. Chapter 10's single-line revelation
+   that her primary core was destroyed and she woke in her backup is then dropped (ch. 12 has
+   her untroubled in Arsia). Develop into real personal stakes or remove.
 
-6. **Missing chapter 01000011.** The chapter sequence jumps from 01000010 to 01000012. No file for 01000011 exists. Based on the chapter 12 outline notes, this missing chapter may be intended to cover events between Michael's pop-up mishap and Mina's return to her studio (possibly the tank preparation, the Thera's plan, and/or the rescue mission setup).
+5. ✂️ **The "Vega system" / "_____ system." Cut.** No interstellar systems (charter §2). The
+   rebel-system thread is removed; in the ch. 12 rewrite, Mina's Vega reflection is replaced
+   by her brooding on the System's blind spots (its failure of the minority).
+
+6. ◻️ **Missing chapter 01000011.** Still open *(deferred)*. The sequence jumps 01000010 →
+   01000012. Decide: a genuine gap (tank preparation / rescue setup) or a mis-number.

@@ -46,6 +46,6 @@ scene at most.
 ## Tone
 
 Contemplative, sensory, a little melancholy; wry rather than jokey. Big ideas
-(identity, immortality, free will, the self) are carried by small, ordinary moments
+(identity, the majority and the minority, free will, the self) are carried by small, ordinary moments
 (rearranging furniture, a morning train, a bakery). Keep the humanity in the
 post-human.

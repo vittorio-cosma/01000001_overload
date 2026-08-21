@@ -8,7 +8,7 @@ At age **eleven** (chosen in reference to Piaget's stages of cognitive developme
 - An injection in the neck releases nanoneurons that attach to every neuron in the body.
 - It is a genuine rite of passage — a party for the whole family, analogous to tribal initiation ceremonies.
 - It marks the child's entry into cybersociety.
-- From this point on, the child's mind is uploaded and continuously updated in the Mindframe. **This is the beginning of immortality**: even if the child dies, they will continue to live in the Mindframe and their consciousness will be assigned to a mechanical support.
+- From this point on, the child's mind is uploaded and continuously updated in the Mindframe. **This is the beginning of backup-continuity**: even if the child's body dies, their continuously backed-up mind is restored onto a mechanical support. This is not biological immortality — the body still dies; the person is reborn from backup.
 
 **Immediate aftermath:**
 - The child experiences mild fever.
@@ -146,13 +146,13 @@ Some Kapituleists have themselves "buried" in small spacecraft launched into the
 
 ## Other Religions — Taoism and Buddhism
 
-Taoism and Buddhism survive as currents within the broad meditation tradition taught in schools. The question of reincarnation — central to both — has quietly faded: nobody talks about it anymore, because there is no need. Synthetic immortality has made it redundant.
+Taoism and Buddhism survive as currents within the broad meditation tradition taught in schools. The question of reincarnation — central to both — has quietly faded: nobody talks about it anymore, because there is no need. Backup-continuity — death followed by restoration from backup — has made it redundant.
 
 ---
 
-## Suicide in the Immortal Society
+## Suicide in the Deathless-by-Backup Society
 
-In an immortal world, some still choose to end their existence. Common candidates:
+In a world where the dead are routinely restored from backup, some still choose to end their existence permanently. Common candidates:
 - **Jumpers** (see `06-worldbuilding-space-and-comms.md`) who have exhausted their curiosity after many centuries and many leaps.
 - **Kapituleists** who have achieved all seven cornerstones.
 

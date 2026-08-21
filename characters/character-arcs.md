@@ -2,6 +2,10 @@
 
 Grounded in chapters 01000001–01000012 only. Status flag shows whether the character's arc is fully in the canonical half (✅), spans both halves (◐), or appears only in the draft half (🚧).
 
+> Governed by [`../story-charter.md`](../story-charter.md). The arcs below describe the
+> current draft; charter updates (Caine unaware of the mass duplication; the rebel-system
+> secret cut; Ferguson reassigned as a minority) are flagged inline where they bite.
+
 ---
 
 ## Michael Ward / Mike ◐
@@ -44,7 +48,7 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 **Arc note:** Caine's arc is the most tonally consistent across both halves. He functions as the novel's pragmatic conscience — someone who has thought harder about freedom, identity, and the ethics of the System than almost anyone else, yet who inhabits a body deliberately stripped of the cues that signal interiority. The tension between his expressive interior life and his blank metallic exterior is one of the novel's richest seams, but it needs more development in chapters 7–10 than the draft currently provides.
 
-**Underused / inconsistent:** Chapter 8's outline states "Caine remains unaware of the mass duplication" — contradicting his full knowledge of events as shown in chapters 4 and 7. His motivation for choosing a workbot body (raised by Mina in chapter 7) is deflected without an answer, which is a missed opportunity given how much thematic weight the body-identity question carries in chapter 5 (Herrera's arc). His partitioned memories (the secret about the rebel system) are mentioned in chapter 7 but not revisited in subsequent chapters.
+**Underused / inconsistent (charter update):** Chapter 8's line "Caine remains unaware of the mass duplication" is now **canonical** (charter §6): Caine is the first copy, made before the arrest, and learns the scale of the duplication only now — this resolves the old chapter 4/7-versus-8 contradiction and should be played as a genuine shock, not glossed. His motivation for choosing a workbot body (raised by Mina in chapter 7) is still deflected without an answer, a missed opportunity given the body-identity weight in chapter 5 (Herrera's arc). His partitioned "secret" memories were formerly about the rebel system — **that thread is cut** (no interstellar systems); repurpose the partition or drop it.
 
 ---
 
