@@ -50,7 +50,7 @@ The psychiatric worlds are gentler: garden towns with weather cycles and the hig
 
 Most detainees and patients are eventually released. Sometimes after a century. Sometimes several. The exception is reserved for those judged permanently incompatible: individuals with conditions too unstable to treat or scars too deep to recover from. For them, the Fermi planes are the end of the road. Or the long middle of it.
 
-Michael doesn’t know it, but an entire pavilion in the north-west quadrant is dedicated to him. Unlike the other buildings, it serves almost exclusively one individual: hundreds of cubes holding copies of his core, spun out thirty years ago and now living separate lives.
+Michael doesn’t know it, but an entire pavilion in the north-west quadrant is dedicated to him. Unlike the other buildings, it serves almost exclusively one individual: hundreds of cubes holding copies of his core, spun out fifteen years ago and now living separate lives.
 
 As luck would have it, the swarm will erase most of them in under seven seconds.
 

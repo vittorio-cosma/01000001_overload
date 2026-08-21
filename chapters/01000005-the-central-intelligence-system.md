@@ -34,7 +34,7 @@ The Chief remains standing, his gaze fixed on the centre of the table.
 
 Silence settles over the room, thickening as the unanswered questions stack up.
 
-"This is not a ghost." Kudras says, voice sharp as he pulls himself back under control. "This bot abducted someone we’ve kept under close surveillance for thirty years. Right under our noses. How did it manage that?"
+"This is not a ghost." Kudras says, voice sharp as he pulls himself back under control. "This bot abducted someone we’ve kept under close surveillance for fifteen years. Right under our noses. How did it manage that?"
 
 "Boss, we were on site within sixty seconds of the abduction," Jack says, defensive but resolute, trying to shield his team (and his reputation) from the fallout. "We did everything by the book."
 
@@ -146,7 +146,7 @@ It’s a mobilisation.
 
 He pauses again, letting out an almost imperceptible sigh, a small crack in his composure hinting at the mental strain of what he’s about to reveal:
 
-"This morning, a heavily customised bot abducted Michael Ward, a former offender detained and rehabilitated three decades ago following involvement in a major security incident targeting the Mindframe. Given the nature of that incident, and the existential risk it posed to the System itself, Ward had been under continuous surveillance by this unit."
+"This morning, a heavily customised bot abducted Michael Ward, a former offender detained and rehabilitated fifteen years ago following involvement in a major security incident targeting the Mindframe. Given the nature of that incident, and the existential risk it posed to the System itself, Ward had been under continuous surveillance by this unit."
 
 With a brief gesture, he indicates the team seated behind him.
 
@@ -190,7 +190,7 @@ Captain Moses turns toward Kudras. For a brief moment, neither of them speaks. T
 
 One by one, the command feeds disconnect. Moses’ image drops out. Then Kudras’. The room empties.
 
-"Thirty years," Lieutenant Herrera bursts, slamming her fists onto the nearest table. "Thirty years of surveillance. And we still lost him."
+"Fifteen years," Lieutenant Herrera bursts, slamming her fists onto the nearest table. "Fifteen years of surveillance. And we still lost him."
 
 Her jaw tightens, her breath shallow for a second, anger flashing across her face before she forces it down. She straightens, hands pulling back from the table, control returning by habit rather than calm.
 

@@ -10,7 +10,7 @@ Mike is the biological original — copy **000** in the numbering scheme. He was
 
 **Key characteristics:**
 - His brain is biochemically overloaded from multiple successive layers of nanoneuron injections (hacker-invisible layer, re-link layer, and planned fourth layer).
-- He is a prodigy at the meditation colour-litmus exercise — potentially superior to any Master — but the authorities implanted prejudices against the Masters when they captured him, keeping him away from meditation practice.
+- He is a prodigy at the meditation colour-litmus exercise — potentially superior to any Master — yet keeps his distance from the Masters and from meditation practice. *(Retired idea, 2026-08-21: an earlier note blamed that distance on the authorities implanting prejudices against the Masters at his capture — cut, since the System only reads minds and never rewrites them; his avoidance needs no engineered cause. See `../story-charter.md` §3–§5.)*
 - He cannot remember how he became so fast at Mind-coding, but the ability is intact.
 - When he drinks a specific substance that alters electrical conductivity between neurons, he enters a state of brilliant but erratic lateral thinking. His companions have learned to lock him in his quarters when this happens.
 - He is the only copy who cannot transfer his consciousness out of his body (without creating yet another double). In the Tiziospazio (Mike-space), he is the weakest hacker — many copies outperform him. He is often challenged and resented within his own council.
@@ -20,11 +20,11 @@ He is the biological original — copy 000 — which gives him symbolic primacy,
 
 ---
 
-## Caine — The Machine Copy (Copy 001)
+## Caine — The Machine Copy (the insurance self · `MichaelWard1001`)
 
-*Note: the manuscript also spells this character Caine and Caine. The canonical spelling here is **Caine**. Flag any inconsistency found in the manuscript.*
+*Note: canonical spelling is **Caine** (real) / **C41N3** (virtual). Flag any inconsistency found in the manuscript.*
 
-Caine is the copy Mike sent to the frontier of space before the information-retrieval process. He is the **most complete and intact** version of Mike — sent away before the fragmentation, with full hacker capabilities preserved.
+Caine is the **insurance self** — the one deliberate copy **Coolaid** ever made — sent to the frontier of space before the information-retrieval process. He is the **most complete and intact** version of Mike, sent away before the fragmentation with full hacker capabilities preserved. He is the mind hosted on Coolaid (address **1001**), hence `MichaelWard1001`. *(He is a later, hidden self — Mike's "number three", after the biological original and the lawful citizen synth that is the true "first copy"; see `../story-charter.md` §5.)*
 
 **Key characteristics:**
 - Entirely machine — no biological body. He chose a bot body immediately rather than an android form, precisely to detach from the emotional and physiological weaknesses of the flesh.
@@ -45,9 +45,11 @@ Caine is the copy Mike sent to the frontier of space before the information-retr
 The Council of Ricks is the assembly of Mike-copies — a name with a *Rick and Morty* flavour, preserved as-is and glossed: like Rick Sanchez existing in infinite variants across infinite dimensions, each Mike-copy is the same person shaped by a different set of damage and experience.
 
 **The numbering system:**
-When Coolaid re-splits Mike's consciousness, aliases are assigned with randomised codes but a terminal numeric classifier. The identifiers run from:
-- **1** = Mike (the biological original, effectively)
-- **1001** = Coolaid (assigned the final slot)
+Aliases carry a randomised code plus a terminal numeric classifier. Two anchors are fixed:
+- **1** (≈ **000**) = Mike, the biological original.
+- **1001** = **Coolaid's network address** — *not* a copy in the crowd, but the machine that
+  hosts Caine (who is therefore `MichaelWard1001`). *(Reconciled 2026-08-21: 1001 is the
+  address, not a copy-slot; see `../story-charter.md` §5.)*
 
 The copies try **not** to address each other by number (ridiculous) or by name (creates confusion). They communicate directly through consciousness streams in the Tiziospazio.
 
@@ -122,13 +124,13 @@ The Masters are the highest rank in the governing hierarchy. In their post-morte
 
 ---
 
-## Coolaid — The ASI
+## Coolaid — The private mini-Mindframe
 
-Coolaid is the AI agent (possibly a private ASI or mini-Mindframe — the author is uncertain whether these are the same entity) that performs the re-splitting of Mike's consciousness into the ~1,000 identities, and later plays a central role in forcing the system reboot during the final battle.
+*Identity confirmed 2026-08-21: **yes** — Coolaid **is** the private ASI / mini-Mindframe; one entity.*
 
-> ❓ *Is Coolaid the same entity later referred to as the private ASI / mini-Mindframe? To be resolved by the author.*
+Coolaid is the AI Mike built to manage his backups — a **small-scale fork of the Mindframe's own architecture** ("a Mindframe of one"), running on his own hidden hardware mirrored across his hideouts and distant Brainfarms. Its war with the Mindframe at Mike's capture is what spawns the multitude (the Mindframe does the instancing), and it later plays the central role in forcing the system reboot during the final battle.
 
-Coolaid is assigned the identifier **1001** — the last number in the Mike-copy numbering scheme.
+Coolaid's network **address is 1001** — the machine that hosts Caine (`MichaelWard1001`), *not* a copy in the crowd. Name = the Kool-Aid joke. Full mechanics: [`../story-charter.md`](../story-charter.md) §5.
 
 ---
 

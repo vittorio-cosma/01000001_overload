@@ -8,20 +8,27 @@ Deferred backlog for the novel. The story's design law is
 
 ## Story decisions (blocking the arc)
 
-- [ ] **AI-war mechanics — the linchpin (dedicated session).** The wetware holds no AI;
-      the nanodust bridges Mike's neurons to an *external brain*; his mini-Mindframe lives
-      there, and the System's Mindframe lives in the network. Resolve: what the external
-      brain is and how it stays off-grid; what "reintegration into the Mindframe" means
-      physically; what the two AIs fight *with* and *over*; where the running instances
-      live and how they end up caged in the Fermi Brainfarm; how it ends (System wins by
-      scale) and why bio-Mike is reset; the overload/crash-back trigger. **Blocks the
-      back-half rewrite.**
-- [ ] **2b — how the System zeroes in on Mike.** Caine was built to evade the Mindframe
-      and lives off-grid, so "the System detects a live instance" does not hold cleanly.
-      Resolve: what did the System actually spot (some unauthorised access?), and how is
-      Caine still free and off-grid today if it did?
-- [ ] **Timeline — collapse to one clock.** The draft mixes ~15 years and ~30 years for
-      the same reset/arrest, sometimes in one chapter. Pick a single chronology.
+- [x] **AI-war mechanics — the linchpin (dedicated session).** — **DONE (2026-08-21).**
+      Fully resolved in `story-charter.md` §5 (*The AI-war mechanics*): **Coolaid** = a
+      private mini-Mindframe (fork of the Mindframe's architecture, address **1001**,
+      mirrored across hideouts + distant Brainfarms); the **four-layer nanodust stack**
+      (L1 Baptism → L2 off-grid/Coolaid → L3 CIS re-link/Mindframe → L4 Caine's emergency);
+      the **death-reboot exploit** (staged death → lawful citizen synth = first copy); the
+      **permeation-window cascade** (both AIs share the brain for minutes; the Mindframe,
+      as identity custodian, instances a "new mind" for each erasure-state → the multitude,
+      caged from birth in separate Mental Worlds); the **memory gradient** (bio-Mike
+      emptiest); the reset is **accidental**, the erasure **Coolaid's** (never the System's).
+- [x] **2b — how the System zeroes in on Mike.** — **DONE (2026-08-21).** On the ordinary
+      net, L2 keeps Mike invisible; but the Mindframe is a distinguishable entity only
+      **Theras** may *dive into*. When a job puts Mike in direct contact with a **Mindframe
+      node** (an unsanctioned dive), the Mindframe **fingerprints Coolaid as a fork of
+      itself** and flags him — that is the "unauthorised access", not a detected live
+      instance. Caine can never approach the Mindframe again; only **Mina** (ex-Thera) can.
+      (`story-charter.md` §5.)
+- [x] **Timeline — collapse to one clock.** — **DONE (2026-08-21). Single clock = 15
+      years** (arrest → present). Swept across the manuscript (20 arrest-clock references
+      flipped from ~30 years / three decades → 15) and the bible. Distances and Mina's own
+      centuries-long timeline were left untouched.
 - [ ] **Meg's husband.** Which single copy truly married her, and how a copy could meet
       and marry a fellow inmate given the isolation rules. (Reconcile with the old note
       flagging **The Paranoid** as "the real husband of Meg.")
@@ -29,8 +36,11 @@ Deferred backlog for the novel. The story's design law is
 - [ ] **Ferguson's new minority, goal, and motivation.** He is reassigned as a second,
       different minority within the solar system (no longer an off-world envoy). Define
       which minority, and his new agenda around Mike.
-- [ ] **Nanobot-layer count** — keep one consistent chronology of injections (birth link;
-      Mike's off-grid self-injection; CIS re-injection on arrest; Caine's emergency layer).
+- [x] **Nanobot-layer count** — **DONE (2026-08-21). Four layers**, each blocking the one
+      beneath and rerouting the link: **L1** Baptism link (→ Mindframe) · **L2** Mike's
+      off-grid self-injection (→ Coolaid) · **L3** CIS re-link on arrest (→ Mindframe;
+      *reintegration*) · **L4** Caine's present-day emergency layer. Permeation takes a few
+      minutes — the window in which the AI war happens. (`story-charter.md` §5.)
 - [ ] **Fallen Master identity** — is Mina the "fallen Master" ally who detects the
       sentiment shift, or a separate character? (flagged in `ideas/05`).
 - [ ] **Inciting cause** — meteorite strike, targeted hack, or both, for the influx.
@@ -42,8 +52,11 @@ Deferred backlog for the novel. The story's design law is
 - [x] **Copy count (old 1,473 vs 2,207).** Resolved: more copies exist than the batch
       freed by the lunar strike; the surplus is intended and explains the larger Arena
       crowd. Make it explicit on the page in the rewrite.
-- [x] **Did Caine know about the duplication?** Resolved: **unaware.** Caine is the first
-      copy, made before the arrest; the mass duplication is post-capture AI-war fallout.
+- [x] **Did Caine know about the duplication?** Resolved: **unaware.** Caine is the
+      **insurance self** — Coolaid's one deliberate copy, made *before* the arrest and sent
+      off-grid; the mass duplication is post-capture AI-war fallout. *(Refined 2026-08-21:
+      Caine is **not** "the first copy" — the lawful **citizen synth** from the staged death
+      is; Caine is Mike's "number three".)*
 - [x] **Rebel-system name / Vega.** **Cut** — no interstellar systems; the whole
       rebel-system thread is removed.
 - [x] **The immortality cure.** **Cut** — no biological-immortality MacGuffin; the Act III
@@ -61,9 +74,10 @@ Deferred backlog for the novel. The story's design law is
 - [ ] **The enemy copies** — The Violent, The Paranoid, the empathy-less Mike on the
       Council of Ricks, the rival who mass-copied himself. Decide which are book-1
       antagonists.
-- [ ] **"Coolaid" / the private ASI / mini-Mindframe** — now the central mechanism (the AI
-      whose war with the Mindframe spawns the multitude and forces the final recalibration).
-      Establish it early enough to pay off (see also the identity-confirm item below).
+- [ ] **"Coolaid" / the private ASI / mini-Mindframe** — identity + mechanics **settled
+      (2026-08-21, `story-charter.md` §5)**; remaining *craft* task: **plant it early enough
+      in the prose to pay off** (name, address 1001, the Kool-Aid joke, the off-grid layer)
+      without front-loading the backstory.
 
 ## Continuity watch-list (facts that must stay consistent)
 
@@ -79,8 +93,8 @@ Deferred backlog for the novel. The story's design law is
 - **Geography (intra-solar only):** Brainfarm on the far side of the Moon (Fermi Plains);
   Mina on Mars (Arsia); CIS at 1 Police Plaza, NYC. No other star systems. Keep aligned
   with `worldbuilding/`.
-- **Timeline:** collapse to one clock — the draft mixes ~15 and ~30 years for the same
-  reset/arrest, sometimes in one chapter. Pick a single chronology and apply it.
+- **Timeline:** **settled — 15 years** (arrest → present), applied across manuscript + bible
+  (2026-08-21). Keep new prose consistent; watch for stray "thirty years / three decades".
 
 ## Rewrite (align the draft half) — *blocked by the story decisions above*
 
@@ -107,8 +121,8 @@ Deferred backlog for the novel. The story's design law is
       (neuron vs nanoparticle size, conductivity-altering drinks, two-layer-thought
       neurology). *(The "nearest star systems" and alien-origin checks are cut.)*
 - [ ] Name the unnamed: Mike's tormentor colleague; a better term for **Jumpers** (now
-      solar-system frontier wanderers, not interstellar); confirm **Coolaid**'s identity
-      as the private ASI / mini-Mindframe.
+      solar-system frontier wanderers, not interstellar). *(Coolaid's identity — confirmed
+      2026-08-21; see `story-charter.md` §5.)*
 
 ## Later / milestones
 

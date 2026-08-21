@@ -28,7 +28,7 @@ Both Mina and Caine are still bewildered by the crazy statement and now they are
 
 "Yes, sure, we have a lovely house"
 
-"No, No, I mean your house here in the city. You remember? The flat you go back to after work. The one you’ve been living in for the past 30 years."
+"No, No, I mean your house here in the city. You remember? The flat you go back to after work. The one you’ve been living in for the past 15 years."
 
 Mike looks a bit confused and starts quietly nodding with his head: "Yeah, yeah, I remember that."
 
@@ -242,11 +242,11 @@ Caine’s bulky head tilts upward, looking Mike directly in his eyes, in search 
 
 "You surely did when we were the same person… Do you remember?"
 
-"Not really… I guess I’m used at doing things differently now." He mumbles thoughtful, "but you’re right, everything is connected, everything is hackable, our minds included. And to think that for the past 30 years I paid no attention to even the most basic of precautions! It’s bonkers, *innit*?"
+"Not really… I guess I’m used at doing things differently now." He mumbles thoughtful, "but you’re right, everything is connected, everything is hackable, our minds included. And to think that for the past 15 years I paid no attention to even the most basic of precautions! It’s bonkers, *innit*?"
 
 Caine stops in his tracks "What did you say?"
 
-"That for 30 years I didn’t care about VPNs and securing my network, it’s crazy I know…" he answers shaking his head.
+"That for 15 years I didn’t care about VPNs and securing my network, it’s crazy I know…" he answers shaking his head.
 
 "No, it’s not what I was referring to: did you said *innit*?" Caine start pressing him when all of a sudden he realises "That’s what it is! I thought you were kind of strange after the procedure: you are speaking with a British accent!"
 
@@ -268,7 +268,7 @@ Caine stops in his tracks and replies with the same vehemence "As a matter of fa
 
 The room is once again silent and still; the two men overwhelmed by the emotional response of the other and, at the same time, consumed by countless questions.
 
-"…or, I’d better say that you’ve been me until 30 years ago, you are very different now" Caine adds.
+"…or, I’d better say that you’ve been me until 15 years ago, you are very different now" Caine adds.
 
 "You know? You were a badass motherfucker back then, before getting caught but now…" he points towards an open interface on the side of the room, "now your brain looks like a fried slug!"
 

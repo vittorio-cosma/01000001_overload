@@ -20,6 +20,8 @@
 
 Hanna Herrera is exceptionally old for someone who still operates in an active military role. She was killed in her biological form at the age of thirteen when a car crashed into her — fortunately she had already received her Nanobot injection, which allowed her consciousness to be recovered and transferred into a synthetic body, thus enabling her to remain on Earth for far longer than a purely biological person could.
 
+> **Worldbuilding anchor — compensation years.** Herrera's longevity is the canonical embodiment of the **compensation-years** rule: a *premature, accidental* biological death earns extra Earth-time as recompense (there is **no "retiring the flesh"** — killing a body early is taboo). Her death at thirteen is exactly such a premature accident, which is why she is still Earth-side at 147; the same rule is what she invokes when she tells the newly-killed Moses he now "gets to stay on Earth longer". See [`../story-charter.md`](../story-charter.md) §3 and `../ideas/06-worldbuilding-space-and-comms.md`.
+
 ### The running joke with Moses
 
 She mocks Jack Moses by pointing out she has exactly 200 years more experience than him. He corrects her every time: it is only 199.

@@ -32,7 +32,7 @@ Jack has a hard, unwavering gaze that cuts through the silence; his eyes lock on
 
 "Michael Ward, yes." The general looks tired and drags his words: "Our friend here, is not as innocent as he appears."
 
-He pauses, his hands clenched on the railing on the edge of the roof. "Thirty years ago, Ward wasn't just a brilliant system creator; he was one of the most prolific criminals of his generation," Kudras says, his voice low, almost drowned out by the city's perpetual hum below.
+He pauses, his hands clenched on the railing on the edge of the roof. "Fifteen years ago, Ward wasn't just a brilliant system creator; he was one of the most prolific criminals of his generation," Kudras says, his voice low, almost drowned out by the city's perpetual hum below.
 
 "He didn't just steal data or commit the usual petty crimes we're used to dealing with, Jack. He tinkered with the architecture of the mind itself. He was one of the most important sources for mind-hacking malware."
 

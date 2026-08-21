@@ -12,8 +12,17 @@
 
 The fundamental rule of the civilisation's spatial structure:
 - Earth is the **womb** — all biological life is born here.
-- Once a person dies and is restored as a synthetic, they **leave Earth** and move to the
-  space settlements. This departure is celebrated with a ritual.
+- A person may remain on Earth for **roughly two centuries** — the first as flesh, the second
+  in synthetic form — before emigrating off-world. Once a person dies and is restored as a
+  synthetic, they eventually **leave Earth** and move to the space settlements. Departure is
+  celebrated with a ritual.
+- **Killing a body prematurely is taboo: there is no "retiring the flesh."** You do not end a
+  biological life early to hurry the transition.
+- **Compensation years.** Someone who dies *prematurely and by accident* is granted **extra
+  Earth-time** as recompense. The rule is embodied in **Lt Herrera** — killed in a crash at
+  thirteen, still Earth-side at 147 — and in the beat where a fallen colleague is told he now
+  "gets to stay on Earth longer" (see `../characters/08`). *(This is also the rule Herrera's
+  whole premature-death backstory rests on.)*
 - Earth cannot be the permanent home of post-humans — there is not enough room for the
   accumulating population of backed-up synthetic minds.
 

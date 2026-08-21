@@ -262,7 +262,7 @@ He’s already lost precious minutes uploading his core back and forth from Mars
 
 In that instant, he realises just how much of a liability Michael is in his current state. Left unchecked, Michael could create chaos of unimaginable proportions. And with the entire New York police force hunting for them, any slip-up could escalate rapidly, leading to a disaster Caine is not prepared to face.
 
-He clenches his metallic fists as a grim memory surfaces: thirty years ago, a similar slip had triggered a cascade of events that nearly destroyed him. He couldn’t afford a repeat. Not now. Not with so much at stake.
+He clenches his metallic fists as a grim memory surfaces: fifteen years ago, a similar slip had triggered a cascade of events that nearly destroyed him. He couldn’t afford a repeat. Not now. Not with so much at stake.
 
 He opens the small refrigerator again and pulls out a long metallic pen, its slim body housing a small embedded flask. He slots the pen into the printer, initiating the assembly of a potent and long-lasting sedative. Moments later, the synthesiser emits a single, distinctive chime, and Caine swiftly lifts the lid. With a smooth, practiced motion, he grabs the pen and stabs it into Michael’s leg, releasing the narcotic with precision.
 
@@ -470,7 +470,7 @@ Caine opens a channel and begins streaming his consciousness directly into Mina�
 
 <strm>
 
-A surge of unfiltered thought floods her brain, bypassing words to deliver raw memories, emotions, and ideas. The stream is overwhelming yet vivid, painting fragmented images while offering a whole, immediate sense of Caine’s experience. She feels not only the weight of an ordeal that stretched over three decades, but emotional scars that echo her own. She absorbs the narrative with a clarity no words could match.
+A surge of unfiltered thought floods her brain, bypassing words to deliver raw memories, emotions, and ideas. The stream is overwhelming yet vivid, painting fragmented images while offering a whole, immediate sense of Caine’s experience. She feels not only the weight of an ordeal that stretched over fifteen years, but emotional scars that echo her own. She absorbs the narrative with a clarity no words could match.
 
 Caine’s memories narrow to a single moment: the day Michael was arrested.
 
@@ -590,7 +590,7 @@ The problem is Michael; the image drops into her mind in full clarity: him, fast
 
 His thoughts are dense and full of vivid details, pulling Mina deeper into a story of sacrifice, rebellion, and survival. The raw stream of thought ignites a resonance neither expected, as Mina begins to see not just Caine’s memories, but the vast web of consequences and choices binding his fractured existence.
 
-Micheal disappeared for a couple of years after his arrest, almost thirty years ago. Caine stayed hidden; he didn’t look for him. That was the whole point of creating a copy: not leaving a trail the CIS could follow back to him. But he had kept a few places under light surveillance.
+Micheal disappeared for a couple of years after his arrest, almost fifteen years ago. Caine stayed hidden; he didn’t look for him. That was the whole point of creating a copy: not leaving a trail the CIS could follow back to him. But he had kept a few places under light surveillance.
 
 Mina now feels the anguish of his agitation: the choice to sever ties with society stemmed from an unyielding fear of capture. He wanted to preserve his autonomy and make sure imprisonment could never reach his mind. But what became of Michael’s physical body during that period is still a mystery.
 

@@ -120,10 +120,23 @@ Nano-scale neuromorphic components. **❓ needs definition** (source note is
 incomplete: "Nanoneurons are…"; ref: neuromorphic chips).
 
 ### Smart Dust
-*Also: Neural Dust, Nanobots.*
+*Also: Neural Dust, Nanobots, nanodust.*
 Nano-robots that treat biological bodies and connect them to the Mindframe.
 Nano-electrodes encased in artificial liposomes that masquerade as fellow neurons,
 forming artificial synapses for biologically relevant, bidirectional communication.
+
+### Nanodust Layer Stack
+Injected nanodust layers **stack**: each new layer blocks the one beneath and **reroutes**
+the brain's link elsewhere. Mike's history runs four layers deep — **L1** the Baptism link
+(→ Mindframe) · **L2** his self-injected off-grid layer (blocks L1, → **Coolaid**) · **L3**
+the CIS re-link at capture (blocks L2, → Mindframe; = *reintegration*) · **L4** Caine's
+present-day emergency layer (blocks L3). *(See `../story-charter.md` §5.)*
+
+### Permeation Window
+A newly injected nanodust layer takes a **few minutes** to permeate the whole brain. During
+that window the receding layer and the advancing layer **both** hold fragmented access — the
+brief span in which, at Mike's capture, Coolaid and the Mindframe simultaneously read and
+wrote his brain, spawning the multitude and tearing the holes in his memory.
 
 ### Decoherence
 When a quantum computer loses part or all of the coherence its qubits need, to the
@@ -141,7 +154,36 @@ see **Mindframe**).
 The physical infrastructure that powers and shapes the Internet, and the advanced AI
 that runs on it. Through everyone's nanodust link it continuously taps humanity's live
 collective stream of thought and extrapolates the values driving the majority's
-morality and ethics. *(See `../story-charter.md`.)*
+morality and ethics. It runs across **all** networked machines in the solar system yet
+remains a **single, distinguishable software entity** — one that can be identified and,
+by permitted **Theras** alone, *dived into*. *(See `../story-charter.md` §3, §5.)*
+
+### Coolaid
+Mike's private **mini-Mindframe** — a small-scale fork of the Mindframe's own
+architecture, "a Mindframe of one", built to manage the link between his biological self
+and his backups. It runs on his own hidden hardware, **mirrored redundantly across his
+hideouts and distant Brainfarms**, never in his skull. Its network address is **1001**
+(so the mind it hosts, Caine, is `MichaelWard1001`). The name is a joke: everyone drinks
+the System's *Kool-Aid* — accepts the Mindframe — so Mike brewed his own. Coolaid's war
+with the Mindframe at Mike's capture spawns **the multitude**. *(See `../story-charter.md`
+§5.)*
+
+### Reintegration
+The forced reconnection of a captured mind back onto the **Mindframe**. Mechanically, the
+CIS injects a **re-link nanodust layer** (L3) that blocks the offender's off-grid layer
+and reroutes the brain to the Mindframe. Because nanodust takes minutes to permeate, the
+old and new links briefly overlap — the window in which Mike's **reintegration** turned
+into the AI war. *(See `../story-charter.md` §5.)*
+
+### The Multitude
+The thousands of divergent copies of Michael Ward, spawned during the AI war at his
+capture and held caged in separate **Mental Worlds** on the lunar **Brainfarm**. Not a
+deliberate creation: the Mindframe, whose function is to preserve every distinct mind,
+kept instancing a "new" Mike each time Coolaid's erasure shifted his neural pathways past
+the low threshold that counts as a separate being. Each copy is snapshotted at a different
+erasure-state, so they form a **memory gradient** (early copies retain more of the shared
+crimes, later ones less; the biological original is emptiest of all). Formerly miswritten
+"the 1001". *(See `../story-charter.md` §5.)*
 
 ### Subnet
 *Also: Darknet, Darkernet.*
@@ -288,7 +330,9 @@ A branch of the Central System devoted to crime prevention and defence.
 ### Theras
 Technologists of the spirit — engineers who look after the transmission and
 conservation of the mind. Approaches vary, but they are often highly spiritual and
-religious.
+religious. They alone are permitted to **dive into the Mindframe** — to immerse in its
+data-flow — which is why an ex-Thera (**Mina**) can approach it where no one else, Mike or
+Caine included, can. *(See `../story-charter.md` §5.)*
 
 ### Collective Mind
 *Also: Inner System, Governing Innernet.*
@@ -408,7 +452,11 @@ Heavily protected data centres that hold consciousnesses. The virtual world insi
 real for the minds that inhabit it but virtual for everything else.
 
 ### Mental Worlds
-A specific kind of Containment Facility that hosts mental patients.
+A specific kind of Containment Facility. Originally for mental patients; it is also where
+**the multitude** of Mike-copies is held — each copy isolated in its own Mental World so
+that thousands of near-identical minds never meet or reach the public. The lunar
+meteorite's destruction of one such cache is what releases the copies back into Mike (the
+influx). *(See `../story-charter.md` §5.)*
 
 ### The Temple — a place of disconnection and introspection
 Where individuals go to disconnect from the net, apps and add-ons, left alone with just

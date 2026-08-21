@@ -32,6 +32,10 @@
 
 While all the other Mikes have lived as Mikes over the past fifteen years, Caine is the only one to have lived as Caine. He is therefore the only version to have remained intact and faithful to the original. C41N3 is a star on the dark web: responsible for many attacks on governmental infrastructure, he also runs a small string of illegal operations. If you need something that is supposedly impossible, you go to C41N3 — he is the best personal hacker in circulation.
 
+### The insurance self (`MichaelWard1001`)
+
+Caine is Mike's **insurance self** — the **one deliberate copy Coolaid ever made**, split off and sent off-grid *before* the arrest. He is not part of "the multitude": those thousands were spawned by the Mindframe during the post-capture AI war, after Caine was already gone, which is why he stays **unaware of the mass duplication** until Mike's return. He is the mind **hosted on Coolaid**, whose network address is **1001** — hence the alias `MichaelWard1001` (the machine is 1001; Caine is its resident). In the sequence of Mike's selves he is "**number three**": the biological original, then the lawful citizen synth (the true first copy), then Caine. *(Canonical mechanics: [`../story-charter.md`](../story-charter.md) §5.)*
+
 ### His body
 
 Caine built his own body from scratch, optimised for his acts of piracy: cyberware, stealth, escape and combat. He has several bodies distributed in various locations, which allows him to travel at the speed of light while always inhabiting the same body — or rather, an essentially identical body with the same characteristics. He has prepared his Core for easy detachment from his body, in case he needs to change his primary body without notice.

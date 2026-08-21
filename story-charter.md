@@ -75,9 +75,30 @@ Each of these is its **own** separate impossibility, so each is cut:
   case for AI alignment: genuinely tuned to the collective will. The book's quiet
   argument is that even a System faithfully tuned to the majority still fails the
   minority. The failure is political and human, not a defect in the alignment.
-- **Baptism.** At eleven, a child is linked to the Mindframe. From then the mind is
-  continuously backed up; on bodily death the person is restored on machine support.
-  This is the ordinary texture of life, not a plot secret.
+  It runs across **all** networked machines in the solar system yet remains a **single,
+  distinguishable software entity** — one that can be identified and, if permitted,
+  *dived into*. Only the **Theras** (the Council's philosopher-observers) are allowed to
+  dive into it; an unsanctioned dive is a trespass the Mindframe can feel. This is what
+  makes Mike detectable at all, and why only an ex-Thera can approach it for him (§5).
+- **Baptism.** At eleven, a child is linked to the Mindframe (the *first* nanodust
+  layer). From then the mind is continuously backed up; on bodily death the person is
+  restored on machine support. This is the ordinary texture of life, not a plot secret.
+  The link is continuous and is **not** broken by sleep — only bodily death, or physical
+  shielding (a Faraday room, the Temple), interrupts it. That distinction is load-bearing
+  for the mechanics in §5.
+- **The Earth lifecycle ("die, then leave Earth").** Everyone is born biological on
+  Earth and may remain there for roughly **two centuries** — the first as flesh, the
+  second as a synthetic — before emigrating off-world to make room for new generations.
+  The body dies mundanely; the mind persists from backup. **Killing a body prematurely
+  is taboo:** there is no "retiring the flesh." Someone who dies *prematurely and by
+  accident* is granted **compensation years** — extra time on Earth as recompense. (This
+  is why Lt Herrera, killed in a crash at thirteen, is still Earth-side at 147, and why
+  a dead colleague is told he now "gets to stay on Earth longer"; see `characters/08`.)
+- **Memory is evidence, and altering it is taboo.** Because a mind is read directly, a
+  person can be judged on their memories alone; reading a mind for evidence is lawful,
+  but **erasing or altering memory is forbidden** — one of society's deepest taboos, so
+  the System never wipes anyone. This matters below: the *only* agent willing to break
+  that taboo is Mike's own private AI.
 - **The physics of the civilisation: minds are cheap and fast; matter is slow and dear.**
   - A full mind uploads between places at the speed of light: minutes across the inner
     system, longer to the outer reaches. Not instant. **No FTL.**
@@ -107,8 +128,11 @@ Carriers of the theme, to keep loaded:
   room.
 - **Ferguson** — a second, *different* minority (see §6), to show the pattern is common,
   not a one-off.
-- **Mike's reset** — the System's "treatment" for the ungovernable: erase the deviant,
-  return a compliant citizen.
+- **Mike's fate** — the individual a majority-aligned System has no room for: hunted for
+  what he *is*, caged in his own multitude, and left hollowed by the AI war his defiance
+  triggered. His memory loss is **accidental war-fallout, not a State mind-wipe** — the
+  System does not erase people (§3, §5); that quiet fact is what keeps the book from
+  tipping into cartoon dystopia.
 
 Supporting themes (present but secondary to the two above):
 - **The divided self** — identity when you are literally a multitude of versions of you.
@@ -137,19 +161,124 @@ catastrophe rather than a mere crime, and why the copies are **imprisoned, not d
 
 1. **Ignition (mundane).** Mike is an outlaw hacker: illegal brain-enhancers,
    surveillance, malware. Ordinary friction with the System.
-2. **The taboo.** Mike instantiates **Caine** as a second, concurrent, independent self
-   (a machine copy, a fallback built to live off-grid), and builds a **personal
-   mini-Mindframe**: a private AI to manage the link between his biological self and his
-   backup(s). The mini-Mindframe lives in **external compute, never in his skull** (his
-   wetware holds no AI).
-3. **The spiral (the AI war).** Mike is caught and forcibly **reintegrated into the
-   Mindframe**. His mini-Mindframe **collides with the System's Mindframe.** The two
-   systems war; the replication of Mike into a **multitude** is the fallout of that war,
-   not a deliberate State act. The System, vastly larger, wins and cages the survivors
-   in the Brainfarms. **Biological Mike is reset** to a small, compliant life.
+2. **The taboo.** Mike builds **Coolaid** — a private *mini-Mindframe*, a small-scale
+   fork of the Mindframe's own architecture, running on his own hidden, redundant
+   hardware (never in his skull; his wetware holds no AI). With it he does the forbidden
+   thing: he runs **more than one instance of himself at once.** He pre-positions
+   **Caine** off-grid as an insurance copy, and he weaponises the System's own
+   death-and-restore reflex — Coolaid feeds a death-consistent signature so the Mindframe,
+   believing him dead, reboots a lawful **citizen** synth (the *first* copy, its
+   incriminating memories scrubbed by Coolaid) while the biological Mike lives on, hidden
+   and off-grid.
+3. **The spiral (the AI war).** The biological Mike is finally caught. The CIS injects a
+   re-link layer that severs him from Coolaid and forces him back onto the Mindframe
+   (**reintegration**). Because the nanodust needs minutes to permeate, both AIs briefly
+   share his brain — and in that window the war spawns the **multitude** (mechanics
+   below): not a deliberate State act, but the collision of two machines each trying to
+   preserve him. The System, vastly larger, wins: it cages the copies, and — as
+   *accidental* fallout of the fight over his brain — the biological Mike is left
+   **hollowed and reset** to a small, compliant life.
 4. **The over-reaction (the theme).** The System goes far past normal treatment because
    Mike is exactly what a majority-aligned System cannot tolerate: an individual who
    made himself multiple, ungovernable, outside the collective.
+
+### The AI-war mechanics (the linchpin — resolved 2026-08-21)
+
+This is the buried machinery the whole back half depends on. It rests on a single principle:
+**the nanodust link is the battlefield, and the two AIs fight over one biological brain.**
+
+**Coolaid — the private mini-Mindframe.** *Coolaid* is the official name of the AI Mike
+built to manage the link between his biological self and his backups: a **small-scale fork
+of the Mindframe's own architecture — a "Mindframe of one".** It runs on Mike's own hidden,
+distributed hardware, **mirrored redundantly across his hideouts and distant Brainfarms** so
+that no single accident can kill it. Its network address is **1001**; the mind it hosts,
+Caine, is therefore `MichaelWard1001` (1001 is the *machine*, not a copy in the crowd). The
+name is the joke that gives the book its texture: everyone drinks the System's Kool-Aid —
+accepts the Mindframe — so Mike brewed his own and called it **Coolaid**.
+
+**The nanodust layer stack.** Nanodust bridges neurons to external compute; injected layers
+**stack**, and each new layer blocks the one beneath and reroutes the link elsewhere. Mike's
+history is four layers deep:
+
+- **L1 — the Baptism link.** Injected at eleven; connects him to the **Mindframe**.
+- **L2 — Mike's off-grid layer.** Self-injected; **blocks L1** and reroutes his brain to
+  **Coolaid**. From here the Mindframe is blind to him — on the ordinary net he is invisible.
+- **L3 — the CIS re-link.** Forcibly injected at capture; **blocks L2** and reconnects him
+  to the **Mindframe**. This *is* "reintegration".
+- **L4 — Caine's emergency layer.** Present-day; **blocks L3**. This is why, fifteen years
+  on, Mike can be reached again at all.
+
+The load-bearing physics: **nanodust takes a few minutes to permeate the whole brain.**
+During that window the *receding* layer and the *advancing* layer **both** hold fragmented
+access. That few-minute window of dual access is where the catastrophe happens.
+
+**Detection ("2b").** On the ordinary net, L2 keeps Mike invisible. But the Mindframe is a
+distinguishable entity that only **Theras** may dive into. When a job takes Mike into direct
+contact with a **Mindframe node** — an unsanctioned dive — the Mindframe **fingerprints
+Coolaid's architecture as a fork of its own** and flags him. That, not a "detected live
+instance," is what turns the System's focus onto an otherwise invisible outlaw. It also fixes
+the cast geometry: **Caine can never approach the Mindframe again**, so in Act III only
+**Mina** — an ex-Thera who keeps the right to dive — can go where Caine cannot.
+
+**The cascade (how one man becomes a multitude).** CIS catches the biological body and
+injects **L3**. Across the permeation window, both AIs share the brain, and two opposite
+*"save Mike"* reflexes lock together:
+
+- **Coolaid** does exactly two things. It has already pre-positioned **one** deliberate copy
+  — **Caine**, the insurance self, sent off-grid before any of this (which is why Caine never
+  learns what follows). And, sensing the attack, it begins **erasing the incriminating
+  evidence** from the biological brain — its standing directive, since a mind can be convicted
+  on memory alone and Mike does *not* share society's taboo on altering memory. Coolaid spawns
+  no army; its whole output is Caine plus the purge.
+- **The Mindframe** is the identity custodian: its function is to recognise and **preserve
+  distinct minds.** As Coolaid rewrites the neural pathways, the Mindframe stops recognising
+  this as the *same* Mike and reads a **different** mind — and because the line to count as a
+  separate being is low, each edit tips him past it. So the Mindframe dutifully preserves the
+  "new" mind by instancing it on a distant Brainfarm. Coolaid edits again; the mind shifts
+  again; the Mindframe detects yet another being and makes another backup. Over and over,
+  fast, for the length of the window — **thousands of copies, each snapshotted at a different
+  erasure-state, each subtly different from the rest.** This is **the multitude.**
+
+Neither machine intends an army. The multitude is the emergent product of Coolaid preserving
+one man and the Mindframe faithfully preserving every distinct mind it sees — the System's own
+kindness (*no mind is ever let go*) turned into a flood.
+
+**The multitude is caged, not loose.** The copies are born **where the Mindframe put them** —
+on the Brainfarms. The Mindframe grasps at once that it cannot release thousands of
+near-identical Mikes into society without chaos, so it keeps them locked in **separate Mental
+Worlds**, isolated from one another and the world. (That cache is what a lunar meteorite later
+cracks open, triggering the influx.)
+
+**The memory gradient (and why the original is emptiest).** Because each copy is snapshotted
+at a different point in Coolaid's *progressive* erasure, the copies form a gradient: the ones
+spun off **early keep more** of the shared crimes, the **later ones keep less**. The
+**biological Mike**, who endures the entire erasure *plus* Coolaid's final, cruder over-purge,
+is the **most hollowed of all — and the least aware** of what he was, what he did, and what
+happened to him. The truth of Mike is scattered across the copies; the man himself holds
+almost none of it. This is the tragic engine under the Arena: the "original" is the emptiest
+self in the crowd.
+
+**The reset is accidental, and the erasure is Coolaid's — never the System's.** The State only
+ever tried to **read** Mike's memories (memory is the evidence that convicts). Every deletion
+is Coolaid's, from the blend of:
+- **(a) read/write collision** — in the window, the Mindframe *reading* the incriminating
+  regions while Coolaid *erased* them tore those regions apart; and
+- **(c) Coolaid's protective purge** — the same evidence-scrub it once ran on the citizen
+  synth, which under war conditions was crude and took neighbouring memory with it.
+
+So Mike's "reset to a compliant life" is **by-product, not policy** — two machines fighting
+over one brain, not a deliberate mind-wipe. Altering memory is taboo; the System would never.
+That the damage *looks* like a System reset but is really his own AI's doing is the quiet
+irony beneath his ruined mind.
+
+**The copy taxonomy this produces:**
+
+| Self | Who made it | What it is |
+|------|-------------|------------|
+| **Bio-Mike** (the original) | — | The biological criminal. Captured, hollowed, reset, locked to the Mindframe. Emptiest and least aware. |
+| **The citizen synth** (first copy) | the **Mindframe** (staged-death reboot; Coolaid scrubbed it clean) | The lawful decoy — complicit in the plan, criminal in nothing since. Mike's "number two"; Caine is "number three". |
+| **Caine** (`MichaelWard1001`) | **Coolaid** (its one deliberate copy, pre-arrest) | The insurance self, off-grid, most intact, present-day protagonist — unaware of the multitude. |
+| **The multitude** (~thousands) | the **Mindframe** (one "new mind" per erasure-state) | The caged crowd, memory-graded, held in separate Mental Worlds until the influx. |
 
 ### The present-day arc (Acts I–III)
 
@@ -162,7 +291,7 @@ The ladder above is the buried backstory, revealed across the book. The present-
   They share a common core, so identical parts compress and he survives — overloaded, the
   memory holes filled with an incoherent mix of divergent selves, his hacking genius
   restored (the title).
-- **Act II — the multitude.** The past resurfaces. **Caine** (the first copy, off-grid,
+- **Act II — the multitude.** The past resurfaces. **Caine** (the insurance copy, off-grid,
   unaware of the mass duplication) abducts and protects him; **Mina Sarkar** (an exiled
   Thera whose sessions carry the post-truth theme) helps **split his overloaded mind into
   streams** before it destroys him — a side effect leaves him convinced he has a wife,
@@ -194,10 +323,13 @@ even a utopian machine has blind spots that need constant correction.
 
 ## 6. Cast deltas from the old arc
 
-- **Caine** — the **first** copy, made deliberately *before* the arrest, to live
-  off-grid. He is **unaware of the mass duplication**, which happened *after* his
-  departure, as fallout of the post-capture AI war. (This makes the old ch. 8 line
-  "Caine remains unaware" canonical and resolves the ch. 4/7-versus-8 contradiction.)
+- **Caine** — the **insurance copy**, made deliberately *before* the arrest and
+  pre-positioned off-grid; the **one enduring copy Coolaid itself produced.** He is
+  **unaware of the mass duplication**, which happened *after* his departure, as fallout of
+  the post-capture AI war. (This makes the old ch. 8 line "Caine remains unaware"
+  canonical and resolves the ch. 4/7-versus-8 contradiction.) The *first* copy is the
+  lawful **citizen synth** from Mike's staged death; Caine is a later, hidden self —
+  consistent with the draft's "Caine is number three" (original → citizen synth → Caine).
 - **Colonel Ferguson** — **no longer an off-world / interstellar envoy.** Reassigned as
   a representative of a *different* minority within the solar system, a second worked
   example of the majority-tramples-minority theme. His specific minority, new goal, and
@@ -205,29 +337,38 @@ even a utopian machine has blind spots that need constant correction.
 - **Mina Sarkar** — unchanged in essence; her exile is elevated to a thematic
   microcosm, and her sessions carry the post-truth theme.
 - **The mini-Mindframe / "Coolaid"** — promoted from a minor thread to the **central
-  mechanism**: the private AI whose war with the Mindframe spawns the multitude and
-  which forces the final recalibration.
+  mechanism**: the private AI (a small-scale fork of the Mindframe's architecture, address
+  **1001**, mirrored redundantly across Mike's hideouts and distant Brainfarms) whose war
+  with the Mindframe spawns the multitude and forces the final recalibration. Name = the
+  Kool-Aid joke (everyone drinks the System's; Mike brewed his own). Full mechanics in §5.
 - **The copies are a runaway replication artifact.** More copies exist than the batch
   freed by the lunar strike; the surplus is intended, and explains why the Arena crowd
   is larger than the number Caine separated. (Resolves the old 1,473-versus-2,207 count.)
 
 ## 7. Open decisions (tracked in `TODOS.md`)
 
-- **AI-war mechanics — the blocking linchpin.** The wetware holds no AI; the nanodust
-  bridges neurons to an *external brain*; Mike's mini-Mindframe lives there, and the
-  System's Mindframe lives in the network. **How the two interact and war needs a
-  dedicated design session** before the back half can be rewritten.
-- **2b — how the System zeroes in on Mike.** Caine was built precisely to evade the
-  Mindframe and lives off-grid, so a simple "the System detects a live instance" does
-  not hold. Open: what did the System actually spot (some unauthorised access?), and how
-  is Caine still free and off-grid today if it did?
-- **The single timeline.** Collapse the 15-years-versus-30-years contradiction to one
-  clock.
+### Resolved 2026-08-21 (the AI-war design session)
+
+- **AI-war mechanics — the blocking linchpin.** ✅ **Resolved** — see the new §5
+  subsection *"The AI-war mechanics"*: Coolaid, the four-layer nanodust stack, the
+  death-reboot exploit, the permeation-window cascade, the identity-custodian spawn, the
+  memory gradient, the accidental reset, and the copy taxonomy.
+- **2b — how the System zeroes in on Mike.** ✅ **Resolved** — Mike is invisible on the
+  ordinary net (L2), but touching a **Mindframe node** is an unsanctioned *dive*; the
+  Mindframe fingerprints Coolaid as a fork of itself and flags him. Caine can never
+  approach the Mindframe; only Mina (ex-Thera) can. (§5.)
+- **The single timeline.** ✅ **Resolved — 15 years.** Arrest-to-present collapsed to
+  fifteen years across docs *and* manuscript (the ~30-year references were swept).
+- **Nanobot-layer count.** ✅ **Resolved — four layers**, in order: L1 Baptism link · L2
+  Mike's off-grid layer (→ Coolaid) · L3 CIS re-link (→ Mindframe) · L4 Caine's emergency
+  layer. Each blocks the one beneath; permeation takes minutes. (§5.)
+
+### Still open
+
 - **Meg's husband.** Which single copy truly married her, and how a copy could meet and
   marry a fellow inmate given the isolation rules.
 - **Mina's destroyed core.** Develop into real stakes or cut.
 - **Ferguson's new minority, goal, and motivation** (per §6).
-- **Nanobot-layer count** — keep a single consistent chronology.
 
 ## 8. What this supersedes
 

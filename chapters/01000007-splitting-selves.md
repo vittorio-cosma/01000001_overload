@@ -118,7 +118,7 @@ Caine smiles wholeheartedly: "You remember"
 
 "Then tell me, what’s your name?" Mike asks, to be sure he’s speaking with his actual copy and not with an impostor.
 
-"Well, my name is the same as yours, as you now recall. But we decided I would use only our trading alias, remember? It’s more than 30 years that everybody calls me Caine."
+"Well, my name is the same as yours, as you now recall. But we decided I would use only our trading alias, remember? It’s more than 15 years that everybody calls me Caine."
 
 "Fifteen years?" asks Mike, trying to remember more details about his past "Yes, I lived quite a normal life after…" his eyes broad and an alarmed expression appears instantly on his face:
 
@@ -162,13 +162,13 @@ All the other *ones* are as confused as Mike himself: they were summoned in this
 
 Once all the *mikes* finish materializing Caine starts speaking:
 
-"You all know who you are and what you did for a living", he says addressing the confused crowd "And if you have any doubt yes, you were caught 30 years ago… You were questioned, you were examined and then locked in a mental world, cut out from the rest of humanity."
+"You all know who you are and what you did for a living", he says addressing the confused crowd "And if you have any doubt yes, you were caught 15 years ago… You were questioned, you were examined and then locked in a mental world, cut out from the rest of humanity."
 
 "I’m Caine" he continues, "I’m what we’ve left behind in case something happened to us. I hope you all remember that part…" he sights for a brief moment "And our original body still lives: he’s here" and with the palm of his raised hand indicates Mike beside him.
 
 "What you probably don’t know" he continues "is that the CIS decided to store a copy of our brain in its entirety, duplicating our array who knows how many time and extracting every time a different small portion of our connectdome in order to preserve it. Our mind was duplicated and for each of us a different set of neurons was extracted, studied and conserved.
 
-"You can imagine who is standing right beside you now: it’s another copy of ourselves with a small portion of our brain removed. And you all lived different lives for the past 30 years with your backup core hosted on a lunar brainfarm for the whole time… until it was destroyed by some meteorites early today and for some reason your signal started pairing back with our biological body: your minds downloaded onto *his* brain… onto our biological brain, all at the same time." Caine puts his hand on Mike’s shoulder and pauses in order to let everybody sink in into the magnitude of what happened.
+"You can imagine who is standing right beside you now: it’s another copy of ourselves with a small portion of our brain removed. And you all lived different lives for the past 15 years with your backup core hosted on a lunar brainfarm for the whole time… until it was destroyed by some meteorites early today and for some reason your signal started pairing back with our biological body: your minds downloaded onto *his* brain… onto our biological brain, all at the same time." Caine puts his hand on Mike’s shoulder and pauses in order to let everybody sink in into the magnitude of what happened.
 
 "Thanks to the help of Mina Sarkar" he continues, pointing his hand towards the *thera* next to him "we managed to pull you out of his array and send your signal to new backup units scattered throughout the solar system. I’ve transferred you a bit of money and assigned you a good insurance plan: you should be welded into new bodies in few hours. Find a place and settle, pick a name, create a new identity, and survive. We will be always able to remain in contact and help each other; we will use this place to communicate together. I’m sending you a detailed log of my today’s activities, so you may have more info on what happened <slan output="data:log;">today.log</slan>"
 
@@ -178,7 +178,7 @@ He pauses for a brief moment, the audience is bewildered by the volume of inform
 
 "Do any of you remember what we discovered about the _________ system?" he asks.
 
-All of Michael Ward’s copies look at each other disoriented; they have a vague memory of doing something they did that brought them to the attention of the highest authorities, but they cannot even recall the system of ____________, and to be fair to them, they didn’t receive any news or update from the real world in the past 30 years. They have no clue.
+All of Michael Ward’s copies look at each other disoriented; they have a vague memory of doing something they did that brought them to the attention of the highest authorities, but they cannot even recall the system of ____________, and to be fair to them, they didn’t receive any news or update from the real world in the past 15 years. They have no clue.
 
 "I feared so." Caine exclaims "Well… You probably have been copied from our biological matrix after they’ve extracted the most sensitive memories" he hints at Mike
 

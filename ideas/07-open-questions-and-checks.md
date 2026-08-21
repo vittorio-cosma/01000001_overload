@@ -28,7 +28,7 @@ Items marked `- [ ]` are unresolved. Items marked `- [x]` are settled (update as
 
 - [ ] **"Jumpers" — find a better name.** The author explicitly flagged this: *">>>JUMPERS (trova un nome migliore)"* — the term is a placeholder for the class of individuals who travel from system to system without concern for being out of contact for years.
 
-- [ ] **Coolaid — clarify identity.** Is "Coolaid" the same entity later referred to as the private ASI or mini-Mindframe? The source introduces Coolaid as the ASI that re-splits Mike's mind and assigns the numbering scheme (identifier 1001), then later references a "private ASI / mini-Mindframe" in a potentially distinct context. Resolve whether these are one entity.
+- [x] **Coolaid — identity (resolved 2026-08-21).** **Yes — Coolaid *is* the private ASI / mini-Mindframe; one entity.** It is a small-scale fork of the Mindframe's architecture, running on Mike's own hidden hardware (mirrored across hideouts + distant Brainfarms). **1001 is Coolaid's network address**, not a copy-slot; Caine, the mind it hosts, is `MichaelWard1001`. See `../story-charter.md` §5.
 
 - [x] **Caine / C41N3 spelling (settled 2026-08-20):** canonical forms are **Caine** (real) and **C41N3** (virtual), both with a C. Standardised throughout the manuscript and bible.
 

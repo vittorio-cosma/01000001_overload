@@ -39,9 +39,15 @@ He lives at the edges of the network — technically sophisticated, socially iso
 overloaded brain from multiple layers of nanoneuron injections (see
 `02-tech-mind-and-consciousness.md`).
 
-He is also a prodigy at the meditation colour-litmus test — far better than any Master — but
-the authorities, when they captured him, implanted prejudices against the Masters and
-meditation practice, ensuring he would stay away from those circles.
+He is also a prodigy at the meditation colour-litmus test — far better than any Master —
+though he keeps his distance from the Masters and from meditation practice.
+
+> **Retired idea (2026-08-21).** An earlier draft explained that distance by having *the
+> authorities implant prejudices against the Masters when they captured him.* Cut: it
+> contradicts the settled canon, in which the System only **reads** a mind (memory is
+> evidence) and never rewrites one — all of Mike's memory damage is accidental war-fallout or
+> Coolaid's own doing (`../story-charter.md` §3–§5). His avoidance of those circles needs no
+> engineered cause now; leave it unexplained or lay it to the memory damage.
 
 ### The Taboo — What Mike Actually Did
 
@@ -70,22 +76,30 @@ should.
 
 ### The Arrest and the AI War — Fragmentation into a Multitude
 
-Mike is caught and subjected to the authorities' **information-retrieval / reintegration
-process** — his mind pulled back into the Mindframe and taken apart to be read. This is the
-same underlying mechanism as the illegal consciousness-doubling he used to sell.
+*Mechanics resolved 2026-08-21 — canonical in [`../story-charter.md`](../story-charter.md)
+§5; summarised here.*
 
-Here the story's engine kicks in: Mike's **private mini-Mindframe collides with the System's
-Mindframe**, and the two AIs war. The fallout is a **multitude of copies** of Mike, spun off
-across cores faster than the System can catch them, each missing a different fragment and
-each drifting into a distinct person. The System, vastly larger, eventually wins: it cages
-the surviving copies in the Brainfarms (it cannot simply delete them — each is now a person)
-and **resets** Mike's biological self to a small, compliant life.
+The biological Mike is finally caught. The CIS injects a **re-link nanodust layer** (L3) that
+severs him from **Coolaid** and forces his brain back onto the Mindframe — **reintegration**.
+Because nanodust needs a few minutes to permeate, both AIs briefly share his brain, and two
+opposite *"save Mike"* reflexes collide:
 
-> ❓ **Open (the linchpin):** the precise mechanics — where the external brain lives, what
-> "reintegration" physically means, what the two AIs fight *with* and *over*, why bio-Mike is
-> reset — need the dedicated design session before this can be written as prose. The old
-> "quantum-measurement makes retrieval destructive" rationale existed to justify destroying
-> stolen data; with no stolen data it is optional, kept only if it serves the mechanics.
+- **Coolaid** has already sent its one deliberate copy — **Caine** — off-grid, and now begins
+  **erasing the incriminating evidence** from Mike's brain (a mind can be convicted on memory
+  alone, and Mike does not share society's taboo on altering memory).
+- **The Mindframe**, whose function is to preserve every *distinct* mind, stops recognising
+  the rewritten brain as the same Mike and keeps **instancing the "new" mind** onto distant
+  Brainfarms — thousands of times across the window. This is the **multitude**: not a
+  deliberate State act, and **not loose on the net** but **caged from birth in separate Mental
+  Worlds**, because the Mindframe will not release thousands of near-identical Mikes into the
+  world.
+
+Because each copy is snapshotted at a different point in the progressive erasure, they form a
+**memory gradient** — early copies keep more of the shared crimes, later ones less, and the
+**biological Mike is emptiest of all** (and least aware), hollowed by the whole erasure plus
+Coolaid's final, cruder over-purge. His "reset" is therefore **accidental fallout**, and the
+only memory-wiper is Coolaid; the System merely *read* him. (The old "quantum-measurement
+makes retrieval destructive" rationale is dropped — there is no stolen data to destroy.)
 
 ### The Low-Voltage Reboot — The Crash-Back
 
@@ -96,9 +110,10 @@ core, identical parts compress and he survives, overloaded and confused.
 
 ### Caine — The Machine Copy ("Virgil")
 
-Before any of this, Mike had already split off Caine and sent that backup off-grid, with a
-falsified identity built from scratch. Caine is entirely machine — no biological body. He
-becomes Mike's **Virgil**: the guide who already knows the early story and reveals it to the
+Before any of this, Mike had already split off Caine — his **insurance self, the one
+deliberate copy Coolaid ever made** — and sent that backup off-grid, with a falsified
+identity built from scratch. Caine is entirely machine — no biological body. He becomes
+Mike's **Virgil**: the guide who already knows the early story and reveals it to the
 confused, memory-fragmented Mike.
 
 Crucially, Caine left *before* the arrest, so he is **unaware of the mass duplication** — it
@@ -141,16 +156,22 @@ utopian machine has blind spots that need constant correction.
 
 ---
 
-## Coolaid — The ASI Agent
+## Coolaid — The private mini-Mindframe
 
-**Coolaid** is the private ASI (the mini-Mindframe / agent) at the centre of the mechanics:
-the AI Mike built to manage his backups, whose war with the System's Mindframe spawns the
-multitude, and which forces the final recalibration. It re-splits and re-organises Mike's
-identities, giving each a randomised alias with a numeric suffix (see
-`05-characters-and-factions.md`); Coolaid is assigned the identifier 1001.
+**Coolaid** *(identity confirmed 2026-08-21: **yes** — Coolaid is the private ASI /
+mini-Mindframe, one entity)* is the AI Mike built to manage the link between his biological
+self and his backups: a **small-scale fork of the Mindframe's own architecture** — "a
+Mindframe of one" — running on his own hidden hardware, **mirrored redundantly across his
+hideouts and distant Brainfarms** so no single accident can kill it. Its network **address is
+1001**, so Caine, the mind it hosts, is `MichaelWard1001`; **1001 is the machine, not a slot
+in the copy-crowd** (this reconciles the old "Caine = 001 / Coolaid = 1001" numbering, see
+`05-characters-and-factions.md`). The name is the Kool-Aid joke: everyone drinks the System's,
+Mike brewed his own.
 
-> ❓ *Confirm Coolaid is the same entity as the private ASI / mini-Mindframe (assume yes
-> until decided).*
+Its war with the Mindframe at Mike's capture is what spawns the multitude (the *Mindframe*
+does the actual instancing — see *The Arrest and the AI War* above), and in the finale Coolaid
+is the agent that forces the System **recalibration**. Canonical mechanics:
+[`../story-charter.md`](../story-charter.md) §5.
 
 ---
 
