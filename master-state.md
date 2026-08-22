@@ -43,22 +43,40 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 
 *One-line pointers; full detail in [`TODOS.md`](TODOS.md).*
 
-- **Priority 1 — Revisit and establish the narrative arc.** The story holds through ch. 5,
-  then loses coherence. Before any prose rewrite, rework the arc from the ground up: fix the
-  **main moments / beats** and a coherent through-line for the whole book, now that the
-  underlying mechanics are settled (`story-charter.md` §5). This **gates** the rewrite.
-- **Priority 2 — Rewrite the back half (6–12)** into the house voice and the new arc —
-  *after* Priority 1. The mechanics linchpin, **2b**, the **15-year timeline**, and the
-  **nanobot-layer count** are already resolved (2026-08-21), so the rewrite is unblocked on
-  the design side; it now waits on the arc.
-- **Priority 3 — Bible plant + old-plot cleanup.** Seed Coolaid / the nanodust layers / the
-  multitude early enough in the prose to pay off. The old-plot **story decisions** (Meg's
-  husband, Mina's core, Ferguson's minority) are **dropped** with the arc revisit; Meg and
-  Ferguson may return as reconceived characters (`TODOS.md`). Fill the flagged empty
-  character templates and glossary stubs.
+- **Priority 1 — Establish the narrative arc. ✅ DONE (2026-08-22).** The whole arc is now
+  mapped. It was rebuilt **backwards from the ending** (last chapter fixed first, then each
+  chapter before it) into a clean **12-chapter** book. Chapters 1–5 stay canonical; 6–12 are
+  redesigned from scratch. The ending was also corrected: the Mindframe never doubts — it mirrors
+  the majority, so the crowd's shift is what changes things; the real outcome is the **first rival
+  to the one mind (Coolaid accepted as a second system)** and **Mike living** as the first legal
+  outsider; the injection kills Mike alone (no cascade); the book **ends on a reflection, not a
+  cliffhanger.** Map in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); design law in
+  `story-charter.md` §5.
+- **Priority 2 — Write the back half (6–12) to the new map.** This is now the active work.
+  Chapters 6–12 are redesigned but unwritten; the old drafts are archived in
+  [`chapters/old-drafts/`](chapters/old-drafts/) to mine for lines and ideas. Two open questions
+  gate the writing: **who Meg is** (reconceive from scratch) and whether the **dangerous copies
+  get a real showdown** (see `TODOS.md`).
+- **Priority 3 — Bible plant + cleanup.** Seed Coolaid / the nanodust layers / the multitude
+  early enough in the prose to pay off. Fill the flagged empty character templates and glossary
+  stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
 
+- **2026-08-22** — **Arc rebuilt backwards; ending corrected; old drafts archived (session 6).**
+  The back half was redesigned by working **backwards from the ending**, one chapter at a time,
+  into a clean **12-chapter** book (may grow to 13–14 if the Meg rescue or the ending splits). New
+  map in `chapters/beat-sheet.md`; forward order: **06** Mike meets his copy · **07** the split ·
+  **08** the Arena · **09** getting Meg back (folds old 9+10) · **10** Mike & Caine make peace
+  (fills the old 10→12 gap) · **11** getting ready (rebuilds old therapy #2) · **12** the second
+  system (the ending). **Ending correction:** the Mindframe **never doubts** — it only mirrors the
+  majority, so the climax works by **moving the crowd**, not cornering the machine; the real outcome
+  is the **first rival to the one mind** (Coolaid accepted as a **second system**) and **Mike
+  living** as the first legal outsider (his survival and the precedent are one event). The
+  reintegration injection is **lethal to Mike alone — no cascade** to other Mikes (supersedes the
+  old shared-core-cascade risk). The book **ends on a reflection, not a cliffhanger**
+  (self-contained; the trilogy continues but Book 1 has no hook). **Old drafts 6+ archived** in
+  `chapters/old-drafts/` (kept to mine, not canon). `story-charter.md` §5 Act III updated to match.
 - **2026-08-21** — **Beat-sheet rebuilt to the new arc (session 5).** `chapters/beat-sheet.md`
   is now the **forward map** (not the old frozen-draft audit): a chapter-by-chapter beat map of
   the charter §5 arc across **13 chapters** — `01`–`03` Act I, `04`–`07` Act II, `08`–`13`
@@ -68,7 +86,9 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   Status per chapter: `01`–`05` ✅ canonical (deltas noted), `06`–`10`/`12` 🔧 rewrite, `11`/`13` 🆕.
   Also resolved this session: **inciting cause = accidental meteorite** (the CIS "not a coincidence"
   suspicion becomes a red herring); **"who can upload" = wording fix** (everyone uploads whole minds;
-  only Mike/Caine *split & parallel-run*). Both logged in `TODOS.md`.
+  only Mike/Caine *split & parallel-run*). Both logged in `TODOS.md`. **Superseded (2026-08-22):**
+  the 13-chapter structure (with `11` The Realer Self and `13` Recalibration) was replaced by the
+  backward rebuild into a clean 12-chapter book — see the 2026-08-22 entry above.
 - **2026-08-21** — **Caste naming resolved (session 4).** The contemplative order is named in
   plain words (author rule: invent as little language as possible): **Monks** (the order —
   tech-Buddhist meditation-teachers) → **Elders** (senior monks; the rank licensed to dive the
@@ -91,7 +111,10 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   personal arc + political cliffhanger** (not fully self-contained). Consequent tasks logged
   (`TODOS.md`): retire the deep-past **Great War** (`ideas/03`; utilitarian streak re-sourced to
   the merger), rework the **influx** (Caine re-directs copies from surviving backups), trim
-  **Mina's Tetride** cause. Write-up: `story-charter.md` §5.
+  **Mina's Tetride** cause. Write-up: `story-charter.md` §5. **Superseded in part (2026-08-22):**
+  no cascade (the injection kills Mike alone); the Mindframe **never doubts** (the crowd shifts and
+  it follows); **Mike lives** (he keeps his own system, the first legal outsider); the book ends on
+  a **reflection, not a cliffhanger** — see the 2026-08-22 entry above.
 - **2026-08-21** — **Narrative arc rebuilt top-down (session 2).** The old plot was dropped
   and the arc re-derived from premise/theme (`story-charter.md` §5, "The present-day arc").
   Decisions: **braided Mike + Caine** as protagonist (the copy is the *truer* self; "who is
@@ -165,7 +188,7 @@ assumption (a nanodust brain–machine interface); the immortality cure, interst
 and aliens are cut; the central conflict is a private-AI-versus-Mindframe war that spawns
 the copies, driven by the tyranny of the majority. The bible is aligned; the manuscript
 (`chapters/`) is frozen this pass. Chapters 1–5 remain canonical and hold up against the
-charter; 6–12 are draft and await the rewrite.
+charter; 6–12 are redesigned from scratch (old drafts archived) and await writing.
 
 **Update 2026-08-21 (AI-war design session).** The blocking **linchpin is resolved** and
 written into `story-charter.md` §5 (Coolaid = private mini-Mindframe at address 1001; the
@@ -217,34 +240,44 @@ now mapped beat-by-beat, the next build step is the **chapter-6→13 prose rewri
 half + write the two new chapters), gated on the still-open **enemy-copy roster** and **Meg
 reconception** (`TODOS.md`).
 
+**Update 2026-08-22 (arc rebuilt backwards — session 6).** The arc was rebuilt **backwards from
+the ending** into a clean **12-chapter** book (`chapters/beat-sheet.md`): the last chapter fixed
+first, then each chapter before it. Chapters 1–5 stay canonical; **6–12 are redesigned from
+scratch** and the old drafts are archived in `chapters/old-drafts/` (kept to mine, not canon). The
+**ending was corrected**: the Mindframe never doubts (it mirrors the majority), so the climax works
+by **moving the crowd**; the outcome is the **first rival to the one mind** (Coolaid accepted as a
+**second system**) with **Mike living** as the first legal outsider; the reintegration injection
+kills Mike alone (**no cascade**); the book **ends on a reflection, not a cliffhanger.** Charter §5
+Act III updated to match. Next: **write chapters 6→12**, gated on **who Meg is** and the
+**dangerous-copy showdown** question (`TODOS.md`).
+
 ### Chapter status
 
-*The back half is now **unblocked** (the linchpin is resolved); the full house-voice
-rewrite of 6–12 is the next prose pass. The manuscript is otherwise frozen — the one
-authorised exception this pass was a targeted **15-year timeline sweep** (20 arrest-clock
-references corrected across chapters).*
+*Chapters 1–5 are canonical prose. Chapters 6–12 are redesigned (map in `chapters/beat-sheet.md`)
+but not yet written; the old drafts live in `chapters/old-drafts/` to mine. Titles for 6–12 are
+working titles.*
 
-| # | Chapter | Status | Next action |
-|---|---------|--------|-------------|
-| 1 | A Monotonous Life | ✅ | Reference for voice; leave as-is |
+| # | Chapter (working title) | Status | Next action |
+|---|-------------------------|--------|-------------|
+| 1 | A Monotonous Life | ✅ | Voice reference; leave as-is |
 | 2 | Meteorite Strike | ✅ | — |
 | 3 | Therapy Session | ✅ | — |
 | 4 | New And Old | ✅ | — |
 | 5 | The Central Intelligence System | ✅ | — |
-| 6 | Artificial Friendship | 🚧 | First alignment rewrite target (after the linchpin) |
-| 7 | Splitting Selves | 🚧 | Rewrite to house style; make the copy-surplus explicit |
-| 8 | The Arena | 🚧📝 | Prose-out the outline; Caine unaware of the mass duplication |
-| 9 | Pop-Ups Enabled | 🚧 | Reconcile the "wife" reveal with ch. 10 |
-| 10 | Saving Meg | 🚧📝 | Prose-out; land the emotional beat; develop or cut Mina's core |
-| 11 | — | 🔲 | Decide: missing chapter or mis-number *(deferred)* |
-| 12 | Therapy Session #2 | 🚧📝 | Full draft; drop the Vega reflection, reframe on the System's blind spots |
+| 6 | Mike Meets His Copy | ✍️ | Write: the two selves meet; plant Meg; police closing in |
+| 7 | The Split | ✍️ | Write: the mind-split; Caine discovers the multitude (midpoint) |
+| 8 | The Arena | ✍️ | Write: divided self at scale; dangerous copies; launch the Meg rescue |
+| 9 | Getting Meg Back | ✍️ | Write: the rescue; a dangerous copy interferes *(may split into two)* |
+| 10 | Mike And Caine Make Peace | ✍️ | Write: reconcile as one self; Mike decides to turn himself in |
+| 11 | Getting Ready | ✍️ | Write: Mina arms the broadcast (Fabiana scene); Mike readies |
+| 12 | The Second System | ✍️ | Write: turn-in → broadcast → the first rival → reflection *(may split)* |
 
 ### Bible status
 
 | Area | Status | Notes |
 |------|--------|-------|
 | `story-charter.md` | ✅ built | The single source of the story's design |
-| `chapters/` | 🔒 frozen | Protected manuscript + `beat-sheet.md` companion; prose not edited during bible work |
+| `chapters/` | 🚧 in progress | 1–5 canonical; 6–12 redesigned but unwritten; old drafts in `old-drafts/`; map in `beat-sheet.md` |
 | `characters/` | ✅ aligned | 13 files + index + `character-arcs.md`; Ferguson reassigned; some empty templates flagged |
 | `dictionary/` | ✅ aligned | Glossary; alien-life / interstellar entries cut; several ❓ stubs remain |
 | `worldbuilding/` | ✅ aligned | Intra-solar only; interstellar systems (Vega/Altair/Proxima) cut |
@@ -257,11 +290,12 @@ references corrected across chapters).*
 - [x] **M0 — Repo & conversion.** GitHub; `.docx` → Markdown; build the story bible. *(2026-08-20)*
 - [x] **M1 — Story charter.** Reset the spine to one sci-fi assumption; cut immortality /
       interstellar / aliens; reframe the central conflict; align the bible. *(2026-08-20)*
-- [~] **M2 — Resolve the mechanics.** AI-war design session **done (2026-08-21)** — the
-      linchpin, 2b, timeline, and nanobot-layer count are settled. Remaining: the story
-      decisions Meg's husband, Mina's core, Ferguson (`TODOS.md`).
-- [ ] **M3 — Align the draft half.** Rewrite chapters 6–12 into the house voice, consistent
-      with 1–5 and the charter.
+- [x] **M2 — Resolve the mechanics and the arc.** AI-war design **done (2026-08-21)**; the arc
+      **rebuilt backwards into a 12-chapter map (2026-08-22)** and the ending corrected (the
+      second system; Mike lives; no cascade; reflection not cliffhanger). The old "story
+      decisions" (Meg's husband, Mina's core, Ferguson) were dropped.
+- [ ] **M3 — Write the back half.** Write chapters 6–12 to the new map (they are redesigned from
+      scratch, not merely aligned), in the house voice, consistent with 1–5 and the charter.
 - [ ] **M4 — First full manuscript.** Assemble a clean, consistent full draft.
 
 ### Updating this board (each session)

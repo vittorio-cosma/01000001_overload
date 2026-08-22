@@ -1,324 +1,222 @@
-# 01000001 Overload — Chapter Beat Sheet
+# 01000001 Overload — Chapter Map
 
-**Legend:** ✅ Canonical prose (aligns to the new arc; deltas noted) · 🔧 Draft exists —
-rewrite to the new arc · 🆕 New — no draft, write from scratch.
+**Built backwards from the ending (2026-08-22).** We fixed the last chapter first, then worked
+back one chapter at a time, asking what had to happen just before. Chapters 1 to 5 are set in
+stone (canonical prose). Chapters 6 to 12 are redesigned from scratch. The old drafts for 6
+onward are kept in [`old-drafts/`](old-drafts/) to mine for lines and ideas — they are not canon.
 
-> **Rebuilt to the new arc (2026-08-21).** This file used to describe the *frozen draft
-> as-is* (a continuity audit). It is now the **forward map**: what each chapter does in the
-> arc rebuilt top-down in [`../story-charter.md`](../story-charter.md) §5. The manuscript is
-> still not edited this pass — the ✅ chapters are locked prose that already fit, with the
-> listed deltas to fold in during the manuscript pass; 🔧/🆕 chapters are the design target
-> the rewrite will hit. The old draft's content survives in git history and in the per-chapter
-> **draft notes**.
+The design law is [`../story-charter.md`](../story-charter.md) §5. Character arcs are in
+[`../characters/character-arcs.md`](../characters/character-arcs.md).
 
-**How this maps to the charter** (charter §5 table, expanded to 13 chapters):
+**Legend:** ✅ locked prose (do not rewrite) · ✍️ redesigned, not yet written · ◻️ open question.
 
-| Act | Chapters | Job |
-|-----|----------|-----|
-| **I — The break** | `01`–`03` | Establish Mike, the world, the reset life; the meteorite/influx; first therapy |
-| **II — The multitude** | `04`–`07` | Caine; the CIS/2b; Mina + the mind-split; the real bond seeded; Caine finds the multitude; enemy copies |
-| **III — The recalibration** | `08`–`13` | The Arena; the Meg rescue; Mike↔Caine reconcile; Mina's protocol; the turn-in → broadcast → recalibration; the cliffhanger |
+## The shape
 
-*Two chapters are added to the old 12-chapter draft: **`11`** fills the real gap (old sequence
-jumped `10`→`12`), and **`13`** is the charter's "`08`–`12`**+**" — the climax needs its own
-chapter. Titles for `11`/`13` are provisional.*
+The book is **12 chapters**. It may grow to 13 or 14 if the Meg rescue or the ending needs two
+chapters each (flagged below). Each chapter carries a number from the end, since that is how we
+built it: the last chapter is **0**, the one before it **−1**, and so on back to **−11**.
 
----
+| # | From end | Working title | Status |
+|---|----------|---------------|--------|
+| 01 | −11 | A Monotonous Life | ✅ |
+| 02 | −10 | Meteorite Strike | ✅ |
+| 03 | −9 | Therapy Session | ✅ |
+| 04 | −8 | New And Old | ✅ |
+| 05 | −7 | The Central Intelligence System | ✅ |
+| 06 | −6 | Mike Meets His Copy | ✍️ |
+| 07 | −5 | The Split | ✍️ |
+| 08 | −4 | The Arena | ✍️ |
+| 09 | −3 | Getting Meg Back | ✍️ |
+| 10 | −2 | Mike And Caine Make Peace | ✍️ |
+| 11 | −1 | Getting Ready | ✍️ |
+| 12 | 0 | The Second System | ✍️ |
 
-# ACT I — THE BREAK (`01`–`03`)
-
-## 01000001: A Monotonous Life ✅
-
-- **What happens:** Michael Ward wakes from a nightmare-plagued night (later revealed to be a
-  hacking attempt), catches an early train to his co-working space, loses his bento bag, gives
-  five Terras to a homeless synth, and challenges the newcomer Jason to a ten-kilobit
-  memory-recitation bet in the Faraday-shielded server room. Mid-recitation, a breaking-news
-  alert about an asteroid swarm inbound on the lunar Fermi Plains brainfarm flashes across the
-  room.
-- **POV / key characters:** Michael Ward (sole POV); Jason Kohrapli. The middle-aged inner-dialogue voice recurs as texture.
-- **Function in the arc:** Establishes the **emptiest self** and his small, mocked life —
-  savant memory, the blank patches, the irrational fear (all war-residue) — the world, and his
-  isolation; closes on the inciting alert.
-- **Status:** ✅ **Canonical.** Delta to fold in: the reset is **15 years** back (single clock);
-  keep the blank patches/fear legible as **accidental war-fallout**, never a State mind-wipe.
+Titles for 6 to 12 are working titles.
 
 ---
 
-## 01000002: Meteorite Strike ✅
+# The chapters
 
-- **What happens:** The Council of Elders watches the Mindframe react to the swarm. The Fermi
-  Plains brainfarm is shown in detail — pavilions holding the **primary cores of Mike's caged
-  copies** among other patients/offenders — before the swarm hits and destroys the cores. Each
-  lost core **reroutes to its backup** (the ordinary rule), so the copies are **not freed by
-  the destruction** — but their caging is broken and their signals go looking for their common
-  origin. On Earth, Michael finishes his recitation; the instant he steps out of the Faraday
-  cage the scattered signals **pair back to him**. **Caine, through Coolaid, re-directs and
-  channels the flood** so Mike survives the overload by common-core compression rather than
-  being torn apart. His holes fill with an incoherent mix of selves; his **hacking genius is
-  restored** (the title). He flees, collapses in an alley, and a towering white workbot bundles
-  him into a black van. The homeless man witnesses it.
-- **POV / key characters:** Omniscient (brainfarm/Council); Michael (overload). The homeless man witnesses the abduction.
-- **Function in the arc:** The **influx** — the inciting event. Ignition: *who am I, and what did I do?*
-- **Status:** ✅ **Canonical**, but with the arc's biggest **delta**: the draft framed the
-  strike as *freeing* the copies; the new arc is **backup-survival + Caine re-directs**. Rewrite
-  the overload sequence so the copies survive in backups and Caine channels the crash-back — the
-  meteorite is a **genuine accident** (see continuity flag), not a jailbreak and not sabotage.
+## 01 · A Monotonous Life ✅
 
----
+Michael Ward's small, mocked life. Savant memory, blank patches in his mind, an odd fear he
+can't explain (all of it left over from a war he doesn't remember). He catches an early train,
+loses his lunch bag, gives money to a homeless synth, and bets the newcomer Jason he can recite
+ten kilobits from memory in a Faraday-shielded room. Mid-recitation, a news alert: an asteroid
+swarm is inbound on the far-side Moon brainfarm.
 
-## 01000003: Therapy Session ✅
+**Job:** Set up the emptiest self and his world. Close on the alert that breaks it open.
 
-- **What happens:** Mina Sarkar — a former Council of Elders member now working as a counsellor
-  — runs a session with Jamie, a young man who fell from a window and was forcibly transferred
-  into a synthetic body. She walks him through shared-versus-subjective reality on a shifting
-  virtual landscape, then closes with gentle practical advice. Alone afterward she reflects: she
-  has been adrift since her expulsion over her stand for her **home world's right to its own
-  rules**, and is weighing retreat to the outer system.
-- **POV / key characters:** Mina Sarkar (sole POV); Jamie.
-- **Function in the arc:** Introduces **Mina**, the **post-truth theme** (her sessions are its
-  designed carrier), and her exile; her restlessness is what will make Caine's approach possible.
-- **Status:** ✅ **Canonical.** Aligned already (exile reframed to off-world self-determination).
+## 02 · Meteorite Strike ✅
 
----
+The Council of Elders watches the Mindframe react. We see the far-side brainfarm and the cores
+of Mike's caged copies. The swarm hits and destroys the cores. Each lost core reroutes to its
+backup, so the copies survive, scattered and no longer caged. The moment Mike leaves the
+Faraday cage, their signals pair back to him. Caine, through Coolaid, channels the flood so
+Mike survives the overload instead of being torn apart. His holes fill with a mess of other
+selves. His hacking genius comes back. A white workbot bundles him into a van. A homeless man sees it.
 
-# ACT II — THE MULTITUDE (`04`–`07`)
+**Job:** The crash-back. The flood of selves hits Mike. *Who am I, and what did I do?*
 
-## 01000004: New And Old ✅
+## 03 · Therapy Session ✅
 
-- **What happens:** Caine (piloting the white workbot) brings Michael to a Greenwich Village
-  safe house, restrains him and injects **L4** (Caine's emergency nanodust layer), then hunts a
-  specialist who can separate the streams overloading Michael's brain. He picks **Mina** off a
-  therapist list, barges into her virtual sanctuary, blurts an ill-timed compliment, and she
-  vanishes in fury. Desperate, he partitions a fragment of himself into a garbage-collection bot
-  on Mars and races to Mina's physical office in Arsia; she kicks him against the wall. He wins a
-  meeting in his private virtual room and **streams her his memories** — how Mike cloned himself,
-  built **Coolaid** (his private mini-Mindframe), faked his death via the staged-death reboot,
-  was eventually caught, and how the CIS's forced reconnection began the trouble. Mina agrees to help.
-- **POV / key characters:** Caine (workbot / avatar); Mina. Michael appears only unconscious or as memory.
-- **Function in the arc:** Delivers the **pre-arrest backstory** and establishes the Caine–Mina
-  dynamic that drives the extraction.
-- **Status:** ✅ **Canonical**, with a **delta** the rewrite must honour: Caine narrates only what
-  **he** knows, and he departed off-grid *before* the multitude formed — so the stream **stops at
-  the arrest** and does **not** reveal the multitude. Name the private AI **Coolaid** here; keep
-  the staged-death **citizen synth** as the *first* copy (Caine is "number three"). The multitude
-  is Caine's later **discovery** (ch. 7), not knowledge he already has.
+Mina Sarkar, a former Council of Elders member now working as a counsellor, runs a session with
+Jamie, a young man forced into a synthetic body. She walks him through what is shared and what
+is private about reality. Alone afterward, she reflects. She has been adrift since she was cast
+out for defending her home world's right to its own rules. She thinks about retreating to the
+outer system.
+
+**Job:** Meet Mina. Start the question of what is real. Set up her exile and restlessness.
+
+## 04 · New And Old ✅
+
+Caine (piloting the white workbot) brings Michael to a Greenwich Village safe house, restrains
+him, and injects L4. He hunts a specialist to separate the streams overloading Michael's brain,
+picks Mina, and botches the first approach. He splits a fragment of himself into a bot on Mars
+and reaches her office there; she throws him out, then agrees to a meeting. He streams her his
+memories: how Mike cloned himself, built Coolaid, faked his death, was caught, and how the
+forced reconnection began the trouble. The stream stops at the arrest. Mina agrees to help.
+
+**Job:** The backstory up to the arrest. Set up Caine and Mina. *(Caine does not yet know about
+the multitude — his stream stops at the arrest.)*
+
+## 05 · The Central Intelligence System ✅
+
+At police headquarters, Director Kudras (an AI in a synthetic body) and Captain Moses review
+the abduction footage. Kudras lays out that Michael was a hacker and drug-maker who went
+off-grid and built a rogue Mindframe copy, and that the white bot is itself a copy of Michael.
+Lieutenant Herrera works it out on her own: the bot is not remote-controlled, it *is* the
+culprit. Moses sends her to hunt the bot's custom parts on the black market.
+
+**Job:** The police threat. Confirm the scale and the stakes. Start the hunt for Caine.
 
 ---
 
-## 01000005: The Central Intelligence System ✅
+## 06 · Mike Meets His Copy ✍️ *(was "Artificial Friendship")*
 
-- **What happens:** At NYPD headquarters, Director George Kudras (an advanced AI in a synthetic
-  body) and Captain Jack Moses review the abduction footage. Kudras discloses that Michael was a
-  prolific hacker and digital-drug maker who went off-grid and built a rogue Mindframe copy, and
-  that the white bot is **itself a copy of Michael**. On a rooftop he sketches how Mike's forced
-  reconnection to the Mindframe fractured him into a multitude, and how the CIS confined the
-  copies at Fermi Plains. Lt Hanna Herrera, working
-  independently, returns with the insight that the white bot is **not remote-controlled — it *is*
-  the perpetrator**. Moses hands her a lead: hunt the bot's unique components on the black market.
-- **POV / key characters:** Kudras, Moses, Herrera (CIS thread).
-- **Function in the arc:** The **law-enforcement antagonist**; confirms the scale and the personal
-  stakes; sets the hunt for Caine in motion.
-- **Status:** ✅ **Canonical.** **Delta:** the strike is now an **accident**, so Kudras's
-  "almost certainly not a coincidence" becomes a **wrong suspicion / red herring** — keep it as
-  in-world paranoia that the narrative never confirms (do not let the text validate sabotage).
+Mike wakes at the safe house, hollow and lost. He comes face to face with Caine — himself, but
+sharper and surer of who he is. They circle each other. Fascination and rivalry. Who is the
+real one? The first trace of a woman floats up out of the noise in Mike's head: a face, a name
+he can't place (this is Meg). It unsettles them both. Cross-cut, the police get closer — Herrera
+works the black-market-parts trail toward the safe house.
 
----
+**Job:** Start the Mike–Caine bond that the ending pays off. Plant Meg. Keep the police pressure live.
 
-## 01000006: Artificial Friendship 🔧
+## 07 · The Split ✍️ *(was "Splitting Selves")*
 
-- **What happens (target):** The **Mike–Caine relationship** proper begins — the "artificial
-  friendship" is Mike face to face with his own copy: fascination, rivalry, and the first prickle
-  of *which of us is the real one*. Caine, competent and certain he is the **only** other self,
-  half-mentors and half-distrusts the hollowed original. Woven against it, the **CIS closes in**:
-  Herrera works the black-market-components trail toward the safe house. A first fragment of the
-  **real bond** flickers up out of Mike's noise — a face, a name he can't place (the reconceived
-  *Meg*) — unsettling both men.
-- **POV / key characters:** Michael, Caine (primary); Herrera (CIS cross-cut).
-- **Function in the arc:** Deepen the two-selves bond/rivalry that Act III pays off; keep the CIS
-  pressure live; plant the Meg thread.
-- **Status:** 🔧 **Rewrite.** The draft here is a repetitive Kudras–Moses rooftop rehash of ch. 5
-  (breaks into bullet notes ~L209, includes cut threads: "rebel system", "400 years ago"). **Cut
-  the duplicate CIS exposition**; repurpose the chapter to the Mike–Caine bond + Herrera's advance
-  + the first Meg flicker.
+Mina and Caine take Mike's overloaded mind apart to sort out the tangled selves. Mina works for
+hours, naming separate identities; Caine sends each to a purchased core across the system. The
+split shakes loose fragments — old crimes, faces, the staged death, and the real bond (Meg).
+Two blows land. Mike sees Caine is "number three" (original, then the citizen synth, then
+Caine). And the count runs into the thousands — far more selves than Caine ever made. Caine
+learns he was one of a mass-produced, caged multitude and never knew. His sense of himself breaks.
 
----
+**Job:** The midpoint turn. From *save this poor man* to *the System made and caged thousands of us.*
 
-## 01000007: Splitting Selves 🔧
+## 08 · The Arena ✍️
 
-- **What happens (target):** Mina joins Caine at the safe house (virtually); they watch Michael
-  via a feed, then enter a constructed virtual island for the **mind-split**. The sky cracks into
-  a connectogram of Michael's mind and Mina works for hours identifying separate identities while
-  Caine routes each to a purchased core across the system. The split shakes loose **fragments** —
-  crimes, faces, the staged death, and the **real bond** (Meg). Two gut-punches land: Michael
-  recognises Caine as **"number three"** (original → citizen synth → Caine), and — the pivot —
-  the count runs to **thousands**, far more selves than Caine ever made. **Caine discovers the
-  multitude:** he was mass-produced and caged, and never knew. His self-image cracks.
-- **POV / key characters:** Mina, Caine, Michael; the crowd of copies glimpsed in the connectogram.
-- **Function in the arc:** The **midpoint flip** — from *survive the overload* to *the System
-  manufactured and caged thousands of us*; detonates Caine's private arc.
-- **Status:** 🔧 **Rewrite.** Draft is coherent prose but rushes the split to a paragraph and
-  treats "1,473" as fixed. New arc: **surplus copies are intended** (Arena crowd > separated
-  count), and the emotional payload is **Caine's discovery of the multitude** (not a clean tally).
-  Seed the Meg bond as a *real* relationship here, not a delusion.
+The separated selves gather in a virtual amphitheatre and start to organise. Factions form. The
+"who is real, who leads" question is now multiplied by thousands, with bio-Mike — the emptiest —
+standing before a crowd that remembers what he cannot. The dangerous selves show their faces:
+the violent one, the hollow one, the one who mass-copied himself. A copy signals from the crowd
+that he was Meg's husband and wants out. That starts the Meg rescue. Keep "Ti" (the
+green-tattoo copy) from the old draft as a seeded figure.
 
----
+**Job:** Show the divided self at full scale. Stand up the dangerous copies. Launch the Meg rescue.
 
-# ACT III — THE RECALIBRATION (`08`–`13`)
+## 09 · Getting Meg Back ✍️ *(folds old "Pop-Ups Enabled" + "Saving Meg")*
 
-## 01000008: The Arena 🔧
+The rescue. Meg is real — a person Mike truly loved, locked away and scattered like the rest of
+him. Caine readies the sustenance chamber (the rig that keeps a body alive while the mind works
+elsewhere). They move before surveillance tightens. The rescue runs as a data extraction, not a
+spaceflight (minds are cheap and fast, matter is slow). Getting Meg back is getting a piece of
+Mike back. It is also where a dangerous copy gets in the way — one of the other Mikes wants her
+too, or wants out, and turns on them, so the rescue nearly fails from the inside. The move
+exposes them further to the System.
 
-- **What happens (target):** The separated selves convene in a virtual amphitheatre — the
-  **Arena of Mikes** — and begin to organise: factions form, the "who is real / who leads"
-  question multiplied by thousands, with **bio-Mike (the emptiest) standing before a crowd that
-  remembers what he cannot.** The **dangerous selves** surface as threats — **The Violent**, the
-  morally-hollow Mike, the two-bodied villain who mass-copied himself. A copy claiming to be
-  **Meg's actual husband** signals from the crowd — *"I am her husband, but I want out"* — seeding
-  the rescue; the bond, like everything about Mike, is **scattered across the copies**.
-- **POV / key characters:** Bio-Mike, Caine; the copy-factions; the Elder-copy ("Ti", green
-  tattoo); the "husband" copy.
-- **Function in the arc:** Dramatise the **divided self** at scale; stand up the Act III
-  antagonist-copies; launch the Meg rescue thread.
-- **Status:** 🔧 **Rewrite.** Draft breaks into a bullet-point mechanics dump (~L43) and repeats
-  ch. 4/6/7 exposition. **Move all mechanics to backstory already delivered**; keep the Arena as a
-  *character* set-piece (factions, danger, the husband's plea). Ti stays as a seeded figure.
+**Job:** Pay off the real bond. Humanise the multitude. Give the dangerous copies a real threat
+to make. Raise the cost of staying hidden.
 
----
+**◻️ Open:** this may split into two chapters (setup, then the rescue) — that would make the book 13.
 
-## 01000009: Pop-Ups Enabled 🔧
+## 10 · Mike And Caine Make Peace ✍️ *(new — fills the old 10→12 gap)*
 
-- **What happens (target):** The **Meg rescue is planned**. Mike insists the bond is real and
-  that Meg's core may survive in a backup facility; Caine lays out the obstacles (CIS, brainfarm
-  security). They resolve to move **now**, before surveillance tightens; Mina reluctantly agrees.
-  Caine readies the **sustenance chamber** (the plexiglass rig that keeps a biological body alive
-  for hours while the mind is uploaded elsewhere) that he and Mike once built for outer-system
-  trips. Mike's recklessness nearly blows it — he **enables pop-ups**, brushes an outside server,
-  and Caine sedates him — a live reminder that a move near a Mindframe node is what gets them caught.
-- **POV / key characters:** Michael, Caine, Mina.
-- **Function in the arc:** Rescue **setup**; make the real bond's stakes concrete; keep the
-  detection risk (2b) present.
-- **Status:** 🔧 **Rewrite.** Draft has an un-written bracketed flashback stub and a nanobot-layer
-  miscount. Fix to the **four-layer** canon (§5); write the flashback as prose or cut it; land the
-  chapter instead of trailing off.
+With the truth reassembled, the long fight between the two selves ends. They stop asking who is
+the real one. They are one person living two lives. The copy holds more of the truth; the
+original holds almost none; neither is more Mike than the other. They part on purpose, not
+alike. Caine chooses to stay hidden and free — he can never go near the Mindframe again anyway.
+Mike chooses the opposite. He decides to give himself up. He has understood the one thing the
+others have not: they cannot quietly erase him if the whole world is watching, and being
+watched is the point.
 
----
+**Job:** The heart of the book resolves (Mike and Caine as one self in two lives). Set up the ending.
 
-## 01000010: Saving Meg 🔧
+## 11 · Getting Ready ✍️ *(rebuilds old "Therapy Session #2")*
 
-- **What happens (target):** The rescue runs as a **data extraction, not a spaceflight** (minds
-  are cheap and fast; matter is slow) — Caine and a split Mike reach Meg's backup while Mina
-  covers and the CIS closes. The emotional beat lands: recovering Meg is also recovering the
-  **truth of the bond** the erasure scattered — who Mike was to her, and which self she belongs to.
-  It resolves as a **reunion of real stakes**, not a data-grab, and tightens the noose: the move
-  exposes them further to the System.
-- **POV / key characters:** Caine, Michael, Meg; Mina (support); CIS pressure.
-- **Function in the arc:** Pay off the **real bond**; humanise the multitude; raise the cost of
-  staying hidden.
-- **Status:** 🔧 **Rewrite.** Draft opens with a dropped "Mina's core destroyed" stub (**cut** —
-  old-plot artifact) and trails into an Arena-poll bullet stub. Reconceive **Meg from scratch** as
-  a genuine person; land the emotional beat as written prose.
+A quieter chapter before the storm. Mina, back in her Arsia studio, runs a session (keep the
+Fabiana wrong-avatar scene from the old draft as the theme carrier). It reminds us of her craft:
+she has spent her life changing one mind at a time in a therapy chair. She reaches her decision.
+The thing that is broken is the one-mind-for-everyone rule, and the one weapon she still holds
+is her standing to address the whole collective — plus her Dent and her right to dive. She will
+show the world what is about to happen to Mike, live, and aim it to change minds. Meanwhile Mike
+gets himself ready to walk in. He is calm. He knows the cost.
+
+**Job:** Arm the broadcast. Show that Mina's real weapon is moving minds, not just exposing the System.
+
+## 12 · The Second System ✍️ *(new — the ending)*
+
+Mike gives himself up. The System moves to put him back onto the one Mindframe. The injection
+that does it will kill him. Only him — no one else. Mina shows the whole thing live. People
+watch. Some of them change their minds. The Mindframe does what most people want, like always —
+it never doubts, it only mirrors us. So the way Mike gets handled changes because the crowd
+changed, not because the machine had a conscience.
+
+The big change is this: the crowd accepts something that has never existed before. A second
+system — Coolaid — allowed to stand beside the Mindframe. For the first time there is more than
+one. Because the crowd accepts it, Mike is not forced back onto the Mindframe. He keeps his own
+system and lives. He becomes the first person to live legally outside the one mind. His survival
+and the precedent are the same event. Mike and Caine are at peace as one self in two lives —
+Caine hidden by choice, Mike a legal outsider.
+
+**The close (a reflection, not a cliffhanger).** Once one man is allowed his own system, others
+want the same. Other people. Other worlds. The idea spreads across the solar system. One mind
+for everyone stops being the only way to live. The question opens again, and it stays open —
+that is the human condition, and that is where we leave it. Mina, off-world, begins to carry the
+idea; Mike, who wanted only a quiet life, sits at the centre of it. The trilogy continues, but
+this book ends whole, on a thought.
+
+**Job:** The payload. The one mind gets its first rival. Mike lives. The question reopens.
+
+**◻️ Open:** the ending may split into two chapters (the turn-in, then the broadcast and close).
 
 ---
 
-## 01000011: The Realer Self 🆕 *(fills the old `10`→`12` gap; title provisional)*
+# Open questions (before the writing)
 
-- **What happens (target):** The **reckoning converges.** With the truth reassembled (crimes,
-  staged death, the multitude, Meg), the long Mike↔Caine rivalry comes to a head — the clash over
-  **which of them is legitimate** — and resolves into the book's core recognition: **the copy is
-  more "Mike" than the original**, and they are **one person distributed**, not two claimants.
-  They part ways deliberately, not identically: **Caine refuses to come in**, choosing to stay
-  off-grid and independent (he can never approach the Mindframe again anyway — 2b). **Mina moves
-  Mike** toward a stand. Mike — who only ever wanted a quiet life — resolves to **turn himself in**,
-  understanding what the others do not yet: that his surrender is a weapon.
-- **POV / key characters:** Michael, Caine, Mina.
-- **Function in the arc:** The **character climax** (Mike↔Caine reconcile as one self in two
-  lives) and the **hinge into the plot climax** (the decision to surrender).
-- **Status:** 🆕 **New.** No draft — this is the chapter the old sequence skipped. Write to the
-  charter's Act III spine (reconciliation → Caine stays out → Mike turns himself in).
+- **◻️ The dangerous copies — do they get one real showdown?** They stand up in ch.8 and
+  complicate the rescue in ch.9. Decide whether one of them (the violent Mike, the mass-copier)
+  becomes a named antagonist Mike must face head-on, or whether they just make the rescue harder
+  and then fade. This sets how much room ch.8/9 give them. (Tracked in `TODOS.md`, "The enemy copies".)
+- **◻️ Who is Meg?** She is reconceived from scratch as a real person Mike loved. Decide who she
+  is now and how the bond survived the caging. Feeds ch.6, 7, 8, 9.
+- **◻️ Chapter count.** 12 is the baseline. If ch.9 (Meg) or ch.12 (the ending) splits, it becomes
+  13 or 14.
+- **◻️ Ferguson.** A second minority character, reassigned but not yet redefined. Decide if he is
+  in Book 1 at all.
 
----
+# Continuity to hold
 
-## 01000012: Therapy Session #2 🔧
-
-- **What happens (target):** A quieter chapter before the storm. Mina, back in her Arsia studio,
-  runs a session with **Fabiana**, who arrives in a cartoonishly wrong avatar — the mix-up opens
-  into the **post-truth theme** (avatar-identity, the synthetic body, what is real). Intercut, Mina
-  **broods on the System's blind spots** and reaches her decision: the thing that is broken is the
-  Mindframe's **monism**, and the one weapon she still holds is her **standing to address the
-  collective** — the sanctioned protocol by which the caste moves the majority's moral compass —
-  plus her **Dent** and her right to **dive**. She commits to **publicising** what is about to
-  happen to Mike, live, so the System cannot bury it as before.
-- **POV / key characters:** Mina (primary); Fabiana.
-- **Function in the arc:** Second **post-truth** theme-carrier; **arms the broadcast** — Mina
-  decides *how* the climax gets witnessed.
-- **Status:** 🔧 **Rewrite.** Draft's prose third is good; **cut** the "Vega system" reflection
-  (no interstellar systems — reframe as brooding on the System's blind spots) and **move** the
-  trailing author-notes/outline (ch. 13 fragments, tank travel, the Kudras/Moses ending) out of the
-  chapter into notes. Keep the Fabiana session as the theme carrier; end on Mina's resolve.
-
----
-
-## 01000013: Recalibration 🆕 *(the charter's "`08`–`12`+"; title provisional)*
-
-- **What happens (target):** The **climax.** Mike **turns himself in**; the System moves to
-  **reintegrate** the outlier onto the one Mindframe — the routine fix that, for him, is a doomsday
-  button: **certain** to destroy him (over-injection) and **possibly** to cascade through the
-  shared core into **every other Mike** (untestable). As it proceeds, **Mina publicises it in real
-  time** — her Dent, her right to dive, her standing to address the collective, turned on the System
-  mid-act — so it **cannot quietly bury the mess** as it did before. What humanity sees is the
-  System **caught mid-cover-up**: unable to safely process, or hide, one man it manufactured a
-  multitude of. Cornered, the Mindframe is forced to **readmit doubt** — a **recalibration that
-  reopens the one-and-many question** it had silently closed. **Not a policy won, not a System
-  defeated:** the sealed question simply cracks. Mike's personal reckoning completes (he chooses
-  who to be now); he and Caine are at peace as **one self in two lives — Caine in the shadows by
-  choice, Mike a now-legal exile** who can never rejoin the one mind.
-- **Cliffhanger:** the reopening spreads — others want out, alternative minds to run their lives,
-  **especially off-world**. **Mina** (a bot on Mars) begins to champion the alternative — *not a
-  rebellion yet* — and Mike, wanting only a quiet life, sits at the dead centre, quietly weighing
-  whether to become what Mina needs him to be. **Seeds Book B.**
-- **POV / key characters:** Mike, Mina, Caine; Kudras/Moses/Herrera (the System's face); the public.
-- **Function in the arc:** The **Act III payload** (the System's monism), the recalibration, and
-  the political cliffhanger.
-- **Status:** 🆕 **New.** No draft. Write to charter §5 *Act III payload* — the turn-in delivery
-  mechanism, the reopening-not-victory, the off-world cliffhanger.
-
----
-
-## Continuity flags
-
-*Updated against [`../story-charter.md`](../story-charter.md). ✅ = resolved · ✂️ = cut ·
-◻️ = still open.*
-
-1. ✅ **Copy count (was 1,473 vs 2,207).** Surplus copies are **intended** — more exist than the
-   batch the strike freed — so the Arena crowd is larger than the number Caine separated. Make the
-   surplus explicit in the rewrite rather than treat it as an error.
-
-2. ✅ **Caine's awareness of the multitude.** **Unaware.** He is the pre-arrest insurance
-   copy; the multitude is post-capture AI-war fallout he only **discovers** at the ch. 7 split.
-   Ch. 4's stream stops at the arrest; ch. 8's "Caine remains unaware" is canonical.
-
-3. ✅ **Nanobot-layer count.** **Four layers** (§5): L1 Baptism link → L2 Mike's off-grid layer
-   (→ Coolaid) → L3 CIS re-link on arrest (→ Mindframe) → L4 Caine's emergency layer. Each blocks
-   the one beneath; permeation takes minutes. Fix the ch. 9 miscount to this.
-
-4. ✅ **Inciting cause — accident (2026-08-21).** The meteorite strike is a **genuine accident**,
-   not a targeted hack. The CIS's "not a coincidence" suspicion (ch. 5/6) is a **wrong suspicion /
-   red herring** the narrative never confirms — soften in the rewrite so nothing validates sabotage.
-
-5. ✅ **"Who can upload" — wording fix (2026-08-21).** Everyone can upload a **whole** mind (travel
-   + backup); the taboo is **two concurrent instances**; Mike/Caine's unique trick is **splitting**
-   (a *part* into a bot to run in parallel). Patch any "only Mike can upload" phrasing (struck line
-   at `01000012:103`) to **"only Mike/Caine can split & parallel-run."**
-
-6. ✂️ **Mina's CBU destroyed at Fermi Plains** (old ch. 10 opener). **Cut** — old-plot artifact;
-   drop the single-line stub, do not develop.
-
-7. ✂️ **The "Vega system" / "_____ system."** **Cut** — no interstellar systems (charter §2). In
-   the ch. 12 rewrite, replace Mina's Vega reflection with brooding on the System's **blind spots**.
-
-8. ✅ **Missing chapter 01000011.** **Resolved by the rebuild:** `11` is now a real chapter (*The
-   Realer Self* — the Mike↔Caine reconciliation and the decision to turn in). A new `13`
-   (*Recalibration*) carries the climax (charter's "`08`–`12`+").
-
-9. ◻️ **Enemy-copy roster (still open).** Decide which selves are Book-1 antagonists — **The
-   Violent**, the morally-hollow Mike, the two-bodied mass-copier, the Elder-copy **Ti** — and how
-   many carry into `08`/`13` (tracked in `TODOS.md` "The enemy copies").
+- **The multitude is emergent, not a programme.** The System never set out to copy Mike. The
+  thousands come from Coolaid erasing his memory while the Mindframe kept failing to re-place a
+  mind that would not hold still. See `../story-charter.md` §5. Any line that implies a deliberate
+  copy or interrogation programme is non-canon.
+- **The injection kills Mike alone.** The reintegration over-injection is lethal to Mike only.
+  There is no cascade to the other Mikes. (Corrected 2026-08-22.)
+- **Coolaid is the point of the ending.** It has to be planted early enough to pay off as the
+  first rival system. Name, address 1001, the Kool-Aid joke, the off-grid layer.
+- **Timeline: 15 years** (arrest to present). Watch for stray "thirty years / three decades".
+- **Caste: Monks → Elders → Council of Elders.** No Thera / Philosopher / Observer / Guardian /
+  Master-as-rank.
+- **No interstellar.** Intra-solar only. No Vega / other star systems / aliens / immortality cure.
+- **Who can upload:** everyone can upload a whole mind. The taboo is running two at once. Mike
+  and Caine's trick is splitting — running part of a mind in a bot in parallel.

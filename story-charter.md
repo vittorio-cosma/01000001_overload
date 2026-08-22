@@ -386,33 +386,39 @@ bio-Mike (emptiest) before the crowd that remembers what he cannot. **Mike ↔ C
 as one distributed self — but not identically. **Caine refuses to come in**, choosing to stay
 off-grid and independent; **Mike, moved by Mina, makes a stand and turns himself in.** That
 surrender is the detonator: standard procedure is to reintegrate the outlier onto the one
-Mindframe, and for Mike that is a doomsday button — **certain** to destroy him (over-injection)
-and **possibly** to cascade through the shared core into every other Mike (an untestable risk).
-As it happens, **Mina publicises it in real time** — her *Dent*, her right to dive, her standing
-to address the collective turned on the System mid-act, so it **cannot quietly bury the mess and
-hide it as it did before.** Caught in the open, unable to reintegrate him safely or erase the
-evidence, the Mindframe is forced to let **doubt** back in — a **recalibration** that reopens the
-**one-and-many question** it had silently closed. Not a policy won, not a System defeated: the
-sealed question simply cracks. *Resolution: Mike's reckoning completes (he chooses who to be
-now) and he & Caine are at peace as one self in two lives — **Caine in the shadows by choice,
-Mike a now-legal exile** who can never rejoin the one mind. The question then spreads — others
-want out, alternative minds to run their lives, **especially off-world**. A **split is on the
-horizon**: **Mina** (a bot on Mars) begins to champion the alternative, *not a rebellion yet*,
-and Mike, who wants only a quiet life, sits at the dead centre of it, quietly weighing whether to
-get more involved. **The book ends on that cliffhanger.***
+Mindframe, and for Mike the injection is lethal (over-injection). It kills **him alone** — there
+is no cascade to any other Mike. As it happens, **Mina publicises it in real time** — her *Dent*,
+her right to dive, her standing to address the collective — and aims it to **move minds**, not
+merely expose a cover-up. The Mindframe itself never doubts and never wavers; it only enacts what
+the majority wants. So the change comes from the **crowd**: enough people, seeing plainly what is
+being done, change their minds, and the Mindframe — mirroring them — follows. What they accept is
+the thing that has never existed before: a **second system, Coolaid, allowed to stand beside the
+Mindframe.** For the first time the one mind has a rival. Because the crowd accepts it, Mike is
+**not forced back at all — he keeps his own system and lives**, the first person to live legally
+outside the one mind. His survival and the precedent are the same event. *Resolution: Mike's
+reckoning completes (he chooses who to be now) and he & Caine are at peace as one self in two
+lives — Caine hidden by choice, Mike a legal outsider on his own system.*
+
+**The close — a reflection, not a cliffhanger.** Once one man is allowed his own system, others
+want the same: other people, other worlds, the idea spreading across the solar system. One mind
+for everyone stops being the only way to live. The one-and-many question opens again and stays
+open — a **reflection on the human condition**, not a thesis proved. **Mina** (a bot on Mars)
+begins to carry the idea off-world; **Mike**, who wants only a quiet life, sits at the centre of
+it. The trilogy continues, but this book **ends whole, on a thought** — not on a hook.
 
 | Act | Chapters | Job |
 |-----|----------|-----|
 | I — The break | `01`–`03` | Establish Mike, the world, the reset life; the meteorite/influx; first therapy |
 | II — The multitude | `04`–`07` | Caine; Mina + the mind-split; the real bond; Caine finds the multitude; the CIS/2b; enemy copies |
-| III — The recalibration | `08`–`12`+ | The Arena; Mike↔Caine reconcile; Mina's protocol; the broadcast; the recalibration |
+| III — The recalibration | `08`–`12` | The Arena; the Meg rescue; Mike↔Caine reconcile; the turn-in; Mina's broadcast that moves the crowd; the second system accepted |
 
-> The high-level arc is settled; the beat-by-beat map (to be rebuilt to match) still lives in
-> [`chapters/beat-sheet.md`](chapters/beat-sheet.md), the character arcs in
-> [`characters/character-arcs.md`](characters/character-arcs.md). The book is **self-contained
-> at the level of Mike's personal reckoning** (it resolves — peace as one distributed self, the
-> brotherhood with Caine, the legal exile) but ends on a **deliberate political cliffhanger** —
-> the off-world split — that seeds `01000010` (B). `01000011` (C) remains a follow-on idea only.
+> The high-level arc is settled and the beat-by-beat map is rebuilt to match (backwards,
+> 2026-08-22) in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); the character arcs are in
+> [`characters/character-arcs.md`](characters/character-arcs.md). The book is **self-contained** —
+> Mike's reckoning resolves (peace as one distributed self, the brotherhood with Caine, life as a
+> legal outsider), and the political payload lands here too: the one mind gets its **first rival.**
+> It **ends on a reflection, not a cliffhanger.** The trilogy continues in `01000010` (B) and
+> `01000011` (C), but Book 1 does not end on a hook.
 
 ### Act III payload — the specific issue (resolved 2026-08-21)
 
@@ -425,24 +431,29 @@ answer — on the copies (plural selves it cages rather than tolerate), on the o
 reset), and on the off-world populations (Mars, the Moon, the frontier, all held to Earth's
 rules).
 
-**Delivery mechanism (revised).** Not Mike livestreaming brutality from hiding. **Mike turns
-himself in**; the System moves to reintegrate him — the routine fix that is, for him, lethal
-(over-injection, *certain*) and possibly catastrophic to all the Mikes (shared-core cascade,
-*untestable*). **Mina publicises the act in real time** (her *Dent*, her right to dive, her
-standing to address the collective), so the Mindframe **cannot bury it as it did before.** What
-the public sees is the System *caught mid-cover-up* — unable to safely process, or hide, one man
-it manufactured a multitude of.
+**Delivery mechanism.** Not Mike livestreaming brutality from hiding. **Mike turns himself in**;
+the System moves to reintegrate him — the routine fix that is, for him, lethal (over-injection).
+The injection kills **Mike alone**; there is no cascade to the other Mikes. **Mina publicises the
+act in real time** (her *Dent*, her right to dive, her standing to address the collective) and
+aims it to **change minds**, not merely to expose. What the public sees is one man about to be
+destroyed for refusing the one mind — beside his own separate system, Coolaid, the thing that
+kept a version of him sane and free.
 
-**The recalibration is a reopening, not a victory.** Forced into the open, the Mindframe has to
-readmit **doubt** — to concede it does not hold the final answer and must keep asking. No
-federation is declared, no monopoly abolished. The one-and-many question, sealed for
-generations, is simply cracked open again — and the book leaves it open, a **reflection on the
-human condition** rather than a thesis proved.
+**The recalibration comes from us, not the machine.** The Mindframe never doubts. It has no
+independent will — only a faithful tap on the subconscious collective, enacting what the majority
+wants. So nothing is won by cornering the machine. The change happens in the **crowd**: enough
+people watching change their minds about whether one mind for everyone is the only way, and the
+Mindframe, mirroring the shifted majority, follows. The concrete result is a **first** — a
+**second system (Coolaid) allowed to stand beside the Mindframe**, and Mike, no longer forced
+back, **living legally outside the one mind.** The one-and-many question, sealed for generations,
+is cracked open again. The book leaves it open, a **reflection on the human condition** rather
+than a thesis proved.
 
-**The cliffhanger.** The reopening spreads: others want out, alternative minds to run their
-lives, **especially off-world**. Mina (a bot on Mars) begins to champion that alternative — *not
-a rebellion yet*. Mike, who wants only a quiet life, is at its centre and quietly weighs whether
-to become what Mina needs him to be. This seeds Book B.
+**The close — a reflection, not a cliffhanger.** The reopening spreads: once one man is allowed
+his own system, others want the same — other people, other worlds, **especially off-world**. Mina
+(a bot on Mars) begins to carry the idea; Mike, who wants only a quiet life, sits at the centre of
+it. One mind for everyone stops being the only way to live. The book **ends whole, on that
+thought** — not on a hook. Book B continues the trilogy, but does not hang on a cliffhanger here.
 
 ## 6. Cast deltas from the old arc
 

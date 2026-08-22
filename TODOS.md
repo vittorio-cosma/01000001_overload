@@ -123,6 +123,13 @@ broadcast**. Two content decisions were deferred to their own sessions:*
       **cliffhanger**: an off-world **split** forming, Mina (a Mars bot) championing an
       alternative, Mike ambivalent at its centre — seeding Book B. Write-up: `story-charter.md`
       §5 (*Act III payload — the specific issue*).
+      **Revised (2026-08-22):** the mechanism was corrected. The Mindframe **never doubts** — it
+      mirrors the majority, so the **crowd's shift** is what changes things (not a cornered
+      machine). The injection kills **Mike alone** (**no cascade** to other Mikes). The outcome is
+      the **first rival to the one mind** — Coolaid accepted as a **second system** — with **Mike
+      living** as the first legal outsider (his survival and the precedent are one event). The book
+      **ends on a reflection, not a cliffhanger.** See the updated `story-charter.md` §5 and
+      `chapters/beat-sheet.md` ch.12.
 
 ### Resolved by the charter (2026-08-20)
 
@@ -151,9 +158,11 @@ broadcast**. Two content decisions were deferred to their own sessions:*
       *(The old "which copy married her / how inmates could marry given isolation" tangle is
       **dropped** — see the retired "Meg's husband" decision above.)* Open: who she is in the
       new arc, and how the bond survived the caging.
-- [ ] **The enemy copies** — The Violent, The Paranoid, the empathy-less Mike on the
-      Council of Ricks, the rival who mass-copied himself. Decide which are book-1
-      antagonists.
+- [ ] **The enemy copies** — The Violent, The Paranoid, the empathy-less Mike on the Council of
+      Ricks, the rival who mass-copied himself. In the new map they **stand up in ch.8** and
+      **complicate the Meg rescue in ch.9**. Still open: does one of them become a **named
+      antagonist Mike faces head-on** (a real showdown), or do they just make the rescue harder and
+      then fade? Decide which are Book-1 antagonists and how much room ch.8/9 give them.
 - [ ] **"Coolaid" / the private ASI / mini-Mindframe** — identity + mechanics **settled
       (2026-08-21, `story-charter.md` §5)**; remaining *craft* task: **plant it early enough
       in the prose to pay off** (name, address 1001, the Kool-Aid joke, the off-grid layer)
@@ -176,30 +185,31 @@ broadcast**. Two content decisions were deferred to their own sessions:*
 - **Timeline:** **settled — 15 years** (arrest → present), applied across manuscript + bible
   (2026-08-21). Keep new prose consistent; watch for stray "thirty years / three decades".
 
-## Rewrite (align the draft half + write the two new chapters) — *beat map now in `chapters/beat-sheet.md`*
+## Write the back half (chapters 6–12) — *full map in `chapters/beat-sheet.md`*
 
-*Per-chapter targets, deltas, and status (✅/🔧/🆕) are in the rebuilt
-[`chapters/beat-sheet.md`](chapters/beat-sheet.md). Gated on the enemy-copy roster + Meg
-reconception below.*
+*The arc was rebuilt **backwards** on 2026-08-22 into a clean **12-chapter** book. Chapters 6–12
+are redesigned from scratch; the old drafts are archived in
+[`chapters/old-drafts/`](chapters/old-drafts/) to mine. Working titles below. Gated on **who Meg
+is** and the **dangerous-copy showdown** question. May grow to 13–14 if ch.9 or ch.12 splits.*
 
-- [ ] **Ch. 6 — Artificial Friendship** 🔧: cut the duplicate Kudras–Moses rehash; repurpose to
-      the Mike–Caine bond/rivalry + Herrera's advance + first Meg flicker.
-- [ ] **Ch. 7 — Splitting Selves** 🔧: expand the mind-split; make **Caine's discovery of the
-      multitude** the payload; seed Meg as a real bond; surplus copies intended.
-- [ ] **Ch. 8 — The Arena** 🔧: cut the bullet-mechanics dump; keep as a character set-piece
-      (factions, dangerous selves, the "husband" plea).
-- [ ] **Ch. 9 — Pop-Ups Enabled** 🔧: rescue setup; fix to the four-layer canon; write/cut the
-      flashback stub; land the chapter.
-- [ ] **Ch. 10 — Saving Meg** 🔧: data-extraction rescue; cut the dropped "Mina's core" stub;
-      land the emotional beat.
-- [ ] **Ch. 11 — The Realer Self** 🆕: *new chapter* — Mike↔Caine reconcile as one distributed
-      self; Caine refuses to come in; Mike decides to turn himself in. *(Fills the old gap.)*
-- [ ] **Ch. 12 — Therapy Session #2** 🔧: heavy notes → full draft; drop the Vega reflection (cut),
-      reframe Mina's brooding around the System's blind spots; end on her resolve to broadcast.
-- [ ] **Ch. 13 — Recalibration** 🆕: *new chapter* — the climax: turn-in → reintegration doomsday
-      → Mina's live broadcast → reopening (not victory) → off-world cliffhanger (seeds Book B).
-- [x] **The `01000011` gap** — **RESOLVED (2026-08-21) by the beat-sheet rebuild:** `11` is now a
-      real chapter (*The Realer Self*), and a new `13` (*Recalibration*) carries the climax.
+- [ ] **Ch. 6 — Mike Meets His Copy**: the two selves meet (rivalry, "who is real"); first Meg
+      flicker; police closing in. *(Mine old ch.6 for Herrera's parts-hunt; cut the ch.5 rehash.)*
+- [ ] **Ch. 7 — The Split**: the mind-split; **Caine discovers the multitude** (midpoint). *(Mine
+      old ch.7 — the most complete draft; fix the "1473" count and the "thera" name.)*
+- [ ] **Ch. 8 — The Arena**: the divided self at full scale; the dangerous copies stand up; a copy
+      signals he was Meg's husband → launches the rescue. *(Mine old ch.8 + old ch.10's poll/husband beat.)*
+- [ ] **Ch. 9 — Getting Meg Back**: the rescue as data-extraction; a dangerous copy interferes; the
+      bond pays off. *(Folds old ch.9 + ch.10. May split into two.)*
+- [ ] **Ch. 10 — Mike And Caine Make Peace**: reconcile as one self in two lives; Caine stays out;
+      Mike decides to turn himself in. *(New — fills the old 10→12 gap.)*
+- [ ] **Ch. 11 — Getting Ready**: Mina arms the broadcast (her craft is moving minds); Mike readies
+      to walk in. *(Rebuild old ch.12; keep the Fabiana scene; cut the Vega reflection.)*
+- [ ] **Ch. 12 — The Second System**: turn-in → Mina's live broadcast → the crowd shifts → the
+      **first rival to the one mind** (Coolaid) → **Mike lives** → reflection, not cliffhanger.
+      *(New — the ending. Mine the misfiled ending notes at the end of old ch.12. May split into two.)*
+- [x] **The old `01000011` gap** — **RESOLVED (2026-08-22):** the backward rebuild produced a clean
+      12-chapter sequence with no gap. The two "new" chapters are now **ch.10 (Mike And Caine Make
+      Peace)** and **ch.12 (The Second System)**.
 
 ## Bible completion (as the rewrite demands)
 
