@@ -94,8 +94,10 @@ net and the Mindframe.
 
 ### Brainfarm
 Data centres storing a physical copy of the brain (for Bios) or the Core (for Synths
-and bots) — the physical backup of everyone's consciousness. If someone dies, the
-system copies their data into a new Core and assigns it a default body. The only way
+and bots) — the physical backup of everyone's consciousness. If someone dies — or a
+biological brain is too damaged to carry on — the system restores the mind to its last
+healthy state in a new Core and body, valuing the **mind over the failing flesh**; because
+the backup is continuous, almost nothing is lost. The only way
 to truly kill someone is to destroy their Core **and** Virtual Core simultaneously —
 which is why Brainfarms are heavily protected.
 
@@ -156,7 +158,11 @@ that runs on it. Through everyone's nanodust link it continuously taps humanity'
 collective stream of thought and extrapolates the values driving the majority's
 morality and ethics. It runs across **all** networked machines in the solar system yet
 remains a **single, distinguishable software entity** — one that can be identified and,
-by permitted **Elders** alone, *dived into*. *(See `../story-charter.md` §3, §5.)*
+by permitted **Elders** alone, *dived into*. It is also the **guardian of every mind's
+integrity**: it fixes who you are by the one continuous link it holds to you (never by
+comparing snapshots), backs you up without pause, restores a damaged mind to health in a
+fresh body when the flesh fails, and preserves any distinct mind it cannot let go — the reflex
+that, at Mike's capture, misfired into **the multitude**. *(See `../story-charter.md` §3, §5.)*
 
 ### Coolaid
 Mike's private **mini-Mindframe** — a small-scale fork of the Mindframe's own
@@ -178,9 +184,11 @@ into the AI war. *(See `../story-charter.md` §5.)*
 ### The Multitude
 The thousands of divergent copies of Michael Ward, spawned during the AI war at his
 capture and held caged in separate **Mental Worlds** on the lunar **Brainfarm**. Not a
-deliberate creation: the Mindframe, whose function is to preserve every distinct mind,
-kept instancing a "new" Mike each time Coolaid's erasure shifted his neural pathways past
-the low threshold that counts as a separate being. Each copy is snapshotted at a different
+deliberate creation: the Mindframe fixes identity by **one continuous link**, so when the CIS
+forced Mike back on-grid after years off it had to **re-acquire him cold** — and because
+Coolaid was erasing his memory all through the fragmented re-link, every re-read landed on a
+coherent-but-unmatched Michael, which the guardian, forbidden to discard a viable mind,
+preserved as its own record, over and over for the length of the window. Each copy is snapshotted at a different
 erasure-state, so they form a **memory gradient** (early copies retain more of the shared
 crimes, later ones less; the biological original is emptiest of all). Formerly miswritten
 "the 1001". *(See `../story-charter.md` §5.)*

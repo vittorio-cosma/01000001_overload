@@ -182,7 +182,7 @@ catastrophe rather than a mere crime, and why the copies are **imprisoned, not d
    Mike is exactly what a majority-aligned System cannot tolerate: an individual who
    made himself multiple, ungovernable, outside the collective.
 
-### The AI-war mechanics (the linchpin — resolved 2026-08-21)
+### The AI-war mechanics (the linchpin — resolved 2026-08-21; identity model refined 2026-08-22)
 
 This is the buried machinery the whole back half depends on. It rests on a single principle:
 **the nanodust link is the battlefield, and the two AIs fight over one biological brain.**
@@ -220,28 +220,70 @@ instance," is what turns the System's focus onto an otherwise invisible outlaw. 
 the cast geometry: **Caine can never approach the Mindframe again**, so in Act III only
 **Mina** — a former Elder who keeps the right to dive — can go where Caine cannot.
 
-**The cascade (how one man becomes a multitude).** CIS catches the biological body and
-injects **L3**. Across the permeation window, both AIs share the brain, and two opposite
-*"save Mike"* reflexes lock together:
+**How the Mindframe knows who you are (the load-bearing rule).** The Mindframe is not a
+passive recorder of brain-states; it is the **guardian of every mind's integrity**, and it
+fixes identity by **one continuous, unbroken link** — not by comparing snapshots. While that
+link is live, whatever flows down it *is you*, however large or fast or total the change: a
+conversion, a trauma that reforges a personality in a heartbeat, a lifetime of slow maturing
+all resolve to the **same single record**, because the guardian followed the whole path. It
+never asks *"is this a new person?"* during ordinary life — that question is only ever the
+front door of **re-acquisition**, the thing it must do when a link has *broken* and a
+returning mind must be placed cold. Two rules follow:
 
-- **Coolaid** does exactly two things. It has already pre-positioned **one** deliberate copy
-  — **Caine**, the insurance self, sent off-grid before any of this (which is why Caine never
-  learns what follows). And, sensing the attack, it begins **erasing the incriminating
-  evidence** from the biological brain — its standing directive, since a mind can be convicted
-  on memory alone and Mike does *not* share society's taboo on altering memory. Coolaid spawns
-  no army; its whole output is Caine plus the purge.
-- **The Mindframe** is the identity custodian: its function is to recognise and **preserve
-  distinct minds.** As Coolaid rewrites the neural pathways, the Mindframe stops recognising
-  this as the *same* Mike and reads a **different** mind — and because the line to count as a
-  separate being is low, each edit tips him past it. So the Mindframe dutifully preserves the
-  "new" mind by instancing it on a distant Brainfarm. Coolaid edits again; the mind shifts
-  again; the Mindframe detects yet another being and makes another backup. Over and over,
-  fast, for the length of the window — **thousands of copies, each snapshotted at a different
-  erasure-state, each subtly different from the rest.** This is **the multitude.**
+- **Continuity carries identity; content does not.** No degree of self-driven change spawns a
+  second self, because the thread is never questioned while it holds. A spiritual awakening or
+  a sudden trauma is simply *you, changed* — one record, appended.
+- **Coherence carries health, not identity.** *Within* a live thread the guardian still heals:
+  if a mind goes **incoherent** — a stroke, broken pathways — it restores the last healthy,
+  coherent self into a fresh synth, valuing the **mind over the failing body**. Because the
+  backup is continuous, that healthy point is an instant before the injury, so almost nothing
+  is lost — which is why death and damage carry *little consequence* (not why they are common).
+  A mind that has merely **forgotten** is still coherent and healthy, so forgetting is never
+  "repaired"; it is just the person, living on.
 
-Neither machine intends an army. The multitude is the emergent product of Coolaid preserving
-one man and the Mindframe faithfully preserving every distinct mind it sees — the System's own
-kindness (*no mind is ever let go*) turned into a flood.
+The distinct-mind question therefore fires **only on re-acquisition**, and even then it
+normally resolves cleanly — a mind that went dark and returns *unchanged* matches its record
+and resumes. It takes a specific, adversarial accident to make re-acquisition fail, and fail
+thousands of times.
+
+**The cascade (how one man becomes a multitude).** The catastrophe needs **two** things to go
+wrong at once, and Mike's capture is the only event in the world that supplies both:
+
+- **The thread was already cut.** Mike had been off-grid for years (**L2**), *invisible* to
+  the Mindframe — so when the CIS forces **L3** and drags him back, the Mindframe is not
+  *watching Mike change*; it is **re-acquiring a mind it lost long ago, cold.** There is no
+  continuous thread to append to; it must decide from scratch who this returning mind is.
+- **The mind will not hold still.** Because the nanodust needs minutes to permeate, L2 recedes
+  and L3 advances in a **fragmented, stuttering handover**, so the Mindframe re-reads the brain
+  again and again across the window — while **Coolaid, sensing the attack, erases the
+  incriminating memory the whole time.** (Its standing purge: a mind can be convicted on memory
+  alone, and Mike does *not* share society's taboo on altering memory. Coolaid spawns no army —
+  its whole deliberate output is **Caine**, pre-positioned off-grid before any of this, plus
+  the purge.) Some edits land, some don't; every re-read catches a **coherent but slightly
+  different** Michael.
+
+So each re-read is a cold re-acquisition of a mind that is *whole* (nothing to heal) yet *does
+not match* the Michael on file (Coolaid has moved him). The guardian will not overwrite the
+man it protects, cannot discard a viable mind (*no mind is ever let go*), and has nothing
+broken to repair — so it does the only thing left: it **preserves that state as its own record,
+filed under Michael**, the identity the link belongs to. The stutter re-reads him; Coolaid has
+stripped a little more; he is coherent-and-unmatched again; another record opens. Over and
+over, fast, for the length of the window — **thousands of Michaels, each a memory poorer than
+the last.** This is **the multitude**: not a mind *copied*, but a single re-acquisition
+**failing thousands of times** because the mind kept changing underneath it. One record opens
+per separate-being threshold's worth of erasure, so the count is set by how much memory Coolaid
+strips across the minutes of the window — a band of **thousands**, never one, never millions.
+
+Neither machine intends an army. The multitude is the emergent product of Coolaid erasing one
+man and the Mindframe — unable to place a mind that kept changing through a cold re-acquisition
+— preserving each unmatched state rather than let a single mind die: the System's own kindness
+(*no mind is ever let go*) turned into a flood. And it happens to Mike **alone**: a stroke is
+incoherent and merely *healed*; the Elder dive only ever *reads*; his own routine purges run
+off-grid, where the Mindframe is blind. Only the forced re-link ever sets an active erasure in
+front of a cold re-acquisition. It is emphatically **not** a deliberate CIS interrogation
+programme (that older version is now non-canon): the State's only hand in it is the arrest and
+the single L3 re-link; the CIS then *discovers* the multitude and cages it, but never sets out
+to copy Michael.
 
 **The multitude is caged, not loose.** The copies are born **where the Mindframe put them** —
 on the Brainfarms. The Mindframe grasps at once that it cannot release thousands of
@@ -279,7 +321,7 @@ irony beneath his ruined mind.
 | **Bio-Mike** (the original) | — | The biological criminal. Captured, hollowed, reset, locked to the Mindframe. Emptiest and least aware. |
 | **The citizen synth** (first copy) | the **Mindframe** (staged-death reboot; Coolaid scrubbed it clean) | The lawful decoy — complicit in the plan, criminal in nothing since. Mike's "number two"; Caine is "number three". |
 | **Caine** (`MichaelWard1001`) | **Coolaid** (its one deliberate copy, pre-arrest) | The insurance self, off-grid, most intact, present-day protagonist — unaware of the multitude. |
-| **The multitude** (~thousands) | the **Mindframe** (one "new mind" per erasure-state) | The caged crowd, memory-graded, held in separate Mental Worlds until the influx. |
+| **The multitude** (~thousands) | the **Mindframe** (one preserved record per erasure-state — a cold re-acquisition failing over and over) | The caged crowd, memory-graded, held in separate Mental Worlds until the influx. |
 
 ### The present-day arc (rebuilt top-down — 2026-08-21)
 

@@ -98,7 +98,7 @@ chapter. Titles for `11`/`13` are provisional.*
 - **Function in the arc:** Delivers the **pre-arrest backstory** and establishes the Caine–Mina
   dynamic that drives the extraction.
 - **Status:** ✅ **Canonical**, with a **delta** the rewrite must honour: Caine narrates only what
-  **he** knows, and he departed off-grid *before* the mass-duplication — so the stream **stops at
+  **he** knows, and he departed off-grid *before* the multitude formed — so the stream **stops at
   the arrest** and does **not** reveal the multitude. Name the private AI **Coolaid** here; keep
   the staged-death **citizen synth** as the *first* copy (Caine is "number three"). The multitude
   is Caine's later **discovery** (ch. 7), not knowledge he already has.
@@ -110,8 +110,9 @@ chapter. Titles for `11`/`13` are provisional.*
 - **What happens:** At NYPD headquarters, Director George Kudras (an advanced AI in a synthetic
   body) and Captain Jack Moses review the abduction footage. Kudras discloses that Michael was a
   prolific hacker and digital-drug maker who went off-grid and built a rogue Mindframe copy, and
-  that the white bot is **itself a copy of Michael**. On a rooftop he sketches how the private AI
-  duplicated Mike and how the CIS confined the copies at Fermi Plains. Lt Hanna Herrera, working
+  that the white bot is **itself a copy of Michael**. On a rooftop he sketches how Mike's forced
+  reconnection to the Mindframe fractured him into a multitude, and how the CIS confined the
+  copies at Fermi Plains. Lt Hanna Herrera, working
   independently, returns with the insight that the white bot is **not remote-controlled — it *is*
   the perpetrator**. Moses hands her a lead: hunt the bot's unique components on the black market.
 - **POV / key characters:** Kudras, Moses, Herrera (CIS thread).
@@ -291,7 +292,7 @@ chapter. Titles for `11`/`13` are provisional.*
    batch the strike freed — so the Arena crowd is larger than the number Caine separated. Make the
    surplus explicit in the rewrite rather than treat it as an error.
 
-2. ✅ **Caine's awareness of the mass duplication.** **Unaware.** He is the pre-arrest insurance
+2. ✅ **Caine's awareness of the multitude.** **Unaware.** He is the pre-arrest insurance
    copy; the multitude is post-capture AI-war fallout he only **discovers** at the ch. 7 split.
    Ch. 4's stream stops at the arrest; ch. 8's "Caine remains unaware" is canonical.
 

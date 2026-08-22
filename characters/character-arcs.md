@@ -40,7 +40,7 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 **Key turn 2 (ch. 4):** His first encounter with Mina. He blunders spectacularly (the "So beautiful…" comment), partly from genuine admiration and partly from social incompetence that mirrors Michael's. He then executes an ingenious workaround — uploading a fragment of his consciousness into a garbage bot to reach her physically — demonstrating that his intelligence is intact even when his social skills are not.
 
-**Key turn 3 (ch. 7):** The extraction procedure reveals the scale of what the CIS did to Michael: 1,473 copies. Caine routes them all to new cores with forged identities and hijacked insurance policies. His casual criminality (stealing backup bodies) is contrasted with a genuine ethical impulse: he gives each copy a real start, not just a data dump.
+**Key turn 3 (ch. 7):** The extraction procedure reveals the scale of what happened to Michael: 1,473 copies. Caine routes them all to new cores with forged identities and hijacked insurance policies. His casual criminality (stealing backup bodies) is contrasted with a genuine ethical impulse: he gives each copy a real start, not just a data dump.
 
 **Key turn 4 (ch. 9):** He and Michael begin re-forming their bond, with Caine now clearly the more intact and capable of the two. He is by turns exasperated, affectionate, and protective. The revelation that Michael has a British accent delights rather than disturbs him — he installs one himself immediately, for comic relief and practical distinction.
 
@@ -92,7 +92,7 @@ Grounded in chapters 01000001–01000012 only. Status flag shows whether the cha
 
 **Where he starts (ch. 5):** Head of the Defence Cabinet of New York City. Described as an advanced AI in a synthetic body — a humanised fragment of the Central Intelligence System itself, capable of independent decision-making within hard boundaries. Physically imposing, rigorously disciplined, accustomed to unquestioned authority.
 
-**Key turn (ch. 5–6):** The Michael Ward case forces him to disclose classified information that implicates the CIS itself in deeply unethical acts — the mass duplication and indefinite confinement of Michael's copies. He does so with evident reluctance, not remorse: his justification is purely systemic (the stakes were higher than the ethical cost). The revelation that the meteorite strike was probably not accidental visibly disturbs him.
+**Key turn (ch. 5–6):** The Michael Ward case forces him to disclose classified information that implicates the CIS itself in deeply unethical acts — not the duplication, which no one intended, but the indefinite confinement of thousands of Michael’s copies and the sealing-away of what really happened. He does so with evident reluctance, not remorse: his justification is purely systemic (the stakes were higher than the ethical cost). The revelation that the meteorite strike was probably not accidental visibly disturbs him.
 
 **Where the draft leaves him (ch. 6):** On the rooftop with Moses, acknowledging they are in unexplored territory and that the white bot is the key. He has given Moses operational command and retreated into a broader strategic posture.
 
