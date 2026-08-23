@@ -1,6 +1,6 @@
 ---
 name: edit
-description: Editorial pass over prose that already exists in the novel "01000001 Overload". The counterpart to /write — where /write generates, /edit evaluates. Reloads the editorial method (craft/04) and the redraft gate (style/05), picks the level of edit, works macro→micro, one concern per pass, and diagnoses and proposes rather than silently overwriting the author's final manuscript. Invoke with /edit (optionally naming a chapter/section and the pass to run).
+description: Editorial pass over prose that already exists in the novel "01000001 Overload". The counterpart to /write — where /write generates, /edit evaluates. Reloads the editorial method (craft/04) and the redraft gate (style/05), picks the level of edit, works macro→micro, one concern per pass, and applies the fixes directly — cutting, recasting and correcting the prose, not merely flagging it — while surfacing the real judgement calls for the author to veto. Invoke with /edit (optionally naming a chapter/section and the pass to run).
 ---
 
 # /edit — work the manuscript of *01000001 Overload* as an editor
@@ -8,8 +8,8 @@ description: Editorial pass over prose that already exists in the novel "0100000
 This is the repository's own **editing** gate. Run it **before** evaluating, revising, or
 polishing any prose that is **already on the page**. Its job is to reload the editorial
 method and the house rulings, choose the right level of edit, work the manuscript from
-macro to micro, and return a diagnosis with located, proposed changes, protecting anything
-the author has already hand-corrected.
+macro to micro, and apply the edit: rewrite the prose to make it land, then report what
+changed so the author can review and, where needed, veto it.
 
 **Writer vs editor — which gate is this?** Use **`/write`** to bring new prose into being:
 drafting a chapter, redrafting a large portion, discovering the story by adding words. Use
@@ -21,27 +21,32 @@ first; `/edit` owns the second.
 This is a **creative writing** repository, not software. Ignore the global software
 workflow harness (`/plan`, `/implement`, Phase 4 QA). None of it applies here.
 
-## Step 0 — the rule that overrides everything: the editor proposes, the author disposes
+## Step 0 — the editor's remit: you may rewrite the author's words
 
-Once a chapter has been drafted and the author has passed over it and made manual
-corrections, **that text is the final manuscript**. An editor works *on* the author's
-words; that does not license rewriting them. Your default posture is **marked suggestions
-and queries**, not silent replacement.
+An editor edits. When the author hands a chapter to `/edit`, they hand you the pen: you are
+authorised to change the prose directly — cut lines, recast sentences, fix errors, strip
+tells — not merely to suggest. That is the whole point of an editorial pass; a page of
+timid queries is not an edit. **Apply the changes.**
 
-- Treat every line already in a chapter file (`chapters/0100000X-*.md`) as the author's.
-  Diagnose it, propose a change with **before → after**, and leave the decision to the
-  author. Do not apply edits to hand-corrected prose unless the author **explicitly** says
-  to change that specific passage.
-- **Where you may edit directly:** raw, not-yet-hand-corrected material — new prose just
-  generated in this session, `chapters/old-drafts/` ore — or the exact passage the author
-  has named and told you to fix ("strip the em dashes from ch6", "tighten this scene").
-- **Where you must only propose:** anything the author has already set. If a line looks
-  like a typo, a stray dash, or an awkward beat, it may be deliberate. **Flag it, query it,
-  wait.** Never silently "improve" it.
-- Chapters `01000001`–`01000005` are locked canonical prose: edit only on explicit,
-  specific instruction, and prefer queries over changes even then.
+What still holds:
 
-When in doubt, hand back the note and ask before altering a single word the author has set.
+- **The invocation is the authorisation.** Running `/edit` on a drafted chapter licenses
+  you to edit that chapter's prose directly, including lines the author has already
+  hand-set. Make the fix on the page.
+- **Serve the author's intent, not your taste.** Rewrite so the line does its job better,
+  in the author's voice, against the settled canon and the house style. Do not impose a
+  different style, flatten a deliberate rhythm, or invent new plot.
+- **Locked chapters still need a green light.** Chapters `01000001`–`01000005` are locked
+  canonical prose: edit them only when the author names them, and prefer queries even then.
+- **Big calls: edit *and* flag, never hide.** Apply line, copy and proof fixes freely. But
+  where a change alters meaning, touches canon, or overrides a choice that looks deliberate,
+  make the edit and log it in the hand-back with a one-line before → after so the author can
+  veto. Decisive, not secretive.
+- **The counterpart rule.** `/write` holds the opposite posture: it must never overwrite the
+  author's hand-corrected prose; it only adds. `/edit` revises, `/write` generates.
+
+When a change is a genuine coin-flip of taste, with no craft or canon reason to prefer
+yours, leave the author's line and note it. Everywhere else, edit.
 
 ## Step 1 — reload the control plane
 
@@ -107,49 +112,52 @@ Two rules govern every pass:
 
 If the author has not named a pass, state which level the target most needs and why (e.g.
 "ch6 is structurally sound but line-level; run a line edit, then the AI-tell pass"), then
-confirm before diving in.
+run it — say which you chose so the author can redirect.
 
-## Step 4 — identify the target and the pass; confirm
+## Step 4 — identify the target and the pass
 
 From `master-state.md` §5 and the argument passed to `/edit`, name the specific chapter or
 section under edit and the pass to run. State in one line what this edit is for and where
-it sits in the cascade. If the author named a passage to fix, treat only that passage as
-editable (Step 0).
+it sits in the cascade. If the author named a specific passage, focus there; otherwise the
+whole named chapter is in scope (Step 0).
 
-## Step 5 — run the pass: diagnose, then propose
+## Step 5 — run the pass: diagnose, then edit
 
-Run the chosen checklist from `craft/04`. Work as an editor, not a rewriter:
+Run the chosen checklist from `craft/04`. Work as an editor:
 
 - **Structural pass** — reverse-outline the target (one sentence per scene *as it is on the
   page*), then check each scene for goal, opposition, turn, and stakes, and each seam for
-  **therefore/but**, never "and then". Return an editorial note, not sentence edits.
+  **therefore/but**, never "and then". This pass returns an editorial note, not sentence
+  surgery: structural change is proposed to the author before any scene is cut or moved.
 - **Line edit** — run the hunts one at a time (`craft/04` §5): filter words (*saw, heard,
   felt, realised, watched, knew*), filler (*just, very, suddenly, began/started to, in
   order to*), earned adverbs, reflexive passive, weak *was/were*, told emotions, rhythm
   monotony, dialogue-tag hygiene, word echoes, overwriting. **For the AI-signature and
   empty-imagery sweep, dispatch the `/humanise` pass as a subagent** (the Agent tool): hand
   it the target passage, let it run detect → triage → rewrite against `style/07`, and have
-  it return a tagged **before → after** list plus counts; fold those into your hand-back.
-  Do not run that hunt inline — `/humanise` owns it, and it carries the same
-  propose-don't-overwrite law (Step 0), so it reports rather than silently rewriting unless
-  the author has authorised direct edits.
+  it return a tagged **before → after** list plus counts. Do not run that hunt inline —
+  `/humanise` owns it. It returns findings; you, running `/edit`, apply the ones that
+  improve the prose and fold the rest into the hand-back.
 - **Copyedit / consistency** — the full checklist against the style sheet and the bible:
   British English, name canon every instance, invented-term spelling and capitalisation,
   hyphenation, numbers, dialogue punctuation, diegetic-text treatment, timeline facts.
 - **Proofread** — literals only, read backwards; no re-editing.
 
-For anything the author has set (Step 0), deliver each change as a located **before →
-after** with a one-line reason, and mark genuine judgement calls as **queries** for the
-author. Apply edits directly only to raw draft or an explicitly-named passage.
+Apply line, copy and proof fixes on the page (Step 0). Where a change alters meaning,
+touches canon, or overrides a deliberate-looking choice, make the edit **and** log it in the
+hand-back as a located **before → after** with a one-line reason. Leave only genuine
+coin-flips of taste to the author as **queries**. Structural cuts and re-orderings are the
+exception: propose them first.
 
 ## Step 6 — hand back the editorial pass
 
-Close with the editor's deliverable, not a silent diff:
+Close with the editor's deliverable — the review of what you changed, not a request for
+permission to change it:
 
 - **The pass run** and its scope (which chapter, which level).
 - **Diagnosis** — the editorial note (structural) or the pass result (line/copy/proof).
-- **Located changes** — before → after with reasons; **queries** flagged separately for
-  the author to rule on.
+- **Changes applied** — the substantive before → after edits, with reasons; **queries**
+  flagged separately for the author to rule on.
 - **What you left untouched** of the author's hand-set prose, and why.
 - **Evidence** where a count settles it, e.g. the em-dash tally:
   `grep -o '—' chapters/<file>.md | wc -l` (near zero in narration; every survivor must be
@@ -158,11 +166,11 @@ Close with the editor's deliverable, not a silent diff:
   flag or scope change to `TODOS.md` and `beat-sheet.md`. Where an edit settles a canon
   fact, log it back to `characters/` / `worldbuilding/` / `dictionary/`.
 
-Apply accepted changes to the manuscript only when the author gives the go-ahead (or the
-invocation already authorised direct edits per Step 0). Commit or push only when the author
-asks.
+You apply the edits as part of the pass (Step 0); the hand-back is the review, not a request
+for permission. Structural cuts/re-orderings and pure coin-flips of taste are the only things
+held back as proposals. Commit or push only when the author asks.
 
 ARGUMENTS: optional — a chapter code, section, and/or the pass to run (e.g. `/edit ch6
 line`, `/edit ch7 consistency`, `/edit ch6 movement B — strip em dashes`). If the pass is
-omitted, diagnose which level the target needs and confirm. If the target is omitted, take
+omitted, diagnose which level the target needs and run it. If the target is omitted, take
 the next chapter needing edit from `master-state.md` §5.
