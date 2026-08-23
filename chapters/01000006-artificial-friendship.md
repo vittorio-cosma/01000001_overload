@@ -42,23 +42,25 @@ Kudras gestures vaguely at the streets below, where a few hundred bodies move th
 
 He turns back to Moses. "One man. An entire industry. Built on the thing this administration fears most: the unregulated editing of human consciousness."
 
-"But that isn't the point." His voice drops. "The drugs, the intrusions, the black-market empire — plenty of others were doing the same, on a smaller scale. He was among the worst of them, yes. What set him apart was what he did next."
+"But that isn't the point." His voice drops. "The drugs, the intrusions, the black-market empire — plenty of others were doing the same. He was among the worst of them, yes. What set him apart was what he did next."
 
 He lets it settle. "He found a way to cut himself off from the net. He printed a second layer of nanodust, injected it into his own blood, and used it to block the original particles — the ones that tie every human to the Mindframe. He rerouted his own mind onto a private server. Off-grid. Completely."
 
 Jack stares, working through the sheer impossibility of it. "He… he went dark? All the way? Is that even possible?"
 
-"Yes, and he went all the way in. And in doing so, he covered it tracks, faking his own death, so that the System would just process it as usual."
+"Yes, he went all the way in. And in doing so, he covered it tracks, faking his own death, so that the System would just process it as usual."
 
-Moses's mouth opens slightly.
+Moses's mouth opens slightly, his eyes squinting slightly, trying to grasp what his boss is telling him.
 
-"Standard protocol for a lost biological link," Kudras continues. "The Mindframe took his last backup and woke it in a fresh synthetic body. That copy — we called it the Decoy — went on to live an ordinary life, knowing exactly what it was. You see the trick? Two versions of the same man walk out of that moment into two separate lives. One official, in a synth body, out in the open, paying its taxes. The other hidden, off the grid, running on a private server of his own making."
+"Standard protocol for a lost biological link," Kudras continues. "The Mindframe took his last backup and woke it in a fresh synthetic body. That copy — a decoy — went on to live an ordinary life, knowing exactly what it was. You see the trick? Two versions of the same man walk out of that moment into two separate lives. One official, in a synth body, out in the open, paying its taxes. The other hidden, off the grid, running on a private server of his own making."
 
 "Years later, when we finally caught the biological Ward, the Decoy was investigated, charged, arrested. It's still serving time. Will be for a long while yet."
 
 Jack leans forward. "So — wait. Is that where the copies come from? He started duplicating himself?"
 
-"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes the link. The holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint.
+"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the Captain too: a move off-limits for any civilian, and even above his own clearance in any ordinary situation, but not for the general.
+
+Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
 
 He turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "The moment we did, something we hadn't planned for happened."
 
