@@ -70,8 +70,10 @@ Read these before editing. They are the ruling:
   copyedit style sheet, and the runnable checklists (a–d). This skill *runs* that method.
 - **`style/05-redraft-checklist.md`** — the per-chapter pass/fail gate. This is what a
   finished chapter must clear.
-- **`style/07-avoiding-ai-tells.md`** — the em-dash ruling and the AI-tell catalogue.
-  **The pass most easily skipped. Read it every time.**
+- **`style/07-avoiding-ai-tells.md`** — the em-dash ruling, the AI-tell catalogue, and the
+  empty-imagery family (§8). **The pass most easily skipped. Read it every time.** The
+  *operational* hunt (detect → triage → rewrite) is run by the **`/humanise`** skill,
+  which the line edit dispatches as a subagent (Step 5).
 - **`style/02-prose-mechanics-and-formatting.md`** — spelling, punctuation, dialogue,
   thoughts, UI text, rhythm: the copyedit reference.
 - **`style/04-naming-canon-and-terminology.md`** — name-as-signal law (Michael/Mike,
@@ -124,7 +126,13 @@ Run the chosen checklist from `craft/04`. Work as an editor, not a rewriter:
 - **Line edit** — run the hunts one at a time (`craft/04` §5): filter words (*saw, heard,
   felt, realised, watched, knew*), filler (*just, very, suddenly, began/started to, in
   order to*), earned adverbs, reflexive passive, weak *was/were*, told emotions, rhythm
-  monotony, dialogue-tag hygiene, word echoes, overwriting, and the AI tells.
+  monotony, dialogue-tag hygiene, word echoes, overwriting. **For the AI-signature and
+  empty-imagery sweep, dispatch the `/humanise` pass as a subagent** (the Agent tool): hand
+  it the target passage, let it run detect → triage → rewrite against `style/07`, and have
+  it return a tagged **before → after** list plus counts; fold those into your hand-back.
+  Do not run that hunt inline — `/humanise` owns it, and it carries the same
+  propose-don't-overwrite law (Step 0), so it reports rather than silently rewriting unless
+  the author has authorised direct edits.
 - **Copyedit / consistency** — the full checklist against the style sheet and the bible:
   British English, name canon every instance, invented-term spelling and capitalisation,
   hyphenation, numbers, dialogue punctuation, diegetic-text treatment, timeline facts.

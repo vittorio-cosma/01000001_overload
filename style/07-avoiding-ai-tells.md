@@ -74,6 +74,11 @@ Vary them; don't turn every dash into a comma. Two more points:
   matters too"*) and even paragraph lengths read as machine regularity. This is
   the same call as our **sentence-rhythm** rule (`02`): short then long, a
   fragment where it lands, deliberate asymmetry.
+- **Participial tails.** A sentence makes its point, then a trailing *-ing* clause
+  re-states it: *"…, underscoring how far they've drifted"*, *"…, highlighting what
+  is at stake."* It is the car alarm going off after the car is already stolen. Cut
+  everything after that comma; the sentence has already landed. (Watch *underscoring,
+  highlighting, emphasising, reflecting, signalling, showcasing, marking, cementing.*)
 
 ## 3. Words the model reaches for
 
@@ -144,7 +149,65 @@ Run this as one focused hunt during revision (it slots into the redraft gate,
 5. **"Tapestry"/"delve" words** — search; justify or replace each.
 6. **Hedges and boosters** — *often, arguably, fascinating, pivotal* — assert or cut.
 7. **Explaining the shown** — delete the sentence that restates the inferred.
+8. **Empty imagery** (§8) — the hollow gesture that stands in for substance
+   (*"turns the word over", "something shifts", "the words hang in the air"*).
+   Delete-test each; keep only what survives, and make it specific.
 
 **The single test — read it aloud.** Does a specific human being, with a point of
 view and something at stake, say this, here? If it sounds smooth, balanced, and
 unrisked, it will read as AI. Rough it up until it sounds like a person.
+
+## 8. Empty imagery — gesture that sounds meaningful and means nothing
+
+The most machine-proof tell is not a word or a mark; it is **hollow substance**. Strip
+every em dash and every "delve" and the prose still reads as AI if the sentences merely
+*gesture at* feeling without rendering it: a character "turns the word over", "something
+shifts between them", "the words hang in the air". These sound literary and carry no
+information. They are the prose equivalent of a knowing nod at nothing.
+
+The mechanism is **synthetic profundity**: fluent syntax wrapped around a vague gesture,
+so the line implies depth while stating no fact, image, or change. The model reaches for
+it because it is summarising *the feeling a reader might have* instead of building the
+scene that would cause it. This is the one tell no amount of word-swapping fixes; the cure
+is substance, not vocabulary.
+
+**Two tests, run on every suspect line:**
+
+- **Delete-test.** Cut the sentence. If the paragraph loses no concrete fact, image, or
+  change, it was empty. Leave it cut.
+- **Specify-test.** If it can't be cut, the gesture must become **specific**: one physical
+  action, one exact image, or one real thought that only *this* character in *this* scene
+  would have. Abstract → concrete, told → shown, generic → particular.
+
+The recurring patterns and the fix — name the change, give the thought, ground the sense:
+
+- *"He turns the word over, unsure what to do with it."* → give us the thought:
+  *"Coolaid," he repeats. A child's name for a poisoned drink.*
+- *"Something shifted between them."* → name the change: *He stops using her first name.*
+- *"The words hang in the air."* → cut it; react instead: *Jack looks at the door, not at
+  the General.*
+- *"A weight settled on his shoulders." / "the weight of it all."* → make the weight real:
+  *He reads the casualty list twice, then folds it into his pocket.*
+- *"Something tightened in her chest." / "a knot in his stomach."* → don't narrate the
+  organs; think instead: *She works it out: there is no version of tomorrow where they
+  both walk away.*
+- *"She says nothing for a long time." / "the silence stretched."* → give the silence
+  content: *She counts the ceiling tiles before she answers.*
+- *"He lets out a breath he didn't know he was holding."* → cut, or specify the release:
+  *His grip on the railing loosens, finger by finger.*
+- *"Their eyes met; something passed between them." / "a look that said everything."* →
+  make the look do something: *He looks at her, then at the exit. She nods.*
+- *"A wave of grief washed over her."* → *Her hand finds the chair before she decides to
+  sit.*
+- *"The world seemed to slow / stop." / "time stood still."* → slow the prose with one
+  detail: *The second hand on the clock has stopped between the four and the five.*
+- *"Something stirred inside him."* → name it: *He remembers the code his brother taught
+  him, and wants to use it.*
+- *A dropped aphorism — "Some doors, once opened, cannot be closed."* → delete. If a
+  character genuinely thinks in maxims, particularise it so it reveals *them*, not the
+  machine.
+
+**Guardrail (as at the top of this file).** This is not a ban on interiority, silence, or
+image. A silence with *content*, a gesture that carries a second truth the dialogue does
+not, the narrator's earned philosophical aside: all stay. The target is only the **empty**
+gesture — the one that survives deletion with nothing lost.
