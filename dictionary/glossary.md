@@ -170,7 +170,7 @@ architecture, "a Mindframe of one", built to manage the link between his biologi
 and his backups. It runs on his own hidden hardware, **mirrored redundantly across his
 hideouts and distant Brainfarms**, never in his skull. Its network address is **1001**
 (so the mind it hosts, Caine, is `MichaelWard1001`). The name is a joke: everyone drinks
-the System's *Kool-Aid* — accepts the Mindframe — so Mike brewed his own. Coolaid's war
+the System's *Kool-Aid* — accepts the Mindframe — so Mike brewed his own. Coolaid's collision
 with the Mindframe at Mike's capture spawns **the multitude**. *(See `../story-charter.md`
 §5.)*
 
@@ -178,11 +178,11 @@ with the Mindframe at Mike's capture spawns **the multitude**. *(See `../story-c
 The forced reconnection of a captured mind back onto the **Mindframe**. Mechanically, the
 CIS injects a **re-link nanodust layer** (L3) that blocks the offender's off-grid layer
 and reroutes the brain to the Mindframe. Because nanodust takes minutes to permeate, the
-old and new links briefly overlap — the window in which Mike's **reintegration** turned
-into the AI war. *(See `../story-charter.md` §5.)*
+old and new links briefly overlap — the window in which Mike's **reintegration** becomes the
+collision that spawns the multitude. *(See `../story-charter.md` §5.)*
 
 ### The Multitude
-The thousands of divergent copies of Michael Ward, spawned during the AI war at his
+The thousands of divergent copies of Michael Ward, spawned during the collision at his
 capture and held caged in separate **Mental Worlds** on the lunar **Brainfarm**. Not a
 deliberate creation: the Mindframe fixes identity by **one continuous link**, so when the CIS
 forced Mike back on-grid after years off it had to **re-acquire him cold** — and because

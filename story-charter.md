@@ -16,9 +16,9 @@
 ## Logline
 
 A downtrodden man with holes in his memory is really the solar system's greatest hacker.
-His forbidden act — running a second, living copy of himself, managed by a private AI he
-built — set that AI at war with the world-governing Mindframe when he was caught, and the
-war fragmented him into a multitude of exiled copies. When those minds crash back into his
+His forbidden act, running a second living copy of himself managed by a private AI he
+built, pitted that AI against the world-governing Mindframe when he was caught, and the
+collision fragmented him into a multitude of exiled copies. When those minds crash back into his
 body at once, he has to survive his own multitude and face a System that faithfully serves
 the majority yet has no place for anyone who steps outside it.
 
@@ -129,8 +129,8 @@ Carriers of the theme, to keep loaded:
 - **Caine's radicalism** — the minority pushed to extremism because the majority left no
   room.
 - **Mike's fate** — the individual a majority-aligned System has no room for: hunted for
-  what he *is*, caged in his own multitude, and left hollowed by the AI war his defiance
-  triggered. His memory loss is **accidental war-fallout, not a State mind-wipe** — the
+  what he *is*, caged in his own multitude, and left hollowed by the reintegration cascade his defiance
+  triggered. His memory loss is **accidental fallout of that cascade, not a State mind-wipe** — the
   System does not erase people (§3, §5); that quiet fact is what keeps the book from
   tipping into cartoon dystopia.
 
@@ -170,22 +170,22 @@ catastrophe rather than a mere crime, and why the copies are **imprisoned, not d
    believing him dead, reboots a lawful **citizen** synth (the *first* copy, its
    incriminating memories scrubbed by Coolaid) while the biological Mike lives on, hidden
    and off-grid.
-3. **The spiral (the AI war).** The biological Mike is finally caught. The CIS injects a
+3. **The spiral (the reintegration cascade).** The biological Mike is finally caught. The CIS injects a
    re-link layer that severs him from Coolaid and forces him back onto the Mindframe
    (**reintegration**). Because the nanodust needs minutes to permeate, both AIs briefly
-   share his brain — and in that window the war spawns the **multitude** (mechanics
+   share his brain — and in that window the cascade spawns the **multitude** (mechanics
    below): not a deliberate State act, but the collision of two machines each trying to
    preserve him. The System, vastly larger, wins: it cages the copies, and — as
-   *accidental* fallout of the fight over his brain — the biological Mike is left
+   *accidental* fallout of the fight over his brain, the biological Mike is left
    **hollowed and reset** to a small, compliant life.
 4. **The over-reaction (the theme).** The System goes far past normal treatment because
    Mike is exactly what a majority-aligned System cannot tolerate: an individual who
    made himself multiple, ungovernable, outside the collective.
 
-### The AI-war mechanics (the linchpin — resolved 2026-08-21; identity model refined 2026-08-22)
+### The reintegration cascade (the linchpin — resolved 2026-08-21; identity model refined 2026-08-22)
 
 This is the buried machinery the whole back half depends on. It rests on a single principle:
-**the nanodust link is the battlefield, and the two AIs fight over one biological brain.**
+**the nanodust link is the ground they contest, and the two AIs collide inside one biological brain.**
 
 **Coolaid — the private mini-Mindframe.** *Coolaid* is the official name of the AI Mike
 built to manage the link between his biological self and his backups: a **small-scale fork
@@ -307,7 +307,7 @@ is Coolaid's, from the blend of:
 - **(a) read/write collision** — in the window, the Mindframe *reading* the incriminating
   regions while Coolaid *erased* them tore those regions apart; and
 - **(c) Coolaid's protective purge** — the same evidence-scrub it once ran on the citizen
-  synth, which under war conditions was crude and took neighbouring memory with it.
+  synth, which in the chaos of the collision was crude and took neighbouring memory with it.
 
 So Mike's "reset to a compliant life" is **by-product, not policy** — two machines fighting
 over one brain, not a deliberate mind-wipe. Altering memory is taboo; the System would never.
@@ -332,11 +332,11 @@ through ch. 5 then lost coherence). Two content decisions are deferred to their 
 Council of Elders** (Thera/Philosopher/Observer/Guardian retired) — and the **specific
 issue** the climax rallies around (the System's monism). The structure below depends on neither.
 
-**The engine.** One man in three living pieces, at war with a System they want to *better*,
+**The engine.** One man in three living pieces, in conflict with a System they want to *better*,
 not destroy:
 
-- **Bio-Mike** — the biological "original", but the **emptiest** self (hollowed by the AI
-  war, memory full of holes). Legally the real Mike; existentially a shell.
+- **Bio-Mike** — the biological "original", but the **emptiest** self (hollowed by the
+  cascade, memory full of holes). Legally the real Mike; existentially a shell.
 - **Caine** — the off-grid insurance self: intact, competent, **the truer custodian of who
   Mike was meant to be**, and certain he is the *only* other self (wrong by thousands).
 - **Mina** — the exiled Elder, hiding in a therapy practice, still holding a secret key to
@@ -472,8 +472,8 @@ thought** — not on a hook. Book B continues the trilogy, but does not hang on 
   microcosm, and her sessions carry the post-truth theme.
 - **The mini-Mindframe / "Coolaid"** — promoted from a minor thread to the **central
   mechanism**: the private AI (a small-scale fork of the Mindframe's architecture, address
-  **1001**, mirrored redundantly across Mike's hideouts and distant Brainfarms) whose war
-  with the Mindframe spawns the multitude and forces the final recalibration. Name = the
+  **1001**, mirrored redundantly across Mike's hideouts and distant Brainfarms) whose
+  collision with the Mindframe spawns the multitude and forces the final recalibration. Name = the
   Kool-Aid joke (everyone drinks the System's; Mike brewed his own). Full mechanics in §5.
 - **The copies are a runaway replication artifact.** More copies exist than the batch
   freed by the lunar strike; the surplus is intended, and explains why the Arena crowd
@@ -481,10 +481,10 @@ thought** — not on a hook. Book B continues the trilogy, but does not hang on 
 
 ## 7. Open decisions (tracked in `TODOS.md`)
 
-### Resolved 2026-08-21 (the AI-war design session)
+### Resolved 2026-08-21 (the reintegration-cascade design session)
 
-- **AI-war mechanics — the blocking linchpin.** ✅ **Resolved** — see the new §5
-  subsection *"The AI-war mechanics"*: Coolaid, the four-layer nanodust stack, the
+- **Reintegration-cascade mechanics — the blocking linchpin.** ✅ **Resolved** — see the new §5
+  subsection *"The reintegration cascade"*: Coolaid, the four-layer nanodust stack, the
   death-reboot exploit, the permeation-window cascade, the identity-custodian spawn, the
   memory gradient, the accidental reset, and the copy taxonomy.
 - **2b — how the System zeroes in on Mike.** ✅ **Resolved** — Mike is invisible on the

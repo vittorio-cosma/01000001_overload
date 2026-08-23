@@ -12,10 +12,10 @@ Deferred backlog for the novel. The story's design law is
 > ground up (the story holds through ch. 5, then loses coherence). Several items below are
 > **old-plot artifacts** and have been **dropped** — they'll be re-derived, reassigned, or
 > discarded once the new arc's main moments are fixed. Only the resolved-and-canon mechanics
-> (AI-war mechanics, 2b, timeline, nanobot layers) survive intact.
+> (reintegration-cascade mechanics, 2b, timeline, nanobot layers) survive intact.
 
-- [x] **AI-war mechanics — the linchpin (dedicated session).** — **DONE (2026-08-21).**
-      Fully resolved in `story-charter.md` §5 (*The AI-war mechanics*): **Coolaid** = a
+- [x] **Reintegration-cascade mechanics — the linchpin (dedicated session).** — **DONE (2026-08-21).**
+      Fully resolved in `story-charter.md` §5 (*The reintegration cascade*): **Coolaid** = a
       private mini-Mindframe (fork of the Mindframe's architecture, address **1001**,
       mirrored across hideouts + distant Brainfarms); the **four-layer nanodust stack**
       (L1 Baptism → L2 off-grid/Coolaid → L3 CIS re-link/Mindframe → L4 Caine's emergency);
@@ -52,7 +52,7 @@ Deferred backlog for the novel. The story's design law is
       beneath and rerouting the link: **L1** Baptism link (→ Mindframe) · **L2** Mike's
       off-grid self-injection (→ Coolaid) · **L3** CIS re-link on arrest (→ Mindframe;
       *reintegration*) · **L4** Caine's present-day emergency layer. Permeation takes a few
-      minutes — the window in which the AI war happens. (`story-charter.md` §5.)
+      minutes — the window in which the reintegration collision happens. (`story-charter.md` §5.)
 - [x] **Fallen Elder identity** — **Resolved (2026-08-21) by the arc rebuild:** Mina IS the
       exiled Elder (the "fallen Elder"), and she is a central protagonist — the voice that carries
       the Act III broadcast to the majority. (Caste naming folded into its own session below.)
@@ -72,9 +72,10 @@ Deferred backlog for the novel. The story's design law is
       war.** Humanity's single Mindframe **accreted by organic drift** (no founding war). Retired
       the old *"The Great War: AI vs Connected Humans"* section in `ideas/03` and re-sourced the
       utilitarian streak to the **merger with machine cognition** (`ideas/01`, `ideas/03`). Bible
-      sweep clean — the only remaining `war` references are the **capture-era AI-war** (Coolaid vs
-      Mindframe, canon) and one *draft* ch.6 line ("interstellar war looming") that the ch.6
-      rewrite will clear. The climate near-extinction stays as world history, not the reason for
+      sweep clean. **Update 2026-08-23:** the capture-era event is no longer called a "war" either;
+      it is the **reintegration collision / cascade** (Coolaid and the Mindframe over one brain), per the
+      guardian-model framing in `story-charter.md` §5. The word `war` now survives only where it names
+      cut content (the old draft's "interstellar war" line, since removed). The climate near-extinction stays as world history, not the reason for
       the one mind.
 - [x] **Rework the influx (Caine re-directs the copies).** — **DONE (2026-08-21).** The
       lunar-Brainfarm strike destroys the copies' primary cores, but each **reroutes to a
@@ -138,7 +139,7 @@ broadcast**. Two content decisions were deferred to their own sessions:*
       crowd. Make it explicit on the page in the rewrite.
 - [x] **Did Caine know about the duplication?** Resolved: **unaware.** Caine is the
       **insurance self** — Coolaid's one deliberate copy, made *before* the arrest and sent
-      off-grid; the mass duplication is post-capture AI-war fallout. *(Refined 2026-08-21:
+      off-grid; the mass duplication is post-capture reintegration-collision fallout. *(Refined 2026-08-21:
       Caine is **not** "the first copy" — the lawful **citizen synth** from the staged death
       is; Caine is Mike's "number three".)*
 - [x] **Rebel-system name / Vega.** **Cut** — no interstellar systems; the whole

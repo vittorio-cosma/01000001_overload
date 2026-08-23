@@ -13,9 +13,9 @@
 
 *01000001 Overload* — a literary science-fiction novel by Vittorio Cosma (first book of
 a planned trilogy: `01000001`=A, `01000010`=B, `01000011`=C). A downtrodden man
-discovers he is the solar system's greatest hacker, whose forbidden act — running a
-second, living copy of himself, managed by a private mini-Mindframe — set his own AI at
-war with the world-governing Mindframe when he was caught, fragmenting him into a
+discovers he is the solar system's greatest hacker, whose forbidden act, running a
+second living copy of himself managed by a private mini-Mindframe, pitted his own AI
+against the world-governing Mindframe when he was caught, fragmenting him into a
 multitude of exiled copies. When those minds crash back into his body at once, he must
 survive his own multitude and reckon with a System that faithfully serves the majority
 yet crushes anyone outside it. The repo holds the manuscript (`chapters/`) and a story
@@ -27,8 +27,8 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Story charter defined** (this pass): the spine has been reset to a **minimalist
   science-fiction frame** — one technological assumption (a nanodust brain–machine
   interface); the immortality cure, interstellar travel / FTL, and aliens are **cut**.
-  The central conflict is now a private-AI-versus-Mindframe war that spawns the copies,
-  driven by the theme of the tyranny of the majority. See [`story-charter.md`](story-charter.md).
+  The central conflict is now a collision between Mike's private AI and the Mindframe that spawns
+  the copies, driven by the theme of the tyranny of the majority. See [`story-charter.md`](story-charter.md).
 - **Bible aligned to the charter** (this pass): character, worldbuilding, ideas,
   dictionary, style, and arc docs brought into line with the new vision. The
   **manuscript (`chapters/`) is deliberately left untouched** — it is a frozen draft,
@@ -37,7 +37,8 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Manuscript converted:** working draft split into per-chapter Markdown in `chapters/`
   (11 chapters + front matter); formatting preserved.
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
-  up against the new charter; the back half (6–12) is draft and awaits the rewrite.
+  up against the new charter; the back half (6–13) is redesigned and now being written, starting
+  with **ch.6 (Artificial Friendship)**.
 
 ## 3. Current Priorities (WIP for Next PIV Loops)
 
@@ -52,16 +53,31 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   outsider; the injection kills Mike alone (no cascade); the book **ends on a reflection, not a
   cliffhanger.** Map in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); design law in
   `story-charter.md` §5.
-- **Priority 2 — Write the back half (6–12) to the new map.** This is now the active work.
-  Chapters 6–12 are redesigned but unwritten; the old drafts are archived in
-  [`chapters/old-drafts/`](chapters/old-drafts/) to mine for lines and ideas. Two open questions
-  gate the writing: **who Meg is** (reconceive from scratch) and whether the **dangerous copies
+- **Priority 2 — Write the back half (6–13) to the new map. ✍️ ACTIVE (started 2026-08-23 with ch.6).**
+  Chapters 6–13 are redesigned; **ch.6 (Artificial Friendship) is being written** — the Kudras–Moses rooftop
+  explanation + Herrera parts-hunt, rebuilt from the old ch.6. The old drafts are archived in
+  [`chapters/old-drafts/`](chapters/old-drafts/) to mine for lines and ideas. Two open questions still
+  gate the later chapters: **who Meg is** (reconceive from scratch) and whether the **dangerous copies
   get a real showdown** (see `TODOS.md`).
 - **Priority 3 — Bible plant + cleanup.** Seed Coolaid / the nanodust layers / the multitude
   early enough in the prose to pay off. Fill the flagged empty character templates and glossary
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-08-23** — **Ch.6 reordered to the explanation; back half is now 13 chapters; writing begins
+  (session 7).** Structural correction: **Mike can only be *himself* after the tangled selves are
+  extracted**, so **"Mike Meets His Copy" moves to ch.8** (after "The Split"), and **ch.6 reverts to
+  the old draft's form** — the **Kudras–Moses rooftop explanation** of what happened (Ward's crimes →
+  off-grid on Coolaid → faked death / the Decoy → forced reintegration → the reintegration collision → the multitude),
+  followed by **Herrera's parts-hunt**, under the old draft's title **"Artificial Friendship."** The book now runs to **13
+  chapters** (`chapters/beat-sheet.md` reordered; from-end numbers shifted to −12…0). The Kudras
+  explanation of the multitude and the majority-morality theme are kept from the old draft (already
+  on-canon). **Also locked: the meteorite is 100% an accident.** The CIS's suspicion that the Fermi
+  Plains strike is connected to the abduction is a **red herring** (ch.5's locked prose already plants
+  the suspicion); ch.6 plays it straight but leaves Kudras unable to make it fit, and the debunk lands
+  later. **Cut** the old draft's interstellar-war line, the blanked "rebel system," and the
+  "farthest reaches of the galaxy" (→ intra-solar). Drafting in `chapters/01000006-artificial-friendship.md`.
 
 - **2026-08-22** — **Arc rebuilt backwards; ending corrected; old drafts archived (session 6).**
   The back half was redesigned by working **backwards from the ending**, one chapter at a time,
@@ -128,7 +144,7 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   minority) **dropped**; the "implanted prejudices against the Monks" idea **retired**. Two
   content decisions deferred to dedicated sessions: **caste naming** (now resolved) and the
   **specific climax issue** (`TODOS.md` → Arc-design sessions).
-- **2026-08-21** — **AI-war mechanics resolved (the linchpin).** Written into
+- **2026-08-21** — **Reintegration-cascade mechanics resolved (the linchpin).** Written into
   `story-charter.md` §5. **Coolaid** = Mike's private mini-Mindframe (a fork of the
   Mindframe's architecture, address **1001**, mirrored across hideouts + Brainfarms; name =
   the Kool-Aid joke). Four-layer **nanodust stack** (L1 Baptism → L2 off-grid/Coolaid → L3
@@ -153,7 +169,7 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   immortality cure, interstellar/FTL, and aliens cut; Mindframe = a live tap on the
   collective thought-stream extrapolating majority ethics; the taboo = running two
   concurrent instances of one mind (they drift into separate people you cannot delete);
-  the copies are an AI-war replication artifact; Ferguson reassigned as a second minority.
+  the copies are a reintegration-collision replication artifact; Ferguson reassigned as a second minority.
   Full detail in [`story-charter.md`](story-charter.md).
 - **2026-08-20** — **`chapters/` is a protected, frozen manuscript** during bible/vision
   work. It is edited only in a dedicated prose pass, not during charter alignment.
@@ -185,12 +201,13 @@ each session.*
 
 The spine has been reset to a minimalist science-fiction frame (charter): one technological
 assumption (a nanodust brain–machine interface); the immortality cure, interstellar / FTL,
-and aliens are cut; the central conflict is a private-AI-versus-Mindframe war that spawns
+and aliens are cut; the central conflict is a collision between Mike's private AI and the Mindframe that spawns
 the copies, driven by the tyranny of the majority. The bible is aligned; the manuscript
 (`chapters/`) is frozen this pass. Chapters 1–5 remain canonical and hold up against the
-charter; 6–12 are redesigned from scratch (old drafts archived) and await writing.
+charter; 6–13 are redesigned from scratch (old drafts archived) and the writing has begun — ch.6
+(*Artificial Friendship*) first. See the 2026-08-23 update below.
 
-**Update 2026-08-21 (AI-war design session).** The blocking **linchpin is resolved** and
+**Update 2026-08-21 (reintegration-cascade design session).** The blocking **linchpin is resolved** and
 written into `story-charter.md` §5 (Coolaid = private mini-Mindframe at address 1001; the
 four-layer nanodust stack; the death-reboot exploit → citizen synth; the permeation-window
 cascade in which the Mindframe, as identity custodian, spawns the caged multitude; the
@@ -251,11 +268,21 @@ kills Mike alone (**no cascade**); the book **ends on a reflection, not a cliffh
 Act III updated to match. Next: **write chapters 6→12**, gated on **who Meg is** and the
 **dangerous-copy showdown** question (`TODOS.md`).
 
+**Update 2026-08-23 (ch.6 reorder + writing begins — session 7).** Writing has started. A structural
+correction reshaped the back half: **Mike can only be *himself* after the tangled selves are extracted**,
+so "Mike Meets His Copy" moves to **after** the split (now **ch.8**), and **ch.6 reverts to the old
+draft's form** — the **Kudras–Moses rooftop explanation** of what happened, plus **Herrera's parts-hunt**
+(keeping the title **"Artificial Friendship"**). The book now runs to **13 chapters** (`chapters/beat-sheet.md` reordered).
+Also **locked: the meteorite is 100% an accident** — the CIS's "connection" between the Fermi Plains strike
+and the abduction is a **red herring**, consistent with ch.5's already-planted suspicion; the debunk lands
+later. Ch.6 prose is being drafted in `chapters/01000006-artificial-friendship.md`.
+
 ### Chapter status
 
-*Chapters 1–5 are canonical prose. Chapters 6–12 are redesigned (map in `chapters/beat-sheet.md`)
-but not yet written; the old drafts live in `chapters/old-drafts/` to mine. Titles for 6–12 are
-working titles.*
+*Chapters 1–5 are canonical prose. Chapters 6–13 are redesigned (map in `chapters/beat-sheet.md`)
+but not yet written; the old drafts live in `chapters/old-drafts/` to mine. Titles for 6–13 are
+working titles. **Reordered 2026-08-23:** ch.6 is now the Kudras–Moses explanation (old ch.6 form);
+"Mike Meets His Copy" moved to ch.8 (post-split); book runs to 13 chapters.*
 
 | # | Chapter (working title) | Status | Next action |
 |---|-------------------------|--------|-------------|
@@ -264,20 +291,21 @@ working titles.*
 | 3 | Therapy Session | ✅ | — |
 | 4 | New And Old | ✅ | — |
 | 5 | The Central Intelligence System | ✅ | — |
-| 6 | Mike Meets His Copy | ✍️ | Write: the two selves meet; plant Meg; police closing in |
-| 7 | The Split | ✍️ | Write: the mind-split; Caine discovers the multitude (midpoint) |
-| 8 | The Arena | ✍️ | Write: divided self at scale; dangerous copies; launch the Meg rescue |
-| 9 | Getting Meg Back | ✍️ | Write: the rescue; a dangerous copy interferes *(may split into two)* |
-| 10 | Mike And Caine Make Peace | ✍️ | Write: reconcile as one self; Mike decides to turn himself in |
-| 11 | Getting Ready | ✍️ | Write: Mina arms the broadcast (Fabiana scene); Mike readies |
-| 12 | The Second System | ✍️ | Write: turn-in → broadcast → the first rival → reflection *(may split)* |
+| 6 | Artificial Friendship | 🔧 | **In progress** — Kudras–Moses explanation + Herrera parts-hunt (rebuilt from old ch.6) |
+| 7 | The Split | ✍️ | Write: the mind-split; Caine discovers the multitude (midpoint); plant Meg |
+| 8 | Mike Meets His Copy | ✍️ | Write: post-split, Mike (now himself) meets Caine as an equal; deepen Meg |
+| 9 | The Arena | ✍️ | Write: divided self at scale; dangerous copies; launch the Meg rescue |
+| 10 | Getting Meg Back | ✍️ | Write: the rescue; a dangerous copy interferes *(may split into two)* |
+| 11 | Mike And Caine Make Peace | ✍️ | Write: reconcile as one self; Mike decides to turn himself in |
+| 12 | Getting Ready | ✍️ | Write: Mina arms the broadcast (Fabiana scene); Mike readies |
+| 13 | The Second System | ✍️ | Write: turn-in → broadcast → the first rival → reflection *(may split)* |
 
 ### Bible status
 
 | Area | Status | Notes |
 |------|--------|-------|
 | `story-charter.md` | ✅ built | The single source of the story's design |
-| `chapters/` | 🚧 in progress | 1–5 canonical; 6–12 redesigned but unwritten; old drafts in `old-drafts/`; map in `beat-sheet.md` |
+| `chapters/` | 🚧 in progress | 1–5 canonical; 6–13 redesigned; ch.6 being written; old drafts in `old-drafts/`; map in `beat-sheet.md` |
 | `characters/` | ✅ aligned | 13 files + index + `character-arcs.md`; Ferguson reassigned; some empty templates flagged |
 | `dictionary/` | ✅ aligned | Glossary; alien-life / interstellar entries cut; several ❓ stubs remain |
 | `worldbuilding/` | ✅ aligned | Intra-solar only; interstellar systems (Vega/Altair/Proxima) cut |
@@ -290,12 +318,13 @@ working titles.*
 - [x] **M0 — Repo & conversion.** GitHub; `.docx` → Markdown; build the story bible. *(2026-08-20)*
 - [x] **M1 — Story charter.** Reset the spine to one sci-fi assumption; cut immortality /
       interstellar / aliens; reframe the central conflict; align the bible. *(2026-08-20)*
-- [x] **M2 — Resolve the mechanics and the arc.** AI-war design **done (2026-08-21)**; the arc
+- [x] **M2 — Resolve the mechanics and the arc.** Reintegration-cascade design **done (2026-08-21)**; the arc
       **rebuilt backwards into a 12-chapter map (2026-08-22)** and the ending corrected (the
       second system; Mike lives; no cascade; reflection not cliffhanger). The old "story
       decisions" (Meg's husband, Mina's core, Ferguson) were dropped.
-- [ ] **M3 — Write the back half.** Write chapters 6–12 to the new map (they are redesigned from
+- [ ] **M3 — Write the back half.** Write chapters 6–13 to the new map (they are redesigned from
       scratch, not merely aligned), in the house voice, consistent with 1–5 and the charter.
+      **Started 2026-08-23 with ch.6 (Artificial Friendship).**
 - [ ] **M4 — First full manuscript.** Assemble a clean, consistent full draft.
 
 ### Updating this board (each session)
