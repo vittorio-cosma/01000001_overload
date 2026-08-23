@@ -29,8 +29,8 @@ Each tag names the **channel / layer** the content travels on:
 |------|---------------------------|
 | `<cbu>`   | All apps connected to the **CBU** (the body unit). |
 | `<ads>`   | Ads popping in. |
-| `<lan>`   | Messages to the **LAN** and local networks. |
-| `<slan>`  | Messages and all transmission over a **private, secured LAN** (a *secure* LAN). |
+| `<lan>`   | The general, always-on connection to the **wider net and the world** — the everyday link a core rides to reach everything around it. Severing it cuts the mind off from the world. |
+| `<slan>`  | A private, **secured direct connection** between two parties (a *secure* LAN) — the isolated link opened to reach one person alone. |
 | `<net>`   | Queries and visits to other servers on the **net**. |
 | `<alert>` | Intrusive alarms and public communications. |
 | `<strm>`  | A direct **stream of thought** — one mind streaming raw consciousness/memory into another (transmitted, not private). Long-form spelling `<stream>` also appears. |
@@ -104,6 +104,7 @@ from context.
 | `data` | `all` |
 | `target` | `highlight` |
 | `list` | `3sec`; `3min`; `3mon`; `3yr` (temporal limitations) |
+| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). |
 
 ### `ads` — advertisement output
 A specific kind of output for advertisement: `blbrd` (billboard); `vover` (voice
