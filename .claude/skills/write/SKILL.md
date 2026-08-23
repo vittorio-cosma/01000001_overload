@@ -1,14 +1,23 @@
 ---
 name: write
-description: Pre-flight before writing or redrafting a chapter of the novel "01000001 Overload". Reloads the control plane and the house style law, restates the hard constraints (em dashes to zero, no AI-tells, present tense, close third, British English), protects the user's hand-edited manuscript, then greenlights the next bit. Invoke with /write (optionally naming a chapter or section).
+description: Pre-flight before generating new prose for the novel "01000001 Overload" — drafting a chapter or redrafting a large portion from scratch. The counterpart to /edit — where /edit evaluates prose that already exists, /write brings new prose into being. Reloads the control plane and the house style law, restates the hard constraints (em dashes to zero, no AI-tells, present tense, close third, British English), protects the user's hand-edited manuscript, then greenlights the next bit. Invoke with /write (optionally naming a chapter or section).
 ---
 
 # /write — greenlight the next bit of *01000001 Overload*
 
-This is the repository's own writing gate. Run it **before** drafting or redrafting any
-prose in this book. Its job is to reload the rules we have already agreed and settled in
-the repo, restate the constraints that are easy to backslide on, protect anything the
-author has already hand-corrected, and then let the writing begin.
+This is the repository's own **writing** gate — the writer's desk. Run it **before**
+generating new prose: drafting a chapter, or redrafting a large portion from scratch. Its
+job is to reload the rules we have already agreed and settled in the repo, restate the
+constraints that are easy to backslide on, protect anything the author has already
+hand-corrected, and then let the writing begin.
+
+**Writer vs editor — which gate is this?** Use **`/write`** (here) to bring new prose into
+being: drafting, redrafting a large portion, discovering the story by adding words. Use
+**`/edit`** to work on prose that already exists: diagnosing structure, tightening lines,
+enforcing consistency, running the AI-tell and redraft passes as an editor. Generation and
+evaluation are different jobs (`craft/04` §2); doing both at once yields neither a good
+draft nor a good edit. `/write` generates; `/edit` evaluates. When a turn is really about
+improving text already on the page, stop and reach for `/edit`.
 
 This is a **creative writing** repository, not software. Ignore the global software
 workflow harness (`/plan`, `/implement`, Phase 4 QA). None of it applies here.
@@ -56,7 +65,8 @@ Read these before drafting. They are short and they are the ruling:
   the AI-tell catalogue. **This is the one most easily backslid on. Read it every time.**
 - **`style/05-redraft-checklist.md`** — the pass/fail gate for a finished chapter.
 - `style/03` (exposition), `style/04` (naming canon), `style/06` (in-world markup) as the
-  passage needs them. Craft principles and the editing method live in `craft/`.
+  passage needs them. Craft principles live in `craft/`; the editing *method* (`craft/04`)
+  is what **`/edit`** runs — a writing turn only needs the generative craft here.
 
 When `style/` and `craft/` seem to conflict, **`style/` wins** here.
 
@@ -100,21 +110,26 @@ preserve, keep it verbatim.
 Draft in the house voice. Mine `chapters/old-drafts/` for material but treat it as raw ore,
 not canon. Never overwrite the author's hand-edited prose (Step 0).
 
-## Step 6 — self-audit before handing back
+## Step 6 — light self-audit before handing back
 
-Before you say a draft is ready, run the AI-tell pass and the redraft gate:
+Generation and evaluation are separate jobs, so keep this pass light: a writer's sanity
+check on fresh prose, not a full edit. Catch the obvious tells and the drift; leave the
+deep multi-pass revision to **`/edit`**.
 
 - **Em-dash count:** `grep -o '—' chapters/<file>.md | wc -l`. In narration this should be
   near zero; every survivor must be interrupted dialogue.
 - **AI-tell hunt** (`style/07` §7): search for "not X, but Y", stacked tricolons, hollow
   rhetorical questions, aphoristic closers, "tapestry"/"delve" words, hedges/boosters.
-- **Redraft checklist** (`style/05`): voice, mechanics, worldbuilding, canon, continuity.
 - **Read the openings and closings aloud** for rhythm.
 - **Banned-drift scan:** no content that contradicts the settled canon (no interstellar /
   rebel-system / Great-War / immortality / alien material; timelines and ages as per the
   bible).
 - Update the **status board** (`master-state.md` §5) and, if scope changed, `TODOS.md` and
   `beat-sheet.md`.
+
+For the full redraft gate (`style/05`) and the line/copy/consistency passes, hand the
+finished draft to **`/edit`** — that is the editor's work, and doing it here mid-generation
+splits the writer's attention and weakens both.
 
 ## Output
 
