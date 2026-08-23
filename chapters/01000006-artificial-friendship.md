@@ -58,17 +58,17 @@ Moses's mouth opens slightly, his eyes squinting slightly, trying to grasp what 
 
 Jack leans forward. "So — wait. Is that where the copies come from? He started duplicating himself?"
 
-"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the Captain too: a move off-limits for any civilian, and even above his own clearance in any ordinary situation, but not for the general.
+"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the Captain too: a move off-limits for any civilian, and even above Jack's clearance in any ordinary situation, but not for the general.
 
 Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
 
-He turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "The moment we did, something we hadn't planned for happened."
+The General turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "The moment we did, something we hadn't planned for happened."
 
 He studies the captain, gauging how much to load on him. "Everyone reaches the net through the Mindframe. Correct?"
 
 Jack gives a small nod, brow furrowed.
 
-"Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture and ran it as his own interface. He even gave it a name." A thin, mirthless smile. "Coolaid."
+"Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture from the Mindframe itself and ran it as his own interface. He even gave it a name." A thin, mirthless smile. "Coolaid."
 
 Jack turns the word over, unsure what to do with it.
 
