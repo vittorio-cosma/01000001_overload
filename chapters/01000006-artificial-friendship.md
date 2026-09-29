@@ -73,7 +73,7 @@ Jack gives a small nod, brow furrowed.
 
 "Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture from the Mindframe itself and ran it as his own interface. He even gave it a name." A thin, mirthless smile. "Coolaid."
 
-**[a child's name]**, Jack thinks, for a copy of the machine that runs the world.
+*[a child's name]*, Jack thinks, for a copy of the machine that runs the world.
 
 "And the thing about a copy of the Mindframe, Jack, is that it isn't a passive echo. It's an agent in its own right. It keeps its reward function fed, and it comes with a few instincts baked into the simple fact of its existence — not lines of code you can edit out. It needs to survive. It needs to watch for threats to its survival. It needs to fear its competition. Threaten what it was built to protect, and it will do whatever it takes to protect it."
 
