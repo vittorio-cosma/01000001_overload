@@ -82,9 +82,11 @@ These are the constraints the author has explicitly called out. Restate them to 
    Trailing-off takes an ellipsis `…`, not a dash. (`style/07` §1.)
 2. **Minimise AI syntax and lingo.** No "not X, but Y" antithesis, no autopilot tricolons,
    no self-answered rhetorical questions, no fortune-cookie closers, no relentless
-   symmetry. Avoid the "tapestry"/"delve" word clusters and the copula dodge
-   (*serves as/stands as*). Cut hedges and boosters (*often, arguably, pivotal,
-   fascinating*). (`style/07` §2–§6.)
+   symmetry, no paratactic drumming (three or more short declarative sentences in a row
+   at similar lengths — the ad-copy cadence; a semicolon between two equal-weight clauses
+   does not fix it; vary the *architecture*, not just the length). Avoid the
+   "tapestry"/"delve" word clusters and the copula dodge (*serves as/stands as*). Cut
+   hedges and boosters (*often, arguably, pivotal, fascinating*). (`style/07` §2–§6.)
 3. **Present tense, close third, one POV per scene.** No head-hopping. Past tense only for
    a true flashback. (`style/01`.)
 4. **British English** throughout (colour, realise, centre, defence, grey, towards).

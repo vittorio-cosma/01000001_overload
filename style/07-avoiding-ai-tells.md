@@ -74,6 +74,20 @@ Vary them; don't turn every dash into a comma. Two more points:
   matters too"*) and even paragraph lengths read as machine regularity. This is
   the same call as our **sentence-rhythm** rule (`02`): short then long, a
   fragment where it lands, deliberate asymmetry.
+- **Paratactic drumming — the ad-copy cadence.** Three or more short declarative
+  sentences in a row at similar lengths, with no connective tissue between them.
+  Each hit lands at the same weight and spacing — a drum machine, not a voice:
+  *"But not today. The rooftop works alone. It has never once worked with a
+  witness."* The model chains bare declarations because constructing syntax that
+  shows how ideas relate is harder than listing them. The tell survives
+  punctuation changes: a semicolon joining two clauses of equal length and equal
+  weight is still symmetric and still reads as machine. The fix is not variety of
+  *length* but variety of *architecture* — subordinate clauses, relative clauses,
+  conjunctions that carry causation, contrast, or qualification, so the syntax
+  shows how the parts belong together rather than just that they follow each other.
+  > ✗ *But not today. The bridges are where they always are. None of it is helping.*
+  > ✓ *But not today; the Ward case has been sitting in him since the file was
+  > sealed, nine years ago, and this morning it finally comes out.*
 - **Participial tails.** A sentence makes its point, then a trailing *-ing* clause
   re-states it: *"…, underscoring how far they've drifted"*, *"…, highlighting what
   is at stake."* It is the car alarm going off after the car is already stolen. Cut
