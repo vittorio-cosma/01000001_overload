@@ -39,6 +39,8 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
   up against the new charter; the back half (6–13) is redesigned and now being written, starting
   with **ch.6 (Artificial Friendship)**.
+- **Ch.6 opening edited** (2026-10-09): Kudras–Moses rooftop scene reviewed and hand-edited through line 25 ("George," Moses says at last. "What happened, exactly?"). Jack's forehead-crease line and the Kudras-mechanism sentence landed; prose is clean to that point.
+- **Style rule added — paratactic drumming** (2026-10-09): `style/07-avoiding-ai-tells.md` §2 now names the ad-copy cadence (3+ short declarative sentences in a row at similar lengths) as a distinct tell; propagated to `/write` constraint #2 and global `/ai-slop-write` / `/ai-slop-review` skills.
 
 ## 3. Current Priorities (WIP for Next PIV Loops)
 
@@ -54,9 +56,9 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   cliffhanger.** Map in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); design law in
   `story-charter.md` §5.
 - **Priority 2 — Write the back half (6–13) to the new map. ✍️ ACTIVE (started 2026-08-23 with ch.6).**
-  Chapters 6–13 are redesigned; **ch.6 (Artificial Friendship) is being written** — the Kudras–Moses rooftop
-  explanation + Herrera parts-hunt, rebuilt from the old ch.6. The old drafts are archived in
-  [`chapters/old-drafts/`](chapters/old-drafts/) to mine for lines and ideas. Two open questions still
+  Chapters 6–13 are redesigned; **ch.6 (Artificial Friendship) in progress** — rooftop opening edited and
+  clean through line 25; remainder of the Kudras explanation + Herrera parts-hunt still to write/edit.
+  Old drafts archived in [`chapters/old-drafts/`](chapters/old-drafts/) to mine. Two open questions still
   gate the later chapters: **who Meg is** (reconceive from scratch) and whether the **dangerous copies
   get a real showdown** (see `TODOS.md`).
 - **Priority 3 — Bible plant + cleanup.** Seed Coolaid / the nanodust layers / the multitude
@@ -64,6 +66,13 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-10-09** — **Ch.6 rooftop opening edited; paratactic-drumming rule added to style system.**
+  Ch.6 prose reviewed and hand-edited through line 25 (Jack's forehead-crease line; Kudras mechanism
+  sentence; minor dialogue tweaks). New AI-tell rule — **paratactic drumming** (three or more short
+  declarative sentences in a row at similar lengths = ad-copy cadence; survives punctuation; fix is
+  architectural variety, not length variety) — added to `style/07` §2, `/write` constraint #2,
+  and global `/ai-slop-write` / `/ai-slop-review` skills. Committed on `main`.
 
 - **2026-08-23** — **Ch.6 reordered to the explanation; back half is now 13 chapters; writing begins
   (session 7).** Structural correction: **Mike can only be *himself* after the tangled selves are
