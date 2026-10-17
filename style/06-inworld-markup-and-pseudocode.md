@@ -50,6 +50,7 @@ is fixed here from how they behave in the text.
 | `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. | ch2 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `brit_accent_pk`. | ch9 |
+| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload names the granted file and classification tier. No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
 
 The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
 transmission); extend it as `<sys_…>` for other automated channels rather than coining
@@ -87,6 +88,7 @@ from context.
 | `data`   | A specific parameter: `date`; `measure`; `temperature`; `id` (identity); `accesslan`; `accessIoT`; `all`; `history`. |
 | `ip`     | `display`; `navto` (navigate to); `navprox` (navigate to proximity server); `#`. |
 | `poll`   | `instant`. |
+| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload names the subject and observer. Response comes back as `<sys_auth>`. |
 
 ### `output` — how the result is rendered
 | Group | Values |

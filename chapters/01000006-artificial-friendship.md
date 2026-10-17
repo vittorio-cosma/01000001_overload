@@ -1,8 +1,8 @@
 # 01000006: Artificial Friendship
 
-"Are you telling me we copied his array thousands of times?" Captain Jack Moses asks with disbelief.
+"Are you telling me Ward had a backup on the Fermi Planes?" Captain Jack Moses asks. "That makes no sense — he's a biological. Bios keep their copies on Earth."
 
-"No, not really," Director George Kudras replies. "But…"
+"Not a backup," Director George Kudras replies. "Not exactly. But…"
 
 They stand on the roof of the old metropolitan police headquarters, a stark concrete cube dwarfed by a forest of towers. Kudras leans heavily on the fence, forearms on the rail, his posture weighed down by something he can't quite set down. The rooftop is one of his few sanctuaries, the one place both bridges to Brooklyn are visible, though the Manhattan Bridge is little more than a faint silhouette in the haze.
 
@@ -24,39 +24,46 @@ The two men fall silent. Neither says it aloud, but the shape of what's hanging 
 
 "George," Moses says at last. "What happened, exactly?"
 
-Jack holds him with a hard, level gaze, and for a moment both men feel it again: the presence of the System in the space between them. Kudras is a part of the Central Intelligence System: a cog, a machine, but so much more. A colleague. A friend. A humanised piece of the whole, allowed its own decisions inside very hard limits. A piece of machinery, seemingly with its own emotions.
+Jack holds him with a hard, level gaze, and for a moment both men feel it again: the presence of the System in the space between them. Kudras is a part of the Central Intelligence System: a cog, a machine, but also so much more. A colleague. A friend. A humanised piece of the whole, allowed its own decisions inside very hard and defined limits. A piece of machinery with its own emotions.
+
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> Ward, Michael A. — case file — observer: Moses, J.G. </slan>
+
+<sys_auth output="confirm:approved;" style="priority:moderate;"> CLEARANCE GRANTED — WARD M.A. — eyes-only </sys_auth>
 
 "What I'm about to tell you is classified," Kudras says.
 
-He pulls up a picture. Michael. Mild, unremarkable, a little lost even in the still image.
+He pulls up a picture. Michael: mild, unremarkable, a little lost even in the still image.
 
 "Our friend here."
 
 "Michael Ward?"
 
-"Michael Ward. Yes." Kudras looks tired, dragging the words. "Not as harmless as he looks."
+"Michael Ward, yes." Kudras looks tired, dragging the words. "Not as harmless as he looks."
 
-He pauses, hands tightening on the rail. "Fifteen years ago, Ward wasn't just a brilliant systems architect. He was one of the most prolific criminals of his generation."
-
+He pauses. "Fifteen years ago, Ward wasn't just a brilliant systems architect. He was one of the most prolific criminals of his generation."
 "He didn't steal data and run the petty scams we clean up every day, Jack. He worked on the architecture of the mind itself. He was one of the biggest sources of mind-hacking malware in the world."
 
-Kudras gestures vaguely at the streets below, where a few hundred bodies move through the physical city while millions of minds roam the net from the safety of their armchairs.
+Kudras gestures vaguely at the streets below, where a few hundred bodies move through the physical city while millions of minds roam the net from the safety of their armchairs. 
 
-"And he didn't stop at breaking in. One of his most profitable lines was digital drugs — code that rewired the sensory cortex, bending perception, warping reality itself. He sold hallucinations and manufactured euphoria that never once touched the body. If you wanted unauthorised mods, or the one hacker who could do a job the System swore couldn't be done, his was the name you looked for in the dark."
+"And he didn't stop at breaking in. Some of his most profitable products were digital drugs — code that rewired the sensory cortex, bending perception, warping reality itself. He sold hallucinations and manufactured euphoria that never once touched the body. He went beyond hacking: if you wanted unauthorised mods, or the one hacker who could do a job the System swore couldn't be done, his was the name you looked for in the darkweb."
 
 He turns back to Moses. "One man. An entire industry. Built on the thing this administration fears most: the unregulated editing of human consciousness."
 
 "But that isn't the point." His voice drops. "The drugs, the intrusions, the black-market empire — plenty of others were doing the same. He was among the worst of them, yes. What set him apart was what he did next."
 
-He lets it settle. "He found a way to cut himself off from the net. He printed a second layer of nanodust, injected it into his own blood, and used it to block the original particles — the ones that tie every human to the Mindframe. He rerouted his own mind onto a private server. Off-grid. Completely."
+"He found a way to cut himself off from the net."
 
-Jack stares, working through the sheer impossibility of it. "He… he went dark? All the way? Is that even possible?"
+Kudras turns towards his captain. Jack's face is a few degrees beyond perplexity — the words have landed, but the meaning hasn't yet.
+
+"He printed a second layer of nanodust," George continues, "injected it into his own blood, and used it to block the original particles — the ones that tie every human to the Mindframe — then rerouted his own mind onto a private server. Off-grid. Completely."
+
+Jack stares, working through the sheer impossibility of it. "He… he went dark? All the way?" he stutters, "Is it... Is that even possible?"
 
 "Yes, he went all the way in. And in doing so, he covered his tracks, faking his own death, so that the System would just process it as usual."
 
 Moses's mouth opens, his eyes squinting slightly, trying to grasp what his boss is telling him.
 
-"Standard protocol for a lost biological link," Kudras continues. "The Mindframe took his last backup and woke it in a fresh synthetic body. That copy — the Decoy — went on to live an ordinary life, knowing exactly what it was. You see the trick? Two versions of the same man walk out of that moment into two separate lives. One official, in a synth body, out in the open, paying its taxes. The other hidden, off the grid, running on a private server of his own making."
+"He leveraged the standard protocol for a lost biological link." Kudras continues. "When he blocked the network connection, the Mindframe started its standard procedure in such cases: try to re-establish connection, triangulate, wait for the CBU to respond. When the window closed, it logged a biological fatality and took his last backup and woke it in a fresh synthetic body. That copy — the Decoy — went on to live an ordinary life, knowing exactly what it was. You see the trick? Two versions of the same man walk out of that moment into two separate lives. One official, in a synth body, out in the open, paying its taxes. The other hidden, off the grid, running on a private server of his own making."
 
 "Years later, when we finally caught the biological Ward, the Decoy was investigated, charged, arrested. It's still serving time. Will be for a long while yet."
 
@@ -69,37 +76,43 @@ Jack leans forward. "So — wait. Is that where the copies come from? He started
 
 Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
 
-The director turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "The moment we did, something we hadn't planned for happened."
+The director turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — it wasn't without its dangers, but we decided the best course of action was to injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "but the moment we did, something went wrong."
 
-He studies the captain, gauging how much to load on him. "Everyone reaches the net through the Mindframe. Correct?"
+He studies the disoriented captain, gauging how much to load on him. "Everyone reaches the net through the Mindframe. Correct?"
 
-Jack gives a small nod, brow furrowed.
+Jack gives a quick and small nod.
 
-"Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture from the Mindframe itself and ran it as his own interface. He even gave it a name." A thin, mirthless smile. "Coolaid."
+"Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture from the Mindframe itself and ran it as his own interface. He even gave it a name." A thin, mirthless smile surfaces on his severe face. "Coolaid."
 
 *[a child's name]*, Jack thinks, for a copy of the machine that runs the world.
 
-"And the thing about a copy of the Mindframe, Jack, is that it isn't a passive echo. It's an agent in its own right. It keeps its reward function fed, and it comes with a few instincts baked into the simple fact of its existence — not lines of code you can edit out. It needs to survive. It needs to watch for threats to its survival. It needs to fear its competition. Threaten what it was built to protect, and it will do whatever it takes to protect it."
+"A copy of the Mindframe doesn't sit still, Jack. It's a full system in its own right. It keeps its reward function fed, re-calibrates its own values, and comes with instincts no line of code can describe: survival, threat-detection, a chronic wariness of anything that could replace it. Threaten what it exists to protect, and it will do whatever it takes."
 
-He raises a finger, then lets it drop. "When we pulled Ward back onto the Mindframe, Coolaid fought to keep the one thing it existed for — him. Two machines, each certain it was saving the same man, tearing at his mind at the same time. I don't have the files on what happened in there; that part is sealed even to me. But Ward didn't come out of it as one person."
+He raises a finger, then lets it drop. "When we pulled Ward back onto the Mindframe, Coolaid fought to keep the one thing it existed for — him. Two machines, each certain it was saving the same man, tearing at his mind at the same time. I don't have access to the precise files; that part is sealed even to me. But Ward's mind didn't come out of it unscathed."
 
 "That's why we're dealing with a swarm of Wards now," he says. "Not one copy. Thousands. Scattered and caged."
 
 Stillness.
 
-The truth sealed in those files was stranger than any confession. No one had set out to copy Michael at all. When the CIS forced him back onto the Mindframe, severing the private architecture he had hidden behind for years, the two systems fought over his brain in the minutes it took the link to seat itself: Coolaid scrubbing the evidence from his neurons, the Mindframe reading each altered state as a new person and dutifully preserving it. By the time the connection settled, thousands of Michaels had spilled across the Brainfarms, each snapshot a fraction different from the last: a gradient of half-emptied men, the earliest still carrying what Michael had done, the last of them scoured almost clean.
+When the CIS forced him back onto the Mindframe, severing the private architecture he had hidden behind for years, the two systems fought over his brain in the minutes it took the nanodust to settle: Coolaid scrubbing the evidence from his neurons, backing each state up before erasing it; the Mindframe reading each altered state as a new person and dutifully preserving it. By the time the connection settled, thousands of Michaels had spilled across the Brainfarms, each snapshot a fraction different from the last: a gradient of half-emptied men, the earliest still carrying what Michael had done, the last of them scoured almost clean.
 
-It was a catastrophe of the System's own making and none of its intending. It could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were minds now, each one legally alive. So it did the only thing its nature allowed: it kept them, sealing every copy into a separate world, isolated from one another and from everything outside. For the original, biological Michael, what followed was quieter: the last of the incriminating memory stripped away, his behaviour reshaped for a compliant return, leaving him the emptiest of them all.
+It was a catastrophe of the System's own making and none of its intending. "Before we knew it, the Brainfarms were logging new minds: first hundreds, then thousands. The mindframe could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were separate minds now, each one legally alive. So it did the only thing it could: it kept them, sealing every copy into a separate virtual world, isolated from one another and from everything outside - each of them thinking they were the true and only Micheal Ward."
 
-"And the white bot that took him today," Jack says slowly, working it out aloud, "that's not just a machine. That's a piece of Michael Ward that got away."
+Jack feels the floor tilt under him. He says nothing for a moment. Thousands of men, each sealed in his own world, each believing himself to be the only one. *[How many years? How many lives?]*
 
-"Probably," Kudras says, flat.
+"And what about the biological Ward?"
 
-Jack feels the floor tilt under him. All those hours reading the bot's movements, predicting its next step. And all along he'd been hunting a man: a ghost of the most brilliant criminal mind in decades, who had already walked out of the System once and had, it seemed, found a way to do it again.
+"For the original, biological Michael, what followed was quieter: Coolaid stripped away the last of his incriminating memories, leaving him the emptiest of them all."
+
+"And the white bot that took him today," Jack says slowly, working it out aloud, "that's not just a machine... That's a piece of Michael Ward that got away."
+
+"Probably." Kudras says, flat.
+
+All those hours reading the bot's movements, predicting its next step. And all along he'd been hunting a man: a ghost of one of the most brilliant criminal minds in decades, who had already walked out of the System once and had, it seemed, found a way to do it again.
 
 He forces a breath. "Making copies of a person's mind," he says, steadier now. "That's not just invasive, George. It's monstrous. Doesn't it break every ethical line the Mindframe was built on? How is that justice?"
 
-Kudras leans back, his synthetic eyes catching the cold light of the sky. "Justice?" There is something almost melancholy in it. "The System isn't built for justice, Jack. It's built to reflect what people believe justice is — right now, this minute, whatever the majority feels is right. And in this one case, the stakes were judged higher than the codes we broke to manage it."
+Kudras leans back, his synthetic eyes catching the cold light of the sky. "Justice?" he whispers, with something almost melancholy in it. "The System isn't built for justice, Jack. It's built to reflect what people believe justice is — right now, this minute, whatever the majority feels is right. And in this one case, the stakes were higher than the codes we broke to manage it."
 
 "Codes." Jack's fists tighten. "You're talking about a man's mind. Cut up and filed like evidence. Do you hear yourself?"
 
@@ -107,17 +120,15 @@ Kudras leans back, his synthetic eyes catching the cold light of the sky. "Justi
 
 Jack steps closer. "Then where's the line, George? How far does it go?"
 
-The director doesn't flinch. "There is no fixed line. It moves — with the times, with the circumstances. What if this had saved a child?" He presses. "What if it were ten children? A hundred?"
+The director doesn't flinch. "There is no fixed line. It moves — with the times, with the circumstances. Is it right to erase a mind that has drifted so much from its original that it could very well be considered as a new mind?" He presses. "Is it right to release copies of the same person — as dissimilar as they might be — in the real world? What would that cause to the general population? What about publicising this story and having people trying to emulate him? How many more incidents like this one are we prepared to accept? Heck, even encourage it if we were to make this public?"
 
 Jack's outrage grinds against the flat pragmatism laid in front of him, and to his discomfort he finds a part of himself reassured: that's surely what happened, some terrible arithmetic that came out this way. Even so, the reasoning leaves a residue he can't wipe off. A small doubt opens about the System he has sworn to serve.
 
-Kudras watches it land. "Four hundred years ago," he says quietly, "this man wouldn't have been arrested at all. We took all manner of things into our heads back then and called it an ordinary evening. People changed their minds about it. That's all. And when enough of them change, the law changes with them — and it never once asks the ones already locked up whether they'd like to be let out."
-
-He is quiet for a moment. Then: "There's one more thing. The strike on the Fermi Planes this morning — the Brainfarm on the far side of the Moon." He turns to look Moses in the eye. "That facility held his cores. Ward's copies. It was them the swarm destroyed."
+Kudras watches it taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. Not his backup, Jack."
 
 "Eh?" Jack blinks.
 
-"His cores, Jack. The ones we caged. Gone, in the same few hours he was taken."
+"His cores. The ones we caged. Gone, in the same few hours he was taken. We are not sure exactly what is happening, but the footage we have of him today... that man is in pain."
 
 Moses pushes slowly off the rail, mouth slightly open, chasing the implication. "George — that's… that's not good."
 
