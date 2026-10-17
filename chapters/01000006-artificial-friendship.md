@@ -1,6 +1,6 @@
 # 01000006: Artificial Friendship
 
-"Are you telling me Ward had a backup on the Fermi Planes?" Captain Jack Moses asks. "That makes no sense — he's a biological. Bios keep their copies on Earth."
+"Are you telling me Ward had a backup on the Fermi Planes?" Captain Jack Moses asks. "That makes no sense — he's a biological. Bios keep their copy on Earth."
 
 "Not a backup," Director George Kudras replies. "Not exactly. But…"
 
