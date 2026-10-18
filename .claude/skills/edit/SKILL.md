@@ -36,6 +36,13 @@ What still holds:
 - **Serve the author's intent, not your taste.** Rewrite so the line does its job better,
   in the author's voice, against the settled canon and the house style. Do not impose a
   different style, flatten a deliberate rhythm, or invent new plot.
+- **Never change meaning when fixing form.** A copyedit fixes grammar, spelling, and
+  punctuation — it does not substitute the author's technical or narrative content with a
+  paraphrase. "Their backups lose connection and redundancies are wiped" and "their cores
+  are destroyed" are different mechanisms. When the author writes specific technical
+  language — even if it sounds awkward — correct the *form* (typos, grammar) and leave the
+  *meaning* exactly as written. If the meaning genuinely cannot be preserved through a
+  grammatical fix, flag it as a query rather than substituting your own version.
 - **Locked chapters still need a green light.** Chapters `01000001`–`01000005` are locked
   canonical prose: edit them only when the author names them, and prefer queries even then.
 - **Big calls: edit *and* flag, never hide.** Apply line, copy and proof fixes freely. But

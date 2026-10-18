@@ -39,7 +39,7 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
   up against the new charter; the back half (6–13) is redesigned and now being written, starting
   with **ch.6 (Artificial Friendship)**.
-- **Ch.6 major rework complete through line 136** (2026-10-17): Kudras–Moses rooftop scene reworked in full from line 25 onward. Opening question restructured for internal consistency (Jack now asks about the Fermi Planes — public news — rather than classified copies he had no clearance to know; "Not a backup" at the close loops back to that question). CIS clearance pseudocode added (lines 29–31); new markup constructs `query="auth:classify;"` and `<sys_auth>` registered in `style/06`. Emotional beat written at line 101 (Jack processing the cascade revelation). Multiple line edits throughout: cascade paragraph, Coolaid instincts, biological Ward sentence, Kudras ethical speech, "one more thing" passage. Numerous proof fixes. **Next session starts at line 137.**
+- **Ch.6 Kudras–Moses scene complete through line 172** (2026-10-17/18): Full rooftop scene from the opening through the "Find it" closer is now clean. Session 2026-10-17 covered lines 1–136 (opening continuity fix, CIS clearance pseudocode, emotional beat, line edits). Session 2026-10-18 covered lines 137–172: sync-hypothesis exchange; resonance-threshold pseudocode (`<slan>` query to CIS directed to Jack's core + `<sys_log>` DATA INSUFFICIENT/NO MODEL with narrative beat); "At least one got out" line edited; "That bot" scene closer tightened. `style/06` extended with `<sys_log>` data-gap pattern and `core="ip:jack;"` usage noted. `/edit` skill updated with "never change meaning when fixing form" rule. **Next session starts at line 173 (Herrera parts-hunt).**
 - **Style rule added — paratactic drumming** (2026-10-09): `style/07-avoiding-ai-tells.md` §2 now names the ad-copy cadence (3+ short declarative sentences in a row at similar lengths) as a distinct tell; propagated to `/write` constraint #2 and global `/ai-slop-write` / `/ai-slop-review` skills.
 
 ## 3. Current Priorities (WIP for Next PIV Loops)
@@ -66,6 +66,9 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-10-18** — **Ch.6 lines 137–172 edited; resonance-threshold pseudocode; style/06 data-gap pattern; /edit skill rule added.**
+  Sync-hypothesis exchange (lines 137–143) confirmed clean. New pseudocode at lines 140–145: `<slan target="IP:CIS;" query="est:prob; est:measure;" src="data:file;" core="ip:jack;" output="fov:fixed;">` queries the CIS for the resonance threshold; `<sys_log>` returns `[resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL`; narrative beat "The two lines sit fixed in the air between them" grounds the visual overlay. "At least one got out" line rewritten (capability profile: skill set + unreachable network + fifteen years to plan). "That bot" closer tightened (cut "I think" / "really"; fixed "We'd better"). `style/06` `<sys_log>` entry extended with data-gap pattern and ch6 added to "Seen in." `/edit` skill updated: **Never change meaning when fixing form** rule added to Step 0. **Next session: line 173 (Herrera parts-hunt).**
 
 - **2026-10-17** — **Ch.6 major rework through line 136; opening continuity fixed; style/06 extended.**
   The Kudras–Moses rooftop scene was reworked in full from line 25. Key changes: (1) **Opening continuity fix** — Jack's original first line asked about "thousands of copies" before the CIS clearance was granted, which was logically impossible. New opening has Jack asking about the Fermi Planes (public news); Kudras replies "Not a backup — not exactly"; the "one more thing" close loops back with "Not his backup, Jack / His cores." (2) **CIS clearance pseudocode** added at lines 29–31 (`query="auth:classify;"` and `<sys_auth output="confirm:approved;">`); both constructs registered in `style/06` with grammar notes. (3) **Emotional beat** at line 101 — Jack's reaction to the cascade revelation. (4) Multiple line edits: cascade paragraph, Coolaid instincts, biological Ward sentence, Kudras ethical speech. (5) Numerous proof fixes throughout. **Next session: line 137 onward.** Committed on `main`.
@@ -303,7 +306,7 @@ working titles. **Reordered 2026-08-23:** ch.6 is now the Kudras–Moses explana
 | 3 | Therapy Session | ✅ | — |
 | 4 | New And Old | ✅ | — |
 | 5 | The Central Intelligence System | ✅ | — |
-| 6 | Artificial Friendship | 🔧 | **In progress** — clean through line 136; next session from line 137 (Jack–Kudras ethical debate + Herrera parts-hunt) |
+| 6 | Artificial Friendship | 🔧 | **In progress** — Kudras–Moses scene clean through line 172; next session from line 173 (Herrera parts-hunt) |
 | 7 | The Split | ✍️ | Write: the mind-split; Caine discovers the multitude (midpoint); plant Meg |
 | 8 | Mike Meets His Copy | ✍️ | Write: post-split, Mike (now himself) meets Caine as an equal; deepen Meg |
 | 9 | The Arena | ✍️ | Write: divided self at scale; dangerous copies; launch the Meg rescue |

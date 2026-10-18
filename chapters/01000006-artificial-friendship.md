@@ -134,17 +134,37 @@ Moses pushes slowly off the rail, mouth slightly open, chasing the implication. 
 
 "No."
 
-"Then it's obvious, isn't it? The two are connected. The rock hits the farm where his copies are stored, his body goes into distress, and within the hour a bot we can't trace lifts him off the street." He drags in a breath, marshalling it. "With everything else in play here, a clean coincidence would be… no. It doesn't happen."
+"George." Moses turns to face him. "They all came from the same individual, the same base brain patterns. If their backups lose connection, and all redundancies are wiped out at the same time — could there be a link back to him? Are their neural arrays close enough to create some kind of resonance?"
 
-Kudras holds the captain's gaze a long moment, grave, saying nothing at first. When he answers, his voice is careful. "That's what I keep circling back to. And I can't make it fit." He shakes his head slowly. "To arrange that, someone would have to steer a swarm of debris across the system and drop it on one facility on the far side of the Moon, to the hour, without a single monitor flagging it in advance. If anyone alive could do that, we would be facing something far larger than one runaway hacker." He exhales. "I don't know, Jack. It still doesn't sit right. But we prepare for the worst either way."
+Kudras is still for a moment. "In theory — yes. The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
 
-And there was no plan. The swarm had come out of the dark on its own indifferent arc and had happened, by pure chance, to fall on the rock that held the caged Wards. But the System is built to find intent, not accident; it can model a conspiracy far more readily than it can accept a coincidence of that size, and so it would spend its strength chasing a shadow that had never been there.
+<slan target="IP:CIS;" query="est:prob; est:measure;" src="data:file;" core="ip:jack;" output="fov:fixed;"> resonance threshold — nanodust sync — Ward M.A. cascade </slan>
+
+<sys_log> [resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL </sys_log>
+
+The two lines sit fixed in the air between them, overlaid on the grey sky.
+
+He shakes his head.
+
+Jack looks at the floating diagnostic, than turns to him and says: "What about that bot? Whoever sent it knew about the sync, or at least suspected it. Either way, they knew ahead of us and moved before we did."
+
+"It's possible," Kudras says. "But there might be a simpler explanation." Jack looks back at him, waiting. "They just needed to keep tabs on him — set up monitoring, watch for any distress in his body or mind, and if anything went wrong, come to the rescue. They wouldn't need to know what was happening. Only that he needed help."
+
+Jack stares at him. *[How many more?]* "How many copies did we actually get, George? All of them?"
+
+The silence that follows is its own answer.
+
+"The ones we could account for," Kudras says. "The cascade was chaotic. We logged everything created during the reintegration, but what he may have hidden away before we reached him — that we can't know."
+
+"It looks at least one got out." Jack keeps his voice level. "A copy with the full skill set of a criminal hacker, running on a network the System cannot touch — and fifteen years to plan every move."
+
+Kudras says nothing.
 
 The two stand a while longer, watching the restless sky over the city.
 
-"That bot," Kudras says at last. "The bot is what bothers me most. I think it's the key to all of it. Find it, and we'll know what we're really dealing with."
+"That bot," Kudras says at last. "It's the key to all of it. Find it, and we'll know what we're dealing with."
 
-"Then we'd better find the damned thing," Moses says, pushing off toward the stairs.
+"We'd better find the damned thing," Moses says, pushing off toward the stairs.
 
 "You have every officer in the city," Kudras says. "Find it."
 
