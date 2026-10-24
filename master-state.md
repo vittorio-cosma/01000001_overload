@@ -39,7 +39,8 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
   up against the new charter; the back half (6–13) is redesigned and now being written, starting
   with **ch.6 (Artificial Friendship)**.
-- **Ch.6 Kudras–Moses scene complete through line 172** (2026-10-17/18): Full rooftop scene from the opening through the "Find it" closer is now clean. Session 2026-10-17 covered lines 1–136 (opening continuity fix, CIS clearance pseudocode, emotional beat, line edits). Session 2026-10-18 covered lines 137–172: sync-hypothesis exchange; resonance-threshold pseudocode (`<slan>` query to CIS directed to Jack's core + `<sys_log>` DATA INSUFFICIENT/NO MODEL with narrative beat); "At least one got out" line edited; "That bot" scene closer tightened. `style/06` extended with `<sys_log>` data-gap pattern and `core="ip:jack;"` usage noted. `/edit` skill updated with "never change meaning when fixing form" rule. **Next session starts at line 173 (Herrera parts-hunt).**
+- **Ch.6 Kudras–Moses scene complete through line 172** (2026-10-17/18): Full rooftop scene from the opening through the "Find it" closer is now clean. Session 2026-10-17 covered lines 1–136 (opening continuity fix, CIS clearance pseudocode, emotional beat, line edits). Session 2026-10-18 covered lines 137–172: sync-hypothesis exchange; resonance-threshold pseudocode; `style/06` data-gap pattern; `/edit` skill updated with "never change meaning when fixing form" rule.
+- **Ch.6 Herrera section drafted and partially edited** (2026-10-24): Moses transition paragraph added between the two halves (lines 171–173). Herrera entry rewritten — bot-movement-as-tell insight; walk-back description; lift paragraph with twelve-second callback. Office paragraph tightened. Moses dramatic irony added: rooftop knowledge surfaces via interiority (*[Ward. Or one of them.]*) and his held stillness while the room reacts. Bot-as-furniture worldbuilding fix applied — officer's objection corrected (bot hides in plain sight as machinery; android would read as a person on Earth). `/ai-slop-review` skill updated: Rewrite option now proposes 3 alternatives. **Herrera section (lines 183–211) still needs further work — bot/android logic may need more passes; parts-hunt closing unedited.**
 - **Style rule added — paratactic drumming** (2026-10-09): `style/07-avoiding-ai-tells.md` §2 now names the ad-copy cadence (3+ short declarative sentences in a row at similar lengths) as a distinct tell; propagated to `/write` constraint #2 and global `/ai-slop-write` / `/ai-slop-review` skills.
 
 ## 3. Current Priorities (WIP for Next PIV Loops)
@@ -56,16 +57,19 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   cliffhanger.** Map in [`chapters/beat-sheet.md`](chapters/beat-sheet.md); design law in
   `story-charter.md` §5.
 - **Priority 2 — Write the back half (6–13) to the new map. ✍️ ACTIVE (started 2026-08-23 with ch.6).**
-  Chapters 6–13 are redesigned; **ch.6 (Artificial Friendship) in progress** — rooftop opening edited and
-  clean through line 25; remainder of the Kudras explanation + Herrera parts-hunt still to write/edit.
-  Old drafts archived in [`chapters/old-drafts/`](chapters/old-drafts/) to mine. Two open questions still
-  gate the later chapters: **who Meg is** (reconceive from scratch) and whether the **dangerous copies
-  get a real showdown** (see `TODOS.md`).
+  Chapters 6–13 are redesigned; **ch.6 (Artificial Friendship) in progress** — rooftop scene clean through
+  line 172; Herrera section drafted through line 211 but needs further editing passes (bot/android logic,
+  parts-hunt closing). Old drafts archived in [`chapters/old-drafts/`](chapters/old-drafts/) to mine. Two
+  open questions still gate the later chapters: **who Meg is** (reconceive from scratch) and whether the
+  **dangerous copies get a real showdown** (see `TODOS.md`).
 - **Priority 3 — Bible plant + cleanup.** Seed Coolaid / the nanodust layers / the multitude
   early enough in the prose to pay off. Fill the flagged empty character templates and glossary
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-10-24** — **Ch.6 Herrera section (lines 173–211) drafted and partially edited; worldbuilding fix applied.**
+  Moses transition paragraph added. Herrera entry rewritten around the bot-movement-as-human-tell insight. Moses dramatic irony (*[Ward. Or one of them.]*) planted. Officer's objection corrected: the disguise is social camouflage (a bot on Earth is furniture; an android reads as a person). `/ai-slop-review` Rewrite option updated to propose 3 alternatives. **Herrera section still needs further work — bot/android logic and parts-hunt closing (lines 201–211) unedited.**
 
 - **2026-10-18** — **Ch.6 lines 137–172 edited; resonance-threshold pseudocode; style/06 data-gap pattern; /edit skill rule added.**
   Sync-hypothesis exchange (lines 137–143) confirmed clean. New pseudocode at lines 140–145: `<slan target="IP:CIS;" query="est:prob; est:measure;" src="data:file;" core="ip:jack;" output="fov:fixed;">` queries the CIS for the resonance threshold; `<sys_log>` returns `[resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL`; narrative beat "The two lines sit fixed in the air between them" grounds the visual overlay. "At least one got out" line rewritten (capability profile: skill set + unreachable network + fifteen years to plan). "That bot" closer tightened (cut "I think" / "really"; fixed "We'd better"). `style/06` `<sys_log>` entry extended with data-gap pattern and ch6 added to "Seen in." `/edit` skill updated: **Never change meaning when fixing form** rule added to Step 0. **Next session: line 173 (Herrera parts-hunt).**
