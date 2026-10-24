@@ -170,11 +170,13 @@ The two stand a while longer, watching the restless sky over the city.
 
 ---
 
-Lieutenant Hanna Herrera reaches the precinct with a certainty she can't yet prove.
+Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
-She'd felt it on the walk back, watching a workbot move with too much grace for a script: the same wrongness that had run through every gesture of the white bot. By the time the doors part for her, the thought has hardened into something she is ready to say out loud.
+She'd felt it on the walk back, watching a workbot cross the intersection ahead of her: smooth, unhesitating, committed to its line before it had taken the first step. The white bot had moved nothing like that. It had paused for just a fraction of a second for no real reason, slowed a half-step for a discoloured patch on the kerb, turned its head a half-beat before the rest of it followed — the small redundant corrections of a nervous system that had been learning the world since childhood in a biological body.
 
-The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces lit by projections only they can see, fingers twitching through interfaces, chasing feeds into dead ends. The whole room has the look of a machine running on its last reserves.
+The lift takes twelve seconds. She counts them without meaning to, still running back through it: the adjusted stride, the unnecessary glance, each small correction a bot would never make. When the floor opens out she doesn't stop at her desk, doesn't hang her jacket. She takes the room in a single sweep until she finds Moses.
+
+The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine running flat out, half its parts worn past repair.
 
 "I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
 
