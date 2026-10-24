@@ -170,7 +170,7 @@ The two stand a while longer, watching the restless sky over the city.
 
 ---
 
-Moses rides the lift down alone. Twelve seconds that pass in an instand, his head still going through Kudras revelations. When the doors open onto the floor he stands in the gap for a moment, a few agents hesitate to enter and wait until he finally exits, then moves to his desk without looking at anyone.
+Moses rides the lift down alone. Twelve seconds that pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap for a moment; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
 
 Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
@@ -182,17 +182,23 @@ The office is quietly frantic. Wide desks cluster across the floor; her colleagu
 
 "I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
 
-Moses looks up from across the room. "Meaning what?"
+Moses looks up. He is the only one in the room who doesn't look confused.
+
+"Meaning what?"
 
 "Meaning the white bot is the man we're looking for." She lets them catch up. "Nobody took control of it. Nobody's piloting it from a basement. The bot *is* him."
 
-A stunned quiet spreads across the desks.
+Around the floor, heads lift. A few of her colleagues set down what they were doing. Moses stays where he is.
 
-"Why the hell would anyone weld their core into a bot?" one of the officers says. "Limited neural terminations. Barely any sense of touch. No real feeling to speak of—"
+"Why a bot?" one of the officers says. "If you're going off-grid, an android body gets you the same thing — you can still go dark in a synth form."
 
-"Exactly," Herrera says, arms folded. "Which is why nobody would ever think to look for a human mind inside one." She shrugs. "And if you live your whole life online, what do you actually lose? You can pipe in any sensation you want. He traded a body that feels for a body that can't be traced. For a man who plans every move years ahead, that isn't madness. It's a bargain."
+"Not on Earth," Herrera says. "An android reads as a person. People talk to it, report it, ask it what it's doing here. A bot?" She gestures at the floor below them. "This city runs on bots. Carrying packages, cleaning streets, moving freight. Nobody talks to them, nobody looks at them twice." She opens her hands. "He hid in the one body this whole city treats as furniture. Off-grid, no signal, completely invisible — and we spent all morning looking for someone behind it instead of inside it."
 
-Moses holds her eye for a moment, and something in his face concedes the point before he does. He has seen her proven right too many times.
+Moses holds her eye for longer than the question needs. It isn't that he doubts her. It's that Kudras spent forty minutes on that roof explaining exactly the kind of man who would think to do this, and now Herrera has arrived at the same place from the street up, knowing none of it. He'd been hoping, somewhere in the lift on the way down, that the two things might not connect.
+
+They connect.
+
+*[Ward. Or one of them.]*
 
 "All right," he says, turning to the room. "We stop chasing the connection, because there isn't one to find. The bot itself is the evidence. It's custom — every panel, every joint, built for this. Somebody machined those parts. Somebody sold them."
 
