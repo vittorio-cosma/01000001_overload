@@ -170,6 +170,8 @@ The two stand a while longer, watching the restless sky over the city.
 
 ---
 
+Moses rides the lift down alone. Twelve seconds that pass in an instand, his head still going through Kudras revelations. When the doors open onto the floor he stands in the gap for a moment, a few agents hesitate to enter and wait until he finally exits, then moves to his desk without looking at anyone.
+
 Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
 She'd felt it on the walk back, watching a workbot cross the intersection ahead of her: smooth, unhesitating, committed to its line before it had taken the first step. The white bot had moved nothing like that. It had paused for just a fraction of a second for no real reason, slowed a half-step for a discoloured patch on the kerb, turned its head a half-beat before the rest of it followed — the small redundant corrections of a nervous system that had been learning the world since childhood in a biological body.
