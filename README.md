@@ -1,14 +1,6 @@
 # 01000001 · Overload
 
-A literary science-fiction novel by **Vittorio Cosma** — first book of a planned
-trilogy (`01000001`=A, `01000010`=B, `01000011`=C).
-
-> A downtrodden man with holes in his memory is really the solar system's greatest
-> hacker, whose forbidden act — running a second, living copy of himself — set his own AI
-> at war with the world-governing Mindframe and fragmented him into a multitude of exiled
-> copies. When those minds crash back into his body at once, he has to survive his own
-> multitude, and face a System that serves the majority yet has no place for anyone outside
-> it.
+A literary science-fiction novel by **Vittorio Cosma** 
 
 This repository holds the **manuscript** and a complete **story bible**. The `.docx`
 files in `old files/` are the original archive; everything else is the editable,
