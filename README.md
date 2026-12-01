@@ -2,9 +2,7 @@
 
 A literary science-fiction novel by **Vittorio Cosma** 
 
-This repository holds the **manuscript** and a complete **story bible**. The `.docx`
-files in `old files/` are the original archive; everything else is the editable,
-Markdown source of truth.
+This repository holds the **manuscript** and a complete **story bible**. 
 
 ## Map of the project
 
