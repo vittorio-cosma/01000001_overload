@@ -10,6 +10,10 @@ export const story = {
   description:
     "A near-future novel of an overloaded, AI-saturated world — read it, and feel it.",
 
+  /** Canonical production URL (no trailing slash). Used for metadata, Open
+   *  Graph, sitemap, and robots. A fork changes this to its own domain. */
+  url: "https://01000001-overload.com",
+
   /** Where the manuscript Markdown lives, relative to this web app's root. */
   contentDir: "../chapters",
 

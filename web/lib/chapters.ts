@@ -103,3 +103,25 @@ export function getFrontMatter(): string | null {
   if (!fs.existsSync(p)) return null;
   return fs.readFileSync(p, "utf8");
 }
+
+/**
+ * A plain-text excerpt for metadata (page/OG descriptions, social cards).
+ * Strips Markdown and the manuscript's in-world markup down to readable prose,
+ * then trims to `max` characters on a word boundary. Never mutates the source.
+ */
+export function excerpt(markdown: string, max = 160): string {
+  const text = markdown
+    .replace(/^﻿/, "")
+    .replace(/```[\s\S]*?```/g, " ") // fenced code
+    .replace(/<[^>]+>/g, " ") // html / in-world tags
+    .replace(/!\[[^\]]*\]\([^)]*\)/g, " ") // images
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1") // links → text
+    .replace(/[#>*_`~]/g, " ") // md punctuation
+    .replace(/\r?\n+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+  if (text.length <= max) return text;
+  const cut = text.slice(0, max);
+  const lastSpace = cut.lastIndexOf(" ");
+  return (lastSpace > max * 0.6 ? cut.slice(0, lastSpace) : cut).trimEnd() + "…";
+}

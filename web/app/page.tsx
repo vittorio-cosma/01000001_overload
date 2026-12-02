@@ -3,6 +3,7 @@ import { getChapters, getFrontMatter } from "@/lib/chapters";
 import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ContinueReading } from "@/components/continue-reading";
+import { TocProgress } from "@/components/toc-progress";
 
 function epigraphOf(front: string | null): string | null {
   if (!front) return null;
@@ -42,13 +43,14 @@ export default function Home() {
 
       <nav className="toc" aria-label="Chapters">
         {chapters.map((c) => (
-          <Link key={c.slug} href={`/read/${c.slug}`}>
+          <Link key={c.slug} href={`/read/${c.slug}`} data-slug={c.slug}>
             <span className="n">{String(c.order).padStart(2, "0")}</span>
             <span className="t">{c.title}</span>
             <span className="meta">{c.minutes} min</span>
           </Link>
         ))}
       </nav>
+      <TocProgress />
     </main>
   );
 }

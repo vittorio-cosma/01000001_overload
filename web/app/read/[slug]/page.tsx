@@ -1,7 +1,8 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { getChapter, getChapterSlugs } from "@/lib/chapters";
+import { excerpt, getChapter, getChapterSlugs } from "@/lib/chapters";
+import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
 
@@ -18,7 +19,26 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const loaded = getChapter(slug);
-  return { title: loaded ? loaded.chapter.title : "Chapter" };
+  if (!loaded) return { title: "Chapter" };
+  const { chapter, body } = loaded;
+  const description = excerpt(body);
+  const url = `/read/${slug}`;
+  return {
+    title: chapter.title,
+    description,
+    alternates: { canonical: url },
+    openGraph: {
+      type: "article",
+      title: `${chapter.title} · ${story.title}`,
+      description,
+      url,
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${chapter.title} · ${story.title}`,
+      description,
+    },
+  };
 }
 
 export default async function ChapterPage({

@@ -50,12 +50,18 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
   const [resume, setResume] = useState<number | null>(null);
   const resumeRef = useRef<number | null>(null);
   const ticking = useRef(false);
+  const panelRef = useRef<HTMLDivElement>(null);
+  const aaRef = useRef<HTMLButtonElement>(null);
 
   // Hydrate settings + resume position from storage (client only).
   useEffect(() => {
     try {
-      const saved = { ...DEFAULTS, ...JSON.parse(localStorage.getItem(KEY) || "{}") };
+      const raw = JSON.parse(localStorage.getItem(KEY) || "{}");
+      const saved = { ...DEFAULTS, ...raw };
       saved.fs = Number(saved.fs) || DEFAULTS.fs;
+      // With no saved theme, the boot script may have chosen one from the OS
+      // colour scheme — read it back so the panel highlights the real theme.
+      if (!raw.theme) saved.theme = document.documentElement.dataset.theme || DEFAULTS.theme;
       setSettings(saved);
     } catch {}
     try {
@@ -84,6 +90,11 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
     });
   }, []);
 
+  const closePanel = useCallback(() => {
+    setOpen(false);
+    aaRef.current?.focus();
+  }, []);
+
   // Scroll → progress hairline + persisted position.
   useEffect(() => {
     const onScroll = () => {
@@ -110,6 +121,26 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
   }, [slug, label]);
+
+  // Panel: focus on open, close on Escape or a tap/click outside.
+  useEffect(() => {
+    if (!open) return;
+    panelRef.current?.focus();
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") closePanel();
+    };
+    const onDown = (e: PointerEvent) => {
+      const t = e.target as Node;
+      if (panelRef.current?.contains(t) || aaRef.current?.contains(t)) return;
+      closePanel();
+    };
+    document.addEventListener("keydown", onKey);
+    document.addEventListener("pointerdown", onDown);
+    return () => {
+      document.removeEventListener("keydown", onKey);
+      document.removeEventListener("pointerdown", onDown);
+    };
+  }, [open, closePanel]);
 
   const doResume = () => {
     const r = resumeRef.current;
@@ -144,6 +175,7 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
             {pct}%
           </span>
           <button
+            ref={aaRef}
             className="ctl aa"
             aria-expanded={open}
             aria-label="Reading settings"
@@ -163,7 +195,13 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
       </header>
 
       {open && (
-        <div className="panel" role="dialog" aria-label="Reading settings">
+        <div
+          className="panel"
+          role="dialog"
+          aria-label="Reading settings"
+          ref={panelRef}
+          tabIndex={-1}
+        >
           <h3>Theme</h3>
           <div className="row">
             {THEMES.map((t) => (
