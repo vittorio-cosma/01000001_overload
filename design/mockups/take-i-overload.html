@@ -355,10 +355,95 @@
   html[data-mode="faraday"] .ann .chip{opacity:0 !important;transform:translateY(4px) !important}
   html[data-mode="faraday"] .ann > .w{border-bottom-color:transparent !important;color:inherit !important}
 
-  footer.foot{max-width:var(--measure);margin:0 auto;display:flex;align-items:center;justify-content:space-between;
-    gap:12px;padding:0 var(--gutter) calc(22px + env(safe-area-inset-bottom));
-    font-family:var(--mono);font-size:12px;color:var(--soft)}
-  footer .pct{letter-spacing:.06em;color:var(--accent)}
+  /* ============================================================
+     END-OF-CHAPTER PAGER — the zero-chrome fallback. Always here,
+     no tap needed: ‹ Prev · Contents · Next ›. The "next unit" link
+     best practice. Prev is disabled on chapter one.
+     ============================================================ */
+  .endnote{max-width:var(--measure);margin:0 auto;text-align:center;
+    font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);
+    padding:0 var(--gutter);margin-bottom:1.6rem}
+  .endnote .pct{color:var(--accent)}
+  nav.pager{max-width:var(--measure);margin:0 auto;display:flex;align-items:stretch;gap:10px;
+    padding:0 var(--gutter) calc(10vh + env(safe-area-inset-bottom))}
+  nav.pager a{flex:1;display:flex;flex-direction:column;justify-content:center;gap:5px;
+    min-height:64px;padding:14px 16px;border:1px solid var(--rule);border-radius:12px;
+    text-decoration:none;color:var(--ink);font-family:var(--serif);
+    transition:border-color .2s ease,background .2s ease}
+  nav.pager a:hover{border-color:var(--accent-line)}
+  nav.pager a:active{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+  nav.pager .dir{font:400 9.5px/1 var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--soft)}
+  nav.pager .ti{font-size:15px;line-height:1.15}
+  nav.pager a.next{text-align:right;align-items:flex-end}
+  nav.pager a.toc{flex:0 0 auto;align-items:center;justify-content:center;min-width:56px;color:var(--accent)}
+  nav.pager a.toc .ico{font-size:20px}
+  nav.pager a[aria-disabled="true"]{opacity:.32;pointer-events:none}
+
+  /* ============================================================
+     NAV — how readers move. On PHONE the controls live in a bottom
+     DOCK (the thumb zone, bottom 30-40%); on tablet/desktop they sit
+     in the top-right cluster. Vertical scroll is the page-turn —
+     there is NO horizontal swipe (that stays the browser's Back).
+     ============================================================ */
+  nav.dock{position:fixed;left:0;right:0;bottom:0;z-index:82;display:none;flex-direction:column;
+    padding:0 max(8px,env(safe-area-inset-left)) max(6px,env(safe-area-inset-bottom)) max(8px,env(safe-area-inset-right));
+    background:linear-gradient(0deg,var(--bg) 72%,transparent);
+    transition:transform .28s ease}
+  nav.dock .scrub{height:4px;margin:7px 4px 6px;border-radius:3px;position:relative;cursor:pointer;
+    background:color-mix(in srgb,var(--rule) 65%,transparent);touch-action:none}
+  nav.dock .scrub .fill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:3px;
+    background:linear-gradient(90deg,var(--accent),var(--accent-line));box-shadow:0 0 6px var(--accent-wash)}
+  nav.dock .row2{display:flex;align-items:stretch;gap:4px}
+  nav.dock button{flex:1;min-height:52px;min-width:48px;display:inline-flex;flex-direction:column;
+    align-items:center;justify-content:center;gap:3px;cursor:pointer;
+    color:var(--ink);background:transparent;border:0;border-radius:11px}
+  nav.dock button .ico{font-size:18px;line-height:1;color:var(--accent)}
+  nav.dock button .ico.aa{font-family:var(--serif);font-size:17px}
+  nav.dock button .lbl{font:400 9px/1 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+  nav.dock button:active{background:color-mix(in srgb,var(--ink) 8%,transparent)}
+  nav.dock button[disabled]{opacity:.3;pointer-events:none}
+  nav.dock button[aria-pressed="true"] .lbl{color:var(--accent)}
+
+  /* ============================================================
+     CONTENTS SHEET — the chapter hub + Home. A bottom sheet on
+     phone (thumb-reachable), an anchored popover on tablet/desktop.
+     Reachable in BOTH modes; carries the per-chapter progress.
+     ============================================================ */
+  .sheet{position:fixed;inset:0;z-index:92;display:none}
+  .sheet.open{display:block}
+  .sheet .scrim{position:absolute;inset:0;background:color-mix(in srgb,#000 48%,transparent);
+    -webkit-backdrop-filter:blur(2px);backdrop-filter:blur(2px)}
+  .sheet .card{position:absolute;left:0;right:0;bottom:0;max-height:82vh;overflow-y:auto;
+    background:var(--bg);border-top:1px solid var(--rule);border-radius:18px 18px 0 0;
+    padding:8px 14px calc(16px + env(safe-area-inset-bottom));
+    box-shadow:0 -24px 70px color-mix(in srgb,#000 55%,transparent)}
+  .sheet .grab{width:38px;height:4px;border-radius:2px;background:var(--rule);margin:8px auto 10px}
+  .sheet h3{font:400 10px/1 var(--mono);letter-spacing:.2em;text-transform:uppercase;color:var(--soft);
+    margin:6px 4px 8px}
+  .toc{list-style:none;margin:0;padding:0}
+  .toc a{display:flex;align-items:baseline;gap:12px;text-decoration:none;color:var(--ink);
+    padding:12px 8px;border-radius:10px;min-height:48px;border-bottom:1px solid color-mix(in srgb,var(--rule) 55%,transparent)}
+  .toc li:last-child a{border-bottom:0}
+  .toc a:hover{background:color-mix(in srgb,var(--ink) 6%,transparent)}
+  .toc a[aria-current="true"]{background:var(--accent-wash)}
+  .toc .n{font:400 11px/1.4 var(--mono);color:var(--accent);flex:none;width:2.2em;text-align:right}
+  .toc .t{font-family:var(--serif);font-size:16px;flex:1;line-height:1.25}
+  .toc .meta{font:400 9.5px/1.4 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--soft);flex:none}
+  .toc a.home{color:var(--accent);font-family:var(--mono)}
+  .toc a.home .t{font-family:var(--mono);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+  /* per-chapter progress underline (reused from the live app's TocProgress idea) */
+  .toc a .t{position:relative}
+  .toc a[data-read] .t::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;
+    background:var(--rule);border-radius:1px}
+  .toc a[data-read] .t::before{content:"";position:absolute;left:0;bottom:-3px;height:2px;z-index:1;
+    width:var(--read,0%);background:var(--accent);border-radius:1px}
+  .toc a[data-read="done"] .meta::after{content:" ✓";color:var(--accent)}
+
+  /* chrome hide — tap or scroll-down tucks the bars away (phone); scroll-up
+     or tap brings them back. Progress hairline always stays. */
+  header.bar,nav.dock{transition:transform .28s ease}
+  html[data-chrome="hidden"] header.bar{transform:translateY(-104%)}
+  html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
 
   /* ---- responsive: frame thins to edge marks, never crowds prose ---- */
   @media (max-width:560px){
@@ -377,9 +462,35 @@
     html[data-mode="immersive"] .ann.seen .chip{opacity:.9;transform:none}
     main{padding-top:calc(44px + 4vh)}
   }
+  /* ---- PHONE: nav moves to the bottom dock (thumb zone) ---- */
+  @media (max-width:640px){
+    nav.dock{display:flex}
+    header.bar .ctl-group{display:none}         /* controls live in the dock instead */
+    header.bar{padding-top:max(7px,env(safe-area-inset-top))}
+    /* Aa panel opens as a bottom sheet, sitting above the dock */
+    .panel{top:auto;bottom:calc(74px + env(safe-area-inset-bottom));right:8px;left:8px;width:auto;
+      max-height:min(60vh,440px)}
+    /* keep the end-pager clear of the dock */
+    nav.pager{padding-bottom:calc(8vh + 78px + env(safe-area-inset-bottom))}
+    /* lift the ambient HUD bottom read-outs above the dock */
+    .gauge{bottom:96px}
+    .readout.bl{bottom:100px}
+  }
   @media (max-width:420px){
-    .ctl-group button.ctl .state{display:none}
-    .panel{right:8px;left:8px;width:auto}
+    .panel .row.pals{grid-template-columns:1fr}
+  }
+
+  /* ---- TABLET / DESKTOP: Contents is an anchored popover, not a sheet ---- */
+  @media (min-width:641px){
+    .sheet .scrim{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+    .sheet .card{left:auto;right:12px;bottom:auto;top:56px;width:min(360px,calc(100vw - 24px));
+      max-height:calc(100vh - 80px);border:1px solid var(--rule);border-radius:16px;
+      box-shadow:0 24px 70px color-mix(in srgb,#000 45%,transparent)}
+    .sheet .grab{display:none}
+  }
+  /* ---- iPad / wide: don't stretch the measure; the margins breathe ---- */
+  @media (min-width:900px){
+    html[data-width="normal"]{--measure:40rem}
   }
 
   /* reduced motion — hard stop (and skip the boot) */
@@ -401,9 +512,10 @@
   <header class="bar">
     <span class="wordmark"><span class="dot"></span><span class="sys" id="wmSys">MINDFRAME</span>&nbsp;· <span class="num" id="wmNum">rdr#01000001</span></span>
     <div class="ctl-group" role="group" aria-label="Reader controls">
-      <button class="ctl aa" id="btnAa" aria-expanded="false" aria-controls="panel" aria-label="Reading settings">Aa</button>
-      <button class="ctl" id="btnMode" aria-pressed="true" aria-label="Toggle Faraday or Immersive mode">
-        <span class="ico">◎</span><span class="state" id="modeTxt">Immersive</span>
+      <button class="ctl" data-act="toc" aria-haspopup="dialog" aria-expanded="false" aria-label="Contents"><span class="ico">☰</span></button>
+      <button class="ctl aa" data-act="aa" aria-expanded="false" aria-controls="panel" aria-label="Reading settings">Aa</button>
+      <button class="ctl" data-act="mode" aria-pressed="true" aria-label="Toggle Faraday or Immersive mode">
+        <span class="ico">◎</span><span class="state js-modetxt">Immersive</span>
       </button>
     </div>
   </header>
@@ -512,10 +624,43 @@
     <span class="tote-note">— <b>EAT SHIT</b> —</span>
   </main>
 
-  <footer class="foot">
-    <span>end of chapter one</span>
-    <span class="pct" id="pct">0%</span>
-  </footer>
+  <!-- END-OF-CHAPTER PAGER — zero-chrome nav, always present -->
+  <div class="endnote">end of chapter one · <span class="pct" id="pct">0%</span></div>
+  <nav class="pager" aria-label="Chapter navigation">
+    <a class="prev" href="#" data-act="go"><span class="dir">‹ Previous</span><span class="ti">Front matter</span></a>
+    <a class="toc" href="#contents" data-act="toc" aria-label="Open contents"><span class="ico">☰</span><span class="dir">Contents</span></a>
+    <a class="next" href="#" data-act="go"><span class="dir">Next ›</span><span class="ti">Meteorite Strike</span></a>
+  </nav>
+
+  <!-- BOTTOM DOCK — phone thumb-zone controls (hidden ≥641px) -->
+  <nav class="dock" aria-label="Reader navigation">
+    <div class="scrub" id="scrub" role="progressbar" aria-label="Reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0"><span class="fill" id="scrubFill"></span></div>
+    <div class="row2">
+      <button data-act="toc" aria-haspopup="dialog" aria-expanded="false"><span class="ico">☰</span><span class="lbl">Contents</span></button>
+      <button data-act="go" aria-label="Previous chapter"><span class="ico">‹</span><span class="lbl">Prev</span></button>
+      <button data-act="go" aria-label="Next chapter"><span class="ico">›</span><span class="lbl">Next</span></button>
+      <button data-act="aa" aria-expanded="false" aria-controls="panel"><span class="ico aa">Aa</span><span class="lbl">Reading</span></button>
+      <button data-act="mode" aria-pressed="true"><span class="ico">◎</span><span class="lbl js-modetxt">Immersive</span></button>
+    </div>
+  </nav>
+
+  <!-- CONTENTS SHEET — chapter hub + Home (bottom sheet on phone, popover on wide) -->
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-label="Contents" hidden>
+    <div class="scrim" data-act="toc-close"></div>
+    <div class="card">
+      <div class="grab"></div>
+      <h3>Contents</h3>
+      <ul class="toc">
+        <li><a class="home" href="#" data-act="go"><span class="n">↑</span><span class="t">Cover · all chapters</span><span class="meta">home</span></a></li>
+        <li><a href="#" aria-current="true" data-act="go" id="tocHere" data-read="reading" style="--read:0%"><span class="n">01</span><span class="t">A Monotonous Life</span><span class="meta" id="tocHereMeta">reading</span></a></li>
+        <li><a href="#" data-act="go"><span class="n">02</span><span class="t">Meteorite Strike</span><span class="meta"></span></a></li>
+        <li><a href="#" data-act="go"><span class="n">03</span><span class="t">Therapy Session</span><span class="meta"></span></a></li>
+        <li><a href="#" data-act="go"><span class="n">04</span><span class="t">New And Old</span><span class="meta"></span></a></li>
+        <li><a href="#" data-act="go"><span class="n">05</span><span class="t">The Central Intelligence System</span><span class="meta"></span></a></li>
+        <li><a href="#" data-act="go"><span class="n">06</span><span class="t">Artificial Friendship</span><span class="meta"></span></a></li>
+      </ul>
+    </div>
+  </div>
 
   <script>
   (function(){
@@ -547,9 +692,11 @@
       })); }catch(e){}
     }
 
-    var modeTxt  = document.getElementById("modeTxt");
-    var btnMode  = document.getElementById("btnMode");
     var metaTheme= document.querySelector('meta[name="theme-color"]');
+    var panel    = document.getElementById("panel");
+    var sheet    = document.getElementById("sheet");
+    var isPhoneMq= window.matchMedia ? window.matchMedia("(max-width:640px)") : null;
+    function phone(){ return isPhoneMq ? isPhoneMq.matches : (innerWidth <= 640); }
 
     function syncMeta(){
       if(!metaTheme) return;
@@ -568,9 +715,12 @@
     }
     function applyMode(){
       H.dataset.mode = mode;
-      modeTxt.textContent = mode === "immersive" ? "Immersive" : "Faraday";
-      btnMode.setAttribute("aria-pressed", mode === "immersive" ? "true" : "false");
-      if(mode === "immersive") markSeen();
+      var im = mode === "immersive";
+      Array.prototype.forEach.call(document.querySelectorAll(".js-modetxt"), function(n){
+        n.textContent = im ? "Immersive" : "Faraday"; });
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="mode"]'), function(b){
+        b.setAttribute("aria-pressed", im ? "true" : "false"); });
+      if(im) markSeen();
     }
     function applyPalette(){
       H.dataset.palette = palette;
@@ -593,28 +743,70 @@
 
     applyTheme(); applyMode(); applyPalette(); applyFont(); applyWidth(); applyFs(); applyLh();
 
-    // ---- top-bar controls ----
-    btnMode.onclick = function(){
-      mode = (mode === "immersive") ? "faraday" : "immersive"; applyMode(); save();
-    };
+    // ---- chrome show/hide: a tap on the page, or scrolling down, tucks the
+    //      bars away; scrolling up or tapping brings them back. The top
+    //      progress hairline always stays. ----
+    var chromeShown = true, hideTimer = 0;
+    function setChrome(show){ chromeShown = show; H.dataset.chrome = show ? "shown" : "hidden"; }
+    function nudgeChrome(){
+      setChrome(true);
+      if(hideTimer) clearTimeout(hideTimer);
+      if(phone()) hideTimer = setTimeout(function(){
+        if(!panel.classList.contains("open") && !sheet.classList.contains("open")) setChrome(false);
+      }, 3200);
+    }
+    setChrome(true);
 
-    // ---- reading panel (Aa) ----
-    var panel = document.getElementById("panel");
-    var btnAa = document.getElementById("btnAa");
-    btnAa.onclick = function(){
-      var open = panel.classList.toggle("open");
-      btnAa.setAttribute("aria-expanded", open ? "true" : "false");
-    };
-    // close on outside tap / Escape
+    // ---- reading panel (Aa) — opens from the top bar OR the dock ----
+    function setPanel(open){
+      panel.classList.toggle("open", open);
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="aa"]'), function(b){
+        b.setAttribute("aria-expanded", open ? "true" : "false"); });
+      if(open){ setChrome(true); setSheet(false); }
+    }
+    // ---- contents sheet (TOC + Home) — bottom sheet on phone, popover on wide ----
+    function setSheet(open){
+      if(open) sheet.removeAttribute("hidden");
+      sheet.classList.toggle("open", open);
+      Array.prototype.forEach.call(document.querySelectorAll('[data-act="toc"]'), function(b){
+        b.setAttribute("aria-expanded", open ? "true" : "false"); });
+      if(open){ setChrome(true); setPanel(false); }
+      else setTimeout(function(){ if(!sheet.classList.contains("open")) sheet.setAttribute("hidden",""); }, 40);
+    }
+
+    // ---- one delegated handler for every nav action (top bar · dock · pager · sheet) ----
+    function flash(el){ if(el.animate) el.animate([{opacity:1},{opacity:.35},{opacity:1}], {duration:360}); }
     document.addEventListener("click", function(e){
-      if(panel.classList.contains("open") && !panel.contains(e.target) && e.target !== btnAa && !btnAa.contains(e.target)){
-        panel.classList.remove("open"); btnAa.setAttribute("aria-expanded","false");
+      var b = e.target.closest && e.target.closest("[data-act]");
+      if(!b) return;
+      var act = b.dataset.act;
+      if(act === "go" || act === "toc") e.preventDefault();
+      switch(act){
+        case "mode": mode = (mode === "immersive") ? "faraday" : "immersive"; applyMode(); save(); break;
+        case "aa":   setPanel(!panel.classList.contains("open")); break;
+        case "toc":  setSheet(!sheet.classList.contains("open")); break;
+        case "toc-close": setSheet(false); break;
+        case "go":   setSheet(false); flash(b); break;   /* single-page mockup: chapters don't load */
       }
     });
+
+    // ---- tap the page to toggle chrome; a tap also dismisses an open panel/sheet.
+    //      Vertical scroll is the page-turn — NO horizontal swipe (browser Back). ----
+    document.addEventListener("click", function(e){
+      if(e.target.closest && e.target.closest("a,button,[data-act],.ann,.panel,.sheet,.dock,header.bar")) return;
+      var sel = window.getSelection && window.getSelection();
+      if(sel && String(sel).length) return;               // user is selecting text
+      if(panel.classList.contains("open")){ setPanel(false); return; }
+      if(sheet.classList.contains("open")){ setSheet(false); return; }
+      setChrome(!chromeShown);
+      if(chromeShown) nudgeChrome();
+    });
+
+    // ---- Escape unwinds one level at a time: sheet → panel ----
     document.addEventListener("keydown", function(e){
-      if(e.key === "Escape" && panel.classList.contains("open")){
-        panel.classList.remove("open"); btnAa.setAttribute("aria-expanded","false");
-      }
+      if(e.key !== "Escape") return;
+      if(sheet.classList.contains("open")) setSheet(false);
+      else if(panel.classList.contains("open")) setPanel(false);
     });
 
     document.querySelectorAll(".panel [data-theme]").forEach(function(b){ b.onclick = function(){
@@ -660,16 +852,51 @@
       setTimeout(function(){ try{clearInterval(iv);}catch(e){} bitsEl.textContent = TARGET; glyph.classList.add("on"); endBoot(); }, 3200);
     }
 
-    // ---- reading progress ----
+    // ---- reading progress (top hairline · footer · dock scrubber · TOC row) ----
     var progress = document.getElementById("progress"), pct = document.getElementById("pct");
+    var scrub = document.getElementById("scrub"), scrubFill = document.getElementById("scrubFill");
+    var tocHere = document.getElementById("tocHere"), tocHereMeta = document.getElementById("tocHereMeta");
+    var lastY = 0;
     function onScroll(){
       var h = document.body.scrollHeight - innerHeight;
-      var p = h > 0 ? Math.min(100, Math.max(0, scrollY / h * 100)) : 0;
+      var y = scrollY;
+      var p = h > 0 ? Math.min(100, Math.max(0, y / h * 100)) : 0;
       progress.style.width = p.toFixed(1) + "%";
-      pct.textContent = Math.round(p) + "%";
+      if(pct) pct.textContent = Math.round(p) + "%";
+      if(scrubFill) scrubFill.style.width = p.toFixed(1) + "%";
+      if(scrub) scrub.setAttribute("aria-valuenow", Math.round(p));
+      if(tocHere){
+        tocHere.style.setProperty("--read", p.toFixed(0) + "%");
+        tocHere.setAttribute("data-read", p >= 99 ? "done" : "reading");
+        if(tocHereMeta) tocHereMeta.textContent = p >= 99 ? "done" : "reading · " + Math.round(p) + "%";
+      }
+      // scroll-direction chrome hide, phone only (bars persist on wide)
+      if(phone() && !panel.classList.contains("open") && !sheet.classList.contains("open")){
+        if(y > lastY + 6 && y > 120){ if(chromeShown) setChrome(false); if(hideTimer) clearTimeout(hideTimer); }
+        else if(y < lastY - 6){ setChrome(true); }
+      }
+      lastY = y;
       return p;
     }
     addEventListener("scroll", onScroll, {passive:true});
+
+    // ---- scrubber seek: tap or drag the dock progress bar to move through the chapter ----
+    if(scrub){
+      var seeking = false;
+      function seek(clientX){
+        var r = scrub.getBoundingClientRect();
+        var frac = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
+        scrollTo(0, frac * (document.body.scrollHeight - innerHeight));
+      }
+      scrub.addEventListener("pointerdown", function(e){ seeking = true; try{scrub.setPointerCapture(e.pointerId);}catch(_){} seek(e.clientX); });
+      scrub.addEventListener("pointermove", function(e){ if(seeking) seek(e.clientX); });
+      scrub.addEventListener("pointerup",   function(){ seeking = false; });
+      scrub.addEventListener("keydown", function(e){
+        var step = (document.body.scrollHeight - innerHeight) * 0.06;
+        if(e.key === "ArrowRight" || e.key === "ArrowDown"){ scrollTo(0, scrollY + step); e.preventDefault(); }
+        if(e.key === "ArrowLeft"  || e.key === "ArrowUp"){   scrollTo(0, scrollY - step); e.preventDefault(); }
+      });
+    }
 
     // ---- AR annotation bloom (Immersive) ----
     anns = Array.prototype.slice.call(document.querySelectorAll(".ann"));
