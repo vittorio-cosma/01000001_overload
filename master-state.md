@@ -34,6 +34,11 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   **manuscript (`chapters/`) is deliberately left untouched** — it is a frozen draft,
   aligned later in a dedicated prose pass (`chapters/README.md`).
 - **Repo live on GitHub**, `.docx` archive preserved in `old files/`.
+- **Published online:** the repo is connected to Vercel (project `01000001_overload`,
+  team `matters2`) and deploys from `main` to **https://01000001-overload.com** (domain
+  registered + verified 2026-12-02). Every PR builds a preview deployment. Working rule:
+  **all changes ship via a pull request — no direct commits to `main`** (see
+  [`CLAUDE.md`](CLAUDE.md)).
 - **Manuscript converted:** working draft split into per-chapter Markdown in `chapters/`
   (11 chapters + front matter); formatting preserved.
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
@@ -67,6 +72,16 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-12-02** — **Repo now publishes online; workflow shifts to PRs-only.** The repo is
+  connected to Vercel (project `01000001_overload`, team `matters2`) and deploys from `main`
+  to **https://01000001-overload.com** (domain registered + verified today). **New working
+  rule: every change ships via a pull request — no direct commits to `main`** (overrides the
+  global "pure `.md` may land on `main`" exception). Flow: branch → PR (Vercel builds a
+  preview deployment) → merge to `main` → production deploy. Recorded in a new root
+  [`CLAUDE.md`](CLAUDE.md) + `README.md`. Note: the Vercel **MCP connection can't see this
+  project** (token scoped to `brain-matters2*`), so verify deploys in the dashboard, not via
+  MCP `list_projects`.
 
 - **2026-10-24** — **Ch.6 Herrera section (lines 173–211) drafted and partially edited; worldbuilding fix applied.**
   Moses transition paragraph added. Herrera entry rewritten around the bot-movement-as-human-tell insight. Moses dramatic irony (*[Ward. Or one of them.]*) planted. Officer's objection corrected: the disguise is social camouflage (a bot on Earth is furniture; an android reads as a person). `/ai-slop-review` Rewrite option updated to propose 3 alternatives. **Herrera section still needs further work — bot/android logic and parts-hunt closing (lines 201–211) unedited.**
@@ -352,3 +367,5 @@ working titles. **Reordered 2026-08-23:** ch.6 is now the Kudras–Moses explana
 2. Refresh §2 (**Current state**) and §3 (**Priorities**), and **Where we are now** above.
 3. Bump the dates; log new tasks in `TODOS.md`; record any design change in
    `story-charter.md`.
+4. Commit on the session branch and **open a PR** — nothing lands on `main` directly (see
+   [`CLAUDE.md`](CLAUDE.md)); merging the PR publishes to https://01000001-overload.com.

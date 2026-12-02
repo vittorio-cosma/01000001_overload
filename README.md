@@ -36,6 +36,11 @@ outline form. Full status: **[master-state.md](master-state.md)** (§5 status bo
 - **Canon is single-sourced:** invented terms live in `dictionary/`, people in
   `characters/`, places in `worldbuilding/`. If you coin something while writing, add it
   there in the same pass.
+- **Published online:** the repo is connected to Vercel (project `01000001_overload`,
+  team `matters2`) and deploys from `main` to **https://01000001-overload.com**.
+- **Everything ships through a pull request** — no direct commits to `main`. Branch → PR
+  (Vercel builds a preview deployment) → merge to `main` (production deploy). Full rule in
+  [`CLAUDE.md`](CLAUDE.md).
 - **Resuming:** `/sync` reads [`master-state.md`](master-state.md)
   and [`TODOS.md`](TODOS.md). Update the status board (`master-state.md` §5) at the end of
-  each session.
+  each session, and open a PR for the work — nothing lands on `main` directly.
