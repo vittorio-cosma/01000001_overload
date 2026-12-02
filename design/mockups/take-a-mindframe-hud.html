@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Take A: Mindframe HUD</title>
+<style>
+  /* ============ TAKE A — "MINDFRAME HUD" ============
+     The immersive default. The prose stays calm in a central column;
+     the WORLD happens around it — peripheral widgets, drifting ads,
+     a neural-sync progress rail, in-world <alert>/<net> overlays.
+     This is the "immersed in projections" mode at full tilt. */
+
+  :root{
+    --bg:#05070d; --bg2:#090d18; --ink:#dfe6f2; --ink-dim:#8893a8;
+    --cyan:#35e0e6; --amber:#ffb454; --red:#ff3b5c; --violet:#9a7bff;
+    --line:rgba(120,140,180,.14); --col:660px;
+    --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+    --mono:"SF Mono",ui-monospace,"Cascadia Code",Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{
+    background:
+      radial-gradient(1200px 700px at 80% -10%, rgba(53,224,230,.07), transparent 60%),
+      radial-gradient(900px 600px at -10% 110%, rgba(154,123,255,.07), transparent 60%),
+      var(--bg);
+    color:var(--ink); font-family:var(--serif);
+    overflow-x:hidden;
+  }
+  /* faint scanline wash */
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;
+    background:repeating-linear-gradient(0deg,rgba(255,255,255,.012) 0 1px,transparent 1px 3px);
+    mix-blend-mode:overlay}
+
+  /* ---- top status bar ---- */
+  .hud-top{position:fixed;top:0;left:0;right:0;height:46px;z-index:50;
+    display:flex;align-items:center;gap:18px;padding:0 18px;
+    font-family:var(--mono);font-size:12px;letter-spacing:.04em;color:var(--ink-dim);
+    background:linear-gradient(180deg,rgba(5,7,13,.92),rgba(5,7,13,.35));
+    border-bottom:1px solid var(--line);backdrop-filter:blur(8px)}
+  .hud-top .brand{color:var(--cyan);letter-spacing:.18em;font-weight:600}
+  .hud-top .sep{flex:1}
+  .pill{border:1px solid var(--line);border-radius:999px;padding:4px 10px;color:var(--ink-dim)}
+  .pill b{color:var(--ink)}
+  .terras{color:var(--amber)}
+  .mode-toggle{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+  .mode-toggle span{padding:4px 11px;cursor:pointer}
+  .mode-toggle .on{background:var(--cyan);color:#021014;font-weight:600}
+  /* neural-sync progress */
+  .sync{position:fixed;top:46px;left:0;right:0;height:2px;z-index:50;background:rgba(255,255,255,.05)}
+  .sync>i{display:block;height:100%;width:23%;background:linear-gradient(90deg,var(--cyan),var(--violet));
+    box-shadow:0 0 12px var(--cyan)}
+
+  /* ---- peripheral widgets ---- */
+  .widget{position:fixed;z-index:40;font-family:var(--mono);font-size:11px;color:var(--ink-dim);
+    animation:breathe 7s ease-in-out infinite}
+  @keyframes breathe{50%{transform:translateY(-6px)}}
+  .compass{left:28px;top:30%;width:120px;height:120px;border-radius:50%;
+    border:1px solid var(--line);display:grid;place-items:center;
+    background:radial-gradient(circle,rgba(53,224,230,.06),transparent 70%)}
+  .compass .needle{position:absolute;width:2px;height:46px;background:var(--red);transform-origin:bottom center;
+    bottom:50%;animation:spin1 14s linear infinite}
+  .compass .needle.b{background:var(--cyan);height:38px;animation:spin2 23s linear infinite}
+  @keyframes spin1{to{transform:rotate(377deg)}}
+  @keyframes spin2{to{transform:rotate(-340deg)}}
+  .compass small{position:absolute;bottom:-18px;left:0;right:0;text-align:center;letter-spacing:.1em}
+
+  .ad{right:26px;top:24%;width:210px;padding:12px 13px;border-radius:12px;
+    background:linear-gradient(160deg,rgba(154,123,255,.16),rgba(53,224,230,.05));
+    border:1px solid rgba(154,123,255,.35);color:var(--ink);
+    box-shadow:0 10px 40px rgba(0,0,0,.5);animation:drift 11s ease-in-out infinite}
+  @keyframes drift{50%{transform:translate(-8px,10px) rotate(-.6deg)}}
+  .ad .tag{font-family:var(--mono);font-size:9px;letter-spacing:.14em;color:var(--violet);text-transform:uppercase}
+  .ad p{margin:6px 0 0;font-family:var(--serif);font-size:14px;line-height:1.35}
+  .ad .x{position:absolute;top:7px;right:9px;color:var(--ink-dim);font-family:var(--mono)}
+
+  /* ---- reading column ---- */
+  main{max-width:var(--col);margin:0 auto;padding:120px 24px 140px}
+  .ch-eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.32em;color:var(--cyan);text-transform:uppercase}
+  .ch-bin{font-family:var(--mono);font-size:12px;color:var(--ink-dim);letter-spacing:.2em;margin-top:6px}
+  h1{font-weight:500;font-size:clamp(34px,5vw,52px);line-height:1.05;margin:10px 0 6px;letter-spacing:-.01em}
+  .ch-meta{font-family:var(--mono);font-size:11px;color:var(--ink-dim);letter-spacing:.12em;margin-bottom:46px}
+  p.prose{font-size:19px;line-height:1.72;margin:0 0 1.35em;color:#e9eef7;text-wrap:pretty}
+  p.prose:first-of-type::first-letter{font-size:58px;line-height:.8;float:left;padding:6px 10px 0 0;color:var(--cyan)}
+  .thought{color:var(--amber);font-style:italic}
+
+  /* in-world overlay cards */
+  .netcard,.alertcard{display:block;margin:1.6em auto;max-width:560px;border-radius:12px;
+    font-family:var(--mono);padding:14px 16px;position:relative;overflow:hidden}
+  .netcard{border:1px solid rgba(53,224,230,.4);background:rgba(53,224,230,.06);color:var(--cyan)}
+  .netcard .k{font-size:9px;letter-spacing:.14em;opacity:.7;text-transform:uppercase}
+  .netcard .v{font-family:var(--serif);font-style:italic;font-size:17px;color:var(--ink);margin-top:4px}
+  .alertcard{border:1px solid var(--red);background:linear-gradient(90deg,rgba(255,59,92,.18),rgba(255,59,92,.04));
+    color:#fff;text-align:center;letter-spacing:.2em;font-size:20px;font-weight:700;
+    box-shadow:0 0 30px rgba(255,59,92,.25);animation:alertpulse 1.4s ease-in-out infinite}
+  @keyframes alertpulse{50%{box-shadow:0 0 44px rgba(255,59,92,.5)}}
+  .alertcard .meta{display:block;font-size:9px;letter-spacing:.14em;opacity:.7;margin-bottom:6px}
+
+  /* fixed easter-egg sticker (the EAT SHIT tote) — immutable registry item */
+  .tote{position:fixed;right:30px;bottom:30px;z-index:45;width:132px;height:132px;border-radius:14px;
+    background:conic-gradient(from 0deg,#ff3b5c,#ffb454,#35e0e6,#9a7bff,#ff3b5c);
+    display:grid;place-items:center;transform:rotate(-7deg);box-shadow:0 14px 50px rgba(0,0,0,.6);
+    animation:huephase 6s linear infinite}
+  @keyframes huephase{to{filter:hue-rotate(360deg)}}
+  .tote .lbl{font-family:var(--mono);font-weight:800;font-size:17px;color:#0a0a0a;letter-spacing:.06em;
+    background:#fff;padding:4px 7px;transform:rotate(7deg);border-radius:3px}
+  .tote .pin{position:absolute;top:-8px;left:-8px;background:#02121a;border:1px solid var(--line);
+    color:var(--cyan);font-family:var(--mono);font-size:8px;padding:2px 5px;border-radius:5px;letter-spacing:.1em;transform:rotate(7deg)}
+
+  /* bottom news ticker */
+  .ticker{position:fixed;left:0;right:0;bottom:0;height:34px;z-index:50;overflow:hidden;
+    background:linear-gradient(0deg,rgba(5,7,13,.95),rgba(5,7,13,.4));border-top:1px solid var(--line);
+    display:flex;align-items:center;font-family:var(--mono);font-size:12px;color:var(--ink-dim)}
+  .ticker .tape{white-space:nowrap;padding-left:100%;animation:tape 26s linear infinite}
+  .ticker b{color:var(--red)}
+  @keyframes tape{to{transform:translateX(-100%)}}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+  @media (max-width:980px){.widget,.tote{display:none}}
+</style>
+</head>
+<body>
+  <div class="hud-top">
+    <span class="brand">01000001·OVERLOAD</span>
+    <span class="pill">NODE <b>nyc-rail-07</b></span>
+    <span class="pill terras">Ŧ 142.80</span>
+    <span class="pill">◐ link <b>live</b></span>
+    <span class="sep"></span>
+    <span class="pill">ch 1 / 12</span>
+    <div class="mode-toggle"><span class="on">Immersive</span><span>Focus</span></div>
+  </div>
+  <div class="sync"><i></i></div>
+
+  <!-- peripheral world furniture (algorithmic / regenerable zone) -->
+  <div class="widget compass"><div class="needle"></div><div class="needle b"></div><small>N · ↓core</small></div>
+  <aside class="widget ad">
+    <span class="x">×</span>
+    <span class="tag">net · vover:insura49</span>
+    <p>Flat-rate peace of mind. <em>It's just a few thoughts away.</em></p>
+  </aside>
+
+  <main>
+    <div class="ch-eyebrow">Chapter One</div>
+    <div class="ch-bin">01000001</div>
+    <h1>A Monotonous Life</h1>
+    <div class="ch-meta">NEW YORK · 07:00 · BIOLOGICAL · ~4,200 WORDS</div>
+
+    <p class="prose">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+    <p class="prose">He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face.</p>
+
+    <p class="prose">"Hello, adventurer," she murmurs.</p>
+
+    <p class="prose">The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to the new beta for <em>Naiads: Echoes of the Abyss.</em> Blinking, he returns to the gentle motion of the monorail.</p>
+
+    <div class="netcard"><span class="k">net ads="vover:insura49;" output="vover:on;"</span><span class="v">It's just a few thoughts away</span></div>
+
+    <p class="prose"><span class="thought">[oh no, again…]</span> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <span class="thought">[I can probably switch providers now]</span> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+    <p class="prose">As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <div class="alertcard"><span class="meta">alert output=fov:fixed; priority:moderate</span>GET OFF NOW!</div>
+
+    <p class="prose">"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath. But the alert doesn't disappear — it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+    <div class="alertcard"><span class="meta">alert gps=tracking:property; priority:high</span>BAG LOST!</div>
+
+    <p class="prose"><span class="thought">[The bag!]</span> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words "EAT SHIT" in a rotating, acidic palette of colours.</p>
+  </main>
+
+  <!-- FIXED registry item: always renders exactly, never regenerated -->
+  <div class="tote"><span class="pin">🔒 fixed</span><span class="lbl">EAT SHIT</span></div>
+
+  <div class="ticker"><div class="tape">BREAKING&nbsp; <b>●</b> &nbsp;A small group of asteroids is on a collision course with the far side of the Moon &nbsp; <b>●</b> &nbsp; impact expected near the Fermi Plains within moments &nbsp; <b>●</b> &nbsp; no casualties expected: all backups active and fully operational &nbsp; <b>●</b> &nbsp; Ministry of Infrastructure confirms &nbsp; <b>●</b> &nbsp; damage estimated in the billions of Terras (Ŧ) &nbsp;</div></div>
+</body>
+</html>

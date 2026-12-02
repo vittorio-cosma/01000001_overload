@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Take D: Editorial Glitch</title>
+<style>
+  /* ============ TAKE D — "EDITORIAL GLITCH" ============
+     A literary-magazine page (asymmetric grid, big display serif,
+     drop cap) that quietly carries the architecture: a wide PROSE
+     column that is fixed & canonical, and a right GUTTER that is the
+     MUTABLE ZONE — ambient marginalia regenerated each visit (world
+     flavour, ads, Michael's widgets). Fixed-registry items (the tote)
+     are visibly pinned. This is the fork-friendly "engine vs content"
+     split made visible, with a corrupted-signal accent. */
+
+  :root{
+    --bone:#eceae3; --bone2:#e4e1d7; --ink:#15130f; --ink2:#55514a;
+    --rule:#cbc6b8; --cyan:#0a8f9c; --glitch:#e02f4f; --glitch2:#2f6bff;
+    --display:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+    --body:"Iowan Old Style",Georgia,"Times New Roman",serif;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bone);color:var(--ink);font-family:var(--body);
+    background-image:linear-gradient(var(--bone),var(--bone2));-webkit-font-smoothing:antialiased}
+
+  /* masthead */
+  .masthead{display:flex;align-items:baseline;justify-content:space-between;gap:16px;
+    max-width:1180px;margin:0 auto;padding:22px 32px 14px;border-bottom:2px solid var(--ink)}
+  .masthead .logo{font-family:var(--mono);font-weight:700;letter-spacing:.22em;font-size:13px}
+  .masthead .logo b{color:var(--glitch)}
+  .masthead nav{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--ink2);text-transform:uppercase;display:flex;gap:18px}
+  .masthead nav .sw{border:1px solid var(--rule)}
+  .masthead nav .sw i{font-style:normal;padding:3px 9px;display:inline-block}
+  .masthead nav .sw .on{background:var(--ink);color:var(--bone)}
+
+  /* asymmetric grid */
+  .wrap{max-width:1180px;margin:0 auto;padding:40px 32px 120px;
+    display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:56px;align-items:start}
+
+  /* headline block spans both, offset */
+  .head{grid-column:1 / -1;margin-bottom:26px}
+  .head .issue{font-family:var(--mono);font-size:12px;letter-spacing:.3em;color:var(--cyan);text-transform:uppercase}
+  h1{font-family:var(--display);font-weight:500;font-size:clamp(44px,8vw,104px);line-height:.92;
+    margin:.12em 0 .1em;letter-spacing:-.02em;position:relative;max-width:12ch}
+  /* glitch echo on the title */
+  h1::before,h1::after{content:attr(data-t);position:absolute;left:0;top:0;clip-path:inset(0 0 55% 0);opacity:.0}
+  h1:hover::before{opacity:.8;color:var(--glitch);transform:translate(-3px,-1px)}
+  h1:hover::after{opacity:.8;color:var(--glitch2);transform:translate(3px,1px);clip-path:inset(55% 0 0 0)}
+  .head .deck{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--ink2);text-transform:uppercase}
+
+  /* prose column (CANONICAL / FIXED) */
+  article{font-size:1.22rem;line-height:1.78;max-width:40rem}
+  article .flag{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--cyan);border:1px solid var(--cyan);border-radius:3px;padding:2px 7px;display:inline-block;margin-bottom:18px}
+  article p{margin:0 0 1.4rem;text-wrap:pretty}
+  article p.lead::first-letter{font-family:var(--display);font-size:5.2rem;line-height:.72;float:left;
+    padding:.06em .12em 0 0;color:var(--ink)}
+  em.th{font-style:italic;color:var(--glitch)}
+  .inline-alert{display:inline-block;font-family:var(--mono);font-size:.9em;letter-spacing:.12em;
+    background:var(--glitch);color:#fff;padding:1px 8px;border-radius:2px}
+
+  /* right gutter = MUTABLE ZONE */
+  aside{position:sticky;top:24px;display:flex;flex-direction:column;gap:18px;font-size:.92rem}
+  .zone-label{font-family:var(--mono);font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+  .zone-label.mut{color:var(--glitch2)}
+  .card{border:1px solid var(--rule);border-radius:10px;padding:14px;background:rgba(255,255,255,.4)}
+  .card .cap{font-family:var(--mono);font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2);
+    display:flex;justify-content:space-between;margin-bottom:8px}
+  .card.mut{border-style:dashed;border-color:var(--glitch2)}
+  .card.mut .cap{color:var(--glitch2)}
+  .card .ad-h{font-family:var(--display);font-style:italic;font-size:1.15rem;line-height:1.3}
+  .card .widget-compass{display:flex;align-items:center;gap:10px}
+  .card .dot{width:40px;height:40px;border-radius:50%;border:1px solid var(--rule);position:relative;flex:none}
+  .card .dot::before{content:"";position:absolute;left:50%;bottom:50%;width:2px;height:15px;background:var(--glitch);transform-origin:bottom}
+  /* fixed card */
+  .card.fixed{border-color:var(--ink);background:#fff}
+  .card.fixed .cap{color:var(--ink)}
+  .tote{height:120px;border-radius:8px;display:grid;place-items:center;
+    background:conic-gradient(from 20deg,#e02f4f,#f2a93b,#0a8f9c,#2f6bff,#e02f4f)}
+  .tote b{font-family:var(--mono);font-weight:800;background:#111;color:#fff;padding:5px 9px;letter-spacing:.08em;transform:rotate(-4deg)}
+
+  @media (max-width:900px){.wrap{grid-template-columns:1fr;gap:34px}aside{position:static;order:2}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="masthead">
+    <div class="logo"><b>01000001</b> · OVERLOAD</div>
+    <nav>
+      <span>Chapter 1 / 12</span>
+      <span class="sw"><i class="on">Immersive</i><i>Focus</i></span>
+    </nav>
+  </div>
+
+  <div class="wrap">
+    <div class="head">
+      <div class="issue">Chapter One · ASCII 0x41 ‹A›</div>
+      <h1 data-t="A Monotonous Life">A Monotonous Life</h1>
+      <div class="deck">New York — 07:00 · POV Michael · the morning before everything</div>
+    </div>
+
+    <!-- CANONICAL / FIXED prose column -->
+    <article>
+      <span class="flag">● manuscript · canonical · read-only</span>
+      <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+      <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face.</p>
+
+      <p>"Hello, adventurer," she murmurs. The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — the new beta for <em>Naiads: Echoes of the Abyss.</em> Blinking, he returns to the gentle motion of the monorail.</p>
+
+      <p><em class="th">[oh no, again…]</em> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="th">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+      <p>As the train doors beep, a red alert pulses in the corner of his vision. It expands into block letters: <span class="inline-alert">GET OFF NOW!</span> "The stop!" he exclaims, springing up and rushing through the doors just as they start to close.</p>
+
+      <p>He catches his breath on the platform — but the alert intensifies, a red arrow pointing at the departing train: <span class="inline-alert">BAG LOST!</span> <em class="th">[The bag!]</em> The food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours.</p>
+    </article>
+
+    <!-- MUTABLE ZONE: regenerated each visit -->
+    <aside>
+      <div class="zone-label mut">▓▒░ mutable zone · regenerated this visit</div>
+
+      <div class="card mut">
+        <div class="cap"><span>net · ad</span><span>vover:insura49</span></div>
+        <div class="ad-h">"It's just a few thoughts away."</div>
+      </div>
+
+      <div class="card mut">
+        <div class="cap"><span>widget · self-made</span><span>seed #8831</span></div>
+        <div class="widget-compass"><span class="dot"></span><span>3-D compass · N &amp; ↓core · not at right angles (why should they be?)</span></div>
+      </div>
+
+      <div class="card mut">
+        <div class="cap"><span>ambient · passerby</span><span>regen</span></div>
+        A man in a mismatched construction suit bursts out laughing at nothing — full-diving a comedy stream.
+      </div>
+
+      <div class="zone-label" style="margin-top:8px">▪ fixed registry · never regenerated</div>
+      <div class="card fixed">
+        <div class="cap"><span>🔒 easter-egg</span><span>immutable</span></div>
+        <div class="tote"><b>EAT SHIT</b></div>
+      </div>
+    </aside>
+  </div>
+</body>
+</html>
