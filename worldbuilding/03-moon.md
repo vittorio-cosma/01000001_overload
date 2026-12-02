@@ -8,11 +8,9 @@ Earth's moon is a key strategic and infrastructural body. It is divided in chara
 
 ### Fermi Planes — The Brainfarm
 
-The **Fermi Planes** are an expansive, scarcely populated region on the far side of the Moon, characterised by factories and shipyards. This is the location of the **Brainfarm** that detained **the multitude** — Michael Ward's copies, each held isolated in its own **Mental World**. *(Formerly written "the 1001"; renamed 2026-08-21 — 1001 is Coolaid's address, not the crowd. See `../story-charter.md` §5.)*
+The **Fermi Planes** are an expansive, scarcely populated region on the far side of the Moon, characterised by factories and shipyards. It is also the site of a major **Brainfarm** — one of the hardened data centres that hold the population's backed-up minds — and, by the same token, a natural home for the most secure **Containment Facilities**.
 
 The far side's isolation from Earth line-of-sight makes it the natural launch base for interplanetary missions; vessels can depart without direct observation from Earth.
-
-For the significance of the multitude and the Brainfarm's role in the story, see `../ideas` and `../story-charter.md` §5.
 
 ### Caine's Dark-Side Warehouse
 

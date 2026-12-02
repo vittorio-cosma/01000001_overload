@@ -18,7 +18,7 @@ Third person, **limited and close**. Each scene sits inside a single character's
 — most often **Michael** — reporting only what that character perceives, thinks and
 feels. We get his sensations, his reasoning, his self-deceptions.
 
-- The anchor POV is Michael. Other scenes may be anchored on **Mina, Caine, Megs**,
+- The anchor POV is Michael. Other scenes may be anchored on **Mina** or **Caine**,
   or another named character — but pick **one POV per scene** and stay in it. No
   head-hopping mid-scene.
 - The camera is intimate: filter the world through the POV character's mood and

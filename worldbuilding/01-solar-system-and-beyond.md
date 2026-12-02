@@ -1,6 +1,6 @@
 # Solar System and Beyond
 
-> Governed by [`../story-charter.md`](../story-charter.md): humanity is **confined to the
+> Governed by [`../canon/01-whats-out.md`](../canon/01-whats-out.md): humanity is **confined to the
 > solar system**. There is no interstellar travel and no FTL; there are **no other inhabited
 > star systems**. The old Vega / Altair material is cut.
 
@@ -17,7 +17,7 @@ leave Earth* — you give up the comfort of the cradle to move out to the settle
 The defining fact of the geography is that **minds are cheap and fast while matter is slow and
 dear**: a full mind uploads between places at light speed (minutes across the inner system,
 longer outward), while atoms are rarely moved and colonisation is a slow material build-out.
-See `../ideas/06-worldbuilding-space-and-comms.md`.
+See [`../canon/02-nanodust-mechanics.md`](../canon/02-nanodust-mechanics.md).
 
 ---
 
@@ -37,4 +37,4 @@ Moon and inner planets, up to hours to the outer system, but **never years** —
 within one solar system. For real-time conversation across large distances, both parties'
 consciousnesses are uploaded to a shared node partway between them; the light-delay is the
 "travel time" of the conversation. There is **no instantaneous (FTL) channel**. See
-`../ideas/06-worldbuilding-space-and-comms.md`.
+[`../canon/01-whats-out.md`](../canon/01-whats-out.md).

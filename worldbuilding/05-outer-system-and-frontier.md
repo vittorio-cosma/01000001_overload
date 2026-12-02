@@ -2,7 +2,7 @@
 
 Beyond Mars, settlements thin out and the reach of the Central System / CIS weakens. This is Caine's operational territory and the domain of the Jumpers — those who push further still.
 
-For societal and legal context on the frontier, see `../ideas`.
+For societal and legal context on the frontier, see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
 
 ---
 
@@ -28,7 +28,7 @@ Caine has outposts in the **Kuiper Belt**, including on:
 
 Caine operates **one large base** on **Titan**, Saturn's largest moon.
 
-> ❓ Open (author): No further detail on the Titan base (function, population, strategic significance) is recorded in the geography notes. See `../ideas` for any working notes.
+> ❓ Open (author): No further detail on the Titan base (function, population, strategic significance) is recorded in the geography notes.
 
 ---
 
@@ -36,7 +36,7 @@ Caine operates **one large base** on **Titan**, Saturn's largest moon.
 
 Venus is **not terraformed** and is **uninhabited**. Its atmosphere is corrosive and lethal to both biological and most synthetic life. It plays no active role in the story at this stage.
 
-> ❓ Open (author): Is Venus entirely irrelevant narratively, or does it appear as a hazard zone, a symbol, or a plot location? See `../ideas`.
+> ❓ Open (author): Is Venus entirely irrelevant narratively, or does it appear as a hazard zone, a symbol, or a plot location?
 
 ---
 
@@ -44,15 +44,15 @@ Venus is **not terraformed** and is **uninhabited**. Its atmosphere is corrosive
 
 The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost reaches of the solar system — functions as a **natural human settlement** and a **legal twilight zone**. It is a refuge: far enough from the Central System that CIS authority is tenuous or absent, attracting those who live outside (or in defiance of) the law.
 
-> ❓ Open (author): What kinds of communities or factions inhabit the Oort Cloud? Any named settlements? See `../ideas` for fuller notes.
+> ❓ Open (author): What kinds of communities or factions inhabit the Oort Cloud? Any named settlements?
 
 ---
 
 ## The Frontier and the Jumpers
 
-**Jumpers** are those who push beyond the known and settled territories — out through the Kuiper Belt and into the Oort Cloud, to the very edge of the solar system. They represent the extreme edge of human (and post-human) expansion, which stops at the Sun's family: there is no propulsion beyond it (see `../story-charter.md`).
+**Jumpers** are those who push beyond the known and settled territories — out through the Kuiper Belt and into the Oort Cloud, to the very edge of the solar system. They represent the extreme edge of human (and post-human) expansion, which stops at the Sun's family: there is no propulsion beyond it (see [`../canon/01-whats-out.md`](../canon/01-whats-out.md)).
 
-For more on who the Jumpers are and what drives them, see `../dictionary` and `../ideas`.
+For more on who the Jumpers are and what drives them, see [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
 ---
 

@@ -2,7 +2,7 @@
 
 The generative craft: how to build a story that pulls, scene by scene, sentence by
 sentence. Grounded in the recognised authorities and pointed at *this* book — a literary,
-present-tense, close-third SF novel about a man who hosts a thousand erased copies of
+present-tense, close-third SF novel about a man caught up with a multitude of copies of
 himself.
 
 Companion guides: POV depth and the copied-self problem are treated in
@@ -88,21 +88,19 @@ Plot is character under pressure; the engine is desire.
   conscious goal that drives the plot; the **need** is the internal, often unconscious
   lack whose resolution is the *theme*. The strongest stories set them in tension so
   getting the want threatens the need. *For us:* Michael's **want** is to recover his past
-  and a life; his **need** may be to accept that a self is not a single, recoverable thing
-  — the want (reintegration) and the need (acceptance of multiplicity) can pull against
-  each other.
+  and a life; his **need** pulls in a different direction, so that chasing the want puts
+  the need at risk — the engine of his arc.
 - **The wound / the lie / the ghost** (Truby; K.M. Weiland): a past wound produces a false
   belief the character lives by; the arc is the pressure that breaks the lie.
 - **Agency.** Characters must *act*, not just be acted upon. Even a passive protagonist (the
   reset Michael, mocked at the office) needs *choices* — the choice to believe the tormentor
   "this time" is agency, and characterisation, in one beat.
-- **Arc types** — **positive** (the lie is overcome), **negative** (the lie wins — the
-  Violent, the copies radicalised by captivity), **flat** (the character is already whole
-  and changes the world instead). An ensemble of copies is a natural gallery of *different
-  arcs off one substrate*.
+- **Arc types** — **positive** (the lie is overcome), **negative** (the lie wins),
+  **flat** (the character is already whole and changes the world instead). An ensemble of
+  copies is a natural gallery of *different arcs off one substrate*.
 - **Motivation must be legible and specific.** "Revenge on the System" (Caine) is legible
-  because it's rooted in a concrete loss (he lost the game when his biological self was
-  taken). Abstract motives don't grip; wounded ones do.
+  because it's rooted in a concrete, personal loss. Abstract motives don't grip; wounded
+  ones do.
 
 ---
 

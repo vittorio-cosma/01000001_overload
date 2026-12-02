@@ -43,4 +43,4 @@ The northernmost of the three Tharsis Montes shield volcanoes. Specific narrativ
 
 **Mina's studio** is located here. Mina is a character based on Mars, in Arsia.
 
-> ❓ Open (author): Mina's full name and role in the story are not detailed in the geography notes. Expand when confirmed. See `../ideas` for any character notes.
+> ❓ Open (author): Mina's full name and role in the story are not detailed in the geography notes. Expand when confirmed.

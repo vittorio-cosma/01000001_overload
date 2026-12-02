@@ -86,8 +86,8 @@ Vary them; don't turn every dash into a comma. Two more points:
   conjunctions that carry causation, contrast, or qualification, so the syntax
   shows how the parts belong together rather than just that they follow each other.
   > ✗ *But not today. The bridges are where they always are. None of it is helping.*
-  > ✓ *But not today; the Ward case has been sitting in him since the file was
-  > sealed, nine years ago, and this morning it finally comes out.*
+  > ✓ *But not today; the harbour case has been sitting in him since the file was
+  > sealed years ago, and this morning it finally comes out.*
 - **Participial tails.** A sentence makes its point, then a trailing *-ing* clause
   re-states it: *"…, underscoring how far they've drifted"*, *"…, highlighting what
   is at stake."* It is the car alarm going off after the car is already stolen. Cut
@@ -196,12 +196,12 @@ is substance, not vocabulary.
 The recurring patterns and the fix — name the change, give the thought, ground the sense:
 
 - *"He turns the word over, unsure what to do with it."* → give us the thought:
-  *"Coolaid," he repeats. A child's name for a poisoned drink.*
+  *"Discontinued," he repeats. The shop's word for a body no one keeps.*
 - *"Something shifted between them."* → name the change: *He stops using her first name.*
-- *"The words hang in the air."* → cut it; react instead: *Jack looks at the door, not at
-  the General.*
+- *"The words hang in the air."* → cut it; react instead: *She looks at the door, not at
+  the man who just spoke.*
 - *"A weight settled on his shoulders." / "the weight of it all."* → make the weight real:
-  *He reads the casualty list twice, then folds it into his pocket.*
+  *He reads the message twice, then folds it into his pocket.*
 - *"Something tightened in her chest." / "a knot in his stomach."* → don't narrate the
   organs; think instead: *She works it out: there is no version of tomorrow where they
   both walk away.*

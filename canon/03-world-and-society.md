@@ -1,0 +1,75 @@
+# 03 · The World & Its Society
+
+The setting the one grant produces: one civilisation, bounded by its Sun, governed by an
+AI tuned to its own collective mind. This is the "campaign world" a story in this universe
+inherits.
+
+## The scope
+
+**Humanity fills the solar system and cannot leave it.** There is no foreseeable
+propulsion beyond the Sun's family, and no faster-than-light travel or communication
+(see [`01-whats-out.md`](01-whats-out.md)). All of humanity is **one civilisation**,
+with nowhere else to go — which is precisely the pressure the stories run on.
+
+## The Mindframe
+
+The **Mindframe** is an advanced AI that, through everyone's nanodust link, continuously
+taps humanity's **live collective stream of thought** and **extrapolates the values that
+drive the majority's morality and ethics.** It is the best realistic case for AI
+alignment: a System genuinely tuned to the collective will.
+
+It runs across **all** networked machines in the solar system yet remains a **single,
+distinguishable software entity** — one that can be identified and, if permitted, *dived
+into*. It is also the **guardian of each mind's integrity**: it fixes who you are by the
+one continuous link it holds to you, backs you up without pause, and restores a damaged
+mind to health in a fresh body when the flesh fails.
+
+> **The quiet argument of the whole world:** even a System faithfully tuned to the
+> majority still **fails the minority.** The failure is **political and human, not a
+> defect in the alignment.** Keep this in mind and the world's conflicts make sense.
+
+## Baptism and the shape of a life
+
+- **Baptism.** At **eleven**, a child is linked to the Mindframe (the first nanodust
+  layer). From then the mind is continuously backed up; on bodily death the person is
+  restored on machine support. This is the ordinary texture of life, not a secret.
+- **The Earth lifecycle.** Everyone is born biological on Earth and may remain for roughly
+  **two centuries** — the first as flesh, the second as a synthetic — before **emigrating
+  off-world** to make room for new generations. The body dies mundanely; the mind persists
+  from backup.
+- **Death is taboo to force.** **Killing a body prematurely is forbidden** — there is no
+  "retiring the flesh." Someone who dies *prematurely and by accident* is granted
+  **compensation years**: extra time on Earth as recompense.
+
+## Bodies
+
+People are still recognisably human, but far more varied: **Bios** (still in a biological
+body), **Cyborgs / Synths** (transitioned to a human-form synthetic body), and **Workbots**
+(transitioned to a non-human form — robot, vehicle, even a spacecraft). The transition is
+**the Welding**. Full definitions are in
+[`../dictionary/glossary.md`](../dictionary/glossary.md).
+
+## The order: Monks → Elders → Council
+
+A tech-contemplative order threads through society — **Monks** who teach meditation in
+every school; **Elders**, their senior members, who **alone may dive into the Mindframe**
+and immerse in its data-flow; and the **Council of Elders**, who read the **Collective
+Mind** and report to the public what they see in society's unconscious values. Revered
+with almost religious fervour, their announcements can nudge public opinion.
+
+## What the world is *about* (the themes)
+
+These are carried by the ecosystem, never stated on the page — but they are the point of
+building the world this way:
+
+1. **The tyranny of the majority.** Even a flawlessly majority-aligned System has blind
+   spots and needs constant recalibration; the minority always pays.
+2. **The real and the virtual (post-truth).** When reality is layered and editable, people
+   struggle to tell what is real.
+3. **The divided self.** What identity means when a mind can be copied, hosted, and run in
+   more than one place at once.
+4. **Information as the highest value.** Why no one is simply killed, and why a running
+   mind cannot simply be deleted — it has become a person.
+5. **Resistance to entropy — the First Principle.** Order, life, and meaning held against
+   dissolution.
+6. **Staying human.** What remains of us when the body is optional.
