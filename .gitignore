@@ -7,3 +7,9 @@ Icon?
 # Temp / lock files
 ~$*
 *.tmp
+
+# Local secrets / env — never commit
+.env
+.env.local
+.env.*.local
+*.local.env
