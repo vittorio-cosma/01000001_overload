@@ -5,7 +5,7 @@
 
 **<lead author> et al. · <journal / venue> · <year>** — status: verified ✅ | ⚠ unverified
 
-- **Grounds:** <story mechanic / charter § / dictionary term this informs>
+- **Grounds:** <public world mechanic / canon page / dictionary term this informs>
 - **Finding (one line):** <the single result that matters to us>
 - **Why it matters here:** <how it anchors — or challenges — the fiction>
 - **Divergence from canon (if any):** <where we deliberately depart from the science, and why>

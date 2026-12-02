@@ -6,11 +6,10 @@
 ## What this axis grounds
 
 The texture and the deep physics of the world: the **continuous baptism link** backing up
-every mind from age eleven ([charter](../../story-charter.md) §3); **memory as lawful
-evidence** while **altering memory is one of society's deepest taboos** (§3) — the fact that
-makes Coolaid the *only* agent willing to break it; the **post-truth / real-vs-virtual**
-theme (§4); and the **First Principle — resistance to entropy**, order and life and meaning
-held against dissolution (§4, a supporting theme and the world's metaphysical floor).
+every mind from age eleven; **memory as lawful evidence** while **altering memory is one of
+society's deepest taboos**; the **post-truth / real-vs-virtual** theme; and the **First
+Principle — resistance to entropy**, order and life and meaning held against dissolution (a
+supporting theme and the world's metaphysical floor).
 
 ## Open questions this axis should answer
 
@@ -21,7 +20,6 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
   dissolution," for the metaphysics the monks teach. *(answered — see Papers)*
 - [x] Data ownership for the Mindframe — centralised vs blockchain; and how captchas /
   proof-of-personhood work when everyone is "a robot." *(data-ownership half answered; proof-of-personhood sub-thread still open)*
-  *(both open in [`ideas/07`](../../ideas/07-open-questions-and-checks.md))*
 
 ## Papers
 
@@ -29,7 +27,7 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
 
 **Horikawa · Science Advances · 2025** — status: verified ✅
 
-- **Grounds:** "a person can be judged on their **memories alone**" — decoding memory content; neurolaw (charter §3). *(answers "can brain activity be decoded into the content of memory")*
+- **Grounds:** "a person can be judged on their **memories alone**" — decoding memory content; neurolaw (the baptism link; memory as evidence). *(answers "can brain activity be decoded into the content of memory")*
 - **Finding (one line):** generates accurate descriptive *text* of what a person is seeing or recalling, directly from brain activity.
 - **Why it matters here:** the clearest sign that mental *content* — not just yes/no states — is becoming readable, the premise behind memory as lawful evidence.
 - **Divergence from canon:** today's decoding needs cooperation, calibration, and a scanner; the book's baptism link reads everyone, always, to courtroom standard.
@@ -39,7 +37,7 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
 
 **Stoycheff, Liu & Xu · New Media & Society · 2018** — status: verified ✅
 
-- **Grounds:** **how a continuously-recorded populace behaves** — the world's texture (charter §3–4). *(answers "chilling effect")*
+- **Grounds:** **how a continuously-recorded populace behaves** — the world's texture. *(answers "chilling effect")*
 - **Finding (one line):** awareness of mass surveillance measurably deters people from political activity and dissent (while barely changing privacy-protective habits).
 - **Why it matters here:** empirical backing for the muted, self-censoring civic life of a baptism-logged society — surveillance shapes behaviour even without enforcement.
 - **Divergence from canon:** studied for online activity; the book's monitoring is total and lifelong, so the chilling effect is ambient rather than situational.
@@ -49,7 +47,7 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
 
 **Friston · Entropy · 2012** — status: verified ✅
 
-- **Grounds:** the **First Principle — resistance to entropy** (charter §4), the metaphysics the monks teach. *(answers "entropy / negentropy / free-energy framings of life resisting dissolution")*
+- **Grounds:** the **First Principle — resistance to entropy**, the metaphysics the Monks teach. *(answers "entropy / negentropy / free-energy framings of life resisting dissolution")*
 - **Finding (one line):** living systems persist by minimising variational free energy — a formal account of how life actively resists disorder.
 - **Why it matters here:** a rigorous modern statement of exactly the monks' doctrine — order and life held against dissolution — so the First Principle has real physics behind the sermon.
 - **Divergence from canon:** Friston's is a mathematical modelling principle, not a moral law; the book promotes it to a floor of meaning.
@@ -59,7 +57,7 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
 
 **Zyskind, Nathan & Pentland · IEEE Security and Privacy Workshops · 2015** — status: verified ✅
 
-- **Grounds:** **data ownership for the Mindframe — centralised vs blockchain** (charter §3; [`ideas/07`](../../ideas/07-open-questions-and-checks.md)). *(answers the data-ownership half)*
+- **Grounds:** **data ownership for the Mindframe — centralised vs blockchain**. *(answers the data-ownership half)*
 - **Finding (one line):** a blockchain protocol that lets users own and control their personal data, with trusted, auditable access instead of third-party trust.
 - **Why it matters here:** the real design axis behind who owns the baptism archive — a decentralised, user-sovereign model versus the Mindframe's single custodian.
 - **Divergence from canon:** the paper decentralises *control*; the Mindframe centralises the whole of lived memory — the political choice the world turns on.
@@ -67,8 +65,8 @@ held against dissolution (§4, a supporting theme and the world's metaphysical f
 
 ## Related canon
 
-- Charter: §3 (the baptism link; memory as evidence; altering-memory taboo),
-  §4 (post-truth theme; resistance to entropy — the First Principle).
-- Ideas: [`04-society-culture-and-religion`](../../ideas/04-society-culture-and-religion.md),
-  [`07-open-questions-and-checks`](../../ideas/07-open-questions-and-checks.md).
+- Canon: [`02 The Nanodust`](../../canon/02-nanodust-mechanics.md) (memory as lawful
+  evidence; the altering-memory taboo),
+  [`03 World & Society`](../../canon/03-world-and-society.md) (baptism; post-truth; the
+  First Principle — resistance to entropy).
 - Dictionary: Mindframe, Baptism, First Principle, Faraday room / Temple (shielding).

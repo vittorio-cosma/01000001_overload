@@ -3,21 +3,20 @@
 A standing library of **real, citable science** that grounds the novel's speculative
 world. It exists so three audiences can keep the fiction anchored:
 
-- **the repo** — writers reaching for the real paper behind a mechanic (the charter's
-  "one technological assumption" and its consequences in [`../story-charter.md`](../story-charter.md));
+- **the repo** — writers reaching for the real paper behind a mechanic (the one
+  technological grant and its consequences, set out in
+  [`../canon/00-prime-axiom.md`](../canon/00-prime-axiom.md));
 - **fans** — people writing fan fiction, art, or translations in this universe
   (welcomed under the [licence](../LICENSE) / [CONTRIBUTING](../.github/CONTRIBUTING.md))
   who want the same factual spine;
 - **agents** — automated helpers that need a vetted source list rather than inventing
   citations.
 
-This extends the convention started in
-[`../ideas/08-technology-research-sources.md`](../ideas/08-technology-research-sources.md):
-pair each piece of worldbuilding with the actual research it extrapolates from, so the
+Pair each piece of worldbuilding with the actual research it extrapolates from, so the
 book stays anchored to plausible science rather than hand-waving.
 
 > **Canon rule.** Nothing here is canon. Science *informs* the story; it never overrides
-> the [charter](../story-charter.md). Where a paper and the charter disagree, the charter
+> the [canon](../canon/README.md). Where a paper and the canon disagree, the canon
 > wins and the paper is noted as a divergence (the book grants exactly **one**
 > impossibility — the full-fidelity nanodust BMI — and everything else is meant to be a
 > plausible extrapolation).
@@ -54,7 +53,7 @@ book stays anchored to plausible science rather than hand-waving.
    authors, venue, year, and a working link (DOI preferred). An unverifiable citation is
    worse than none; mark anything unconfirmed as `⚠ unverified`.
 4. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
-   it against the [charter](../story-charter.md) rather than editing prose directly.
+   it against the [canon](../canon/README.md) rather than editing prose directly.
 
 ### Two ways to add a paper
 

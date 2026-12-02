@@ -9,12 +9,12 @@
 
 ## What this axis grounds
 
-<2–4 sentences: the specific story mechanics, charter sections, and dictionary terms this
-body of science informs. Link them.>
+<2–4 sentences: the specific public world mechanics, canon pages, and dictionary terms this
+body of science informs. Link them. Keep it spoiler-free.>
 
 ## Open questions this axis should answer
 
-- [ ] <question tied to a concrete story decision, cross-linked to ideas/07 where relevant>
+- [ ] <question tied to a concrete, spoiler-free world mechanic>
 
 ## Papers
 
@@ -25,6 +25,5 @@ _None stored yet — use the [playbook](../consensus-search-playbook.md#<anchor>
 
 ## Related canon
 
-- Charter: <§ links>
-- Ideas: <links>
+- Canon: <../../canon/ links>
 - Dictionary / worldbuilding: <links>
