@@ -134,12 +134,19 @@ Alternative considered: regenerate via Edge Config (cheaper reads, but write-rat
 
 ## 9. Phased roadmap (one PR per phase, each with a Vercel preview)
 
-1. **Scaffold** — Next.js + Tailwind in `/web`, deploy a hello-world to confirm the pipeline + preview URLs. Dual-license files.
-2. **Reader core** — MDX render of `chapters/*`, chapter nav, Focus mode, typography, a11y baseline. *(Readable book online.)*
-3. **Modes + resume** — Immersive shell, mode toggle persistence, resume cookies, progress.
-4. **World layer** — in-world tag renderer, Layer A algorithmic chaos, fixed registry, widgets/animation (apply `/ui-ux-pro-max`, `/gsap-*`).
+1. ✅ **Scaffold** — Next.js 16 + Tailwind v4 in `/web`; `story.config.ts`; MIT `web/LICENSE`; prebuild content sync. *(Done — branch `feat/reader-website`.)*
+2. ✅ **Reader core** — chapter discovery + in-world markup renderer (`react-markdown` + `rehype-raw`, not MDX — see note), cover + chapter nav, Faraday Mode, Literata typography, a11y baseline, resume + progress. *(Done — readable book online; all 6 chapters render.)*
+3. **Modes + resume** — Immersive shell, mode toggle persistence (resume already shipped in Phase 2).
+4. **World layer** — in-world tag renderer upgraded to glow, Layer A algorithmic chaos, fixed registry, widgets/animation (apply `/ui-ux-pro-max`, `/gsap-*`).
 5. **Regeneration** — Vercel KV pool, Haiku Route Handler, cooldown/budget/kill-switch, cron floor.
-6. **Fork kit** — `story.config.ts`, fork docs, sample story, final license polish.
+6. **Fork kit** — fork docs, sample story, final license polish (`story.config.ts` landed in Phase 1).
+
+> **Stack note (resolved during build):** the manuscript uses malformed in-world tags
+> (unquoted `output=fov:fixed;`, underscore names like `<sys_log>`, free-form `<did you…?>`).
+> Strict MDX/JSX parsing crashes on these, so the engine renders plain `.md` via
+> `react-markdown` + `remark-gfm` + `rehype-raw` with a normalising preprocessor. This is also
+> friendlier for forkers (plain Markdown, no MDX). The manuscript is read-only; tags are
+> transformed on a copy at render time.
 
 ---
 

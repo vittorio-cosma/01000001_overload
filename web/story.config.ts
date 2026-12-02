@@ -1,0 +1,26 @@
+/**
+ * story.config.ts — the single edit-point for a fork.
+ *
+ * To publish your own story: replace the Markdown in `contentDir`, edit the
+ * fields below, and deploy. No engine code needs to change.
+ */
+export const story = {
+  title: "01000001 · Overload",
+  author: "Vittorio Cosma",
+  description:
+    "A near-future novel of an overloaded, AI-saturated world — read it, and feel it.",
+
+  /** Where the manuscript Markdown lives, relative to this web app's root. */
+  contentDir: "../chapters",
+
+  /** The title page / epigraph file inside contentDir (rendered specially, not a chapter). */
+  frontMatterFile: "00-front-matter.md",
+
+  /** Files inside contentDir that are NOT manuscript chapters. */
+  ignore: ["README.md", "beat-sheet.md", ".gitkeep"],
+
+  /** Average adult reading speed, for the per-chapter time estimate. */
+  wordsPerMinute: 230,
+} as const;
+
+export type Story = typeof story;

@@ -1,0 +1,53 @@
+# The reader engine — `web/`
+
+The website that lets anyone **read** _01000001 · Overload_, **feel** the
+overloaded, AI-saturated world it's set in, **resume** where they left off, and
+**fork** the whole thing to publish their own story.
+
+Built with Next.js (App Router) + Tailwind v4, deployed on Vercel. Full build
+plan: [`../design/website-plan.md`](../design/website-plan.md).
+
+## Run it
+
+```bash
+npm install
+npm run dev        # http://localhost:3000
+```
+
+`npm run dev` and `npm run build` both run `scripts/sync-content.mjs` first,
+which copies the manuscript from `../chapters` into `content/chapters`
+(gitignored) so the reader reads from a statically-scoped folder inside the app.
+
+## How it's wired
+
+| Piece | Where |
+|---|---|
+| Chapter discovery (order, title, reading time) | `lib/chapters.ts` |
+| In-world markup renderer (`<alert>`, `<net>`, `<strm>`, feed-speech…) | `components/manuscript.tsx` |
+| Faraday reader chrome (themes, readability panel, progress, resume) | `components/reader-chrome.tsx` |
+| Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |
+| Single fork edit-point (title, author, content path) | `story.config.ts` |
+
+**The manuscript prose is canon and is never mutated at runtime.** The in-world
+tags are transformed on a _copy_ at render time; the source files in
+`../chapters` are only ever read.
+
+### Faraday Mode
+
+The default reader is a Kindle-like, mobile-first "Focus" reader: dark / light /
+sepia, adjustable text size, line spacing, font (incl. a dyslexia-friendly
+option) and width — all in one compact panel behind the **Aa** button, persisted
+in the reader's own browser. (The animated "Immersive" skin lands in a later
+phase.)
+
+## Fork it
+
+Replace `../chapters` with your own Markdown, edit `story.config.ts`, deploy.
+No engine code needs to change.
+
+## License
+
+Dual-licensed. The **code in this `web/` directory is MIT** (see
+[`LICENSE`](LICENSE)). The **story content** (`../chapters` and the story bible)
+is **CC BY-NC 4.0** — see the repository root. Fork the engine freely; the
+author's story is not yours to use commercially.
