@@ -24,6 +24,7 @@ the same rules, start with the rulebook in [`canon/`](canon/README.md).
 | [`worldbuilding/`](worldbuilding/README.md) | Places — solar system, Earth, Moon, Mars, the frontier — with maps. | [index](worldbuilding/README.md) |
 | [`style/`](style/README.md) | House writing rules: voice, mechanics, worldbuilding, naming, a redraft checklist. | [index](style/README.md) |
 | [`craft/`](craft/README.md) | The **craft manual** — best-practice guides for writing, worldbuilding, literary-SF technique, and a multi-pass **editing** method (rooted in cited authorities). | [index](craft/README.md) |
+| [`research/`](research/README.md) | **Scientific grounding** — the real, citable papers behind the speculative tech, across eight research axes, with a consensus.ai search playbook. | [index](research/README.md) |
 | [`web/`](web/README.md) | The **reader engine** (Next.js) that powers the website. | [README](web/README.md) |
 
 ## Where we are
