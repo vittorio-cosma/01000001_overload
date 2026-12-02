@@ -1,11 +1,14 @@
 import type { Metadata, Viewport } from "next";
-import { Literata, Geist, Geist_Mono } from "next/font/google";
+import { Literata, Geist, Geist_Mono, Share_Tech_Mono, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 import { story } from "@/story.config";
 
 const serif = Literata({ variable: "--font-serif", subsets: ["latin"], display: "swap" });
 const sans = Geist({ variable: "--font-sans", subsets: ["latin"], display: "swap" });
 const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"], display: "swap" });
+// Terminal face for the Immersive HUD / boot; code face for the decode bits.
+const term = Share_Tech_Mono({ variable: "--font-term", subsets: ["latin"], weight: "400", display: "swap" });
+const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"], display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(story.url),
@@ -47,11 +50,24 @@ export const viewport: Viewport = {
   ],
 };
 
-// Apply the reader's saved settings before first paint (no theme flash). With
-// no saved theme, honour the OS colour scheme so a dark-mode visitor doesn't
-// get flashed a light page. We only set the attribute — we never persist, so an
-// explicit choice later still wins.
-const BOOT = `(function(){try{var H=document.documentElement,S=JSON.parse(localStorage.getItem('faraday')||'{}');var t=S.theme||(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');H.dataset.theme=t;if(S.font)H.dataset.font=S.font;if(S.width)H.dataset.width=S.width;if(S.fs)H.style.setProperty('--fs',Number(S.fs).toFixed(2)+'rem');if(S.lh)H.style.setProperty('--lh',String(S.lh));}catch(e){}})();`;
+// Apply the reader's saved settings before first paint (no theme/mode flash).
+// Resolves all axes from the `faraday` store: themeMode (system→OS scheme),
+// mode (default immersive), palette (default neutral), font/width/fs/lh. A
+// legacy {theme} object is migrated in place. We only set attributes here — we
+// never persist, so an explicit choice made later still wins.
+const BOOT = `(function(){try{
+var H=document.documentElement,S=JSON.parse(localStorage.getItem('faraday')||'{}');
+if(S.theme&&!S.palette&&!S.themeMode){if(S.theme==='dark'){S.themeMode='dark';}else if(S.theme==='sepia'){S.themeMode='light';S.palette='sepia';}else{S.themeMode='light';}}
+var m=S.themeMode,t=(m==='light'||m==='dark')?m:(window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');
+H.dataset.theme=t;
+H.dataset.mode=(S.mode==='faraday')?'faraday':'immersive';
+var P=['neutral','phosphor','sepia','contrast','cb-deuteran','cb-tritan'];
+H.dataset.palette=(P.indexOf(S.palette)>=0)?S.palette:'neutral';
+if(S.font)H.dataset.font=S.font;
+if(S.width)H.dataset.width=S.width;
+if(S.fs)H.style.setProperty('--fs',Number(S.fs).toFixed(2)+'rem');
+if(S.lh)H.style.setProperty('--lh',String(S.lh));
+}catch(e){}})();`;
 
 export default function RootLayout({
   children,
@@ -62,9 +78,11 @@ export default function RootLayout({
     <html
       lang="en"
       data-theme="light"
+      data-mode="immersive"
+      data-palette="neutral"
       data-font="serif"
       data-width="normal"
-      className={`${serif.variable} ${sans.variable} ${mono.variable}`}
+      className={`${serif.variable} ${sans.variable} ${mono.variable} ${term.variable} ${code.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />

@@ -1,7 +1,7 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { excerpt, getChapter, getChapterSlugs } from "@/lib/chapters";
+import { excerpt, getChapter, getChapters, getChapterSlugs } from "@/lib/chapters";
 import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
@@ -51,11 +51,22 @@ export default async function ChapterPage({
   if (!loaded) notFound();
 
   const { chapter, body, prev, next } = loaded;
-  const label = chapter.code ? `${chapter.code} · ch ${chapter.order}` : `ch ${chapter.order}`;
+  // Plain, serialisable nav data for the client chrome (Contents sheet + dock).
+  const chapters = getChapters().map((c) => ({
+    slug: c.slug,
+    order: c.order,
+    title: c.title,
+    code: c.code,
+  }));
 
   return (
     <>
-      <ReaderChrome slug={slug} label={label} />
+      <ReaderChrome
+        slug={slug}
+        chapters={chapters}
+        prev={prev ? { slug: prev.slug, title: prev.title } : null}
+        next={next ? { slug: next.slug, title: next.title } : null}
+      />
 
       <main className="reader" id="main">
         <p className="kicker">
@@ -65,7 +76,7 @@ export default async function ChapterPage({
         <h1>{chapter.title}</h1>
         <div className="hr" />
         <article className="prose">
-          <Manuscript source={body} />
+          <Manuscript source={body} annotate />
         </article>
       </main>
 

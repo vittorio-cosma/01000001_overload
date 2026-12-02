@@ -4,26 +4,66 @@ import Link from "next/link";
 import { useCallback, useEffect, useRef, useState } from "react";
 
 /**
- * Faraday reader chrome (client): the reading-progress hairline, the minimal
- * top bar, the compact readability panel, and the resume affordance.
+ * Reader chrome (client) for both modes.
  *
- * Everything persists in the reader's own browser (localStorage) — no backend,
- * per the plan. Settings live under `faraday`; per-chapter scroll position
- * under `faraday:pos`; the last chapter read under `faraday:last`.
+ *  · FARADAY   — the calm reader: top bar + Aa panel + navigation only.
+ *  · IMMERSIVE — layers the telemetry HUD, AR annotation (see manuscript.tsx),
+ *                and — under the phosphor palette on dark — a once-per-session
+ *                binary-decode boot + scanlines.
+ *
+ * Three orthogonal axes live on <html>: data-theme × data-mode × data-palette,
+ * plus data-font / data-width and the --fs / --lh vars. Everything persists in
+ * the reader's browser (no backend): settings under `faraday`, per-chapter
+ * scroll under `faraday:pos`, the last chapter under `faraday:last`. The prose
+ * is CANON and never touched here.
+ *
+ * Navigation is device-aware: a bottom DOCK in the thumb zone on phones, the
+ * top-right cluster + an anchored Contents popover on tablet/desktop. Vertical
+ * scroll is the page-turn — there is no horizontal swipe (it stays Back).
  */
 
-type Settings = { theme: string; font: string; width: string; fs: number; lh: string };
+type ChapRef = { slug: string; order: number; title: string; code: string | null };
+type NavRef = { slug: string; title: string } | null;
 
-const DEFAULTS: Settings = { theme: "light", font: "serif", width: "normal", fs: 1.18, lh: "1.8" };
+type Settings = {
+  themeMode: "system" | "light" | "dark";
+  mode: "faraday" | "immersive";
+  palette: string;
+  font: string;
+  width: string;
+  fs: number;
+  lh: string;
+};
+
+const DEFAULTS: Settings = {
+  themeMode: "system",
+  mode: "immersive",
+  palette: "neutral",
+  font: "serif",
+  width: "normal",
+  fs: 1.18,
+  lh: "1.8",
+};
+
 const KEY = "faraday";
 const POS = "faraday:pos";
 const LAST = "faraday:last";
+const BOOTED = "overload:booted";
 
-const THEMES = [
-  { v: "light", label: "Light", cls: "lt" },
-  { v: "sepia", label: "Sepia", cls: "se" },
-  { v: "dark", label: "Dark", cls: "dk" },
+const PALETTES = [
+  { v: "neutral", label: "Neutral", a: "#1f6f8f", b: "#b23a2e" },
+  { v: "phosphor", label: "Phosphor", a: "#46f09a", b: "#ff6b5a" },
+  { v: "sepia", label: "Sepia", a: "#9a4a1f", b: "#a8371f" },
+  { v: "contrast", label: "High contrast", a: "#0b4f9c", b: "#c00000" },
+  { v: "cb-deuteran", label: "Deuteran · cb", a: "#0072b2", b: "#d55e00" },
+  { v: "cb-tritan", label: "Tritan · cb", a: "#005ab5", b: "#dc3220" },
 ];
+const PAL_VALUES = PALETTES.map((p) => p.v);
+const THEME_MODES = [
+  { v: "system", label: "System" },
+  { v: "light", label: "Light" },
+  { v: "dark", label: "Dark" },
+] as const;
 const LINE_HEIGHTS = [
   { v: "1.55", label: "Tight" },
   { v: "1.8", label: "Normal" },
@@ -43,27 +83,139 @@ const FS_MIN = 0.92;
 const FS_MAX = 1.7;
 const FS_STEP = 0.06;
 
-export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
-  const [settings, setSettings] = useState<Settings>(DEFAULTS);
-  const [open, setOpen] = useState(false);
-  const [pct, setPct] = useState(0);
+const THOUGHTS = [
+  "…running late…", "…coffee…", "…did I lock the door…", "is it monday", "NAIADS beta",
+  "…switch providers…", "i need a break", "the stop!", "…insurance…", "buy milk",
+  "cognitive load rising", "…the bag…", "where am i", "eat shit", "another ad",
+  "…just a few thoughts away…", "neural uplink stable", "34 other readers here", "who is watching",
+];
+const HOT = /NAIADS|eat shit|the stop|the bag|insurance/i;
+
+function migrate(raw: Record<string, unknown>): Record<string, unknown> {
+  // Legacy shape was { theme: light|sepia|dark, font, width, fs, lh }.
+  if (raw.theme && !raw.palette && !raw.themeMode) {
+    if (raw.theme === "dark") return { ...raw, themeMode: "dark" };
+    if (raw.theme === "sepia") return { ...raw, themeMode: "light", palette: "sepia" };
+    return { ...raw, themeMode: "light" };
+  }
+  return raw;
+}
+
+export function ReaderChrome({
+  slug,
+  chapters,
+  prev,
+  next,
+}: {
+  slug: string;
+  chapters: ChapRef[];
+  prev: NavRef;
+  next: NavRef;
+}) {
+  const [s, setS] = useState<Settings>(DEFAULTS);
+  const [panelOpen, setPanelOpen] = useState(false);
+  const [sheetOpen, setSheetOpen] = useState(false);
   const [resume, setResume] = useState<number | null>(null);
+
   const resumeRef = useRef<number | null>(null);
   const ticking = useRef(false);
-  const panelRef = useRef<HTMLDivElement>(null);
-  const aaRef = useRef<HTMLButtonElement>(null);
+  const lastY = useRef(0);
+  const hideTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const chromeShown = useRef(true);
 
-  // Hydrate settings + resume position from storage (client only).
+  const aaRef = useRef<HTMLButtonElement>(null);
+  const progressRef = useRef<HTMLDivElement>(null);
+  const scrubRef = useRef<HTMLDivElement>(null);
+  const scrubFillRef = useRef<HTMLSpanElement>(null);
+  const tocHereRef = useRef<HTMLAnchorElement>(null);
+  const bootRef = useRef<HTMLDivElement>(null);
+  const bitsRef = useRef<HTMLDivElement>(null);
+  const glyphRef = useRef<HTMLDivElement>(null);
+  // telemetry
+  const loadFill = useRef<HTMLSpanElement>(null);
+  const loadPct = useRef<HTMLSpanElement>(null);
+  const loadState = useRef<HTMLSpanElement>(null);
+  const capture = useRef<HTMLSpanElement>(null);
+  const flags = useRef<HTMLSpanElement>(null);
+  const bids = useRef<HTMLSpanElement>(null);
+  const uplink = useRef<HTMLSpanElement>(null);
+
+  const phone = () =>
+    typeof window !== "undefined" && window.matchMedia("(max-width:640px)").matches;
+  const reduced = () =>
+    typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+  const systemTheme = () =>
+    typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches
+      ? "dark"
+      : "light";
+  const resolvedTheme = useCallback(
+    (m: Settings["themeMode"]) => (m === "system" ? systemTheme() : m),
+    [],
+  );
+
+  const syncMeta = useCallback(() => {
+    const meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) {
+      try {
+        meta.setAttribute("content", getComputedStyle(document.body).backgroundColor);
+      } catch {}
+    }
+  }, []);
+
+  // Apply settings to <html> and persist. Pure DOM + storage; React state is
+  // the source of truth for the panel's pressed states + the mode label.
+  const apply = useCallback(
+    (patch: Partial<Settings>) => {
+      setS((prev) => {
+        const next = { ...prev, ...patch };
+        const H = document.documentElement;
+        H.dataset.theme = resolvedTheme(next.themeMode);
+        H.dataset.mode = next.mode;
+        H.dataset.palette = next.palette;
+        H.dataset.font = next.font;
+        H.dataset.width = next.width;
+        H.style.setProperty("--fs", next.fs.toFixed(2) + "rem");
+        H.style.setProperty("--lh", next.lh);
+        try {
+          localStorage.setItem(KEY, JSON.stringify(next));
+        } catch {}
+        syncMeta();
+        return next;
+      });
+    },
+    [resolvedTheme, syncMeta],
+  );
+
+  // Hydrate from storage + resume position (client only).
   useEffect(() => {
     try {
       const raw = JSON.parse(localStorage.getItem(KEY) || "{}");
-      const saved = { ...DEFAULTS, ...raw };
-      saved.fs = Number(saved.fs) || DEFAULTS.fs;
-      // With no saved theme, the boot script may have chosen one from the OS
-      // colour scheme — read it back so the panel highlights the real theme.
-      if (!raw.theme) saved.theme = document.documentElement.dataset.theme || DEFAULTS.theme;
-      setSettings(saved);
+      const m = migrate(raw);
+      const next: Settings = {
+        themeMode: ["system", "light", "dark"].includes(m.themeMode as string)
+          ? (m.themeMode as Settings["themeMode"])
+          : DEFAULTS.themeMode,
+        mode: m.mode === "faraday" ? "faraday" : "immersive",
+        palette: PAL_VALUES.includes(m.palette as string) ? (m.palette as string) : DEFAULTS.palette,
+        font: FONTS.some((f) => f.v === m.font) ? (m.font as string) : DEFAULTS.font,
+        width: WIDTHS.some((w) => w.v === m.width) ? (m.width as string) : DEFAULTS.width,
+        fs: Number(m.fs) || DEFAULTS.fs,
+        lh: typeof m.lh === "string" ? (m.lh as string) : DEFAULTS.lh,
+      };
+      // Hydrating from localStorage after mount legitimately needs setState in
+      // an effect (SSR can't read storage at init without a hydration mismatch).
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      setS(next);
+      const H = document.documentElement;
+      H.dataset.theme = resolvedTheme(next.themeMode);
+      H.dataset.mode = next.mode;
+      H.dataset.palette = next.palette;
+      H.dataset.font = next.font;
+      H.dataset.width = next.width;
+      H.style.setProperty("--fs", next.fs.toFixed(2) + "rem");
+      H.style.setProperty("--lh", next.lh);
     } catch {}
+    syncMeta();
     try {
       const map = JSON.parse(localStorage.getItem(POS) || "{}");
       const r = Number(map[slug]);
@@ -72,38 +224,43 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
         setResume(r);
       }
     } catch {}
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug]);
 
-  const apply = useCallback((patch: Partial<Settings>) => {
-    setSettings((prev) => {
-      const next = { ...prev, ...patch };
-      const H = document.documentElement;
-      H.dataset.theme = next.theme;
-      H.dataset.font = next.font;
-      H.dataset.width = next.width;
-      H.style.setProperty("--fs", next.fs.toFixed(2) + "rem");
-      H.style.setProperty("--lh", next.lh);
-      try {
-        localStorage.setItem(KEY, JSON.stringify(next));
-      } catch {}
-      return next;
-    });
+  // Live-follow the OS scheme while themeMode is "system".
+  useEffect(() => {
+    const mq = window.matchMedia("(prefers-color-scheme: dark)");
+    const onChange = () => {
+      if (s.themeMode === "system") document.documentElement.dataset.theme = systemTheme();
+      syncMeta();
+    };
+    mq.addEventListener?.("change", onChange);
+    return () => mq.removeEventListener?.("change", onChange);
+  }, [s.themeMode, syncMeta]);
+
+  const setChrome = useCallback((show: boolean) => {
+    chromeShown.current = show;
+    document.documentElement.dataset.chrome = show ? "shown" : "hidden";
   }, []);
 
-  const closePanel = useCallback(() => {
-    setOpen(false);
-    aaRef.current?.focus();
-  }, []);
-
-  // Scroll → progress hairline + persisted position.
+  // Scroll → progress hairline + scrubber + per-chapter progress + persisted
+  // position + direction-based chrome hide (phone).
   useEffect(() => {
     const onScroll = () => {
       if (ticking.current) return;
       ticking.current = true;
       requestAnimationFrame(() => {
         const h = document.documentElement.scrollHeight - window.innerHeight;
-        const ratio = h > 0 ? Math.min(1, Math.max(0, window.scrollY / h)) : 0;
-        setPct(Math.round(ratio * 100));
+        const y = window.scrollY;
+        const ratio = h > 0 ? Math.min(1, Math.max(0, y / h)) : 0;
+        const pctN = ratio * 100;
+        if (progressRef.current) progressRef.current.style.width = pctN.toFixed(1) + "%";
+        if (scrubFillRef.current) scrubFillRef.current.style.width = pctN.toFixed(1) + "%";
+        if (scrubRef.current) scrubRef.current.setAttribute("aria-valuenow", String(Math.round(pctN)));
+        if (tocHereRef.current) {
+          tocHereRef.current.style.setProperty("--read", Math.round(pctN) + "%");
+          tocHereRef.current.setAttribute("data-read", ratio >= 0.99 ? "done" : "reading");
+        }
         if (resumeRef.current != null && ratio >= resumeRef.current - 0.001) {
           resumeRef.current = null;
           setResume(null);
@@ -112,35 +269,194 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
           const map = JSON.parse(localStorage.getItem(POS) || "{}");
           map[slug] = ratio;
           localStorage.setItem(POS, JSON.stringify(map));
-          localStorage.setItem(LAST, JSON.stringify({ slug, label }));
+          localStorage.setItem(LAST, JSON.stringify({ slug, label: chapters.find((c) => c.slug === slug)?.title ?? "" }));
         } catch {}
+        if (phone() && !panelOpen && !sheetOpen) {
+          if (y > lastY.current + 6 && y > 120) {
+            if (chromeShown.current) setChrome(false);
+          } else if (y < lastY.current - 6) {
+            setChrome(true);
+          }
+        }
+        lastY.current = y;
         ticking.current = false;
       });
     };
     window.addEventListener("scroll", onScroll, { passive: true });
     onScroll();
     return () => window.removeEventListener("scroll", onScroll);
-  }, [slug, label]);
+  }, [slug, chapters, panelOpen, sheetOpen, setChrome]);
 
-  // Panel: focus on open, close on Escape or a tap/click outside.
+  // Decode boot — Immersive + phosphor + dark, once per session, motion only.
   useEffect(() => {
-    if (!open) return;
-    panelRef.current?.focus();
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") closePanel();
+    const boot = bootRef.current;
+    if (!boot) return;
+    const H = document.documentElement;
+    const eligible =
+      H.dataset.mode === "immersive" &&
+      H.dataset.palette === "phosphor" &&
+      H.dataset.theme === "dark" &&
+      !reduced();
+    let sessionBooted = false;
+    try {
+      sessionBooted = sessionStorage.getItem(BOOTED) === "1";
+    } catch {}
+    if (!eligible || sessionBooted) {
+      boot.setAttribute("hidden", "");
+      return;
+    }
+    try {
+      sessionStorage.setItem(BOOTED, "1");
+    } catch {}
+    boot.removeAttribute("hidden");
+    const TARGET = "01000001";
+    let frames = 0;
+    const end = () => boot.setAttribute("hidden", "");
+    const iv = setInterval(() => {
+      frames++;
+      let str = "";
+      for (let i = 0; i < 8; i++) str += frames > i * 2 ? TARGET[i] : Math.random() < 0.5 ? "0" : "1";
+      if (bitsRef.current) bitsRef.current.textContent = str;
+      if (frames >= 18) {
+        clearInterval(iv);
+        if (bitsRef.current) bitsRef.current.textContent = TARGET;
+        glyphRef.current?.classList.add("on");
+        setTimeout(end, 760);
+      }
+    }, 70);
+    const failsafe = setTimeout(end, 3200);
+    return () => {
+      clearInterval(iv);
+      clearTimeout(failsafe);
     };
-    const onDown = (e: PointerEvent) => {
-      const t = e.target as Node;
-      if (panelRef.current?.contains(t) || aaRef.current?.contains(t)) return;
-      closePanel();
+  }, []);
+
+  // AR annotation bloom — reveal chips as charged words scroll into view.
+  useEffect(() => {
+    const anns = Array.from(document.querySelectorAll<HTMLElement>(".ann"));
+    if (!anns.length) return;
+    if (!("IntersectionObserver" in window)) {
+      anns.forEach((a) => a.classList.add("seen"));
+      return;
+    }
+    const io = new IntersectionObserver(
+      (ents) => ents.forEach((e) => e.isIntersecting && e.target.classList.add("seen")),
+      { rootMargin: "-8% 0px -16% 0px" },
+    );
+    anns.forEach((a) => io.observe(a));
+    return () => io.disconnect();
+  }, [slug]);
+
+  // Telemetry — ambient, Immersive + motion only; paused when hidden; cleaned up.
+  useEffect(() => {
+    if (s.mode !== "immersive" || reduced()) return;
+    let tick = 0;
+    let load = 34;
+    const run = () => {
+      if (document.hidden) return;
+      tick++;
+      const h = document.documentElement.scrollHeight - window.innerHeight;
+      const p = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
+      const target = 28 + p * 0.42 + Math.sin(tick / 3) * 6;
+      load += (target - load) * 0.25;
+      const lv = Math.round(Math.max(12, Math.min(96, load)));
+      if (loadFill.current) loadFill.current.style.width = lv + "%";
+      if (loadPct.current) loadPct.current.textContent = String(lv);
+      if (loadState.current) loadState.current.textContent = lv > 74 ? "OVERLOAD" : lv > 52 ? "ELEVATED" : "NOMINAL";
+      if (flags.current) flags.current.textContent = String(document.querySelectorAll(".ann.seen").length);
+      if (capture.current) capture.current.textContent = 12 + ((tick * 7) % 40) + "/min";
+      if (bids.current) bids.current.textContent = 300 + ((tick * 13) % 90) + "/s";
+      if (uplink.current) uplink.current.textContent = (97 + (Math.sin(tick / 5) + 1)).toFixed(1) + "%";
+    };
+    const iv = setInterval(run, 1400);
+    run();
+    return () => clearInterval(iv);
+  }, [s.mode]);
+
+  // Panel/sheet: Escape unwinds sheet → panel; a tap on the page toggles chrome
+  // or dismisses an open layer. Vertical scroll is the page-turn (no h-swipe).
+  const closePanel = useCallback(() => {
+    setPanelOpen(false);
+    aaRef.current?.focus();
+  }, []);
+
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key !== "Escape") return;
+      if (sheetOpen) setSheetOpen(false);
+      else if (panelOpen) closePanel();
+    };
+    const onClick = (e: MouseEvent) => {
+      const t = e.target as HTMLElement;
+      if (t.closest("a,button,.panel,.sheet,.dock,header.bar")) return;
+      if (window.getSelection && String(window.getSelection())) return;
+      if (panelOpen) return setPanelOpen(false);
+      if (sheetOpen) return setSheetOpen(false);
+      const show = !chromeShown.current;
+      setChrome(show);
+      if (show && phone()) {
+        if (hideTimer.current) clearTimeout(hideTimer.current);
+        hideTimer.current = setTimeout(() => {
+          if (!panelOpen && !sheetOpen) setChrome(false);
+        }, 3200);
+      }
     };
     document.addEventListener("keydown", onKey);
-    document.addEventListener("pointerdown", onDown);
+    document.addEventListener("click", onClick);
     return () => {
       document.removeEventListener("keydown", onKey);
-      document.removeEventListener("pointerdown", onDown);
+      document.removeEventListener("click", onClick);
     };
-  }, [open, closePanel]);
+  }, [panelOpen, sheetOpen, closePanel, setChrome]);
+
+  // Opening a layer forces the chrome visible and closes the other layer.
+  useEffect(() => {
+    if (panelOpen || sheetOpen) setChrome(true);
+  }, [panelOpen, sheetOpen, setChrome]);
+
+  // Scrubber seek (dock): tap/drag to move through the chapter.
+  useEffect(() => {
+    const el = scrubRef.current;
+    if (!el) return;
+    let seeking = false;
+    const seek = (clientX: number) => {
+      const r = el.getBoundingClientRect();
+      const frac = Math.min(1, Math.max(0, (clientX - r.left) / r.width));
+      window.scrollTo(0, frac * (document.documentElement.scrollHeight - window.innerHeight));
+    };
+    const down = (e: PointerEvent) => {
+      seeking = true;
+      try {
+        el.setPointerCapture(e.pointerId);
+      } catch {}
+      seek(e.clientX);
+    };
+    const move = (e: PointerEvent) => seeking && seek(e.clientX);
+    const up = () => (seeking = false);
+    const key = (e: KeyboardEvent) => {
+      const step = (document.documentElement.scrollHeight - window.innerHeight) * 0.06;
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+        window.scrollTo(0, window.scrollY + step);
+        e.preventDefault();
+      }
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+        window.scrollTo(0, window.scrollY - step);
+        e.preventDefault();
+      }
+    };
+    el.addEventListener("pointerdown", down);
+    el.addEventListener("pointermove", move);
+    el.addEventListener("pointerup", up);
+    el.addEventListener("keydown", key);
+    return () => {
+      el.removeEventListener("pointerdown", down);
+      el.removeEventListener("pointermove", move);
+      el.removeEventListener("pointerup", up);
+      el.removeEventListener("keydown", key);
+    };
+  }, []);
+
+  const toggleMode = () => apply({ mode: s.mode === "immersive" ? "faraday" : "immersive" });
 
   const doResume = () => {
     const r = resumeRef.current;
@@ -150,7 +466,6 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
     const h = document.documentElement.scrollHeight - window.innerHeight;
     window.scrollTo({ top: r * h, behavior: "smooth" });
   };
-
   const startOver = () => {
     resumeRef.current = null;
     setResume(null);
@@ -162,74 +477,86 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
     window.scrollTo({ top: 0 });
   };
 
+  const modeLabel = s.mode === "immersive" ? "Immersive" : "Faraday";
+
   return (
     <>
-      <div className="progress" style={{ width: pct + "%" }} aria-hidden />
+      <div className="boot" id="boot" role="status" aria-label="Decoding register" hidden ref={bootRef}>
+        <div className="bits" ref={bitsRef}>01000001</div>
+        <div className="glyph" ref={glyphRef}>A</div>
+        <div className="cap">decoding register · 01000001 → A</div>
+      </div>
+
+      <div className="progress" ref={progressRef} aria-hidden />
+      <div className="scan" aria-hidden />
 
       <header className="bar">
-        <Link className="link" href="/" aria-label="Back to cover">
-          {label}
-        </Link>
-        <div className="ctl-group">
-          <span className="pct" aria-hidden>
-            {pct}%
-          </span>
+        <span className="wordmark">
+          <span className="dot" />
+          <span className="sys">MINDFRAME</span>&nbsp;· <span className="num">rdr#01000001</span>
+        </span>
+        <div className="ctl-group" role="group" aria-label="Reader controls">
+          <button
+            className="ctl"
+            aria-haspopup="dialog"
+            aria-expanded={sheetOpen}
+            aria-label="Contents"
+            onClick={() => setSheetOpen((o) => !o)}
+          >
+            <span className="ico">☰</span>
+          </button>
           <button
             ref={aaRef}
             className="ctl aa"
-            aria-expanded={open}
+            aria-expanded={panelOpen}
             aria-label="Reading settings"
-            onClick={() => setOpen((o) => !o)}
+            onClick={() => setPanelOpen((o) => !o)}
           >
             Aa
           </button>
           <button
             className="ctl"
-            disabled
-            aria-label="Immersive mode (coming soon)"
-            title="Immersive mode — coming soon"
+            aria-pressed={s.mode === "immersive"}
+            aria-label="Toggle Faraday or Immersive mode"
+            onClick={toggleMode}
           >
-            ⊚
+            <span className="ico">◎</span>
+            <span className="state">{modeLabel}</span>
           </button>
         </div>
       </header>
 
-      {open && (
-        <div
-          className="panel"
-          role="dialog"
-          aria-label="Reading settings"
-          ref={panelRef}
-          tabIndex={-1}
-        >
+      {panelOpen && (
+        <div className="panel" role="dialog" aria-label="Reading settings" tabIndex={-1}>
           <h3>Theme</h3>
           <div className="row">
-            {THEMES.map((t) => (
-              <button
-                key={t.v}
-                className={`seg swatch ${t.cls}`}
-                aria-pressed={settings.theme === t.v}
-                onClick={() => apply({ theme: t.v })}
-              >
+            {THEME_MODES.map((t) => (
+              <button key={t.v} className="seg" aria-pressed={s.themeMode === t.v} onClick={() => apply({ themeMode: t.v })}>
                 {t.label}
+              </button>
+            ))}
+          </div>
+
+          <h3>Palette</h3>
+          <p className="hint">includes colour-blind-safe sets · default is neutral</p>
+          <div className="row pals">
+            {PALETTES.map((p) => (
+              <button key={p.v} className="seg pal" aria-pressed={s.palette === p.v} onClick={() => apply({ palette: p.v })}>
+                <span className="nm">{p.label}</span>
+                <span className="dots">
+                  <i style={{ background: p.a }} />
+                  <i style={{ background: p.b }} />
+                </span>
               </button>
             ))}
           </div>
 
           <h3>Text size</h3>
           <div className="row">
-            <button
-              className="seg"
-              aria-label="Smaller text"
-              onClick={() => apply({ fs: Math.max(FS_MIN, +(settings.fs - FS_STEP).toFixed(2)) })}
-            >
+            <button className="seg" aria-label="Smaller text" onClick={() => apply({ fs: Math.max(FS_MIN, +(s.fs - FS_STEP).toFixed(2)) })}>
               A−
             </button>
-            <button
-              className="seg"
-              aria-label="Bigger text"
-              onClick={() => apply({ fs: Math.min(FS_MAX, +(settings.fs + FS_STEP).toFixed(2)) })}
-            >
+            <button className="seg" aria-label="Bigger text" onClick={() => apply({ fs: Math.min(FS_MAX, +(s.fs + FS_STEP).toFixed(2)) })}>
               A+
             </button>
           </div>
@@ -237,12 +564,7 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
           <h3>Line spacing</h3>
           <div className="row">
             {LINE_HEIGHTS.map((l) => (
-              <button
-                key={l.v}
-                className="seg"
-                aria-pressed={settings.lh === l.v}
-                onClick={() => apply({ lh: l.v })}
-              >
+              <button key={l.v} className="seg" aria-pressed={s.lh === l.v} onClick={() => apply({ lh: l.v })}>
                 {l.label}
               </button>
             ))}
@@ -251,12 +573,7 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
           <h3>Font</h3>
           <div className="row">
             {FONTS.map((f) => (
-              <button
-                key={f.v}
-                className="seg"
-                aria-pressed={settings.font === f.v}
-                onClick={() => apply({ font: f.v })}
-              >
+              <button key={f.v} className="seg" aria-pressed={s.font === f.v} onClick={() => apply({ font: f.v })}>
                 {f.label}
               </button>
             ))}
@@ -265,15 +582,120 @@ export function ReaderChrome({ slug, label }: { slug: string; label: string }) {
           <h3>Width</h3>
           <div className="row">
             {WIDTHS.map((w) => (
-              <button
-                key={w.v}
-                className="seg"
-                aria-pressed={settings.width === w.v}
-                onClick={() => apply({ width: w.v })}
-              >
+              <button key={w.v} className="seg" aria-pressed={s.width === w.v} onClick={() => apply({ width: w.v })}>
                 {w.label}
               </button>
             ))}
+          </div>
+        </div>
+      )}
+
+      {/* TELEMETRY HUD — Immersive (CSS hides it in Faraday). pointer-events off. */}
+      <div className="hud" aria-hidden>
+        <div className="frame" />
+        <i className="reg tl" /><i className="reg tr" /><i className="reg bl" /><i className="reg br" />
+        <div className="readout tl">
+          <span className="ln"><span className="d" /><span className="k">SUBJECT</span> <span className="v">M. — rdr#01000001</span></span>
+          <span className="ln"><span className="k">UPLINK</span> <span className="v" ref={uplink}>98.2%</span> · <span className="k">CAPTURE</span> <span className="v" ref={capture}>—</span></span>
+        </div>
+        <div className="readout bl">
+          <span className="ln"><span className="k">AD BIDS</span> <span className="v" ref={bids}>317/s</span></span>
+          <span className="ln extra"><span className="k">PROVIDER</span> <span className="v">insura49</span> · <span className="k">FLAGS</span> <span className="v" ref={flags}>0</span></span>
+        </div>
+        <div className="gauge">
+          <div className="lbl">Cognitive Load</div>
+          <div className="bar"><span className="fill" ref={loadFill} /></div>
+          <div className="pct"><span ref={loadPct}>34</span>% · <b ref={loadState}>NOMINAL</b></div>
+        </div>
+        <div className="ticker">
+          <div className="track">
+            {[0, 1].map((pass) =>
+              THOUGHTS.map((t, i) => (
+                <span key={`${pass}-${i}`} className={HOT.test(t) ? "hot" : undefined}>
+                  {t}
+                </span>
+              )),
+            )}
+          </div>
+        </div>
+      </div>
+
+      {/* BOTTOM DOCK — phone thumb-zone controls (CSS shows it <640px). */}
+      <nav className="dock" aria-label="Reader navigation">
+        <div className="scrub" ref={scrubRef} role="progressbar" aria-label="Reading progress" aria-valuemin={0} aria-valuemax={100} aria-valuenow={0} tabIndex={0}>
+          <span className="fill" ref={scrubFillRef} />
+        </div>
+        <div className="row2">
+          <button aria-haspopup="dialog" aria-expanded={sheetOpen} onClick={() => setSheetOpen((o) => !o)}>
+            <span className="ico">☰</span>
+            <span className="lbl">Contents</span>
+          </button>
+          {prev ? (
+            <Link href={`/read/${prev.slug}`} className="dock-link">
+              <span className="ico">‹</span>
+              <span className="lbl">Prev</span>
+            </Link>
+          ) : (
+            <Link href="/" className="dock-link">
+              <span className="ico">‹</span>
+              <span className="lbl">Cover</span>
+            </Link>
+          )}
+          {next ? (
+            <Link href={`/read/${next.slug}`} className="dock-link">
+              <span className="ico">›</span>
+              <span className="lbl">Next</span>
+            </Link>
+          ) : (
+            <button disabled aria-label="No next chapter">
+              <span className="ico">›</span>
+              <span className="lbl">End</span>
+            </button>
+          )}
+          <button aria-expanded={panelOpen} onClick={() => setPanelOpen((o) => !o)}>
+            <span className="ico aa">Aa</span>
+            <span className="lbl">Reading</span>
+          </button>
+          <button aria-pressed={s.mode === "immersive"} onClick={toggleMode}>
+            <span className="ico">◎</span>
+            <span className="lbl">{modeLabel}</span>
+          </button>
+        </div>
+      </nav>
+
+      {/* CONTENTS SHEET — chapter hub + Home (bottom sheet / popover). */}
+      {sheetOpen && (
+        <div className="sheet open" role="dialog" aria-modal="true" aria-label="Contents">
+          <div className="scrim" onClick={() => setSheetOpen(false)} />
+          <div className="card">
+            <div className="grab" />
+            <h3>Contents</h3>
+            <ul className="chaps">
+              <li>
+                <Link className="home" href="/" onClick={() => setSheetOpen(false)}>
+                  <span className="n">↑</span>
+                  <span className="t">Cover · all chapters</span>
+                  <span className="meta">home</span>
+                </Link>
+              </li>
+              {chapters.map((c) => {
+                const here = c.slug === slug;
+                return (
+                  <li key={c.slug}>
+                    <Link
+                      href={`/read/${c.slug}`}
+                      aria-current={here ? "true" : undefined}
+                      ref={here ? tocHereRef : undefined}
+                      onClick={() => setSheetOpen(false)}
+                    >
+                      <span className="n">{String(c.order).padStart(2, "0")}</span>
+                      <span className="t">{c.title}</span>
+                      <span className="meta">{here ? "reading" : ""}</span>
+                    </Link>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </div>
       )}

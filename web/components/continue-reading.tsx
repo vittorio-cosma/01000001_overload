@@ -10,6 +10,7 @@ export function ContinueReading() {
   useEffect(() => {
     try {
       const l = JSON.parse(localStorage.getItem("faraday:last") || "null");
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       if (l && typeof l.slug === "string") setLast(l);
     } catch {}
   }, []);
