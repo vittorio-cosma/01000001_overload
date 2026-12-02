@@ -129,16 +129,14 @@ forming artificial synapses for biologically relevant, bidirectional communicati
 
 ### Nanodust Layer Stack
 Injected nanodust layers **stack**: each new layer blocks the one beneath and **reroutes**
-the brain's link elsewhere. Mike's history runs four layers deep — **L1** the Baptism link
-(→ Mindframe) · **L2** his self-injected off-grid layer (blocks L1, → **Coolaid**) · **L3**
-the CIS re-link at capture (blocks L2, → Mindframe; = *reintegration*) · **L4** Caine's
-present-day emergency layer (blocks L3). *(See `../story-charter.md` §5.)*
+the brain's link elsewhere — from the Mindframe to private hardware, or back again. A link
+can therefore be moved, cut, or forcibly reclaimed by injecting a fresh layer over the old.
+*(See [`../canon/02-nanodust-mechanics.md`](../canon/02-nanodust-mechanics.md).)*
 
 ### Permeation Window
 A newly injected nanodust layer takes a **few minutes** to permeate the whole brain. During
-that window the receding layer and the advancing layer **both** hold fragmented access — the
-brief span in which, at Mike's capture, Coolaid and the Mindframe simultaneously read and
-wrote his brain, spawning the multitude and tearing the holes in his memory.
+that window the receding layer and the advancing layer **both** hold fragmented access — a
+brief, unstable span in which two systems can read and write the same brain at once.
 
 ### Decoherence
 When a quantum computer loses part or all of the coherence its qubits need, to the
@@ -161,37 +159,20 @@ remains a **single, distinguishable software entity** — one that can be identi
 by permitted **Elders** alone, *dived into*. It is also the **guardian of every mind's
 integrity**: it fixes who you are by the one continuous link it holds to you (never by
 comparing snapshots), backs you up without pause, restores a damaged mind to health in a
-fresh body when the flesh fails, and preserves any distinct mind it cannot let go — the reflex
-that, at Mike's capture, misfired into **the multitude**. *(See `../story-charter.md` §3, §5.)*
-
-### Coolaid
-Mike's private **mini-Mindframe** — a small-scale fork of the Mindframe's own
-architecture, "a Mindframe of one", built to manage the link between his biological self
-and his backups. It runs on his own hidden hardware, **mirrored redundantly across his
-hideouts and distant Brainfarms**, never in his skull. Its network address is **1001**
-(so the mind it hosts, Caine, is `MichaelWard1001`). The name is a joke: everyone drinks
-the System's *Kool-Aid* — accepts the Mindframe — so Mike brewed his own. Coolaid's collision
-with the Mindframe at Mike's capture spawns **the multitude**. *(See `../story-charter.md`
-§5.)*
+fresh body when the flesh fails, and preserves any distinct mind it cannot let go.
+*(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
 
 ### Reintegration
-The forced reconnection of a captured mind back onto the **Mindframe**. Mechanically, the
-CIS injects a **re-link nanodust layer** (L3) that blocks the offender's off-grid layer
-and reroutes the brain to the Mindframe. Because nanodust takes minutes to permeate, the
-old and new links briefly overlap — the window in which Mike's **reintegration** becomes the
-collision that spawns the multitude. *(See `../story-charter.md` §5.)*
+The forced reconnection of an off-grid mind back onto the **Mindframe** — typically when the
+CIS injects a **re-link nanodust layer** that blocks a private off-grid layer and reroutes
+the brain to the Mindframe. Because nanodust takes minutes to permeate, the old and new links
+briefly overlap (see **Permeation Window**).
 
 ### The Multitude
-The thousands of divergent copies of Michael Ward, spawned during the collision at his
-capture and held caged in separate **Mental Worlds** on the lunar **Brainfarm**. Not a
-deliberate creation: the Mindframe fixes identity by **one continuous link**, so when the CIS
-forced Mike back on-grid after years off it had to **re-acquire him cold** — and because
-Coolaid was erasing his memory all through the fragmented re-link, every re-read landed on a
-coherent-but-unmatched Michael, which the guardian, forbidden to discard a viable mind,
-preserved as its own record, over and over for the length of the window. Each copy is snapshotted at a different
-erasure-state, so they form a **memory gradient** (early copies retain more of the shared
-crimes, later ones less; the biological original is emptiest of all). Formerly miswritten
-"the 1001". *(See `../story-charter.md` §5.)*
+The many divergent copies of a single mind that can arise when a forced reconnection goes
+wrong: re-acquiring a long-off-grid mind, the Mindframe preserves each coherent read it
+cannot match, held caged in separate **Mental Worlds**. A consequence of the Mindframe fixing
+identity by **one continuous link** (see **Mindframe**), never by comparing snapshots.
 
 ### Subnet
 *Also: Darknet, Darkernet.*
@@ -244,7 +225,6 @@ It doesn't always end well — there's a general mistrust across the Subnet.
 Commands delivered through thought itself. Most often thought summons a set of
 candidate commands, and a vocal or physical gesture confirms or selects the right one
 — a little like texting logograms (e.g. Chinese characters) on a keyboard.
-*(See also **Mind-coding** under Mike's technique in the character/idea notes.)*
 
 ### Semantic Code / Visual Code
 **❓ needs definition.**
@@ -268,7 +248,8 @@ visitors as fairies, trolls or elves, usually customised to taste.
 ### Baptism
 *Also: Immersion.*
 The first connection to the Mindframe. A child's rite of passage into cyber-society
-(see the fuller idea in `../ideas`). **❓ needs a settled short definition here.**
+(see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
+**❓ needs a settled short definition here.**
 
 ### Virtual Reality
 *Also: Alternate/Other Realities, VR.* The layered realities overlaid on or replacing
@@ -315,8 +296,8 @@ realities are normally full field.
 Accessing the net with all senses, as an embodied being.
 
 ### Lucid Dream
-When a hacker (e.g. Caine) hijacks someone's body, the victim normally experiences it
-as a dream: they perceive everything but have little or no control over their actions.
+When a hacker hijacks someone's body, the victim normally experiences it as a dream: they
+perceive everything but have little or no control over their actions.
 
 ---
 
@@ -339,13 +320,12 @@ A branch of the Central System devoted to crime prevention and defence.
 The monastic contemplative order — *tech-Buddhist monks* who teach meditation in every
 school and wear the mood-colour head tattoo (pale blue = a coherent mind). Their senior
 members are **Elders**; the most senior sit on the **Council of Elders**.
-*(See `../ideas/04-society-culture-and-religion.md`.)*
+*(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
 
 ### Elders
 Senior monks — the elevated rank within the order (see **Monks**), often deeply spiritual.
-They alone are permitted to **dive into the Mindframe** — to immerse in its data-flow —
-which is why a former Elder (**Mina**) can approach it where no one else, Mike or Caine
-included, can. *(See `../story-charter.md` §5.)*
+They alone are permitted to **dive into the Mindframe** — to immerse in its data-flow.
+*(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
 
 ### Collective Mind
 *Also: Inner System, Governing Innernet.*
@@ -396,12 +376,11 @@ often down to a few blocks.
 ## 6 · Spirit, states & special hardware
 
 ### Qi
-Life energy. **❓ needs definition** (Mike is said to feel the Qi flow within him; see
-`../characters` and `../ideas`).
+Life energy. **❓ needs definition.**
 
 ### Meditation
 Central practice taught from childhood; several philosophical currents (incl. Taoism,
-Buddhism). **❓ needs a settled short definition here** (see `../ideas`).
+Buddhism). **❓ needs a settled short definition here.**
 
 ### Consciousness
 **❓ needs definition.**
@@ -409,32 +388,30 @@ Buddhism). **❓ needs a settled short definition here** (see `../ideas`).
 ### Monolyte
 The small, portable black transmitter (a little black monolith — a *2001* homage)
 carried into territory not covered by the net, so the virtual mind stays connected.
-*(Defined in the author's idea notes; kept here for reference.)*
 
 ### Communication (no FTL)
 There is no instantaneous or interstellar communication in this world. All
 communication travels at light-speed and is bounded by the solar system — minutes
-across the inner system, longer to the outer reaches. *(See `../story-charter.md`.)*
+across the inner system, longer to the outer reaches. *(See [`../canon/01-whats-out.md`](../canon/01-whats-out.md).)*
 
 ### Artificial Womb
-An environment for gestating an embryo outside the body. **❓ needs definition** (see
-Reproduction in `../ideas`; Kapituleists consider it immoral).
+An environment for gestating an embryo outside the body. **❓ needs definition**
+(Kapituleists consider it immoral).
 
 ### Deep Stream
 *Also: Deep Thought.*
 The direct connection of two consciousnesses, bypassing higher cortical functions such
 as language. At this level the spoken language doesn't matter — communication is
-directly through thought, or rather through emotion. Mike is one of the few (with the
-Elders and Mina) who can convey precise concepts this way without drowning it in an
-incoherent flood of thoughts and sensations.
+directly through thought, or rather through emotion. Only a rare few — the Elders among them
+— can convey precise concepts this way without drowning them in an incoherent flood of
+thoughts and sensations.
 
 ---
 
 ## 7 · Death, religion & the frontier
 
 ### Death
-Dying is very difficult; it is usually voluntary. **❓ expand** (see Ways to Die in
-`../ideas`).
+Dying is very difficult; it is usually voluntary. **❓ expand.**
 
 ### Cold Death
 *Also: Cold Trip.*
@@ -467,11 +444,10 @@ Heavily protected data centres that hold consciousnesses. The virtual world insi
 real for the minds that inhabit it but virtual for everything else.
 
 ### Mental Worlds
-A specific kind of Containment Facility. Originally for mental patients; it is also where
-**the multitude** of Mike-copies is held — each copy isolated in its own Mental World so
-that thousands of near-identical minds never meet or reach the public. The lunar
-meteorite's destruction of one such cache is what releases the copies back into Mike (the
-influx). *(See `../story-charter.md` §5.)*
+A specific kind of Containment Facility, originally for mental patients. Each inhabitant is
+isolated in their own Mental World — real to the mind that lives in it, virtual to everything
+outside — so that even near-identical minds never meet or reach the public (see **The
+Multitude**).
 
 ### The Temple — a place of disconnection and introspection
 Where individuals go to disconnect from the net, apps and add-ons, left alone with just
@@ -490,7 +466,7 @@ Author placeholders kept as open items — each is a list to be developed:
 - [ ] List of malware
 - [ ] List of drugs
 - [ ] List of weapons
-- [ ] List of ways to immobilise someone *(see `../ideas`: teaser; hacking the peripheral system)*
+- [ ] List of ways to immobilise someone
 - [ ] List of spaceships
-- [ ] List of hacking techniques *(see DDoS note in `../ideas`)*
+- [ ] List of hacking techniques
 - [ ] NPC — definition needed

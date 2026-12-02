@@ -52,4 +52,4 @@ spoiler.
 
 However strange the tech, anchor every scene in a recognisable human feeling — comfort,
 boredom, longing, fear, love. The post-human still rearranges his furniture and misses
-his wife.
+the people he's lost.

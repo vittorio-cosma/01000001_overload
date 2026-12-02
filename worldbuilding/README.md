@@ -2,7 +2,7 @@
 
 Reference material for *01000001 Overload* by Vittorio Cosma. This folder covers **geography and physical locations only** — settlement by settlement, body by body, from the streets of New York to the edge of the Oort Cloud.
 
-Broader society, technology, and lore live in `../dictionary` and `../ideas`. Where a topic overlaps, a cross-link is provided rather than duplicating content.
+Broader society, technology, and lore live in `../canon` and `../dictionary`. Where a topic overlaps, a cross-link is provided rather than duplicating content.
 
 ---
 

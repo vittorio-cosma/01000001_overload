@@ -46,10 +46,10 @@ is fixed here from how they behave in the text.
 
 | Tag | Channel — what it carries | Seen in |
 |-----|---------------------------|---------|
-| `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina), ch7 (Mina → Caine) |
+| `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina) |
 | `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. | ch2, ch6 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
-| `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `brit_accent_pk`. | ch9 |
+| `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `pkg_id`. | (later) |
 | `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload names the granted file and classification tier. No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
 
 The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
@@ -166,15 +166,15 @@ own; see the notes below.)
 
 <slan output="data:log;"></slan>
 
-<net query="data:id; ip:display"> margaret mind, fermi planes, fermi labs, mental worlds, possible addresses </net>
+<net query="data:id; ip:display"> local repair shop, nearest branch, opening hours </net>
 
 <lan query="data:accessIoT" src="spec:cuff*; IoT*; proxaccess" output="list: 15min"></lan>
 
-<slan core="ip:01000001; aras:on;"> Caine inputs the last series of commands to re-establish Mike's wakefulness </slan>
+<slan core="ip:01000001; aras:on;"> the unit sends the wake sequence to a dormant core </slan>
 
 <slan core="ip:01000001; aras:off important!"> </slan>
 
-<slan core="ip:01000001" query="data: history;" output="data: all; fov: scatter"> He opens a screen in front of him, checking the neural feed of Mike's core, trying to solve the puzzle caused by the million overlays of his consciousness. </slan>
+<slan core="ip:01000001" query="data: history;" output="data: all; fov: scatter"> a technician opens a screen and pulls a core's full history into a scattered field </slan>
 
 <slan src="data:ppl;" query="data:id; ip:display"></slan>
 
@@ -186,15 +186,15 @@ own; see the notes below.)
 
 <alert><lan room="enter:knocknock;"> </lan></alert>
 
-<alert style="priority:emergency;" target="chat:NYPDall;"> War </alert>
+<alert style="priority:emergency;" target="chat:NYPDall;"> All units respond </alert>
 
-<alert style="priority:moderate;" target="chat:ArenaOfOne;"> Do you know Meg? Our Bio retained a good amount of memories of Margaret Mind, the wife of one of you. We are planning to go and take her core out of the mental facility she's in, come to the Arena if relevant.</alert>
+<alert style="priority:moderate;" target="chat:name;"> Meeting moved to the east dock — join if you're nearby. </alert>
 
-<slan target="slan:all;" output="vover:on;">I don't think she's my wife but I definitely have lots of memories of her</slan>
+<slan target="slan:all;" output="vover:on;">On my way.</slan>
 
-<slan target="slan:all;" output="vover:on;">Yes, me too!</slan>
+<slan target="slan:all;" output="vover:on;">Same here.</slan>
 
-<slan target="slan:all;" query="poll:instant;" output="fov:fixed; align:center;"> DO YOU KNOW MAG? </slan>
+<slan target="slan:all;" query="poll:instant;" output="fov:fixed; align:center;"> ANYONE SEEN THIS MODEL? </slan>
 
 <alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;"> Crime Forecast Nearby </alert>
 
@@ -209,7 +209,7 @@ own; see the notes below.)
 - **Manuscript tags now folded into the canon (§1).** `<sys_log>`, `<sys_chat>`,
   `<stream>` (= `<strm>`) and `<download>` are defined above from their manuscript
   usage. Two irregular constructs remain to **normalise, not adopt**:
-  - **`<code?>`** (ch10, `01000010-saving-meg.md:95`) is an **authoring placeholder**,
+  - **`<code?>`** (seen in a later draft chapter) is an **authoring placeholder**,
     not an in-world tag — it marks where the poll-construction markup belongs, right
     before the `<slan query="poll:instant;">` that follows. Replace it with the real
     markup or delete it.

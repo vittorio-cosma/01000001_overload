@@ -35,10 +35,10 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Invented terms match `../dictionary/glossary.md`; any new coinage added there.
 - [ ] Character names/spellings match `../characters` (canonical: **Caine** real /
       **C41N3** virtual — both with a **C**).
-- [ ] **Name-as-signal respected:** the protagonist is **Michael** pre-reunion
-      (brainwashed, no memories) and **Mike** post-reunion (memories regained); the
-      hacker copy is **Caine** in the metal body and **C41N3** in the virtual world.
-      See [`04-naming-canon-and-terminology.md`](04-naming-canon-and-terminology.md).
+- [ ] **Name-as-signal respected:** the protagonist is **Michael** early in the book and
+      **Mike** after a later turn in his story; the hacker is **Caine** in the flesh and
+      **C41N3** in the virtual. See
+      [`04-naming-canon-and-terminology.md`](04-naming-canon-and-terminology.md).
 - [ ] Chapter code + title formatted `0100000X: Title Case`.
 - [ ] Facts (ages, places, tech rules, timeline) agree with the character, world and
       dictionary files — log any change back to those files.
@@ -48,11 +48,9 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Passages that lapse into bullet-point **outline/plot-mechanics** are rewritten as
       prose in the house voice.
 - [ ] Anything incongruent with chapters 1–5 (tone, tech, character behaviour) is
-      reconciled or flagged in `../TODOS.md` (continuity watch-list) and
-      `../chapters/beat-sheet.md`.
+      reconciled or flagged in the author's continuity notes.
 - [ ] The `01000011` gap is resolved (missing vs mis-numbered).
 
 ## Before marking a chapter "done"
 - [ ] Re-read once for **rhythm** (read the openings and closings aloud).
-- [ ] Update the **status board** in [`../master-state.md`](../master-state.md) (§5) and,
-      if scope changed, `../TODOS.md`.
+- [ ] Update the author's status notes.
