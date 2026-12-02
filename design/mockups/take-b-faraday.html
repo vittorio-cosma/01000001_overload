@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Take B: Faraday (Focus)</title>
+<style>
+  /* ============ TAKE B — "FARADAY" (FOCUS MODE) ============
+     The opposite pole to the HUD. The server-room Faraday cage:
+     the link is severed, you are alone with the text. Warm paper,
+     one editorial serif, enormous whitespace, zero chrome, zero
+     motion. In-world tags are quietened to typographic marks, not
+     glowing overlays. Maximum legibility; a single reading-progress
+     hairline is the only instrument left. */
+
+  :root{
+    --paper:#f4f0e8; --paper2:#efe9dd; --ink:#211d18; --ink-soft:#5c5648;
+    --rule:#d8cfbd; --accent:#8a3324; /* oxblood */
+    --serif:"Iowan Old Style","Palatino Linotype",Georgia,"Times New Roman",serif;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+    --measure:34rem;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);
+    -webkit-font-smoothing:antialiased;
+    background-image:radial-gradient(circle at 50% 0,var(--paper2),var(--paper) 60%)}
+
+  /* the only instrument: a thin reading-progress rule */
+  .progress{position:fixed;top:0;left:0;height:2px;width:21%;background:var(--accent);opacity:.5;z-index:10}
+
+  /* minimal top line — just a severed-link note + the mode switch */
+  header.bar{position:fixed;top:0;right:0;left:0;height:58px;display:flex;align-items:center;
+    justify-content:space-between;padding:0 28px;font-family:var(--mono);font-size:11px;
+    letter-spacing:.14em;color:var(--ink-soft);text-transform:uppercase;z-index:9}
+  header.bar .link::before{content:"◌ ";color:var(--accent)}
+  .switch{display:flex;gap:0;border:1px solid var(--rule);border-radius:2px;overflow:hidden}
+  .switch span{padding:5px 12px;cursor:pointer;letter-spacing:.1em}
+  .switch .on{background:var(--ink);color:var(--paper)}
+
+  main{max-width:var(--measure);margin:0 auto;padding:30vh 28px 40vh}
+
+  .kicker{font-family:var(--mono);font-size:12px;letter-spacing:.3em;color:var(--ink-soft);
+    text-transform:uppercase;text-align:center}
+  h1{font-weight:400;font-size:clamp(30px,6vw,46px);line-height:1.1;text-align:center;
+    margin:.5rem 0 .2rem;letter-spacing:-.01em}
+  h1 .amp{font-style:italic;color:var(--accent)}
+  .dateline{font-family:var(--mono);font-size:11px;letter-spacing:.2em;color:var(--ink-soft);
+    text-align:center;text-transform:uppercase}
+  .rule{width:46px;height:1px;background:var(--rule);margin:2.6rem auto 3rem}
+
+  p{font-size:1.28rem;line-height:1.82;margin:0 0 1.6rem;text-align:justify;hyphens:auto;text-wrap:pretty}
+  p.lead{text-align:left}
+  p.lead::first-letter{font-size:4.2rem;line-height:.78;float:left;font-weight:400;
+    padding:.08em .14em 0 0;color:var(--accent);font-family:var(--serif)}
+  em.thought{font-style:italic;color:var(--ink-soft)}
+
+  /* in-world tags, demoted to quiet typography (no glow in focus mode) */
+  .inworld{display:block;margin:2rem auto;padding-left:1.1rem;border-left:2px solid var(--rule);
+    font-family:var(--serif);font-style:italic;color:var(--ink-soft);font-size:1.1rem;max-width:26rem}
+  .inworld .src{display:block;font-family:var(--mono);font-style:normal;font-size:10px;
+    letter-spacing:.14em;text-transform:uppercase;color:#a99e88;margin-bottom:.3rem}
+  .alert-q{display:block;text-align:center;margin:2.4rem auto;font-variant:small-caps;
+    letter-spacing:.14em;color:var(--accent);font-size:1.5rem}
+
+  /* the tote easter-egg: present but whispered in focus mode */
+  .tote-note{display:block;text-align:center;font-family:var(--mono);font-size:11px;
+    letter-spacing:.1em;color:var(--ink-soft);margin-top:2.5rem}
+  .tote-note b{color:var(--accent);letter-spacing:.2em}
+
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+  <div class="progress"></div>
+  <header class="bar">
+    <span class="link">link severed · faraday · you are alone with the text</span>
+    <div class="switch"><span>Immersive</span><span class="on">Focus</span></div>
+  </header>
+
+  <main>
+    <div class="kicker">Chapter One · 01000001</div>
+    <h1>A Monotonous Life</h1>
+    <div class="dateline">New York — 07:00</div>
+    <div class="rule"></div>
+
+    <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+    <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light.</p>
+
+    <p>"Hello, adventurer," she murmurs.</p>
+
+    <p>The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to accept the new beta for <em>Naiads: Echoes of the Abyss,</em> the latest blockbuster adventure universe. Blinking, he returns to the gentle motion of one of his favourite trains, the one he takes only when he feels like moving through the real world.</p>
+
+    <span class="inworld"><span class="src">net · vover:insura49</span>It's just a few thoughts away.</span>
+
+    <p><em class="thought">[oh no, again…]</em> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="thought">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+    <p>As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <span class="alert-q">Get off now!</span>
+
+    <p>"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it — but the alert doesn't disappear. Instead it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+    <span class="alert-q">Bag lost!</span>
+
+    <p><em class="thought">[The bag!]</em> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours —</p>
+
+    <span class="tote-note">— <b>EAT SHIT</b> —</span>
+  </main>
+</body>
+</html>

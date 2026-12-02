@@ -1,0 +1,157 @@
+# Reader Website — Build Plan (autoplan)
+
+> Status: **DRAFT PLAN** for review. Produced by `/autoplan` on 2026-12-02.
+> Branch: `feat/reader-website`. Nothing here is built yet; this is the design law for the build.
+> Companion artefacts: `design/mockups/` (4 manuscript-page takes + gallery).
+
+---
+
+## 1. Goal
+
+A public website that lets anyone **read** *01000001 · Overload*, **feel the world** it's set in,
+**resume** where they left off, and **fork** the whole thing to publish their own story — generated
+as autonomously as possible, and shipped incrementally through PRs with Vercel previews.
+
+Five pillars, from the brief:
+
+1. **Read** — the canonical Markdown in `chapters/` rendered beautifully. *The prose is canon and is never mutated at runtime.*
+2. **Two modes** — **Focus** (distraction-free) and **Immersive** (the world happening around the text), one persisted toggle.
+3. **Mimic the world** — an overloaded, AI-saturated near-future: HUD overlays, inner-thought streams, ambient ads, binary/ASCII motifs.
+4. **Stay a bit crazy** — most of the ambient layer regenerates; a **fixed registry** (e.g. the "EAT SHIT" tote) never changes.
+5. **Forkable** — clean engine/content split so someone can drop in their own chapters and deploy.
+
+---
+
+## 2. Stack decision — Next.js (App Router) on Vercel
+
+**Chosen** (open to override in §12). Rationale: every hard requirement maps to a first-class Next/Vercel feature —
+
+| Requirement | Next.js / Vercel mechanism |
+|---|---|
+| Serve old page, regenerate in background | **ISR + `stale-while-revalidate`**, on-demand `revalidateTag()` |
+| Throttled AI pass | **Route Handler** + **Vercel Cron**, guarded by a cooldown |
+| Ambient pool storage | **Vercel KV** (recommended) — small JSON fragments, atomic swap |
+| Resume reading | cookies via `next/headers` + `localStorage` mirror |
+| Beautiful manuscript | **MDX** / `next-mdx-remote` over the existing `chapters/*.md` |
+| The AI calls | **Vercel AI SDK** (`ai`) → Anthropic Haiku (`claude-haiku-4-5`) |
+
+Supporting: Tailwind CSS v4 + CSS variables for theming, Framer Motion **or** GSAP for the immersive layer
+(GSAP if we lean on the `/gsap-*` skills), `rehype`/`remark` for the in-world `<alert>`/`<net>` tags.
+
+**Repo layout** (engine vs content — the forkability spine):
+
+```
+/web                 ← the engine (MIT-licensed)
+  app/ components/ lib/ styles/
+  content.config.ts  ← points at the story source
+/chapters            ← the story (CC BY-NC 4.0) — unchanged, still the author's source of truth
+/design              ← mockups + this plan
+story.config.ts      ← title, author, theme, fixed-registry path (a forker edits THIS + /chapters)
+```
+
+A forker keeps `/web`, replaces `/chapters` + `story.config.ts`, and deploys. No engine edits needed.
+
+---
+
+## 3. Reading experience
+
+- **Typography first.** Measure ~34rem, 1.7–1.8 line-height, real serif for prose. Focus mode is the baseline; Immersive adds chrome on top, never at the cost of legibility.
+- **Two modes, one toggle** (persisted in cookie + `localStorage`):
+  - **Focus** — Take B: warm paper, zero chrome, zero motion, in-world tags demoted to quiet typography. Honours `prefers-reduced-motion` automatically (reduced-motion users get Focus-like calm even in Immersive).
+  - **Immersive** — Take A: dark Mindframe HUD, peripheral widgets, drifting ambient cards, animated `<alert>`/`<net>` overlays, news ticker.
+- **In-world markup renderer.** `<alert …>`, `<net …>`, `<slan …>` in the source become styled overlay components (glowing in Immersive, quiet in Focus). Inner thoughts `*[…]*` get a dedicated style. This is a remark/rehype plugin so it's pure transform — no manuscript edits.
+- **Resume** (manuscript pages only): persist `{chapterId, scrollRatio, paragraphIndex}`; on return, restore position and show a "resume / start over" affordance. Per-chapter progress hairline.
+- **Accessibility:** semantic HTML, focus-visible, skip-to-content, AA contrast in both modes, full keyboard nav, reduced-motion guard on every animation.
+
+---
+
+## 4. Fixed registry vs mutable zone
+
+The single most important safety boundary. Two explicit zones:
+
+- **FIXED registry** — `story.config.ts → fixed[]`: canonical Easter eggs & artefacts that must render **exactly**, forever. Seeded example: the tote bag with **"EAT SHIT"** (poop-emoji eating spaghetti / rotating acidic palette). Rendered from static assets/components. **Never** passed to any AI or RNG mutation.
+- **MUTABLE zone** — everything in the ambient layer explicitly tagged mutable: background flavour text, in-world ads/propaganda, decorative chrome, widget variations, marginalia (Take D's gutter). Only this zone is touched by Layers A/B below.
+- **The manuscript is in NEITHER zone — it is immutable content**, rendered read-only. No code path sends `chapters/*` prose to an AI.
+
+---
+
+## 5. Regeneration architecture (the "crazy" layer)
+
+Two layers so we get per-visit craziness **for free** and reserve LLM spend for depth.
+
+### Layer A — algorithmic chaos (every visit, $0, instant, client/edge)
+Seeded RNG (seed = `hash(path + visitorSalt + epoch)`) drives: which ambient widgets show, animation variants, glitch intensity, marginalia selection/order, palette jitter within brand bounds. Deterministic per seed (reproducible, debuggable) but different every visit. **This alone delivers the "a bit crazy each time" feel.**
+
+### Layer B — AI regeneration (throttled, cached, background)
+A **pool** of ambient fragments lives in Vercel KV (`ambient:pool:vN`). Flow:
+
+1. Visitor hits a page → served the **current** pool instantly (stale-while-revalidate). Zero latency, zero LLM on the hot path.
+2. If the pool is older than the **cooldown** (default **30 min/route**) **and** under budget, a background Route Handler fires **one** Haiku pass that regenerates N fragments → writes `vN+1` → `revalidateTag()`.
+3. Visitor *N+1* sees the fresher pool. Exactly the user's "serve old, update behind it" model — but debounced, not per-raw-hit.
+
+**Guardrails (non-negotiable):**
+- **Budget cap** — hard monthly token ceiling in env; when hit, Layer B pauses and Layer A carries the show alone.
+- **Cooldown + lock** — at most one regen per route per cooldown; KV lock prevents stampede under traffic bursts.
+- **Scope lock** — the prompt only ever gets the *mutable-zone schema* + world style guide; it is structurally incapable of seeing manuscript or fixed-registry content.
+- **Validation** — every AI fragment is schema-validated and length-capped before it can enter the pool; invalid → discarded, keep prior.
+- **Kill switch** — `AMBIENT_AI=off` env flag disables Layer B entirely (fork-friendly: forks run Layer A only, no API key needed).
+
+Alternative considered: regenerate via Edge Config (cheaper reads, but write-rate limits make it worse for frequent swaps) — **KV preferred**. Cron-only (no on-hit trigger) is simpler but less "alive"; we do **hit-triggered-with-cooldown + a nightly cron floor**.
+
+---
+
+## 6. Interactions catalogue (reader-facing)
+
+- Mode toggle (Focus ⇄ Immersive); theme skins incl. optional **Terminal** skin (Take C).
+- Resume / progress; chapter nav; keyboard reading controls.
+- Hover/tap an in-world tag to "inspect" it (expand the HUD overlay).
+- Ambient widgets that react to scroll/idle (compass drift, ticker, ad dismissal).
+- *(Scope decision in §12)* whether readers can leave **persistent** marks on the live site (needs backend + moderation) or only **ephemeral/local** interactions.
+
+---
+
+## 7. Dual-licensing
+
+- `/web` and all site code → **MIT** (`web/LICENSE` or root `LICENSE-CODE`).
+- `/chapters` + story bible → **CC BY-NC 4.0** (existing `LICENSE`).
+- Root `README` + `LICENSING.md` state the split in one paragraph; GitHub license detection stays pointed at the canonical CC file, MIT noted alongside. (Current repo-wide CC BY-NC from PR #1 is correct *today* while there's no code; this work introduces the split.)
+
+---
+
+## 8. Forking kit
+
+- `story.config.ts` as the single edit-point (title, author, theme tokens, fixed registry, AI on/off).
+- "Fork this" doc: clone → replace `/chapters` → edit config → `AMBIENT_AI=off` or add your own key → deploy to Vercel in one click.
+- A tiny sample story so a fresh fork runs green immediately.
+- Forking for one's **own non-commercial story** is explicitly compatible with CC BY-NC + MIT and is *separate* from the "no external PRs to THIS repo" stance.
+
+---
+
+## 9. Phased roadmap (one PR per phase, each with a Vercel preview)
+
+1. **Scaffold** — Next.js + Tailwind in `/web`, deploy a hello-world to confirm the pipeline + preview URLs. Dual-license files.
+2. **Reader core** — MDX render of `chapters/*`, chapter nav, Focus mode, typography, a11y baseline. *(Readable book online.)*
+3. **Modes + resume** — Immersive shell, mode toggle persistence, resume cookies, progress.
+4. **World layer** — in-world tag renderer, Layer A algorithmic chaos, fixed registry, widgets/animation (apply `/ui-ux-pro-max`, `/gsap-*`).
+5. **Regeneration** — Vercel KV pool, Haiku Route Handler, cooldown/budget/kill-switch, cron floor.
+6. **Fork kit** — `story.config.ts`, fork docs, sample story, final license polish.
+
+---
+
+## 10. Open decisions (need the author's steer — §12 of brief)
+
+1. **Regeneration aggressiveness/budget** — default: 30-min cooldown, hard monthly token cap, nightly cron floor. Confirm or set the cap.
+2. **"Interact with the front end"** — ephemeral/local only (no backend, simplest, private) **vs** persistent reader marks on the live site (needs a store + moderation).
+3. **Winning design direction** — A+B as the shipping toggle (recommended), with C as an optional skin and D's split as the regen model; or a different graft.
+4. **AI provider/key** — Anthropic Haiku assumed; needs an API key + budget (persisted locally per env-var policy).
+
+Everything else proceeds on the defaults above.
+
+---
+
+## 11. Risks
+
+- **Runaway LLM cost** → mitigated by cooldown + hard budget + kill switch + Layer A fallback.
+- **Accidental manuscript mutation** → structurally prevented (scope lock; manuscript never enters a mutable path).
+- **Fork drift / engine coupling** → single config edit-point; sample story in CI keeps the fork path green.
+- **Motion overload hurting reading** → Focus is the baseline; reduced-motion honoured; Immersive chrome never blocks the text column.

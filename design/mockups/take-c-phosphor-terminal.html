@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Take C: Phosphor Terminal</title>
+<style>
+  /* ============ TAKE C — "PHOSPHOR TERMINAL" ============
+     The book's conceit is ASCII: 01000001 == 'A'. This take leans
+     all the way in — a CRT phosphor terminal. The chapter title
+     literally DECODES from its binary. Prose reads in a terminal
+     pane; Michael's inner thoughts print as stdout lines; in-world
+     tags appear as logged system events. Mindcoder / hacker register. */
+
+  :root{
+    --bg:#020904; --phos:#46f09a; --phos-dim:#1f7a4e; --amber:#ffd062;
+    --red:#ff5a6a; --cyan:#53e8ff;
+    --mono:"SF Mono",ui-monospace,"Cascadia Code","Cascadia Mono",Menlo,Consolas,monospace;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%}
+  body{background:var(--bg);color:var(--phos);font-family:var(--mono);font-size:15px;line-height:1.75;
+    text-shadow:0 0 4px rgba(70,240,154,.35);overflow-x:hidden}
+  /* CRT curvature vignette + scanlines + flicker */
+  body::before{content:"";position:fixed;inset:0;z-index:30;pointer-events:none;
+    background:repeating-linear-gradient(0deg,rgba(0,0,0,.28) 0 1px,transparent 1px 3px)}
+  body::after{content:"";position:fixed;inset:0;z-index:31;pointer-events:none;
+    background:radial-gradient(120% 120% at 50% 50%,transparent 60%,rgba(0,0,0,.55) 100%);
+    animation:flick 5s steps(60) infinite}
+  @keyframes flick{0%,97%{opacity:1}98%{opacity:.86}100%{opacity:1}}
+
+  .screen{max-width:860px;margin:0 auto;padding:30px 26px 120px}
+
+  /* command prompt header */
+  .cmd{color:var(--phos-dim)}
+  .cmd .u{color:var(--amber)}
+  .cmd .caret{color:var(--phos)}
+  .boot{color:var(--phos-dim);white-space:pre-wrap;margin:6px 0 22px}
+  .boot b{color:var(--cyan)}
+
+  /* decoding title */
+  .decode{margin:14px 0 4px}
+  .decode .bits{color:var(--phos-dim);letter-spacing:.14em;font-size:13px}
+  h1{font-size:clamp(26px,5vw,44px);letter-spacing:.06em;margin:4px 0 0;color:var(--phos);
+    font-weight:700;text-transform:uppercase}
+  h1 .cur{display:inline-block;width:.6ch;background:var(--phos);animation:blink 1s steps(1) infinite;margin-left:2px}
+  @keyframes blink{50%{opacity:0}}
+  .subline{color:var(--phos-dim);font-size:12px;letter-spacing:.2em;margin:10px 0 30px;border-bottom:1px dashed var(--phos-dim);padding-bottom:18px}
+
+  /* prose pane */
+  p{margin:0 0 1.3em;max-width:72ch;color:#cfe}
+  p.prose{text-shadow:none;color:#bfe9d2}
+  .dim{color:var(--phos-dim)}
+
+  /* inner thought => stdout */
+  .std{display:block;color:var(--amber);margin:.2em 0 1.3em;white-space:pre-wrap;text-shadow:0 0 4px rgba(255,208,98,.3)}
+  .std::before{content:"stdout › ";color:var(--phos-dim)}
+
+  /* in-world tags => logged events */
+  .evt{display:block;border-left:2px solid var(--cyan);padding:8px 0 8px 12px;margin:1.4em 0;color:var(--cyan);
+    background:linear-gradient(90deg,rgba(83,232,255,.06),transparent);white-space:pre-wrap}
+  .evt .lv{color:var(--phos-dim)}
+  .evt.alert{border-color:var(--red);color:var(--red);background:linear-gradient(90deg,rgba(255,90,106,.09),transparent);
+    animation:a 1.2s steps(2) infinite}
+  @keyframes a{50%{opacity:.55}}
+  .evt.alert b{font-size:19px;letter-spacing:.3em}
+
+  /* progress as a load bar */
+  .load{position:fixed;top:0;left:0;right:0;height:22px;background:#020904;border-bottom:1px solid var(--phos-dim);
+    z-index:40;display:flex;align-items:center;gap:10px;padding:0 12px;font-size:11px;color:var(--phos-dim)}
+  .load .bar{flex:1;height:6px;border:1px solid var(--phos-dim);position:relative}
+  .load .bar>i{position:absolute;inset:1px;width:23%;background:var(--phos);box-shadow:0 0 8px var(--phos)}
+  .load .mode{color:var(--amber);cursor:pointer}
+
+  /* fixed easter egg — rendered as an immutable ANSI sticker */
+  .tote{margin:30px 0 0;border:1px solid var(--amber);display:inline-block;padding:10px 14px;color:var(--amber);
+    background:rgba(255,208,98,.05);white-space:pre}
+  .tote .lock{color:var(--phos-dim)}
+
+  @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="load">
+    <span>reader.sh</span>
+    <span>ch01</span>
+    <div class="bar"><i></i></div>
+    <span>23%</span>
+    <span class="mode">[ mode: IMMERSIVE ⇄ focus ]</span>
+  </div>
+
+  <div class="screen">
+    <div class="cmd"><span class="u">reader@mindframe</span>:<span class="caret">~/overload$</span> ./read --chapter 01 --decode-title</div>
+    <div class="boot">connecting to node <b>nyc-rail-07</b> … ok
+nanodust link … <b>live</b>   backup … <b>continuous</b>   terras … <b>Ŧ142.80</b>
+rendering manuscript [ <b>canonical · frozen · read-only</b> ] …</div>
+
+    <div class="decode">
+      <div class="bits">0x41 ⇠ 01000001 ⇠ decode(ASCII) ⇒</div>
+      <h1>A Monotonous Life<span class="cur">&nbsp;</span></h1>
+    </div>
+    <div class="subline">CHAPTER 01 · NEW YORK · 07:00 · POV MICHAEL · ~4,200 WORDS</div>
+
+    <p class="prose">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+    <p class="prose">He sits on one of his favourite trains, eyes open but his mind elsewhere. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face.</p>
+
+    <p class="prose dim">"Hello, adventurer," she murmurs.</p>
+
+    <p class="prose">The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — the new beta for <span class="dim">Naiads: Echoes of the Abyss.</span> Blinking, he returns to the gentle motion of the monorail.</p>
+
+    <span class="evt"><span class="lv">[net]</span> ads="vover:insura49;" output="vover:on;"
+→ "It's just a few thoughts away"</span>
+
+    <span class="std">[oh no, again…]</span>
+    <p class="prose">A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts.</p>
+    <span class="std">[I can probably switch providers now]</span>
+
+    <p class="prose">As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <span class="evt alert"><span class="lv">[alert] priority:moderate · fov:fixed</span>
+<b>GET OFF NOW!</b></span>
+
+    <p class="prose">"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors. Standing on the platform, he catches his breath — but the alert doesn't disappear. It intensifies, adding a large red arrow pointing at the train, now pulling away:</p>
+
+    <span class="evt alert"><span class="lv">[alert] priority:high · gps=tracking:property</span>
+<b>BAG LOST!</b></span>
+
+    <span class="std">[The bag!]</span>
+    <p class="prose">Yes, his bag is still on the train. The food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, in a rotating, acidic palette of colours —</p>
+
+    <div class="tote"><span class="lock">// fixed-registry · immutable · never regenerated</span>
+┌──────────────┐
+│  EAT  SHIT   │
+└──────────────┘</div>
+  </div>
+</body>
+</html>
