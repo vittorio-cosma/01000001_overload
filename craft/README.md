@@ -6,8 +6,8 @@ editing the manuscript. It is grounded in recognised authorities (Le Guin, King,
 McKee, Truby, Gardner, Browne & King, Sanderson, VanderMeer, the CIEP and *Chicago
 Manual of Style*, and the practice of the SF novelists closest to this book — Egan,
 Leckie, Ishiguro, Chiang, Mitchell) and then **tailored to this project**: a literary,
-present-tense, close-third science-fiction novel about a man who unknowingly hosts a
-thousand erased copies of his own mind.
+present-tense, close-third science-fiction novel about a man caught up with a
+multitude of copies of himself.
 
 ## `craft/` vs `style/` — how they differ
 

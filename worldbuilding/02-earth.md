@@ -2,7 +2,7 @@
 
 Earth is the origin world of humankind and the political centre of the Central System. It remains the most populous and symbolically significant body in the solar system.
 
-For society-level detail on Earth's governance and the role of the CIS, see `../dictionary` and `../ideas`.
+For society-level detail on Earth's governance and the role of the CIS, see [`../dictionary/glossary.md`](../dictionary/glossary.md) and [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
 
 ---
 
