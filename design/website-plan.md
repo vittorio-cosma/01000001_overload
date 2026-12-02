@@ -57,8 +57,13 @@ A forker keeps `/web`, replaces `/chapters` + `story.config.ts`, and deploys. No
 
 - **Typography first.** Measure ~34rem, 1.7–1.8 line-height, real serif for prose. Focus mode is the baseline; Immersive adds chrome on top, never at the cost of legibility.
 - **Two modes, one toggle** (persisted in cookie + `localStorage`):
-  - **Focus** — Take B: warm paper, zero chrome, zero motion, in-world tags demoted to quiet typography. Honours `prefers-reduced-motion` automatically (reduced-motion users get Focus-like calm even in Immersive).
+  - **Faraday Mode** (the Focus mode — name locked, Take B) — reads **like a Kindle**: warm, comfortable, zero chrome, zero motion, in-world tags demoted to quiet typography. The default entry point. Honours `prefers-reduced-motion` automatically (reduced-motion users get Faraday calm even in Immersive).
   - **Immersive** — Take A: dark Mindframe HUD, peripheral widgets, drifting ambient cards, animated `<alert>`/`<net>` overlays, news ticker.
+
+### 3.1 Mobile-first + Faraday reading controls
+- **Mobile-first is a hard requirement.** Must read effortlessly on iPad and phone: fluid type, generous tap targets, no horizontal scroll, bottom-reachable controls, tested at 390px / 768px / desktop. This governs every phase, not a late polish.
+- **Faraday Mode = e-reader.** Kindle-like comfort: large tap zones for next/prev, a clean single-column measure, optional page-turn feel, no distractions. Reading state (position, settings) persists via cookie so iPad→phone→desktop resumes.
+- **Compact readability panel** (one small, dismissible control cluster, not a settings page): **dark / light / sepia**, **text size** (A− / A+), **line-height**, **font** (serif ⇄ a dyslexia-friendly option), **margin/width**. All choices persist in cookie/`localStorage`. Collapses to a single icon on phone.
 - **In-world markup renderer.** `<alert …>`, `<net …>`, `<slan …>` in the source become styled overlay components (glowing in Immersive, quiet in Focus). Inner thoughts `*[…]*` get a dedicated style. This is a remark/rehype plugin so it's pure transform — no manuscript edits.
 - **Resume** (manuscript pages only): persist `{chapterId, scrollRatio, paragraphIndex}`; on return, restore position and show a "resume / start over" affordance. Per-chapter progress hairline.
 - **Accessibility:** semantic HTML, focus-visible, skip-to-content, AA contrast in both modes, full keyboard nav, reduced-motion guard on every animation.
@@ -86,7 +91,7 @@ Seeded RNG (seed = `hash(path + visitorSalt + epoch)`) drives: which ambient wid
 A **pool** of ambient fragments lives in Vercel KV (`ambient:pool:vN`). Flow:
 
 1. Visitor hits a page → served the **current** pool instantly (stale-while-revalidate). Zero latency, zero LLM on the hot path.
-2. If the pool is older than the **cooldown** (default **30 min/route**) **and** under budget, a background Route Handler fires **one** Haiku pass that regenerates N fragments → writes `vN+1` → `revalidateTag()`.
+2. If the pool is older than the **cooldown** (**Lively** setting — RESOLVED 2026-12-02 — ~**5–10 min/route**) **and** under budget, a background Route Handler fires **one** Haiku pass that regenerates N fragments → writes `vN+1` → `revalidateTag()`. "Lively" also means a higher token cap and a more frequent cron floor — noticeably more alive, and more expensive, so the budget cap and kill-switch below matter more, not less.
 3. Visitor *N+1* sees the fresher pool. Exactly the user's "serve old, update behind it" model — but debounced, not per-raw-hit.
 
 **Guardrails (non-negotiable):**
@@ -106,7 +111,7 @@ Alternative considered: regenerate via Edge Config (cheaper reads, but write-rat
 - Resume / progress; chapter nav; keyboard reading controls.
 - Hover/tap an in-world tag to "inspect" it (expand the HUD overlay).
 - Ambient widgets that react to scroll/idle (compass drift, ticker, ad dismissal).
-- *(Scope decision in §12)* whether readers can leave **persistent** marks on the live site (needs backend + moderation) or only **ephemeral/local** interactions.
+- **Interaction model — RESOLVED (2026-12-02): ephemeral, cookie-persisted, no backend.** Highlights, reactions, mode, and reading state live entirely in the reader's own browser (cookies + `localStorage`). Nothing is public, nothing is moderated, no datastore for reader marks. Keeps the build small and private.
 
 ---
 
@@ -138,14 +143,17 @@ Alternative considered: regenerate via Edge Config (cheaper reads, but write-rat
 
 ---
 
-## 10. Open decisions (need the author's steer — §12 of brief)
+## 10. Decisions
 
-1. **Regeneration aggressiveness/budget** — default: 30-min cooldown, hard monthly token cap, nightly cron floor. Confirm or set the cap.
-2. **"Interact with the front end"** — ephemeral/local only (no backend, simplest, private) **vs** persistent reader marks on the live site (needs a store + moderation).
-3. **Winning design direction** — A+B as the shipping toggle (recommended), with C as an optional skin and D's split as the regen model; or a different graft.
-4. **AI provider/key** — Anthropic Haiku assumed; needs an API key + budget (persisted locally per env-var policy).
+**Resolved 2026-12-02:**
+- **Interaction model** → ephemeral, cookie-persisted, no backend (§6).
+- **Regeneration aggressiveness** → **Lively**: ~5–10 min cooldown, higher cap, frequent cron floor, guardrails intact (§5).
+- **Reading baseline** → **mobile-first**; must read effortlessly on iPad/phone. See §3.1.
+- **Faraday Mode** (name locked) is the Focus mode and must **read like a Kindle** — paginated-feeling, comfortable, with a **compact readability panel**: dark/light, text size, line-height, font, margin/width. See §3.1.
 
-Everything else proceeds on the defaults above.
+**Still open:**
+- **Winning design direction** — *parked by author.* Build proceeds direction-neutral (scaffold + Faraday/Focus reader core first); the Immersive skin (A) and optional Terminal skin (C) layer on once a direction is chosen.
+- **AI provider/key** — Anthropic Haiku assumed; Lively needs an API key + budget (persisted locally per env-var policy) before Phase 5.
 
 ---
 
