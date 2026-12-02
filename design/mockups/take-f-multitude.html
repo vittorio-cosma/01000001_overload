@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-field="immersive">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#0b0b0f" />
+<title>01000001 · Overload — Multitude</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..700&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,400..600&family=JetBrains+Mono:wght@300..700&display=swap" rel="stylesheet" />
+<style>
+  /* ============ MULTITUDE — the divided self ============
+     The protagonist is fragmented into thousands of caged copies of
+     himself; the truth is scattered across them. Two selves fight for
+     the type: --accent is the crimson SELF, --echo the blue COPY.
+     A fragmenting glyph decodes 01000001 → "A", then splinters into
+     drifting ghosts. A copy-field gutter tiles the regenerated selves.
+     Asymmetric grid: reading column + copy-field. Mobile-first,
+     self-contained, duotone throughout. ============ */
+
+  /* --- semantic tokens: the ONLY place raw hex lives --- */
+  html[data-theme="light"]{ --bg:#f0eeea; --bg2:#e9e6df; --ink:#16140f; --soft:#5a564d; --rule:#d8d3c7; --accent:#b0254b; --echo:#2f6bff }
+  html[data-theme="dark"] { --bg:#0b0b0f; --bg2:#070709; --ink:#e7e3dc; --soft:#85807a; --rule:#23222a; --accent:#ff3d6e; --echo:#5fa0ff }
+
+  :root{
+    --display:"Fraunces","Iowan Old Style",Georgia,"Times New Roman",serif;
+    --body:"Source Serif 4","Iowan Old Style",Georgia,"Times New Roman",serif;
+    --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;
+    --fs:1.16rem;
+    --lh:1.78;
+    --measure:40rem;
+    --gutter:19rem;      /* copy-field width on wide screens */
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    transition:background .3s ease,color .3s ease;
+    background-image:
+      radial-gradient(140% 90% at 12% -8%, color-mix(in oklab, var(--accent) 7%, transparent), transparent 46%),
+      radial-gradient(130% 80% at 100% 4%, color-mix(in oklab, var(--echo) 7%, transparent), transparent 50%),
+      linear-gradient(180deg, var(--bg2), var(--bg) 40%);
+    background-attachment:fixed;
+  }
+
+  /* reading-progress hairline — duotone bar: self bleeding into copy */
+  .progress{position:fixed;top:0;left:0;height:2px;width:7%;z-index:40;
+    background:linear-gradient(90deg,var(--accent),var(--echo));opacity:.8;
+    box-shadow:0 0 12px color-mix(in oklab, var(--accent) 50%, transparent)}
+
+  /* ============ controls: top corners, >=40px ============ */
+  .controls{position:fixed;top:0;left:0;right:0;z-index:30;display:flex;
+    align-items:flex-start;justify-content:space-between;
+    padding:max(12px,env(safe-area-inset-top)) 14px 0;pointer-events:none}
+  .controls > *{pointer-events:auto}
+
+  /* the wordmark / fragmenting glyph lives top-left */
+  .mark{display:flex;flex-direction:column;gap:2px;user-select:none}
+  .glyph-wrap{position:relative;height:2.4rem;display:flex;align-items:center}
+  .glyph{font-family:var(--display);font-weight:600;font-size:1.9rem;line-height:1;
+    letter-spacing:.02em;color:var(--ink);position:relative;z-index:2;white-space:nowrap}
+  .glyph .bit{color:var(--soft);font-family:var(--mono);font-weight:500;font-size:.62em;letter-spacing:.02em}
+  /* drifting ghost copies of the glyph — duotone */
+  .ghost{position:absolute;left:0;top:0;font-family:var(--display);font-weight:600;
+    font-size:1.9rem;line-height:1;pointer-events:none;z-index:1;opacity:0;white-space:nowrap;
+    will-change:transform,opacity}
+  .ghost.a{color:var(--accent)}
+  .ghost.b{color:var(--echo)}
+  .mark .tag{font-family:var(--mono);font-size:9px;letter-spacing:.26em;
+    text-transform:uppercase;color:var(--soft)}
+
+  .ctl-group{display:flex;gap:8px;flex:none}
+  button.ctl{font:600 13px/1 var(--mono);color:var(--ink);background:color-mix(in oklab, var(--bg) 72%, transparent);
+    border:1px solid var(--rule);border-radius:11px;padding:0 12px;cursor:pointer;
+    min-width:44px;min-height:44px;letter-spacing:.06em;backdrop-filter:blur(8px);
+    display:inline-flex;align-items:center;justify-content:center;gap:7px;
+    transition:border-color .2s ease,color .2s ease,background .2s ease}
+  button.ctl:hover{border-color:var(--soft)}
+  button.ctl:active{transform:scale(.95)}
+  button.ctl .dot{width:9px;height:9px;border-radius:50%;flex:none}
+  .ctl .dot.self{background:var(--accent)}
+  .ctl .dot.copy{background:var(--echo)}
+  .ctl small{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
+
+  /* ============ asymmetric grid: reading column + copy-field ============ */
+  .shell{max-width:62rem;margin:0 auto;padding:0 16px;
+    display:grid;grid-template-columns:minmax(0,1fr) var(--gutter);
+    gap:clamp(18px,4vw,52px);align-items:start}
+
+  /* copy-field gutter — the mutable / regenerated zone */
+  .field{position:sticky;top:0;align-self:start;height:100vh;overflow:hidden;
+    padding-top:5.4rem;pointer-events:none}
+  .field-head{font-family:var(--mono);font-size:9px;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--soft);opacity:.7;margin-bottom:.9rem}
+  .field-head b{color:var(--echo);font-weight:600}
+  .copies{display:flex;flex-direction:column;gap:5px;position:relative}
+  .cp{font-family:var(--mono);font-size:11px;letter-spacing:.02em;color:var(--soft);
+    opacity:.28;display:flex;align-items:baseline;gap:7px;white-space:nowrap;
+    transition:opacity .4s ease}
+  .cp::before{content:"⌁";color:var(--echo);opacity:.5;font-size:.9em}
+  .cp .n{color:var(--echo);opacity:.8}
+  .cp.self{opacity:.62}
+  .cp.self::before{content:"◆";color:var(--accent)}
+  .cp.self .n{color:var(--accent)}
+  /* scanline wash over the field to feel like caged cells */
+  .field::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:repeating-linear-gradient(180deg,transparent 0 26px,color-mix(in oklab,var(--rule) 40%,transparent) 26px 27px);
+    opacity:.5;mask-image:linear-gradient(180deg,transparent,#000 14%,#000 72%,transparent)}
+
+  /* ============ reading column ============ */
+  main{max-width:var(--measure);padding:5.6rem 0 16vh;min-width:0}
+  .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--soft);
+    text-transform:uppercase}
+  .kicker b{color:var(--accent);font-weight:500}
+  h1{font-family:var(--display);font-weight:340;font-variation-settings:"opsz" 120;
+    font-size:clamp(34px,8.5vw,62px);line-height:1.02;margin:.28em 0 .34em;
+    letter-spacing:-.018em;max-width:12ch}
+  .dateline{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--soft);
+    text-transform:uppercase}
+  .dateline::before{content:"⌁ ";color:var(--echo)}
+  .hr{width:100%;height:1px;background:
+      linear-gradient(90deg,var(--accent),color-mix(in oklab,var(--echo) 60%,transparent) 55%,transparent);
+    margin:2.1rem 0 2.5rem;opacity:.7}
+
+  p{font-size:var(--fs);line-height:var(--lh);margin:0 0 1.42em;text-wrap:pretty;
+    max-width:40rem}
+  p.lead::first-letter{font-family:var(--display);font-weight:420;font-size:3.9em;
+    line-height:.70;float:left;padding:.04em .12em 0 0;color:var(--accent)}
+  em.th{font-style:italic;color:var(--echo);font-family:var(--body)}
+
+  .inworld{display:block;margin:1.9rem 0;padding:0 0 0 1.1rem;
+    border-left:2px solid var(--echo);font-style:italic;color:var(--soft);
+    font-size:calc(var(--fs) * .97)}
+  .inworld .src{display:block;font:500 10px var(--mono);font-style:normal;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--echo);opacity:.9;margin-bottom:.4rem}
+
+  .alert-q{display:block;margin:2.1rem 0;font-family:var(--display);font-weight:500;
+    font-variant:small-caps;letter-spacing:.06em;color:var(--accent);
+    font-size:calc(var(--fs) * 1.42);line-height:1.1;position:relative;padding-left:1rem}
+  .alert-q::before{content:"";position:absolute;left:0;top:.1em;bottom:.1em;width:3px;
+    background:var(--accent);box-shadow:0 0 14px color-mix(in oklab,var(--accent) 60%,transparent)}
+
+  /* the FIXED-REGISTRY tote — rendered exactly, prominently, never altered */
+  .tote-note{display:block;margin:2.6rem 0 0;font-family:var(--mono);font-size:13px;
+    letter-spacing:.1em;color:var(--soft);text-align:center}
+  .tote-note b{display:inline-block;color:var(--accent);letter-spacing:.34em;font-weight:700;
+    font-size:1.5em;padding:0 .2em;
+    text-shadow:1px 0 color-mix(in oklab,var(--echo) 70%,transparent),-1px 0 color-mix(in oklab,var(--accent) 70%,transparent)}
+
+  /* footer pager */
+  .pager{grid-column:1 / 2;max-width:var(--measure);display:flex;align-items:center;
+    justify-content:space-between;gap:12px;padding:0 0 calc(22px + env(safe-area-inset-bottom))}
+  .pager a{flex:1;text-align:center;padding:15px;border:1px solid var(--rule);border-radius:12px;
+    text-decoration:none;color:var(--ink);font:600 12px var(--mono);letter-spacing:.08em;
+    transition:border-color .2s ease}
+  .pager a:hover{border-color:var(--echo)}
+  .pager .pct{flex:none;color:var(--soft);font:400 12px var(--mono)}
+
+  /* ============ FIELD STATE: focus (still) vs immersive (drift) ============ */
+  /* Focus: gutter holds still, a single faint ghost copy, no glyph splinter */
+  html[data-field="focus"] .cp{opacity:.14}
+  html[data-field="focus"] .cp.self{opacity:.46}
+  html[data-field="focus"] .cp.extra{display:none}
+  html[data-field="focus"] .copies{animation:none}
+  /* Immersive: field multiplies + drifts; IDs tick; glyph splinters */
+  html[data-field="immersive"] .copies{animation:driftField 34s linear infinite}
+  @keyframes driftField{ from{transform:translateY(0)} to{transform:translateY(-6rem)} }
+
+  @keyframes ghostSplit{
+    0%   {opacity:0;transform:translate(0,0) rotate(0) scale(1)}
+    18%  {opacity:.9}
+    100% {opacity:0}
+  }
+
+  /* ============ narrow screens: collapse gutter to drifting band behind text ============ */
+  @media (max-width:760px){
+    .shell{grid-template-columns:1fr;position:relative}
+    .field{position:absolute;inset:0;height:100%;width:100%;z-index:0;padding-top:7rem;
+      opacity:.5;mask-image:linear-gradient(90deg,transparent,#000 70%)}
+    .field .field-head{display:none}
+    .copies{align-items:flex-end;padding-right:6px}
+    .cp{font-size:10px;opacity:.12}
+    .cp.self{opacity:.3}
+    html[data-field="focus"] .cp{opacity:.07}
+    html[data-field="focus"] .cp.self{opacity:.2}
+    main{position:relative;z-index:1;padding-top:6.4rem}
+    .pager{grid-column:1}
+    h1{max-width:none}
+  }
+  @media (max-width:420px){
+    :root{--fs:1.08rem}
+    .glyph{font-size:1.6rem}.ghost{font-size:1.6rem}
+    .ctl small{display:none}
+    button.ctl{padding:0 10px}
+    .field{opacity:.35}
+  }
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="progress"></div>
+
+  <div class="controls">
+    <div class="mark" aria-label="01000001 decodes to A">
+      <div class="glyph-wrap">
+        <span class="glyph" id="glyph"><span class="bit">01000001</span></span>
+        <span class="ghost a" id="ghostA" aria-hidden="true">A</span>
+        <span class="ghost b" id="ghostB" aria-hidden="true">A</span>
+      </div>
+      <span class="tag">Overload · the divided self</span>
+    </div>
+    <div class="ctl-group">
+      <button class="ctl" id="btnTheme" aria-label="Toggle light and dark theme">
+        <span class="dot self"></span><small id="themeLbl">Dark</small>
+      </button>
+      <button class="ctl" id="btnField" aria-label="Toggle focus and immersive field">
+        <span class="dot copy"></span><small id="fieldLbl">Immersive</small>
+      </button>
+    </div>
+  </div>
+
+  <div class="shell">
+    <main>
+      <div class="kicker">Chapter One · <b>01000001</b></div>
+      <h1>A Monotonous Life</h1>
+      <div class="dateline">New York — 07:00</div>
+      <div class="hr"></div>
+
+      <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+      <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light.</p>
+
+      <p>"Hello, adventurer," she murmurs.</p>
+
+      <p>The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to accept the new beta for <em>Naiads: Echoes of the Abyss,</em> the latest blockbuster adventure universe. Blinking, he returns to the gentle motion of one of his favourite trains, the one he takes only when he feels like moving through the real world.</p>
+
+      <span class="inworld"><span class="src">net · vover:insura49</span>It's just a few thoughts away.</span>
+
+      <p><em class="th">[oh no, again…]</em> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="th">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+      <p>As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+      <span class="alert-q">Get off now!</span>
+
+      <p>"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it — but the alert doesn't disappear. Instead it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+      <span class="alert-q">Bag lost!</span>
+
+      <p><em class="th">[The bag!]</em> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours —</p>
+
+      <span class="tote-note">— <b>EAT SHIT</b> —</span>
+    </main>
+
+    <aside class="field" aria-hidden="true">
+      <div class="field-head">caged copies · <b>regenerating</b></div>
+      <div class="copies" id="copies"><!-- filled by script --></div>
+    </aside>
+
+    <nav class="pager">
+      <a href="#">‹ Front matter</a>
+      <span class="pct">7%</span>
+      <a href="#">Chapter 2 ›</a>
+    </nav>
+  </div>
+
+  <script>
+    var H = document.documentElement;
+    var S = {};
+    try { S = JSON.parse(localStorage.getItem('multitude') || '{}'); } catch(e){ S = {}; }
+    if (S.theme === 'light' || S.theme === 'dark') H.dataset.theme = S.theme;
+    if (S.field === 'focus' || S.field === 'immersive') H.dataset.field = S.field;
+
+    function save(){
+      try { localStorage.setItem('multitude', JSON.stringify({ theme:H.dataset.theme, field:H.dataset.field })); } catch(e){}
+    }
+
+    // ---- control labels ----
+    var themeLbl = document.getElementById('themeLbl');
+    var fieldLbl = document.getElementById('fieldLbl');
+    function syncLabels(){
+      themeLbl.textContent = H.dataset.theme === 'light' ? 'Light' : 'Dark';
+      fieldLbl.textContent = H.dataset.field === 'focus' ? 'Focus' : 'Immersive';
+    }
+    syncLabels();
+
+    document.getElementById('btnTheme').onclick = function(){
+      H.dataset.theme = H.dataset.theme === 'light' ? 'dark' : 'light';
+      document.querySelector('meta[name=theme-color]')
+        .setAttribute('content', getComputedStyle(H).getPropertyValue('--bg').trim());
+      syncLabels(); save();
+    };
+    document.getElementById('btnField').onclick = function(){
+      H.dataset.field = H.dataset.field === 'focus' ? 'immersive' : 'focus';
+      syncLabels(); save();
+    };
+
+    // ---- the copy-field: tiling selves / monospace copy-IDs ----
+    var copies = document.getElementById('copies');
+    var NAME = 'MichaelWard#';
+    var start = 1001, rows = 26, selfRow = 6;
+    var ids = [];
+    for (var i = 0; i < rows; i++){
+      var el = document.createElement('span');
+      el.className = 'cp' + (i === selfRow ? ' self' : '') + (i % 3 === 2 ? ' extra' : '');
+      var num = start + i;
+      el.innerHTML = '<span class="id">' + NAME + '</span><span class="n">' + num + '</span>';
+      copies.appendChild(el);
+      ids.push({ el: el.querySelector('.n'), base: num });
+    }
+
+    // IDs tick/increment only in Immersive; still in Focus.
+    var tickTimer = null, t = 0;
+    function startTick(){
+      if (tickTimer) return;
+      tickTimer = setInterval(function(){
+        t++;
+        // increment a scattered handful each beat — selves regenerating
+        for (var k = 0; k < ids.length; k++){
+          if ((k + t) % 5 === 0){
+            ids[k].base += Math.floor(Math.random() * 3) + 1;
+            ids[k].el.textContent = ids[k].base;
+          }
+        }
+      }, 1400);
+    }
+    function stopTick(){ if (tickTimer){ clearInterval(tickTimer); tickTimer = null; } }
+
+    var reduced = matchMedia('(prefers-reduced-motion:reduce)').matches;
+
+    function applyField(){
+      if (H.dataset.field === 'immersive' && !reduced) startTick(); else stopTick();
+    }
+    applyField();
+    document.getElementById('btnField').addEventListener('click', applyField);
+
+    // ---- fragmenting glyph: decode 01000001 -> "A", then splinter ----
+    var glyph = document.getElementById('glyph');
+    var gA = document.getElementById('ghostA'), gB = document.getElementById('ghostB');
+    var CODE = '01000001';
+    function decode(){
+      if (reduced){ glyph.textContent = 'A'; return; }
+      var frames = 0, max = 22;
+      var it = setInterval(function(){
+        frames++;
+        if (frames >= max){
+          clearInterval(it);
+          glyph.textContent = 'A';          // ASCII 65 → letter A
+          return;
+        }
+        // scramble bits then resolve toward the letter
+        var p = frames / max;
+        if (p > 0.6){ glyph.textContent = 'A'; }
+        else {
+          var s = '';
+          for (var i = 0; i < CODE.length; i++) s += (Math.random() < p ? CODE[i] : (Math.random()<.5?'0':'1'));
+          glyph.innerHTML = '<span class="bit">' + s + '</span>';
+        }
+      }, 45);
+    }
+
+    // occasionally splinter the resolved glyph into drifting ghost copies
+    function splinter(){
+      if (reduced || H.dataset.field !== 'immersive') return;
+      [gA, gB].forEach(function(g, i){
+        var dx = (i === 0 ? -1 : 1) * (14 + Math.random() * 26);
+        var dy = (Math.random() - 0.5) * 20;
+        var rot = (Math.random() - 0.5) * 16;
+        g.style.transform = 'translate(0,0)';
+        g.style.animation = 'none';
+        // force reflow so the animation restarts
+        void g.offsetWidth;
+        g.style.setProperty('--dx', dx + 'px');
+        g.style.animation = 'ghostSplit 1.6s ease-out';
+        g.animate(
+          [ {opacity:0, transform:'translate(0,0) rotate(0) scale(1)'},
+            {opacity:.85, offset:.2},
+            {opacity:0, transform:'translate('+dx+'px,'+dy+'px) rotate('+rot+'deg) scale(1.06)'} ],
+          { duration:1600, easing:'cubic-bezier(.2,.7,.2,1)' }
+        );
+      });
+    }
+
+    decode();
+    var splinterLoop = setInterval(function(){
+      if (Math.random() < 0.55) splinter();
+    }, 5200);
+
+    // ---- reading progress ----
+    addEventListener('scroll', function(){
+      var h = document.body.scrollHeight - innerHeight;
+      var p = h > 0 ? Math.min(100, Math.round(scrollY / h * 100)) : 0;
+      document.querySelector('.progress').style.width = Math.max(4, p) + '%';
+      document.querySelector('.pct').textContent = p + '%';
+    }, { passive:true });
+  </script>
+</body>
+</html>

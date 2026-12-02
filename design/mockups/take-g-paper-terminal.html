@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-crt="on">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#020904" />
+<title>01000001 · Overload — Paper Terminal</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400;1,500&display=swap" rel="stylesheet" />
+<style>
+  /* ============ PAPER TERMINAL — Coolaid ============
+     The protagonist is a hacker. "01000001" is ASCII for "A" — the
+     register of his own system. This reader IS that register: a
+     monospace character grid ruled by ASCII box-drawing, a blinking
+     block cursor, a binary-decode boot where 01000001 resolves to "A".
+
+     The fresh twist: a terminal can be a first-class LIGHT theme.
+     paper  = ink on cream, dark-green prompt (the signature novelty)
+     phosphor = classic green glow, amber stdout, CRT scanlines
+
+     Mobile-first. Self-contained. ch-based grid that never overflows. */
+
+  /* ---- semantic tokens: the ONLY place raw hex lives ---- */
+  html[data-theme="light"]{ --bg:#eceae3; --bg2:#e4e1d8; --ink:#1b1a16; --soft:#6a675c; --rule:#cbc6b8; --accent:#2b6b4a; --amber:#9a5a16; --glow:transparent }
+  html[data-theme="dark"] { --bg:#020904; --bg2:#000402; --ink:#cfe9d8; --soft:#4e8f6c; --rule:#0f2a1c; --accent:#46f09a; --amber:#ffd062; --glow:rgba(70,240,154,.35) }
+
+  :root{
+    --mono:"JetBrains Mono",ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+    --col:66ch;            /* the character grid column width */
+    --fs:1rem;
+    --lh:1.75;
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--mono);font-size:var(--fs);line-height:var(--lh);
+    -webkit-font-smoothing:antialiased;font-feature-settings:"liga" 0;
+    transition:background .25s ease,color .25s ease;
+    background-image:
+      linear-gradient(transparent 0,transparent),
+      radial-gradient(130% 90% at 50% -10%,var(--bg2),var(--bg) 60%);
+    overflow-x:hidden;
+  }
+
+  /* ---- CRT scanlines: DARK + Immersive only ---- */
+  .scan{position:fixed;inset:0;pointer-events:none;z-index:40;opacity:0;transition:opacity .3s ease}
+  html[data-theme="dark"][data-crt="on"] .scan{opacity:1}
+  .scan::before{content:"";position:absolute;inset:0;
+    background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0,rgba(0,0,0,0) 2px,rgba(0,0,0,.18) 3px,rgba(0,0,0,0) 4px)}
+  .scan::after{content:"";position:absolute;inset:0;
+    background:radial-gradient(120% 120% at 50% 50%,transparent 60%,rgba(0,0,0,.5) 100%)}
+
+  /* ---- reading-progress indicator: a stdout bar [####----] ---- */
+  .progress{position:fixed;top:0;left:0;height:3px;width:0%;background:var(--accent);
+    box-shadow:0 0 8px var(--glow);z-index:60;transition:width .12s linear}
+
+  /* ---- top chrome: terminal chips ---- */
+  header.bar{position:sticky;top:0;z-index:50;
+    display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;
+    padding:max(10px,env(safe-area-inset-top)) clamp(12px,4vw,20px) 10px;
+    background:linear-gradient(180deg,var(--bg) 70%,transparent);
+    border-bottom:1px solid var(--rule)}
+  .prompt{display:flex;align-items:center;gap:.5ch;min-width:0;
+    font-size:12px;letter-spacing:.02em;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .prompt b{color:var(--accent);font-weight:700}
+  .chips{display:flex;gap:8px;flex:none}
+  button.chip{
+    font:500 12px/1 var(--mono);color:var(--ink);background:var(--bg2);
+    border:1px solid var(--rule);border-radius:4px;padding:0 12px;cursor:pointer;
+    min-width:40px;min-height:40px;display:inline-flex;align-items:center;gap:.6ch;
+    letter-spacing:.02em;transition:border-color .15s ease,color .15s ease}
+  button.chip:hover{border-color:var(--accent);color:var(--accent)}
+  button.chip:active{transform:translateY(1px)}
+  button.chip .dot{width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--glow);flex:none}
+
+  /* ---- boot overlay: binary 01000001 decodes to "A" ---- */
+  .boot{position:fixed;inset:0;z-index:70;background:var(--bg);
+    display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.2rem;
+    padding:24px;text-align:center}
+  .boot[hidden]{display:none}
+  .boot .bits{font-size:clamp(20px,9vw,44px);font-weight:700;letter-spacing:.08em;color:var(--accent);
+    text-shadow:0 0 14px var(--glow);min-height:1.2em;white-space:nowrap}
+  .boot .glyph{font-size:clamp(64px,28vw,160px);font-weight:700;line-height:1;color:var(--ink);
+    text-shadow:0 0 24px var(--glow);opacity:0}
+  .boot .glyph.on{opacity:1;transition:opacity .4s ease}
+  .boot .cap{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft)}
+
+  /* ---- the reading frame: an ASCII-ruled window on the ch-grid ---- */
+  main{max-width:var(--col);margin:0 auto;padding:clamp(18px,5vw,40px) clamp(14px,4.5vw,22px) 18vh}
+
+  /* box-drawing header block */
+  .frame{color:var(--soft);font-size:clamp(10px,2.6vw,13px);line-height:1.35;margin:0 0 1.6rem;white-space:pre;overflow:hidden}
+  .frame .lbl{color:var(--accent)}
+
+  .kicker{color:var(--soft);font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:.2rem 0 .4rem}
+  .kicker .b{color:var(--accent)}
+  h1{font-weight:700;font-size:clamp(26px,7.5vw,40px);line-height:1.12;letter-spacing:-.01em;margin:.1em 0 .5rem}
+  h1 .cur{color:var(--accent)}
+  .dateline{color:var(--soft);font-size:12px;letter-spacing:.08em;margin:0 0 1.2rem}
+  .dateline::before{content:"// "}
+
+  /* ASCII horizontal rule — box-drawing, clipped so it never overflows */
+  .rule{color:var(--rule);font-size:clamp(11px,3vw,14px);line-height:1;margin:1.8rem 0;overflow:hidden;white-space:nowrap;height:1em}
+  .rule::before{content:"├────────────────────────────────────────────────────────────────────────────────┤"}
+
+  p{margin:0 0 1.35em;text-wrap:pretty;max-width:100%}
+  p.lead{margin-top:.4rem}
+  p.lead::first-letter{color:var(--accent);font-weight:700}
+
+  /* inner-thought tags render as stdout lines */
+  .th{display:block;color:var(--amber);font-style:normal;font-size:.92em;letter-spacing:.01em;
+    margin:.2em 0;padding-left:1.2ch;position:relative}
+  .th::before{content:"stdout ›";color:var(--soft);margin-right:.8ch;opacity:.8}
+  /* inline thoughts inside a flowing paragraph */
+  em.th{display:inline;padding:0}
+  em.th::before{content:"stdout › "}
+
+  /* in-world quote: a received packet */
+  .inworld{display:block;margin:1.8rem 0;padding:.9rem 1rem;border-left:3px solid var(--accent);
+    background:var(--bg2);color:var(--ink);font-style:italic}
+  .inworld .src{display:block;font-style:normal;font-size:11px;letter-spacing:.06em;text-transform:uppercase;
+    color:var(--soft);margin-bottom:.4rem}
+  .inworld .src::before{content:"recv ‹ "}
+
+  /* red system alerts — pull the eye, box-drawn */
+  .alert-q{display:block;margin:1.8rem 0;padding:.7rem 1rem;text-align:center;
+    font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+    color:var(--bg);background:var(--accent);border-radius:3px;
+    box-shadow:0 0 16px var(--glow)}
+  .alert-q::before{content:"!! ";}
+  .alert-q::after{content:" !!";}
+
+  /* the EAT SHIT tote — FIXED REGISTRY, rendered exactly & prominently */
+  .tote{display:block;margin:2.4rem 0 .5rem;text-align:center;line-height:1.3;
+    color:var(--soft);font-size:clamp(11px,3vw,14px)}
+  .tote .box{color:var(--rule);white-space:pre;display:block;overflow:hidden}
+  .tote b{display:inline-block;color:var(--accent);font-weight:700;font-size:clamp(20px,7vw,34px);
+    letter-spacing:.28em;padding:.35rem 0 .3rem;text-shadow:0 0 14px var(--glow)}
+
+  /* blinking block cursor ▋ — Immersive only */
+  .cursor{display:inline-block;color:var(--accent);font-weight:700;margin-left:.1ch}
+  html[data-crt="on"] .cursor{animation:blink 1.06s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+
+  /* bottom nav: prev/next as terminal commands */
+  nav.pager{max-width:var(--col);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:10px;
+    padding:0 clamp(14px,4.5vw,22px) calc(22px + env(safe-area-inset-bottom))}
+  nav.pager a{flex:1;text-align:center;padding:13px 10px;border:1px solid var(--rule);border-radius:4px;
+    text-decoration:none;color:var(--ink);font-size:12px;letter-spacing:.02em;background:var(--bg2)}
+  nav.pager a:hover{border-color:var(--accent);color:var(--accent)}
+  nav.pager .pct{flex:none;color:var(--soft);font-size:12px;letter-spacing:.04em;white-space:nowrap}
+
+  @media (max-width:420px){
+    :root{--col:100%}
+    .chips .chip .txt{display:none}
+    button.chip{padding:0 10px}
+  }
+
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="progress" id="prog"></div>
+  <div class="scan" aria-hidden="true"></div>
+
+  <!-- binary-decode boot: 01000001 → A -->
+  <div class="boot" id="boot" role="status" aria-label="Booting register">
+    <div class="bits" id="bits">00000000</div>
+    <div class="glyph" id="glyph">A</div>
+    <div class="cap" id="bootcap">decoding register · 01000001</div>
+  </div>
+
+  <header class="bar">
+    <span class="prompt"><b>~/register/A</b> $ cat chapter_01 <span class="cursor" aria-hidden="true">▋</span></span>
+    <div class="chips">
+      <button class="chip" id="btnTheme" aria-label="Toggle paper / phosphor theme">
+        <span class="dot" aria-hidden="true"></span><span class="txt" id="themeTxt">paper ⇄ phosphor</span>
+      </button>
+      <button class="chip" id="btnMode" aria-label="Toggle focus / immersive mode">
+        <span class="txt" id="modeTxt">immersive</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="frame" aria-hidden="true"><span class="lbl">┌─ 01000001 · OVERLOAD ───────────────────────────────────────────┐</span>
+<span class="lbl">│</span> reader @ localhost · session restored · 1 chapter loaded        <span class="lbl">│</span>
+<span class="lbl">└─────────────────────────────────────────────────────────────────┘</span></div>
+
+    <div class="kicker">Chapter One · <span class="b">01000001</span></div>
+    <h1>A Monotonous Life<span class="cursor" aria-hidden="true">▋</span></h1>
+    <div class="dateline">New York — 07:00</div>
+    <div class="rule" aria-hidden="true"></div>
+
+    <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+    <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light.</p>
+
+    <p>"Hello, adventurer," she murmurs.</p>
+
+    <p>The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to accept the new beta for <em>Naiads: Echoes of the Abyss,</em> the latest blockbuster adventure universe. Blinking, he returns to the gentle motion of one of his favourite trains, the one he takes only when he feels like moving through the real world.</p>
+
+    <span class="inworld"><span class="src">net · vover:insura49</span>It's just a few thoughts away.</span>
+
+    <p><em class="th">[oh no, again…]</em> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="th">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+    <p>As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <span class="alert-q">Get off now!</span>
+
+    <p>"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it — but the alert doesn't disappear. Instead it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+    <span class="alert-q">Bag lost!</span>
+
+    <p><em class="th">[The bag!]</em> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours —</p>
+
+    <span class="tote">
+<span class="box">╔══════════════════╗</span>
+      <b>EAT SHIT</b>
+<span class="box">╚══════════════════╝</span>
+    </span>
+
+    <div class="rule" aria-hidden="true"></div>
+  </main>
+
+  <nav class="pager">
+    <a href="#" aria-label="Previous">cd ../front-matter</a>
+    <span class="pct" id="pct">12%</span>
+    <a href="#" aria-label="Next">cd ../chapter_02</a>
+  </nav>
+
+  <script>
+    (function(){
+      "use strict";
+      var H = document.documentElement;
+      var reduce = matchMedia("(prefers-reduced-motion:reduce)").matches;
+
+      /* ---- persisted state: single localStorage key "terminal" ---- */
+      var S = {};
+      try { S = JSON.parse(localStorage.getItem("terminal") || "{}"); } catch(e){ S = {}; }
+      if (S.theme === "light" || S.theme === "dark") H.dataset.theme = S.theme;
+      // crt === the Immersive switch (cursor blink + boot + scanlines)
+      var immersive = (S.crt === "off") ? false : true;
+      H.dataset.crt = immersive ? "on" : "off";
+
+      function save(){
+        try { localStorage.setItem("terminal", JSON.stringify({
+          theme: H.dataset.theme, crt: H.dataset.crt
+        })); } catch(e){}
+      }
+
+      function syncThemeLabel(){
+        var t = document.getElementById("themeTxt");
+        if (t) t.textContent = (H.dataset.theme === "light") ? "paper ⇄ phosphor" : "phosphor ⇄ paper";
+        var tc = (H.dataset.theme === "light") ? "#eceae3" : "#020904";
+        var mt = document.querySelector('meta[name="theme-color"]'); if (mt) mt.setAttribute("content", tc);
+      }
+      function syncModeLabel(){
+        var m = document.getElementById("modeTxt");
+        if (m) m.textContent = (H.dataset.crt === "on") ? "immersive" : "focus";
+      }
+      syncThemeLabel(); syncModeLabel();
+
+      /* ---- controls ---- */
+      document.getElementById("btnTheme").onclick = function(){
+        H.dataset.theme = (H.dataset.theme === "light") ? "dark" : "light";
+        syncThemeLabel(); save();
+      };
+      document.getElementById("btnMode").onclick = function(){
+        H.dataset.crt = (H.dataset.crt === "on") ? "off" : "on";
+        syncModeLabel(); save();
+      };
+
+      /* ---- reading-progress ---- */
+      var prog = document.getElementById("prog"), pct = document.getElementById("pct");
+      function onScroll(){
+        var h = document.body.scrollHeight - innerHeight;
+        var p = h > 0 ? Math.min(100, Math.max(0, Math.round(scrollY / h * 100))) : 0;
+        prog.style.width = p + "%";
+        if (pct) pct.textContent = p + "%";
+      }
+      addEventListener("scroll", onScroll, {passive:true});
+      addEventListener("resize", onScroll, {passive:true});
+      onScroll();
+
+      /* ---- binary-decode boot: 01000001 resolves to "A" ---- */
+      var boot = document.getElementById("boot");
+      var bitsEl = document.getElementById("bits");
+      var glyphEl = document.getElementById("glyph");
+      var capEl = document.getElementById("bootcap");
+      var TARGET = "01000001"; // ASCII 65 = 'A'
+
+      function endBoot(){
+        boot.setAttribute("hidden", "");
+        onScroll();
+      }
+
+      // Immersive OFF (Focus) or reduced-motion → skip the animation entirely.
+      if (!immersive || reduce){
+        bitsEl.textContent = TARGET;
+        glyphEl.classList.add("on");
+        endBoot();
+      } else {
+        var frame = 0, scrambles = 14, settled = 0, done = false;
+        var chars = TARGET.split("");
+        function rnd(){ return Math.random() < 0.5 ? "0" : "1"; }
+        var iv = setInterval(function(){
+          frame++;
+          // progressively lock bits left-to-right into the real pattern
+          if (frame % 2 === 0 && settled < chars.length) settled++;
+          var out = "";
+          for (var i = 0; i < chars.length; i++){
+            out += (i < settled) ? chars[i] : rnd();
+          }
+          bitsEl.textContent = out;
+          if (settled >= chars.length){
+            scrambles--;
+            if (scrambles <= 0 && !done){
+              done = true;
+              clearInterval(iv);
+              bitsEl.textContent = TARGET;
+              capEl.textContent = "01000001 = 0x41 = 'A'";
+              glyphEl.classList.add("on");
+              setTimeout(endBoot, 620);
+            }
+          }
+        }, 70);
+        // safety: never trap the reader behind the overlay
+        setTimeout(function(){ if (!done){ clearInterval(iv); bitsEl.textContent = TARGET; glyphEl.classList.add("on"); endBoot(); } }, 3200);
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-thread="immersive">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#eef1f4" />
+<title>01000001 · Overload — Thread</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Source+Serif+4:ital,opt@0,8..60;1,8..60&display=swap" />
+
+<style>
+  /* ========================================================================
+     THREAD — the unbroken link
+     The Mindframe fixes identity by one continuous, unbroken thread;
+     the act of reading IS that thread. A living vertical line runs down
+     the LEFT margin: it fills with progress, breathes in Immersive, casts
+     monospace tick-marks as you pass paragraphs, and at the chapter break
+     it visibly CUTS and re-acquires (reintegration). In Focus it collapses
+     to a still, quiet hairline. The prose stays calm, centred, airy —
+     the thread is the only instrument.
+     ===================================================================== */
+
+  /* ---- Semantic tokens: the ONLY place raw hex lives. Everything else
+          references var(--…). Both modes fully realized. ---- */
+  html[data-theme="light"]{ --bg:#eef1f4; --bg2:#e7ebf0; --ink:#1a1f26; --soft:#6a7280; --rule:#d4dae1; --accent:#3a6ea5 }
+  html[data-theme="dark"] { --bg:#0c0f14; --bg2:#090b10; --ink:#dfe5ee; --soft:#7f8a99; --rule:#212833; --accent:#7fc4ff }
+
+  :root{
+    --serif:"Source Serif 4","Iowan Old Style","Palatino Linotype",Georgia,"Times New Roman",serif;
+    --mono:"JetBrains Mono","SF Mono",ui-monospace,Menlo,monospace;
+    --fs:1.2rem;
+    --lh:1.82;
+    --measure:40rem;
+    /* thread geometry — the left column it lives in */
+    --thread-gutter:3.2rem;   /* space reserved left of the text for the thread */
+    --thread-x:1.5rem;        /* horizontal position of the thread line        */
+    --ui:14px;
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--serif);font-optical-sizing:auto;
+    transition:background .3s ease,color .3s ease;
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    background-image:radial-gradient(130% 90% at 22% -8%,var(--bg2),var(--bg) 60%);
+  }
+
+  /* ---- reading-progress hairline (top) ---- */
+  .progress{position:fixed;top:0;left:0;height:2px;width:0;background:var(--accent);opacity:.65;z-index:40;transition:width .12s linear}
+
+  /* ---- top-corner controls: thumb-sized ≥40px ---- */
+  header.bar{
+    position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+    gap:10px;padding:max(10px,env(safe-area-inset-top)) 16px 10px;
+    font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--soft);text-transform:uppercase;
+    background:linear-gradient(180deg,var(--bg),transparent);
+  }
+  header .wordmark{display:flex;align-items:center;gap:8px;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+  header .wordmark .dot{width:7px;height:7px;border-radius:50%;background:var(--accent);flex:none;
+    box-shadow:0 0 0 0 var(--accent)}
+  html[data-thread="immersive"] header .wordmark .dot{animation:pulseDot 3.6s ease-in-out infinite}
+  .ctl-group{display:flex;gap:8px;flex:none}
+  button.ctl{
+    font:600 var(--ui)/1 var(--mono);color:var(--ink);background:transparent;border:1px solid var(--rule);
+    border-radius:10px;padding:9px 10px;cursor:pointer;min-width:40px;min-height:40px;letter-spacing:.04em;
+    display:inline-flex;align-items:center;justify-content:center;gap:6px;transition:border-color .2s ease,color .2s ease;
+  }
+  button.ctl:hover{border-color:var(--accent)}
+  button.ctl:active{transform:scale(.96)}
+  button.ctl .ico{font-size:15px;line-height:1}
+  button.ctl .lbl{font-size:10px;letter-spacing:.1em}
+
+  /* ============================================================
+     THE THREAD — signature element
+     A fixed column pinned to the left of the reading measure.
+     Track (faint) + fill (progress) + a travelling node.
+     ============================================================ */
+  .threadlane{
+    position:fixed;top:0;bottom:0;z-index:10;pointer-events:none;
+    /* centre the lane on the same measure the text uses */
+    left:50%;transform:translateX(calc(var(--measure) / -2 - 0.5px));
+    width:0;
+  }
+  /* faint full-height track */
+  .threadlane .track{
+    position:absolute;top:0;bottom:0;left:0;width:1px;
+    background:linear-gradient(180deg,transparent,var(--rule) 6%,var(--rule) 94%,transparent);
+    opacity:.9;
+  }
+  /* the living fill — grows from the top as you scroll */
+  .threadlane .fill{
+    position:absolute;top:0;left:-1px;width:3px;height:0;border-radius:2px;
+    background:linear-gradient(180deg,var(--accent),var(--accent));
+    box-shadow:0 0 6px -1px var(--accent);
+    transition:height .12s linear;
+  }
+  html[data-theme="dark"] .threadlane .fill{box-shadow:0 0 10px 0 var(--accent),0 0 2px 0 var(--accent)}
+  /* Immersive: the whole lane breathes */
+  html[data-thread="immersive"] .threadlane .fill{animation:breathe 3.6s ease-in-out infinite}
+  /* the node that rides the fill's leading edge */
+  .threadlane .node{
+    position:absolute;left:-3.5px;width:8px;height:8px;border-radius:50%;
+    background:var(--bg);border:2px solid var(--accent);
+    transition:top .12s linear;
+    box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 22%,transparent);
+  }
+  html[data-thread="immersive"] .threadlane .node{animation:nodeGlow 3.6s ease-in-out infinite}
+  /* Focus: everything stills to a quiet hairline */
+  html[data-thread="focus"] .threadlane .fill,
+  html[data-thread="focus"] .threadlane .node,
+  html[data-thread="focus"] header .wordmark .dot{animation:none}
+  html[data-thread="focus"] .threadlane .fill{box-shadow:none;width:1.5px}
+  html[data-thread="focus"] .threadlane .node{box-shadow:none;background:var(--accent)}
+
+  /* tick-marks: faint monospace coordinates the thread casts into the
+     left margin as you pass paragraphs. Only visible in Immersive. */
+  .tick{
+    position:absolute;left:10px;transform:translateY(-50%);
+    font-family:var(--mono);font-size:9px;letter-spacing:.12em;color:var(--soft);
+    white-space:nowrap;opacity:0;transition:opacity .5s ease;
+    text-shadow:0 0 1px var(--bg);
+  }
+  .tick::before{content:"";position:absolute;left:-10px;top:50%;width:6px;height:1px;background:var(--rule)}
+  html[data-thread="immersive"] .tick.seen{opacity:.7}
+  html[data-thread="focus"] .tick{display:none}
+
+  /* THE CUT — at the chapter break the thread severs then re-acquires. */
+  .threadlane .cut{
+    position:absolute;left:-7px;width:16px;opacity:0;transition:opacity .4s ease;
+  }
+  .threadlane .cut .gap{
+    position:absolute;left:7px;width:2px;height:26px;background:var(--bg);
+    box-shadow:0 0 6px 3px var(--bg);
+  }
+  /* two frayed ends */
+  .threadlane .cut .end{position:absolute;left:4px;width:8px;height:1px;background:var(--accent)}
+  .threadlane .cut .end.top{transform:rotate(-24deg)}
+  .threadlane .cut .end.bot{transform:translateY(26px) rotate(24deg)}
+  /* re-acquire spark that slides across the gap */
+  .threadlane .cut .spark{
+    position:absolute;left:6.5px;top:0;width:3px;height:3px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 8px 2px var(--accent);
+  }
+  .threadlane.severed .cut{opacity:1}
+  html[data-thread="immersive"] .threadlane.severed .cut .spark{animation:reacquire 2.4s ease-in-out infinite}
+  html[data-thread="focus"] .threadlane .cut{opacity:0 !important}
+
+  /* ---- reading column — calm, centred, airy ---- */
+  main{
+    max-width:var(--measure);margin:0 auto;
+    padding:7vh var(--thread-gutter) 18vh;
+  }
+  .kicker{font-family:var(--mono);font-size:11px;letter-spacing:.3em;color:var(--soft);text-transform:uppercase;text-align:center}
+  h1{font-weight:400;font-size:clamp(30px,7.5vw,46px);line-height:1.1;text-align:center;margin:.42em 0 .22em;letter-spacing:-.015em}
+  .dateline{font-family:var(--mono);font-size:10px;letter-spacing:.24em;color:var(--soft);text-align:center;text-transform:uppercase}
+  .hr{width:46px;height:1px;background:var(--rule);margin:2.4rem auto 2.8rem}
+
+  p{font-size:var(--fs);line-height:var(--lh);margin:0 0 1.5em;text-wrap:pretty}
+  p.lead::first-letter{
+    font-size:3.6em;line-height:.72;float:left;padding:.06em .12em 0 0;
+    color:var(--accent);font-family:var(--serif);font-weight:600;
+  }
+  em.th{font-style:italic;color:var(--soft)}
+
+  .inworld{
+    display:block;margin:2rem auto;padding-left:1.1rem;border-left:2px solid var(--accent);
+    font-style:italic;color:var(--soft);font-size:calc(var(--fs) * .96);
+  }
+  .inworld .src{
+    display:block;font:400 10px var(--mono);font-style:normal;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--soft);opacity:.8;margin-bottom:.35rem;
+  }
+  .alert-q{
+    display:block;text-align:center;margin:2.4rem auto;font-variant:small-caps;letter-spacing:.14em;
+    color:var(--accent);font-size:calc(var(--fs) * 1.22);
+  }
+
+  /* chapter-break marker — the EAT SHIT tote, fixed-registry: rendered
+     exactly and prominently, never altered. The thread cuts here. */
+  .chapterbreak{margin-top:3rem;text-align:center}
+  .tote-note{
+    display:block;text-align:center;font-family:var(--mono);font-size:13px;letter-spacing:.12em;
+    color:var(--soft);margin-top:2.4rem;
+  }
+  .tote-note b{color:var(--accent);letter-spacing:.26em;font-weight:600}
+  .reintegrate{
+    display:block;font-family:var(--mono);font-size:10px;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--soft);opacity:.7;margin-top:2.6rem;
+  }
+
+  footer.foot{
+    max-width:var(--measure);margin:0 auto;display:flex;align-items:center;justify-content:space-between;
+    gap:12px;padding:0 var(--thread-gutter) calc(22px + env(safe-area-inset-bottom));
+    font-family:var(--mono);font-size:12px;color:var(--soft);
+  }
+  footer .pct{letter-spacing:.06em}
+
+  /* ---- keyframes ---- */
+  @keyframes breathe{0%,100%{opacity:.82}50%{opacity:1}}
+  @keyframes nodeGlow{0%,100%{box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 16%,transparent)}
+    50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 30%,transparent)}}
+  @keyframes pulseDot{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--accent) 40%,transparent)}
+    50%{box-shadow:0 0 0 5px color-mix(in srgb,var(--accent) 0%,transparent)}}
+  @keyframes reacquire{
+    0%{top:0;opacity:0}15%{opacity:1}
+    85%{top:26px;opacity:1}100%{top:26px;opacity:0}
+  }
+
+  /* ---- small-screen: thread must NOT overlap text ---- */
+  @media (max-width:560px){
+    :root{--thread-gutter:1.9rem;--fs:1.12rem;--measure:34rem}
+    /* pin the lane to a thin left edge instead of the measure centre */
+    .threadlane{left:0;transform:none}
+    .threadlane .track,.threadlane .fill,.threadlane .node,.threadlane .cut{left:9px}
+    .threadlane .fill{left:8px}
+    .threadlane .node{left:6px}
+    .tick{display:none !important}   /* no room for ticks on phones */
+    main,footer.foot{padding-left:var(--thread-gutter);padding-right:1.25rem}
+  }
+  @media (max-width:380px){
+    :root{--thread-gutter:1.6rem;--fs:1.06rem}
+  }
+
+  /* ---- reduced motion: kill all transition + animation ---- */
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- THE THREAD — lives in the left margin of the reading column -->
+  <div class="threadlane" id="threadlane" aria-hidden="true">
+    <span class="track"></span>
+    <span class="fill" id="threadFill"></span>
+    <span class="node" id="threadNode"></span>
+    <span class="cut" id="threadCut">
+      <span class="end top"></span>
+      <span class="gap"></span>
+      <span class="end bot"></span>
+      <span class="spark"></span>
+    </span>
+    <!-- tick container: ticks injected by JS, one per paragraph -->
+    <div id="tickHost"></div>
+  </div>
+
+  <header class="bar">
+    <span class="wordmark"><span class="dot"></span>thread · the unbroken link</span>
+    <div class="ctl-group">
+      <button class="ctl" id="btnMode" aria-label="Toggle light or dark theme">
+        <span class="ico" id="modeIco">☾</span><span class="lbl" id="modeLbl">Dark</span>
+      </button>
+      <button class="ctl" id="btnThread" aria-label="Toggle Focus or Immersive thread">
+        <span class="ico" id="thIco">◉</span><span class="lbl" id="thLbl">Immersive</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="reading">
+    <div class="kicker">Chapter One · 01000001</div>
+    <h1>A Monotonous Life</h1>
+    <div class="dateline">New York — 07:00</div>
+    <div class="hr"></div>
+
+    <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that Michael isn't used to being awake this early.</p>
+
+    <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light.</p>
+
+    <p>"Hello, adventurer," she murmurs.</p>
+
+    <p>The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to accept the new beta for <em>Naiads: Echoes of the Abyss,</em> the latest blockbuster adventure universe. Blinking, he returns to the gentle motion of one of his favourite trains, the one he takes only when he feels like moving through the real world.</p>
+
+    <span class="inworld"><span class="src">net · vover:insura49</span>It's just a few thoughts away.</span>
+
+    <p><em class="th">[oh no, again…]</em> A new flat-rate insurance ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="th">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+    <p>As the train doors beep, signalling that they're about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <span class="alert-q">Get off now!</span>
+
+    <p>"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it — but the alert doesn't disappear. Instead it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+    <span class="alert-q">Bag lost!</span>
+
+    <p><em class="th">[The bag!]</em> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours —</p>
+
+    <div class="chapterbreak" id="chapterbreak">
+      <span class="tote-note">— <b>EAT SHIT</b> —</span>
+      <span class="reintegrate">thread severed · re-acquiring link</span>
+    </div>
+  </main>
+
+  <footer class="foot">
+    <span>end of chapter one</span>
+    <span class="pct" id="pct">0%</span>
+  </footer>
+
+  <script>
+    (function(){
+      "use strict";
+      var H = document.documentElement;
+      var KEY = "thread";
+
+      // ---- persisted state ----
+      var S = {};
+      try { S = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e){ S = {}; }
+      if (S.theme === "light" || S.theme === "dark") H.dataset.theme = S.theme;
+      if (S.thread === "focus" || S.thread === "immersive") H.dataset.thread = S.thread;
+
+      function save(){
+        try { localStorage.setItem(KEY, JSON.stringify({ theme:H.dataset.theme, thread:H.dataset.thread })); } catch(e){}
+      }
+
+      // ---- control label sync ----
+      var modeIco = document.getElementById("modeIco"),
+          modeLbl = document.getElementById("modeLbl"),
+          thIco   = document.getElementById("thIco"),
+          thLbl   = document.getElementById("thLbl"),
+          btnMode = document.getElementById("btnMode"),
+          btnTh   = document.getElementById("btnThread");
+
+      function syncLabels(){
+        var dark = H.dataset.theme === "dark";
+        // label advertises the destination state
+        modeIco.textContent = dark ? "☀" : "☾";
+        modeLbl.textContent = dark ? "Light" : "Dark";
+        btnMode.setAttribute("aria-label", dark ? "Switch to light theme" : "Switch to dark theme");
+        var imm = H.dataset.thread === "immersive";
+        thIco.textContent = imm ? "◉" : "○";
+        thLbl.textContent = imm ? "Immersive" : "Focus";
+        btnTh.setAttribute("aria-label", imm ? "Switch thread to Focus" : "Switch thread to Immersive");
+        var tc = document.querySelector('meta[name="theme-color"]');
+        if (tc) tc.setAttribute("content", dark ? "#0c0f14" : "#eef1f4");
+      }
+
+      btnMode.addEventListener("click", function(){
+        H.dataset.theme = (H.dataset.theme === "dark") ? "light" : "dark";
+        syncLabels(); save();
+      });
+      btnTh.addEventListener("click", function(){
+        H.dataset.thread = (H.dataset.thread === "immersive") ? "focus" : "immersive";
+        syncLabels(); save();
+      });
+      syncLabels();
+
+      // ---- build tick-marks: one quiet monospace coordinate per paragraph ----
+      var tickHost = document.getElementById("tickHost");
+      var paras = Array.prototype.slice.call(document.querySelectorAll("#reading p, #reading .inworld, #reading .alert-q"));
+      var ticks = [];
+      paras.forEach(function(el, i){
+        var t = document.createElement("span");
+        t.className = "tick";
+        // in-world "coordinate" — a line index in the unbroken thread
+        t.textContent = "0x" + (i+1).toString(16).toUpperCase().padStart(2,"0");
+        tickHost.appendChild(t);
+        ticks.push({ el:el, tick:t });
+      });
+
+      // ---- thread + progress on scroll ----
+      var fill   = document.getElementById("threadFill"),
+          node   = document.getElementById("threadNode"),
+          lane   = document.getElementById("threadlane"),
+          prog   = document.getElementById("progress"),
+          pct    = document.getElementById("pct"),
+          brk    = document.getElementById("chapterbreak");
+
+      function positionTicks(){
+        // align each tick vertically with its paragraph (viewport-fixed lane)
+        ticks.forEach(function(o){
+          var r = o.el.getBoundingClientRect();
+          o.tick.style.top = (r.top + 12) + "px";
+          if (r.top < innerHeight * 0.82) o.tick.classList.add("seen");
+        });
+      }
+
+      var raf = 0;
+      function onScroll(){
+        if (raf) return;
+        raf = requestAnimationFrame(function(){
+          raf = 0;
+          var h = document.body.scrollHeight - innerHeight;
+          var p = h > 0 ? Math.min(1, Math.max(0, scrollY / h)) : 0;
+          var vh = innerHeight;
+          var fillH = p * vh;             // fill tracks the visible viewport height
+          fill.style.height = fillH + "px";
+          node.style.top = fillH + "px";
+          prog.style.width = Math.round(p * 100) + "%";
+          pct.textContent = Math.round(p * 100) + "%";
+
+          positionTicks();
+
+          // THE CUT: when the chapter break enters the lower viewport,
+          // the thread severs at the break's vertical position, then re-acquires.
+          var br = brk.getBoundingClientRect();
+          if (br.top < vh * 0.9 && br.bottom > 0){
+            lane.classList.add("severed");
+            var cut = document.getElementById("threadCut");
+            cut.style.top = Math.max(0, Math.min(vh - 28, br.top + 6)) + "px";
+          } else {
+            lane.classList.remove("severed");
+          }
+        });
+      }
+
+      addEventListener("scroll", onScroll, { passive:true });
+      addEventListener("resize", onScroll);
+      onScroll();
+    })();
+  </script>
+</body>
+</html>

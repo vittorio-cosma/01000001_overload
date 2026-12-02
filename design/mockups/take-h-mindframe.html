@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark" data-hud="on">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#05070d" />
+<title>01000001 · Overload — Mindframe</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+<style>
+  /* =================== MINDFRAME ===================
+     The System is watching you read.
+
+     The Mindframe is an omnipresent AI tapping everyone's
+     thoughts. Surveillance isn't a jump-scare — it's ambient
+     texture around a calm, literary reading column.
+
+     SIGNATURE: a peripheral TELEMETRY FRAME. Corner readouts +
+     registration marks, a live COGNITIVE LOAD gauge, and a
+     faint collective-thought TICKER along the right edge. As
+     you pass proper names and charged words, AR annotation
+     chips bloom beside them — a HUD pointing at the prose.
+
+     IMMERSIVE: the frame lives, data ticks, annotations breathe.
+     FOCUS: the whole HUD collapses to a quiet hairline frame;
+     annotations vanish. You're alone with the text.
+
+     Structure is carried by HAIRLINES, not neon. The accent is
+     a disciplined signal hue used across telemetry — never a
+     lone acid pop. Prose stays serif and literary throughout. */
+
+  /* ---- semantic tokens: the ONLY place raw hex lives ---- */
+  html[data-theme="light"]{
+    --bg:#e9edf1; --bg2:#e1e6ec; --ink:#121820; --soft:#5d6774;
+    --rule:#c9d2dc; --accent:#1569a8; --alert:#c2371f; --amber:#9a6a12;
+  }
+  html[data-theme="dark"]{
+    --bg:#05070d; --bg2:#02040a; --ink:#dfe6f2; --soft:#8893a8;
+    --rule:#1b2230; --accent:#35e0e6; --alert:#ff4d6a; --amber:#ffb454;
+  }
+
+  :root{
+    --serif:"Source Serif 4","Iowan Old Style",Georgia,"Times New Roman",serif;
+    --mono:"Share Tech Mono","SF Mono",ui-monospace,Menlo,monospace;
+    --measure:38rem;
+    --fs:1.18rem;
+    --lh:1.78;
+    /* frame geometry — how far the telemetry sits from the reading column */
+    --gutter:clamp(10px,4.2vw,76px);
+    /* accent tint helpers derived per theme below */
+    --accent-wash:color-mix(in srgb,var(--accent) 12%,transparent);
+    --accent-line:color-mix(in srgb,var(--accent) 42%,var(--rule));
+    --ink-faint:color-mix(in srgb,var(--ink) 45%,transparent);
+  }
+
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    margin:0;background:var(--bg);color:var(--ink);
+    font-family:var(--serif);
+    -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+    transition:background .3s ease,color .3s ease;
+    background-image:
+      radial-gradient(120% 70% at 50% -8%,var(--bg2),var(--bg) 60%);
+    min-height:100vh;
+    overflow-x:hidden;
+  }
+
+  /* reading-progress hairline — the master instrument */
+  .progress{position:fixed;top:0;left:0;height:2px;width:0;
+    background:linear-gradient(90deg,var(--accent),var(--accent-line));
+    box-shadow:0 0 8px var(--accent-wash);opacity:.85;z-index:60;transition:width .12s linear}
+
+  /* ============================================================
+     TELEMETRY FRAME — the peripheral HUD.
+     A fixed overlay bracketing the viewport. pointer-events are
+     off so the reader can always scroll/select the prose beneath.
+     ============================================================ */
+  .hud{position:fixed;inset:0;z-index:40;pointer-events:none;
+    font-family:var(--mono);color:var(--soft);
+    transition:opacity .4s ease}
+
+  /* perimeter hairline box inset from the edges */
+  .hud .frame{position:absolute;inset:14px;border:1px solid var(--rule);
+    border-radius:3px;transition:border-color .4s ease,inset .3s ease}
+  /* faint inner scan tint so dark mode doesn't read as pure void,
+     and light mode gains a papery plate inside the rules */
+  .hud .frame::before{content:"";position:absolute;inset:0;border-radius:2px;
+    box-shadow:inset 0 0 0 1px color-mix(in srgb,var(--rule) 40%,transparent)}
+
+  /* registration / corner marks (the FUI tell, done in hairline) */
+  .reg{position:absolute;width:18px;height:18px;opacity:.9}
+  .reg::before,.reg::after{content:"";position:absolute;background:var(--accent-line)}
+  .reg::before{width:100%;height:1px;top:0}
+  .reg::after{height:100%;width:1px;left:0}
+  .reg.tr{top:14px;right:14px;transform:scaleX(-1)}
+  .reg.tl{top:14px;left:14px}
+  .reg.bl{bottom:14px;left:14px;transform:scaleY(-1)}
+  .reg.br{bottom:14px;right:14px;transform:scale(-1)}
+
+  /* corner readouts */
+  .readout{position:absolute;font-size:9.5px;letter-spacing:.14em;line-height:1.5;
+    text-transform:uppercase;color:var(--soft);white-space:nowrap}
+  .readout .k{color:var(--ink-faint)}
+  .readout .v{color:var(--accent)}
+  .readout.tl{top:34px;left:34px}
+  .readout.tr{top:34px;right:34px;text-align:right}
+  .readout.bl{bottom:34px;left:34px}
+  .readout .ln{display:block}
+  .readout .dot{display:inline-block;width:5px;height:5px;border-radius:50%;
+    background:var(--accent);box-shadow:0 0 6px var(--accent);margin-right:5px;
+    vertical-align:middle;animation:pulse 2.6s ease-in-out infinite}
+  @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
+
+  /* COGNITIVE LOAD gauge — bottom-right corner cluster */
+  .gauge{position:absolute;bottom:30px;right:34px;width:142px;text-align:right}
+  .gauge .lbl{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px}
+  .gauge .bar{height:6px;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:color-mix(in srgb,var(--rule) 30%,transparent)}
+  .gauge .fill{height:100%;width:34%;border-radius:2px;
+    background:linear-gradient(90deg,var(--accent),var(--amber));
+    transition:width .9s cubic-bezier(.4,0,.2,1)}
+  .gauge .pct{font-size:10px;letter-spacing:.1em;color:var(--accent);margin-top:5px}
+  .gauge .pct b{color:var(--amber);font-weight:400}
+
+  /* collective-thought TICKER — vertical, right edge */
+  .ticker{position:absolute;top:70px;bottom:70px;right:16px;width:16px;overflow:hidden;
+    -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);
+    mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
+  .ticker .track{position:absolute;top:0;left:50%;transform:translateX(-50%);
+    writing-mode:vertical-rl;text-orientation:mixed;
+    font-size:9px;letter-spacing:.26em;color:var(--soft);opacity:.55;white-space:nowrap;
+    animation:scrollup 46s linear infinite}
+  .ticker .track span{margin:1.4em 0;display:inline-block}
+  .ticker .track .hot{color:var(--accent);opacity:.9}
+  @keyframes scrollup{from{transform:translate(-50%,0)}to{transform:translate(-50%,-50%)}}
+
+  /* top status strip inside the frame */
+  .strip{position:absolute;top:34px;left:50%;transform:translateX(-50%);
+    font-size:9.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink-faint);
+    display:flex;gap:10px;align-items:center;white-space:nowrap}
+  .strip .sys{color:var(--accent)}
+  .strip .sep{opacity:.4}
+
+  /* ---- FOCUS state: HUD collapses to a quiet hairline frame ---- */
+  html[data-hud="off"] .readout,
+  html[data-hud="off"] .gauge,
+  html[data-hud="off"] .ticker,
+  html[data-hud="off"] .strip{opacity:0;pointer-events:none;visibility:hidden}
+  html[data-hud="off"] .reg{opacity:.3}
+  html[data-hud="off"] .frame{border-color:var(--rule);inset:12px}
+  html[data-hud="off"] .reg::before,
+  html[data-hud="off"] .reg::after{background:var(--rule)}
+
+  /* ============================================================
+     CONTROL CLUSTER — always visible, ≥40px targets, thumb-reachable
+     ============================================================ */
+  .controls{position:fixed;z-index:70;left:50%;transform:translateX(-50%);
+    bottom:max(16px,env(safe-area-inset-bottom));
+    display:flex;gap:8px;padding:7px;
+    background:color-mix(in srgb,var(--bg) 86%,transparent);
+    backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+    border:1px solid var(--rule);border-radius:13px;
+    box-shadow:0 10px 40px color-mix(in srgb,var(--bg2) 70%,transparent)}
+  button.ctl{display:inline-flex;align-items:center;gap:7px;
+    min-height:42px;min-width:42px;padding:0 13px;cursor:pointer;
+    font:400 12px/1 var(--mono);letter-spacing:.1em;text-transform:uppercase;
+    color:var(--ink);background:transparent;
+    border:1px solid var(--rule);border-radius:9px;
+    transition:border-color .2s ease,color .2s ease,background .2s ease}
+  button.ctl .ico{font-size:14px;line-height:1;color:var(--accent)}
+  button.ctl:hover{border-color:var(--accent-line)}
+  button.ctl:active{transform:scale(.96)}
+  button.ctl[aria-pressed="true"]{border-color:var(--accent);color:var(--accent)}
+  button.ctl .state{color:var(--soft)}
+
+  /* ============================================================
+     READING COLUMN — calm, centered, literary. Serif throughout.
+     ============================================================ */
+  main{max-width:var(--measure);
+    margin:0 auto;
+    padding:calc(14px + 7vh) var(--gutter) 18vh;
+    position:relative;z-index:10}
+
+  .kicker{font-family:var(--mono);font-size:10.5px;letter-spacing:.3em;
+    color:var(--soft);text-transform:uppercase;text-align:center}
+  .kicker::before{content:"⌈ ";color:var(--accent);opacity:.7}
+  .kicker::after{content:" ⌉";color:var(--accent);opacity:.7}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(30px,7.6vw,46px);
+    line-height:1.08;text-align:center;margin:.42em 0 .22em;letter-spacing:-.015em}
+  .dateline{font-family:var(--mono);font-size:10px;letter-spacing:.24em;
+    color:var(--soft);text-align:center;text-transform:uppercase}
+  .dateline .dot{display:inline-block;width:4px;height:4px;border-radius:50%;
+    background:var(--accent);margin:0 .5em;vertical-align:middle;opacity:.7}
+  .rule{width:46px;height:1px;background:var(--accent-line);margin:2.2rem auto 2.6rem;position:relative}
+  .rule::before,.rule::after{content:"";position:absolute;top:-2px;width:1px;height:5px;background:var(--accent-line)}
+  .rule::before{left:0}.rule::after{right:0}
+
+  p{font-size:var(--fs);line-height:var(--lh);margin:0 0 1.42em;text-wrap:pretty}
+  p.lead::first-letter{font-size:3.5em;line-height:.72;float:left;
+    padding:.06em .14em 0 0;color:var(--accent);font-family:var(--serif);font-weight:600}
+  em.th{font-style:italic;color:var(--soft)}
+
+  /* in-world net quote */
+  .inworld{display:block;margin:1.9rem 0;padding:.9rem 0 .9rem 1.1rem;
+    border-left:2px solid var(--accent-line);
+    font-style:italic;color:var(--soft);font-size:calc(var(--fs) * .97)}
+  .inworld .src{display:block;font:400 9.5px var(--mono);font-style:normal;
+    letter-spacing:.16em;text-transform:uppercase;color:var(--accent);opacity:.85;margin-bottom:.45rem}
+
+  /* ---- HUD alerts — the two red story-beats, real alerts ---- */
+  .alert-q{display:flex;align-items:center;justify-content:center;gap:.7em;
+    margin:2.2rem auto;padding:.7em 1em;max-width:22rem;text-align:center;
+    font-family:var(--mono);font-size:calc(var(--fs) * .92);letter-spacing:.08em;
+    text-transform:uppercase;color:var(--alert);
+    border:1px solid color-mix(in srgb,var(--alert) 55%,var(--rule));border-radius:4px;
+    background:color-mix(in srgb,var(--alert) 9%,transparent);position:relative}
+  .alert-q::before{content:"▲";font-size:.8em;opacity:.9}
+  .alert-q .tag{position:absolute;top:-8px;left:12px;font-size:8px;letter-spacing:.2em;
+    background:var(--bg);padding:0 6px;color:var(--alert);opacity:.9}
+  html[data-hud="on"] .alert-q{animation:alertpulse 2.2s ease-in-out infinite}
+  @keyframes alertpulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 22%,transparent)}
+    50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--alert) 0%,transparent),0 0 14px color-mix(in srgb,var(--alert) 26%,transparent)}}
+
+  /* fixed-registry tote — render EXACTLY, prominently, never altered */
+  .tote-note{display:block;text-align:center;font-family:var(--mono);font-size:13px;
+    letter-spacing:.1em;color:var(--soft);margin-top:2.6rem}
+  .tote-note b{color:var(--accent);letter-spacing:.3em;font-weight:400;
+    font-size:1.12em;display:inline-block;padding:.25em .6em;margin:0 .15em;
+    border:1px solid var(--accent-line);border-radius:3px;
+    background:var(--accent-wash)}
+
+  /* ============================================================
+     AR ANNOTATION — charged words get a HUD underline + a chip
+     that blooms beside them. Only live while data-hud="on".
+     ============================================================ */
+  .ann{position:relative;white-space:nowrap;cursor:help}
+  .ann > .w{border-bottom:1px dashed transparent;transition:border-color .35s ease,color .35s ease;padding-bottom:1px}
+  html[data-hud="on"] .ann > .w{border-bottom-color:var(--accent-line);color:var(--ink)}
+  /* the chip */
+  .ann .chip{position:absolute;left:0;top:-1.55em;
+    font-family:var(--mono);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--accent);background:color-mix(in srgb,var(--bg) 82%,transparent);
+    border:1px solid var(--accent-line);border-radius:3px;padding:2px 6px;
+    white-space:nowrap;pointer-events:none;
+    opacity:0;transform:translateY(4px);transition:opacity .4s ease,transform .4s ease;
+    box-shadow:0 2px 10px color-mix(in srgb,var(--bg2) 60%,transparent)}
+  .ann .chip::before{content:"";position:absolute;left:11px;bottom:-4px;width:7px;height:7px;
+    border-right:1px solid var(--accent-line);border-bottom:1px solid var(--accent-line);
+    background:color-mix(in srgb,var(--bg) 82%,transparent);transform:rotate(45deg)}
+  /* bloom when in viewport + hud on */
+  html[data-hud="on"] .ann.seen .chip{opacity:.96;transform:translateY(0)}
+  /* alert-flavoured annotations use the alert hue */
+  .ann.warn .chip{color:var(--alert);border-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
+  .ann.warn .chip::before{border-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
+  html[data-hud="on"] .ann.warn > .w{border-bottom-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
+  /* amber for the self/thought-flavoured */
+  .ann.self .chip{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
+  .ann.self .chip::before{border-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
+  html[data-hud="on"] .ann.self > .w{border-bottom-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
+
+  /* FOCUS: annotations fully vanish, prose reads clean */
+  html[data-hud="off"] .ann .chip{opacity:0 !important;transform:translateY(4px) !important}
+  html[data-hud="off"] .ann > .w{border-bottom-color:transparent !important;color:inherit !important}
+
+  /* ============================================================
+     RESPONSIVE — at ≤560px the frame thins to edge ticks/corners
+     and must never crowd or overlap the prose.
+     ============================================================ */
+  @media (max-width:560px){
+    :root{--fs:1.1rem}
+    .hud .frame{inset:7px}
+    .reg{top:7px;left:7px}
+    .reg.tr{top:7px;right:7px}.reg.bl{bottom:7px;left:7px}.reg.br{bottom:7px;right:7px}
+    /* drop verbose corner text; keep only slim markers + system strip */
+    .readout.tr,.readout.bl{display:none}
+    .readout.tl{top:16px;left:16px;font-size:8.5px}
+    .readout.tl .ln.extra{display:none}
+    .strip{top:16px;font-size:8px;gap:6px}
+    .strip .opt{display:none}
+    .gauge{bottom:76px;right:12px;width:96px}
+    .gauge .lbl{font-size:8px}
+    .ticker{display:none}
+    /* annotation chips could overlap narrow prose — keep underline,
+       render chip inline-after instead of floating above */
+    .ann .chip{position:static;display:inline-block;margin-left:5px;top:auto;left:auto;
+      transform:none;opacity:0;font-size:7.5px;padding:1px 4px}
+    .ann .chip::before{display:none}
+    html[data-hud="on"] .ann.seen .chip{opacity:.9;transform:none}
+  }
+  @media (max-width:380px){
+    .readout.tl{display:none}
+    .gauge{bottom:72px;width:84px}
+    .controls{gap:6px;padding:6px}
+    button.ctl{padding:0 10px;font-size:11px}
+    button.ctl .lbl-txt{display:none}
+  }
+
+  /* reduced motion — hard stop */
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+  <div class="progress" id="progress"></div>
+
+  <!-- ===================== TELEMETRY FRAME ===================== -->
+  <div class="hud" id="hud" aria-hidden="true">
+    <div class="frame"></div>
+    <i class="reg tl"></i><i class="reg tr"></i><i class="reg bl"></i><i class="reg br"></i>
+
+    <div class="strip">
+      <span class="sys">MINDFRAME</span>
+      <span class="sep">/</span><span>NEURAL LINK ACTIVE</span>
+      <span class="sep opt">/</span><span class="opt">SESSION 0x1A7F</span>
+    </div>
+
+    <div class="readout tl">
+      <span class="ln"><span class="dot"></span><span class="k">SUBJECT</span> <span class="v">M. — rdr#01000001</span></span>
+      <span class="ln extra"><span class="k">UPLINK</span> <span class="v" id="uplink">98.2%</span> · <span class="k">LAT</span> <span class="v">11ms</span></span>
+      <span class="ln extra"><span class="k">NODE</span> <span class="v">NY-EAST</span></span>
+    </div>
+
+    <div class="readout tr">
+      <span class="ln"><span class="k">THOUGHT STREAM</span> <span class="v">OPEN</span></span>
+      <span class="ln"><span class="k">CAPTURE</span> <span class="v" id="capture">—</span></span>
+      <span class="ln"><span class="k">FLAGS</span> <span class="v" id="flags">0</span></span>
+    </div>
+
+    <div class="readout bl">
+      <span class="ln"><span class="k">AD BIDS</span> <span class="v" id="bids">317/s</span></span>
+      <span class="ln"><span class="k">PROVIDER</span> <span class="v">insura49</span></span>
+    </div>
+
+    <!-- COGNITIVE LOAD gauge -->
+    <div class="gauge" aria-hidden="true">
+      <div class="lbl">Cognitive Load</div>
+      <div class="bar"><div class="fill" id="loadFill"></div></div>
+      <div class="pct"><span id="loadPct">34</span>% · <b id="loadState">NOMINAL</b></div>
+    </div>
+
+    <!-- collective-thought ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="track" id="tickerTrack"></div>
+    </div>
+  </div>
+
+  <!-- ===================== CONTROLS ===================== -->
+  <div class="controls" role="group" aria-label="Reader controls">
+    <button class="ctl" id="btnTheme" aria-label="Toggle light or dark">
+      <span class="ico" id="themeIco">◐</span><span class="lbl-txt" id="themeTxt">Dark</span>
+    </button>
+    <button class="ctl" id="btnHud" aria-pressed="true" aria-label="Toggle Focus or Immersive mode">
+      <span class="ico">◎</span><span class="lbl-txt">Mode</span><span class="state" id="hudTxt">Immersive</span>
+    </button>
+  </div>
+
+  <!-- ===================== READING COLUMN ===================== -->
+  <main id="reader">
+    <div class="kicker">Chapter One · 01000001</div>
+    <h1>A Monotonous Life</h1>
+    <div class="dateline">New York <span class="dot"></span> 07:00</div>
+    <div class="rule"></div>
+
+    <p class="lead">New York feels cosier this morning. Perhaps it's the seven o'clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it's only that <span class="ann" data-chip="SUBJECT · identity locked"><span class="w">Michael</span><span class="chip">SUBJECT · identity locked</span></span> isn't used to being awake this early.</p>
+
+    <p>He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. Beyond another doorway lies a delicate figure: a sleepy <span class="ann" data-chip="IP · Naiads™ beta feed"><span class="w">Naiad</span><span class="chip">IP · Naiads™ beta feed</span></span> with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light.</p>
+
+    <p>"Hello, adventurer," she murmurs.</p>
+
+    <p>The immersive feed that had filled his senses dissolves, replaced by a gothic-themed board floating before him — a notification inviting him to accept the new beta for <em>Naiads: Echoes of the Abyss,</em> the latest blockbuster adventure universe. Blinking, he returns to the gentle motion of one of his favourite trains, the one he takes only when he feels like moving through the real world.</p>
+
+    <span class="inworld"><span class="src">net · vover:insura49</span>It's just a few thoughts away.</span>
+
+    <p><em class="th">[oh no, again…]</em> A new flat-rate <span class="ann self" data-chip="INTENT · ad trigger matched"><span class="w">insurance</span><span class="chip">INTENT · ad trigger matched</span></span> ad pops up in his visual feed, likely triggered by his recent thoughts. <em class="th">[I can probably switch providers now]</em> he thinks, guessing the ads started because his contract's lock-up period has ended.</p>
+
+    <p>As the train doors beep, signalling that they're about to close, a red <span class="ann warn" data-chip="PRIORITY · safety override"><span class="w">alert</span><span class="chip">PRIORITY · safety override</span></span> pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:</p>
+
+    <span class="alert-q"><span class="tag">SYS ALERT</span>Get off now!</span>
+
+    <p>"The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close. Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it — but the alert doesn't disappear. Instead it intensifies, adding a large red arrow pointing at the train, now slowly pulling away:</p>
+
+    <span class="alert-q"><span class="tag">SYS ALERT</span>Bag lost!</span>
+
+    <p><em class="th">[The bag!]</em> Yes, his bag is still on the train. To be fair, the food wasn't great, but the bag was something else: on one side, a vintage poop-emoticon animatedly eating spaghetti; on the other, the words in a rotating, acidic palette of colours —</p>
+
+    <span class="tote-note">— <b>EAT SHIT</b> —</span>
+  </main>
+
+  <script>
+  (function(){
+    "use strict";
+    var H = document.documentElement;
+    var KEY = "mindframe";
+    var reduce = !!(window.matchMedia && window.matchMedia("(prefers-reduced-motion:reduce)").matches);
+    var anns;  // AR-annotation nodes; populated after init, markSeen() guards for it
+
+    // ---- persisted state ----
+    var S = {};
+    try { S = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch(e){ S = {}; }
+    var theme = S.theme || "dark";
+    var hud   = (S.hud === "off") ? "off" : "on";
+
+    function save(){ try{ localStorage.setItem(KEY, JSON.stringify({theme:theme,hud:hud})); }catch(e){} }
+
+    var themeIco = document.getElementById("themeIco");
+    var themeTxt = document.getElementById("themeTxt");
+    var hudTxt   = document.getElementById("hudTxt");
+    var btnHud   = document.getElementById("btnHud");
+    var metaTheme = document.querySelector('meta[name="theme-color"]');
+
+    function applyTheme(){
+      H.dataset.theme = theme;
+      themeIco.textContent = theme === "dark" ? "◐" : "◑";
+      themeTxt.textContent = theme === "dark" ? "Dark" : "Light";
+      if(metaTheme) metaTheme.setAttribute("content", theme === "dark" ? "#05070d" : "#e9edf1");
+    }
+    function applyHud(){
+      H.dataset.hud = hud;
+      hudTxt.textContent = hud === "on" ? "Immersive" : "Focus";
+      btnHud.setAttribute("aria-pressed", hud === "on" ? "true" : "false");
+      // re-evaluate which annotations are in view when turning HUD back on
+      if(hud === "on") markSeen();
+    }
+
+    applyTheme(); applyHud();
+
+    document.getElementById("btnTheme").onclick = function(){
+      theme = (theme === "dark") ? "light" : "dark"; applyTheme(); save();
+    };
+    btnHud.onclick = function(){
+      hud = (hud === "on") ? "off" : "on"; applyHud(); save();
+    };
+
+    // ---- reading progress hairline ----
+    var progress = document.getElementById("progress");
+    function onScroll(){
+      var h = document.body.scrollHeight - innerHeight;
+      var p = h > 0 ? Math.min(100, Math.max(0, scrollY / h * 100)) : 0;
+      progress.style.width = p.toFixed(1) + "%";
+      return p;
+    }
+    addEventListener("scroll", onScroll, {passive:true});
+
+    // ---- AR annotation bloom: mark chips "seen" as they scroll in ----
+    anns = Array.prototype.slice.call(document.querySelectorAll(".ann"));
+    function markSeen(){
+      if(!anns) return;              // may run from applyHud() during init
+      var vh = innerHeight;
+      anns.forEach(function(a){
+        var r = a.getBoundingClientRect();
+        if(r.top < vh * 0.82 && r.bottom > vh * 0.06) a.classList.add("seen");
+      });
+    }
+    if("IntersectionObserver" in window){
+      var io = new IntersectionObserver(function(ents){
+        ents.forEach(function(e){ if(e.isIntersecting) e.target.classList.add("seen"); });
+      }, {rootMargin:"-8% 0px -16% 0px"});
+      anns.forEach(function(a){ io.observe(a); });
+    } else {
+      addEventListener("scroll", markSeen, {passive:true});
+    }
+    markSeen();
+
+    // ---- live telemetry: slow, ambient, never frantic ----
+    // Collective-thought ticker content (fabricated surveillance chatter).
+    var thoughts = [
+      "…running late…","…coffee…","…did I lock the door…","is it monday",
+      "NAIADS beta","…switch providers…","i need a break","the stop!",
+      "…insurance…","buy milk","cognitive load rising","…the bag…",
+      "where am i","eat shit","another ad","…just a few thoughts away…",
+      "neural uplink stable","34 other readers here","who is watching"
+    ];
+    var track = document.getElementById("tickerTrack");
+    if(track){
+      var frag = "";
+      for(var pass=0; pass<2; pass++){
+        thoughts.forEach(function(t){
+          var hot = /NAIADS|eat shit|the stop|the bag|insurance/i.test(t);
+          frag += '<span class="'+(hot?"hot":"")+'">'+t+'</span>';
+        });
+      }
+      track.innerHTML = frag;
+    }
+
+    // Cognitive-load gauge + readouts tick slowly only in Immersive.
+    var loadFill = document.getElementById("loadFill");
+    var loadPct  = document.getElementById("loadPct");
+    var loadState= document.getElementById("loadState");
+    var capture  = document.getElementById("capture");
+    var flagsEl  = document.getElementById("flags");
+    var bidsEl   = document.getElementById("bids");
+    var uplinkEl = document.getElementById("uplink");
+
+    var load = 34, flags = 0, tick = 0;
+    function telemetry(){
+      if(H.dataset.hud !== "on" || reduce) return;
+      tick++;
+      // cognitive load drifts with reading position + a little noise
+      var p = onScroll();
+      var target = 28 + p * 0.42 + (Math.sin(tick/3) * 6);
+      load += (target - load) * 0.25;
+      var lv = Math.round(Math.max(12, Math.min(96, load)));
+      loadFill.style.width = lv + "%";
+      loadPct.textContent = lv;
+      loadState.textContent = lv > 74 ? "OVERLOAD" : lv > 52 ? "ELEVATED" : "NOMINAL";
+      // charged words near viewport raise the flag count
+      flags = anns.filter(function(a){ return a.classList.contains("seen"); }).length;
+      flagsEl.textContent = flags;
+      capture.textContent = (12 + (tick*7 % 40)) + " thoughts/min";
+      bidsEl.textContent = (300 + (tick*13 % 90)) + "/s";
+      uplinkEl.textContent = (97 + (Math.sin(tick/5)+1)).toFixed(1) + "%";
+    }
+    if(!reduce){ setInterval(telemetry, 1400); }
+    telemetry();
+    onScroll();
+  })();
+  </script>
+</body>
+</html>

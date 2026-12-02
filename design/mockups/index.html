@@ -3,61 +3,98 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>01000001 · Overload — Manuscript Page · 4 Design Takes</title>
+<title>01000001 · Overload — 4 reader directions (light + dark)</title>
 <style>
   :root{--bg:#0b0d12;--panel:#12151d;--ink:#e7ecf5;--dim:#8a93a6;--cyan:#35e0e6;--line:rgba(130,150,185,.16);
     --mono:"SF Mono",ui-monospace,Menlo,monospace;--serif:"Iowan Old Style",Georgia,serif}
   *{box-sizing:border-box}
   body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--serif)}
-  header{padding:26px 30px 10px}
+  header{padding:30px 30px 10px;max-width:1200px;margin:0 auto}
   header .k{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--cyan);text-transform:uppercase}
-  header h1{font-weight:500;font-size:30px;margin:6px 0 4px}
-  header p{color:var(--dim);margin:0;font-family:var(--mono);font-size:13px;letter-spacing:.04em}
-  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px 30px 60px}
+  header h1{font-weight:500;font-size:30px;margin:8px 0 6px;letter-spacing:-.01em}
+  header p{color:var(--dim);margin:0 0 4px;font-family:var(--mono);font-size:13px;letter-spacing:.02em;line-height:1.7;max-width:70ch}
+  header p b{color:var(--ink)}
+  .spectrum{font-family:var(--mono);font-size:11px;letter-spacing:.14em;color:var(--dim);margin-top:14px;text-transform:uppercase}
+  .spectrum b{color:var(--cyan)}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:20px 30px 60px;max-width:1200px;margin:0 auto}
   @media(max-width:1100px){.grid{grid-template-columns:1fr}}
   .cell{background:var(--panel);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
-  .cell .bar{display:flex;align-items:center;justify-content:space-between;padding:12px 14px;border-bottom:1px solid var(--line)}
+  .cell .bar{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;padding:13px 15px;border-bottom:1px solid var(--line)}
   .cell .bar .t b{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--cyan)}
-  .cell .bar .t span{display:block;font-size:15px;margin-top:2px}
-  .cell .bar .t small{color:var(--dim);font-family:var(--mono);font-size:11px}
+  .cell .bar .t span{display:block;font-size:16px;margin-top:3px}
+  .cell .bar .t small{display:block;color:var(--dim);font-family:var(--mono);font-size:11px;margin-top:3px;line-height:1.5}
+  .cell .bar .r{display:flex;flex-direction:column;align-items:flex-end;gap:7px;flex:none}
+  .badge{font-family:var(--mono);font-size:10px;letter-spacing:.1em;color:var(--dim);border:1px solid var(--line);
+    border-radius:999px;padding:4px 9px;white-space:nowrap}
+  .badge::before{content:"◐ ";color:var(--cyan)}
   .cell .bar a{font-family:var(--mono);font-size:11px;letter-spacing:.1em;color:#02121a;background:var(--cyan);
     text-decoration:none;padding:7px 12px;border-radius:999px;white-space:nowrap}
-  .frame{position:relative;height:520px;background:#000}
+  .frame{position:relative;height:540px;background:#000}
   .frame iframe{position:absolute;top:0;left:0;width:200%;height:200%;border:0;transform:scale(.5);transform-origin:top left}
-  footer{color:var(--dim);font-family:var(--mono);font-size:12px;padding:0 30px 40px;line-height:1.7}
+  footer{color:var(--dim);font-family:var(--mono);font-size:12px;padding:0 30px 50px;line-height:1.8;max-width:1200px;margin:0 auto}
   footer b{color:var(--ink)}
+  footer a{color:var(--cyan);text-decoration:none}
+  footer .rule{height:1px;background:var(--line);margin:0 0 20px}
 </style>
 </head>
 <body>
   <header>
-    <div class="k">/design-shotgun · manuscript page</div>
-    <h1>Four very different takes — same Chapter 1, same world</h1>
-    <p>Each previews live (scaled 50%). Click “open full” to read it at full size. Toggle rows show the Immersive ⇄ Focus switch each take implies.</p>
+    <div class="k">/design-shotgun · reader art-direction · v2</div>
+    <h1>Four directions for the reading experience</h1>
+    <p>Four fresh takes on the reader shell, each grounded in the novel's world and a web-research
+       pass (immersive FUI, decode-on-reveal, forkable monospace grids, scrollytelling). <b>Every direction
+       ships in BOTH light and dark</b> — light/dark is a baseline, not a style choice. Each preview is live
+       (scaled 50%); open full-size, then use the in-page toggles to flip <b>light ⇄ dark</b> and
+       <b>Focus ⇄ Immersive</b>.</p>
+    <div class="spectrum">calm · <b>Thread</b> —— <b>Multitude</b> —— <b>Paper Terminal</b> —— <b>Mindframe</b> · maximal</div>
   </header>
 
   <div class="grid">
     <div class="cell">
-      <div class="bar"><div class="t"><b>TAKE A</b><span>Mindframe HUD</span><small>immersive default · world happens around the text</small></div><a href="take-a-mindframe-hud.html" target="_blank">open full ↗</a></div>
-      <div class="frame"><iframe src="take-a-mindframe-hud.html" title="Take A"></iframe></div>
+      <div class="bar">
+        <div class="t"><b>DIRECTION E</b><span>Thread — the unbroken link</span>
+          <small>calm · literary · a living left-rail thread carries progress &amp; presence; cuts &amp; re-acquires at the break</small></div>
+        <div class="r"><span class="badge">Light + Dark</span><a href="take-e-thread.html" target="_blank">open full ↗</a></div>
+      </div>
+      <div class="frame"><iframe src="take-e-thread.html" title="Thread"></iframe></div>
     </div>
+
     <div class="cell">
-      <div class="bar"><div class="t"><b>TAKE B</b><span>Faraday Mode ✦</span><small>Kindle-like · mobile-first · dark/light/sepia + readability panel (live)</small></div><a href="take-b-faraday.html" target="_blank">open full ↗</a></div>
-      <div class="frame"><iframe src="take-b-faraday.html" title="Take B"></iframe></div>
+      <div class="bar">
+        <div class="t"><b>DIRECTION F</b><span>Multitude — the divided self</span>
+          <small>editorial · graphic · the glyph 01000001→A splinters; a copy-field gutter of drifting selves</small></div>
+        <div class="r"><span class="badge">Light + Dark</span><a href="take-f-multitude.html" target="_blank">open full ↗</a></div>
+      </div>
+      <div class="frame"><iframe src="take-f-multitude.html" title="Multitude"></iframe></div>
     </div>
+
     <div class="cell">
-      <div class="bar"><div class="t"><b>TAKE C</b><span>Phosphor Terminal</span><small>ASCII conceit · hacker / mindcoder register</small></div><a href="take-c-phosphor-terminal.html" target="_blank">open full ↗</a></div>
-      <div class="frame"><iframe src="take-c-phosphor-terminal.html" title="Take C"></iframe></div>
+      <div class="bar">
+        <div class="t"><b>DIRECTION G</b><span>Paper Terminal — Coolaid</span>
+          <small>systematic · monospace character grid + binary-decode boot · a true LIGHT terminal, not only phosphor</small></div>
+        <div class="r"><span class="badge">Light + Dark</span><a href="take-g-paper-terminal.html" target="_blank">open full ↗</a></div>
+      </div>
+      <div class="frame"><iframe src="take-g-paper-terminal.html" title="Paper Terminal"></iframe></div>
     </div>
+
     <div class="cell">
-      <div class="bar"><div class="t"><b>TAKE D</b><span>Editorial Glitch</span><small>magazine grid · fixed prose vs mutable gutter</small></div><a href="take-d-editorial-glitch.html" target="_blank">open full ↗</a></div>
-      <div class="frame"><iframe src="take-d-editorial-glitch.html" title="Take D"></iframe></div>
+      <div class="bar">
+        <div class="t"><b>DIRECTION H</b><span>Mindframe — the System is watching you read</span>
+          <small>maximal · a peripheral telemetry frame + live AR annotation of charged words around calm serif prose</small></div>
+        <div class="r"><span class="badge">Light + Dark</span><a href="take-h-mindframe.html" target="_blank">open full ↗</a></div>
+      </div>
+      <div class="frame"><iframe src="take-h-mindframe.html" title="Mindframe"></iframe></div>
     </div>
   </div>
 
   <footer>
-    <b>How these map to the build:</b> Take A = the Immersive default · <b>Take B = Faraday Mode</b> — the Kindle-like, mobile-first Focus reader with working dark/light/sepia + readability controls (try it full-size) ·
-    Take C = an optional “terminal” skin · Take D shows the <b>fixed-registry vs mutable-zone</b> split the regeneration layer needs.<br>
-    The winning direction (or a graft of several) becomes the reader shell in the plan's Phase 2–4.
+    <div class="rule"></div>
+    <b>How to read these:</b> every take is built on the live app's semantic token spine
+    (<span style="color:var(--ink)">--bg --ink --soft --rule --accent</span> × <span style="color:var(--ink)">[data-theme]</span>),
+    so the chosen direction drops straight into the shipped reader and stays forkable. Each demonstrates its
+    <b>Focus</b> (calm, the shipped baseline) and <b>Immersive</b> (the world "happening") states via an in-page toggle.<br><br>
+    <b>Baseline:</b> <a href="take-b-faraday.html" target="_blank">Faraday / Focus reader</a> is already shipped — the Kindle-like distraction-free mode.
+    The first exploration (takes A/C/D) is superseded by this set.
   </footer>
 </body>
 </html>
