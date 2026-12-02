@@ -121,6 +121,18 @@ Synthesized from this review's findings. P1 blocks ship; P2 same branch; P3 foll
   - Surfaced by: Test review — rendered prose text === source (minus H1) in BOTH modes; toggles + reduced-motion + resume both modes
   - Files: `web/__tests__/canon.test.tsx` (new), RTL + Playwright specs
   - Verify: `npm test` + Playwright green
+- [ ] **T6 (P1, human: ~4h / CC: ~40min)** — nav — responsive chapter/home navigation
+  - Surfaced by: mobile/tablet UX research (2026-12-02); spec demonstrated in `design/mockups/take-i-overload.html`
+  - Model: **phone (<640px)** → bottom **dock** in the thumb zone (Contents · prev/next · Aa · mode)
+    + draggable scrubber, tap-/scroll-to-reveal chrome; **tablet/desktop** → top-right cluster,
+    Contents as an anchored popover, measure capped. Shared: a **Contents sheet** (chapter list +
+    "Cover/Home" + per-chapter progress) and an always-present **end-of-chapter pager**.
+    **Vertical scroll is the page-turn — NO horizontal swipe** (keep the browser Back gesture).
+  - Files: `web/components/reader-chrome.tsx` (exists: back-to-cover link, Aa, disabled `⊚`),
+    `web/components/toc-progress.tsx` (reuse per-chapter progress), new `web/components/reader-dock.tsx`
+    + a contents sheet island; `web/app/globals.css`
+  - Verify: touch targets ≥44px; safe-area insets honoured; no collision with iOS/Android edge-swipe-back;
+    works with JS off (SSR end-pager + crawlable TOC); Faraday top-left stays empty
 
 ### Worktree parallelization
 | Lane | Steps | Modules | Notes |

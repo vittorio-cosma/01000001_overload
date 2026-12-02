@@ -39,6 +39,10 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   registered + verified 2026-12-02). Every PR builds a preview deployment. Working rule:
   **all changes ship via a pull request — no direct commits to `main`** (see
   [`CLAUDE.md`](CLAUDE.md)).
+- **Reader website is live** (the **Faraday** reading mode shipped via PRs #2–#3): per-chapter
+  Markdown rendered under `web/`, deployed to the domain. A second **Immersive** mode and a design
+  refresh are in **exploration** (standalone mockups in `design/mockups/`; live-app wiring planned
+  in `design/immersive-mode-plan.md`) — not yet merged.
 - **Licensed CC BY-NC 4.0; going public, single-author.** The repo is being made public
   for reading under Creative Commons Attribution–NonCommercial 4.0 (`LICENSE`, notice in
   `README.md`). External PRs are auto-closed
@@ -75,9 +79,24 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
 - **Priority 3 — Bible plant + cleanup.** Seed Coolaid / the nanodust layers / the multitude
   early enough in the prose to pay off. Fill the flagged empty character templates and glossary
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
+- **Parallel track — reader-website design (not prose).** Design exploration active: merged
+  dual-mode preview `design/mockups/take-i-overload.html`; **this session added responsive
+  chapter/home navigation** to it. Live-app wiring is planned in `design/immersive-mode-plan.md`
+  (T1–T6, not started). **PR #6 open** (`design/theme-shotgun`), not merged.
 
 ## 4. Decisions & Preferences
 
+- **2026-12-02** — **Reader-website navigation model decided (design; PR #6, not merged).** For the
+  dual-mode reader, chapter/home navigation is **responsive and device-aware** (grounded in a
+  mobile/tablet UX research pass): on **phone (<640px)** the controls live in a **bottom dock** in
+  the thumb zone (Contents · prev/next · Aa · mode) with a draggable progress scrubber and
+  tap-/scroll-to-reveal chrome; on **tablet/desktop** they sit in the **top-right cluster** with
+  Contents as an anchored popover and the measure capped so lines don't stretch. A **Contents
+  sheet** (chapter list + "Cover/Home" + per-chapter progress) and an always-present
+  **end-of-chapter pager** work in both modes and with JS off. **Vertical scroll is the page-turn —
+  no horizontal swipe** (preserves the browser's Back gesture); Faraday's top-left stays empty.
+  Demonstrated in `design/mockups/take-i-overload.html`; to be wired into the live `web/` app per
+  `design/immersive-mode-plan.md` (T6).
 - **2026-12-02** — **Repo going public under CC BY-NC 4.0; external contributions blocked.**
   Decision to make the GitHub repo **public** — "building in the open", so the full
   plot/bible is intentionally visible (spoilers accepted). Licensed under **Creative Commons
