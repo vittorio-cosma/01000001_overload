@@ -43,7 +43,10 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   for reading under Creative Commons Attribution–NonCommercial 4.0 (`LICENSE`, notice in
   `README.md`). External PRs are auto-closed
   (`.github/workflows/close-external-prs.yml`), Issues are disabled, and `main` is
-  branch-protected. Archive `old files/` removed from the working tree.
+  branch-protected. The contribution docs warmly welcome **non-commercial fan works** (fan
+  fiction, art, translations, and new stories set in the universe) under the licence — fan
+  authors own only their own words, the universe stays the author's (see the 2026-12-02 §4
+  entry). Archive `old files/` removed from the working tree.
 - **Manuscript converted:** working draft split into per-chapter Markdown in `chapters/`
   (11 chapters + front matter); formatting preserved.
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
@@ -77,6 +80,19 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-12-02** — **Contribution docs reframed: PR gate kept for IP cleanliness, fan works
+  explicitly welcomed.** The repo stays closed to outside edits — not framed as "contributions
+  refused" but because merging outside PRs would leave others holding copyright in those lines,
+  muddying single authorship; the PR auto-close + branch protection are **unchanged**. What
+  changed is the framing and an added invitation: `.github/CONTRIBUTING.md` (retitled
+  *Contributing & fan works*), the `README.md` footer, the PR template, and the auto-close
+  workflow comment now warmly welcome **non-commercial fan works** — fan fiction, art, readings,
+  translations, and new stories set in the universe — under the existing **CC BY-NC 4.0** licence
+  (kept as-is; no ShareAlike, no NoDerivatives). Four asks: credit + link, non-commercial, mark as
+  unofficial (no cover/branding), and fan authors own only their own words while the universe
+  stays the author's. Supersedes the "external contributions are not accepted" **tone** of the
+  2026-12-02 entry below (the mechanism is unchanged).
 
 - **2026-12-02** — **Repo going public under CC BY-NC 4.0; external contributions blocked.**
   Decision to make the GitHub repo **public** — "building in the open", so the full
