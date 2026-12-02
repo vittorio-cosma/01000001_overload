@@ -44,3 +44,13 @@ outline form. Full status: **[master-state.md](master-state.md)** (§5 status bo
 - **Resuming:** `/sync` reads [`master-state.md`](master-state.md)
   and [`TODOS.md`](TODOS.md). Update the status board (`master-state.md` §5) at the end of
   each session, and open a PR for the work — nothing lands on `main` directly.
+
+## Licence
+
+© 2026 Vittorio Cosma. The manuscript and story bible in this repository are licensed
+under [**Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)**](LICENSE).
+You may read and share the work, with attribution, for **non-commercial** purposes.
+
+This is a single-author creative work: **external contributions are not accepted** —
+pull requests from anyone other than the author are closed automatically and Issues are
+disabled. See [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md).

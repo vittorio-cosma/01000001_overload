@@ -39,6 +39,11 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   registered + verified 2026-12-02). Every PR builds a preview deployment. Working rule:
   **all changes ship via a pull request — no direct commits to `main`** (see
   [`CLAUDE.md`](CLAUDE.md)).
+- **Licensed CC BY-NC 4.0; going public, single-author.** The repo is being made public
+  for reading under Creative Commons Attribution–NonCommercial 4.0 (`LICENSE`, notice in
+  `README.md`). External PRs are auto-closed
+  (`.github/workflows/close-external-prs.yml`), Issues are disabled, and `main` is
+  branch-protected. Archive `old files/` removed from the working tree.
 - **Manuscript converted:** working draft split into per-chapter Markdown in `chapters/`
   (11 chapters + front matter); formatting preserved.
 - **Chapters 1–5 are canonical** (settled prose) and define the house voice. Act I holds
@@ -72,6 +77,17 @@ bible (`characters/`, `dictionary/`, `worldbuilding/`, `ideas/`, `style/`,
   stubs. **Ferguson** and **Meg** may return as reconceived characters (`TODOS.md`).
 
 ## 4. Decisions & Preferences
+
+- **2026-12-02** — **Repo going public under CC BY-NC 4.0; external contributions blocked.**
+  Decision to make the GitHub repo **public** — "building in the open", so the full
+  plot/bible is intentionally visible (spoilers accepted). Licensed under **Creative Commons
+  Attribution–NonCommercial 4.0** (`LICENSE`; copyright + summary in `README.md`). Kept
+  single-author: a GitHub Action (`.github/workflows/close-external-prs.yml`) **auto-closes
+  any PR** not opened by the author; `.github/CONTRIBUTING.md` + a PR template state no
+  contributions are accepted; **Issues disabled**; **branch protection** on `main` (a PR is
+  required; only the author merges). Archive `old files/` (`.docx`/`.jpg`) removed from the
+  working tree (still in history — acceptable, since everything is public). The visibility
+  flip + repo-settings are manual `gh`/API steps, not commits.
 
 - **2026-12-02** — **Repo now publishes online; workflow shifts to PRs-only.** The repo is
   connected to Vercel (project `01000001_overload`, team `matters2`) and deploys from `main`
