@@ -1,9 +1,12 @@
 <!--
-  ⛔ External pull requests are NOT accepted on this repository.
+  Thanks for your interest in 01000001 · Overload.
 
-  01000001 · Overload is a single-author creative work by Vittorio Cosma, published
-  for reading under CC BY-NC 4.0 (see /LICENSE and /.github/CONTRIBUTING.md).
+  This repository is a single-author novel by Vittorio Cosma, published for reading under
+  CC BY-NC 4.0 (see /LICENSE). It isn't open to outside edits, so pull requests from anyone
+  other than the author are closed automatically — this simply keeps the book's authorship
+  in one hand.
 
-  Pull requests opened by anyone other than the author are closed automatically.
-  You are welcome to read and share the work under the licence terms.
+  There's plenty you can do with the work, though: read it, share it, and build on it.
+  Fan fiction, fan art, translations, and your own stories set in this universe are all
+  welcome — non-commercially and with credit. See /.github/CONTRIBUTING.md for the details.
 -->

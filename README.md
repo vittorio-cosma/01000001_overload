@@ -49,8 +49,12 @@ outline form. Full status: **[master-state.md](master-state.md)** (§5 status bo
 
 © 2026 Vittorio Cosma. The manuscript and story bible in this repository are licensed
 under [**Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)**](LICENSE).
-You may read and share the work, with attribution, for **non-commercial** purposes.
+You may read, share, and build on the work — with attribution, for **non-commercial**
+purposes.
 
-This is a single-author creative work: **external contributions are not accepted** —
+This is a single-author creative work, so the repository itself stays closed to changes:
 pull requests from anyone other than the author are closed automatically and Issues are
-disabled. See [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md).
+disabled — this keeps the book's authorship in one hand, nothing more. You are warmly
+invited to **share it and to build on it**, though: fan fiction, fan art, translations, and
+your own stories set in this universe are all welcome, non-commercially and with credit.
+See [`.github/CONTRIBUTING.md`](.github/CONTRIBUTING.md).
