@@ -8,6 +8,12 @@ invented hand-waving.
 Source: transcribed from the author's `old files/01000001 Technologies.docx`. Add new
 grounding references here as they come up.
 
+> This file is the **technology** slice of a broader, multi-axis grounding library in
+> [`../research/`](../research/README.md) (tech, psychology, political science, game
+> theory, personal identity, AI alignment, neuroscience, surveillance/information). Use the
+> [consensus.ai search playbook](../research/consensus-search-playbook.md) to find papers;
+> the entries below belong to [research axis 1](../research/axes/01-tech-bmi-uploading.md).
+
 ---
 
 ## Artificial womb
