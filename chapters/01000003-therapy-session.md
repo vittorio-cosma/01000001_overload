@@ -208,7 +208,7 @@ She sometimes wondered if faith had fractured in the same abrupt way, one split 
 
 Mina had never felt at home in either view. Some found harmony; others, loss. To her, both seemed too certain, too final. She saw only a cycle still turning: humanity reshaping itself again and again, never quite knowing whether it was evolving or eroding, ascending or circling back to the same point in different forms. There was beauty in that uncertainty, a quiet defiance against the idea of completion.
 
-Yet for all humanity’s progress, mystery still sits at the core of existence. Earth continues to make life, effortlessly, without design or decree. No equation can capture it; no algorithm can reproduce it. The mystery of life remains just that, a mystery. And for that alone, Earth is still sacred: the last place that doesn’t demand an explanation.
+Yet for all humanity’s progress, mystery still sits at the core of existence. Earth continues to make life, effortlessly, without design or decree. To her, no equation can capture it, no algorithm reproduce it. The mystery of life remains just that, a mystery. And for that alone, Earth is still sacred: the last place that doesn’t demand an explanation.
 
 She looks toward the horizon and speaks to herself, "Not because of gods, but because it still does what no one else can. It makes life."
 

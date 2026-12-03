@@ -16,7 +16,7 @@ A current of apprehension ripples through the Collective Mind, threaded with que
 
 and, most hauntingly, *[could someone I know be caught in it; could they truly die?]*
 
-With no atmosphere to slow them down, the incoming meteors will pose a serious threat to the nearby lunar brainfarms. Still, nothing truly irreparable: no biological humans live beyond Earth and any damage to these data centres will simply reroute the consciousnesses stored on shattered cores to their backups, which will then become the primary versions. Likewise, if the damaged cores host the backups, the main cores will redirect to new units, minimising both downtime and the risk of permanent loss.
+With no atmosphere to slow them down, the incoming meteoroids will pose a serious threat to the nearby lunar brainfarms. Still, nothing truly irreparable: no biological humans live beyond Earth and any damage to these data centres will simply reroute the consciousnesses stored on shattered cores to their backups, which will then become the primary versions. Likewise, if the damaged cores host the backups, the main cores will redirect to new units, minimising both downtime and the risk of permanent loss.
 
 The event still sparks apprehension though. Some of the CBUs stored there are backups, but others carry the primary consciousnesses of people who live entirely in virtual worlds or remain confined to mental institutions. For them, this brainfarm is home.
 
@@ -48,7 +48,7 @@ The criminal environments are basic and utilitarian: procedurally generated sett
 
 The psychiatric worlds are gentler: garden towns with weather cycles and the highest degree of freedom permitted under the circumstances. Both are sealed systems, adapted to their residents’ psychological profiles, and neither allows outbound transmission. They are built not for punishment, but for recovery and containment.
 
-Most detainees and patients are eventually released. Sometimes after a century. Sometimes several. The exception is reserved for those judged permanently incompatible: individuals with conditions too unstable to treat or scars too deep to recover from. For them, the Fermi planes are the end of the road. Or the long middle of it.
+Most detainees and patients are eventually released. Sometimes after a century. Sometimes several. The exception is reserved for those judged permanently incompatible: individuals with conditions too unstable to treat or scars too deep to recover from. For them, the Fermi Planes are the end of the road. Or the long middle of it.
 
 Michael doesn’t know it, but an entire pavilion in the north-west quadrant is dedicated to him. Unlike the other buildings, it serves almost exclusively one individual: hundreds of cubes holding copies of his core, spun out fifteen years ago and now living separate lives.
 
@@ -66,7 +66,7 @@ Others hold the opposite view. They claim the merger between man and machine bro
 
 Between these two certainties stands most of humanity: neither celebrating nor mourning its own immortality, simply living inside it. But for those to whom life has become too long or too heavy to bear, the choice is usually between the long sleep in cold space or the final gesture: quietly shutting down both their main CBU and their backup.
 
-The facilities on the Fermi Planes form one of the largest mental institutions in the solar system. Nine cubic hangars stand in a near-perfect square, their black surfaces absorbing the faint glow of distant sunlight. At the centre sits the control hub, a low monolith connected to the others by a web of buried conduits. A thick and tall antenna crowns its roof, pulsing slow red light as packets of information drift between the buildings and the wider lunar grid. Outbound traffic is minimal: diagnostics, status reports, repair logs. Nothing alive moves here.
+The facilities on the Fermi Planes form one of the largest mental institutions in the solar system. Eight cubic hangars stand in a near-perfect square, their black surfaces absorbing the faint glow of distant sunlight. At the centre sits the control hub, a low monolith connected to the others by a web of buried conduits. A thick and tall antenna crowns its roof, pulsing slow red light as packets of information drift between the buildings and the wider lunar grid. Outbound traffic is minimal: diagnostics, status reports, repair logs. Nothing alive moves here.
 
 Within the hub, a single supervisory unit monitors the network. Its field of awareness spans the entire complex: every vibration, temperature shift, and current variation reduced to signal patterns. Most of the time, the readings are flat. Noise-free. The system sleeps with its eyes open.
 
@@ -74,7 +74,7 @@ Then, a tremor.
 
 It begins as a faint ripple across the seismic grid, a vibration too low to classify. The supervisory unit spawns a process thread, labels it ANOMALOUS, and tracks the waveform as it multiplies across sensors, an event so rare that few benchmarks exist to measure it. Half a second later, the feed spikes into red.
 
-<alert priority=critical> EXTERNAL IMPACT — VECTOR 337.84 / MAGNITUDE 8.2 </alert>
+<alert priority=critical> EXTERNAL IMPACT — VECTOR 337.84 / GROUND SHOCK 8.2 g </alert>
 
 From its distant post in Warehouse Four, a maintenance bot detects a burst of particulate striking hard against the ceiling joints. It pivots its optical head, captures a high-speed sequence of the windowless structure and stores the images in a temporary buffer. Its logic tree resolves the analysis:
 

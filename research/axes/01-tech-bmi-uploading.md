@@ -129,6 +129,8 @@ reconstruction is astronomically large.
 - [The Human Connectome Project: A data acquisition perspective](https://doi.org/10.1016/j.neuroimage.2012.02.018) — Van Essen et al. · *NeuroImage* · 2012.
 - [The Human Connectome: A Structural Description of the Human Brain](https://doi.org/10.1371/journal.pcbi.0010042) — Sporns, Tononi & Kötter · *PLoS Computational Biology* · 2005. The paper that coined "the human connectome."
 
+> **Audit note (ch. 3 — coverage).** The prose has a synthetic mind run at a deliberately raised *clock rate* relative to biologicals (`chapters/01000003-therapy-session.md:91,95`). This is plausible extrapolation of "minds hosted on machines" (a faster substrate runs faster) and breaks no banned move, but no held paper yet covers variable subjective clock speed — a capability currently grounded by extrapolation only.
+
 ## Related canon
 
 - Canon: [`00 Prime Axiom`](../../canon/00-prime-axiom.md) (the one grant),

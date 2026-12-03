@@ -263,6 +263,7 @@ and proof-of-personhood when everyone is "a robot".
 - Can brain activity be decoded to reveal the content of a person's thoughts?
   *(grounds "a mind can be read for evidence")*
 - Is neuroimaging reliable enough to serve as legal evidence? *(neurolaw / the memory-as-evidence rule)*
+- Can algorithmic systems reliably predict individual criminal acts before they occur? *(grounds the in-world 'Crime Forecast' / pre-crime dispatch, ch.5)*
 - Do living systems locally reduce entropy by exporting it to their surroundings?
   *(the First Principle)*
 
@@ -271,6 +272,7 @@ and proof-of-personhood when everyone is "a robot".
 - → brain decoding fMRI reconstructing perceived or imagined content
 - → chilling effect mass surveillance behaviour
 - → panopticon surveillance self-regulation
+- → predictive policing / pre-crime risk forecasting; algorithmic risk assessment *(grounds ch.5's 'Crime Forecast Nearby' dispatch)*
 - → post-truth misinformation belief formation; deepfake reality perception
 - → information theory entropy and life (Schrödinger negentropy)
 - → free-energy principle / maximum-entropy-production (Friston)

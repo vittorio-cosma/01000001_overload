@@ -2,7 +2,7 @@
 
 </backup>
 
-"This is when the connection was interrupted," says the young-looking Lieutenant Herrera, staring at the image of a heavily customised robot. "He covered his entire body in a black bag and drove away. All cameras were jammed within a 20-block radius, and there are no visible plates in the visual feed from Michael Ward’s backup. All we know is that he was driving a black van. Witnesses reported seeing it turn south at the corner but couldn’t provide further details."
+"This is when the connection was interrupted," says the young-looking Lieutenant Herrera, staring at the image of a heavily customised robot. "He covered Michael’s entire body in a black bag and drove away. All cameras were jammed within a 20-block radius, and there are no visible plates in the visual feed from Michael Ward’s backup. All we know is that he was driving a black van. Witnesses reported seeing it turn south at the corner but couldn’t provide further details."
 
 A group of officers at police headquarters has just finished reviewing the abduction of Michael through the interface of his CBU, still stored in a high-security brainfarm.
 

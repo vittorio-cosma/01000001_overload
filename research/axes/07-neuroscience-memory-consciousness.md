@@ -63,6 +63,8 @@ regions** the cortex holds.
 - **Divergence from canon:** done in animal models on tagged ensembles; the book imagines a named human memory targeted on demand.
 - Also: [Synapse-specific representation of the identity of overlapping memory engrams](https://doi.org/10.1126/science.aat3810) — Abdou et al. · *Science* · 2018 ✅ — memories are stored with synapse-level specificity, so one can in principle be weakened without disturbing its neighbours.
 
+> **Audit note (ch. 1 — undeclared divergence, now recorded).** Michael's backstory has his memories *illicitly erased* long ago (`chapters/01000001-a-monotonous-life.md:123`). Consistent with canon: the memory-alteration taboo exists precisely because erasure is technically possible (the papers above ground the mechanism), and canon only states the *System* never wipes anyone — a criminal actor doing so off-books is not ruled out. Logged so the departure reads as a deliberate crime, not a slip.
+
 ## Related canon
 
 - Canon: [`02 The Nanodust`](../../canon/02-nanodust-mechanics.md) (memory-alteration taboo;

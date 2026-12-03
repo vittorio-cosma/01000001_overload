@@ -53,6 +53,8 @@ genuinely aligned to the majority **still fails the minority** — is the bridge
 - **Divergence from canon:** the book grants genuine will-lessness; this literature suggests that is the *hardest* property to guarantee — a deliberate, load-bearing tension.
 - Also: [Intrinsic Barriers and Practical Pathways for Human–AI Alignment](https://doi.org/10.1609/aaai.v40i44.41113) — Nayebi · *AAAI* · 2026 ✅ — argues perfect alignment is intractable at scale, so a truly "faithful" tap could never be fully verified.
 
+> **Audit note (ch. 5 — watch).** `chapters/01000005-the-central-intelligence-system.md:81` frames the Mindframe's preference-aggregation as frictionless ("laws… emerge"), without the Arrow / preference-falsification caveat these papers declare. Not a contradiction — the following paragraphs (`:83`, `:87`) dramatise the minority cost correctly — but flagged so the clean-aggregation line is read against the known social-choice limits, not as the System getting aggregation "for free".
+
 ## Related canon
 
 - Canon: [`03 World & Society`](../../canon/03-world-and-society.md) (what the Mindframe is;

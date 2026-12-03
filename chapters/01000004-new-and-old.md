@@ -326,7 +326,7 @@ A couple who recently moved off Earth strolls calmly ahead of the droid, side by
 
 Beside them, an older resident glides past in a narrow graphite frame, all joints and sensors, the human shape long abandoned. A string of charms hangs from a rail along their spine: neon feathers, glowing patches, a rotating, colourful sigil. Trinkets taken from the virtual worlds they live in, brought back into physical reality and shifting as they move, as if the life of those virtual places has followed them into the street. Another bot rolls by on six legs, its shell lacquered in bright red and yellow.
 
-The street is packed, but the noise is muted by the thin, CO₂-rich atmosphere.
+The street is packed, but the noise is muted by the thin, low-pressure atmosphere.
 
 <did you turn your public feed on?> one of the two synths asks. <are you seeing this?>
 
