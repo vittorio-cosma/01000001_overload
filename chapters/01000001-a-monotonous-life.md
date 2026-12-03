@@ -52,7 +52,7 @@ The realism feels impossible, yet he knows there are still archives and flat vid
 
 *[damned thieves!]* His mind drifts to his beloved racing bicycle, stolen a few weeks ago, then to the fear that his favourite horse might face a similar fate. Kano Draws was built during an era when trains and metros already existed, but its world is set much further in the past, where travel happens only on horseback, making horses a target for petty squabbles and, of course, theft.
 
-~~***He has a deep love for riding horses***~~. T~~***he sweat, the scent, and the wind on his face as he moves in perfect synchronicity with the powerful animal beneath him. The centuries-old bond between humans and horses, a reliance on another species for movement, never ceases to amaze him.***~~
+He has a deep love for riding horses. The sweat, the scent, and the wind on his face as he moves in perfect synchronicity with the powerful animal beneath him. The centuries-old bond between humans and horses, a reliance on another species for movement, never ceases to amaze him.
 
 And it wasn’t just about transport. Humans raised them, rode them, and then ate them. *[wow, that’s desperate]* he muses. We killed them, then ate them, and not just horses but pigs, chickens, and countless others.
 

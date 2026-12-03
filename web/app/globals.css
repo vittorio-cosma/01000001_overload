@@ -179,11 +179,20 @@ html[data-palette="phosphor"][data-theme="dark"][data-mode="immersive"] .hud .fr
 .readout.bl{bottom:34px;left:30px}
 .readout .d{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent);margin-right:5px;vertical-align:middle;animation:pulse 2.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-.gauge{position:absolute;bottom:30px;right:34px;width:148px;text-align:right}
-.gauge .lbl{font-size:9.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--ink-faint);margin-bottom:6px}
-.gauge .bar{height:6px;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:color-mix(in srgb,var(--rule) 30%,transparent)}
-.gauge .fill{height:100%;width:34%;border-radius:2px;background:linear-gradient(90deg,var(--accent),var(--amber));transition:width .9s cubic-bezier(.4,0,.2,1)}
-.gauge .pct{font-size:10px;letter-spacing:.1em;color:var(--accent);margin-top:5px}
+.gauge{position:absolute;bottom:30px;right:34px;width:178px;text-align:right}
+.gauge .lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:7px}
+.gauge .bar{height:11px;border:1px solid var(--accent-line);border-radius:6px;overflow:hidden;
+  background:color-mix(in srgb,var(--rule) 55%,transparent);box-shadow:inset 0 1px 2px color-mix(in srgb,#000 18%,transparent)}
+.gauge .fill{position:relative;height:100%;width:34%;min-width:10px;border-radius:5px;
+  background:linear-gradient(90deg,color-mix(in srgb,var(--accent) 78%,var(--ink)),var(--accent) 55%,var(--amber));
+  box-shadow:0 0 12px color-mix(in srgb,var(--accent) 60%,transparent);transition:width .5s cubic-bezier(.4,0,.2,1),background .6s ease}
+/* bright leading edge so the level reads at a glance even on dark palettes */
+.gauge .fill::after{content:"";position:absolute;top:0;right:0;width:3px;height:100%;border-radius:2px;
+  background:color-mix(in srgb,var(--amber) 65%,#fff);box-shadow:0 0 8px color-mix(in srgb,var(--amber) 80%,transparent)}
+.gauge .fill.hot{background:linear-gradient(90deg,var(--amber),var(--alert));box-shadow:0 0 16px color-mix(in srgb,var(--alert) 60%,transparent)}
+.gauge .fill.hot::after{background:color-mix(in srgb,var(--alert) 65%,#fff);box-shadow:0 0 10px color-mix(in srgb,var(--alert) 85%,transparent)}
+html[data-palette="phosphor"][data-theme="dark"][data-mode="immersive"] .gauge .fill{box-shadow:0 0 14px color-mix(in srgb,var(--accent) 65%,transparent)}
+.gauge .pct{font-size:11px;letter-spacing:.1em;color:var(--accent);margin-top:6px}
 .gauge .pct b{color:var(--amber);font-weight:400}
 .ticker{position:absolute;top:84px;bottom:84px;right:16px;width:16px;overflow:hidden;
   -webkit-mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(transparent,#000 14%,#000 86%,transparent)}
@@ -251,24 +260,34 @@ aside.iw p:last-child{margin-bottom:0}
    AR ANNOTATION — charged words get a HUD underline + chip (Immersive);
    plain text in Faraday. Additive decoration; prose stays canon.
    ============================================================ */
-.ann{position:relative;white-space:nowrap;cursor:help}
-.ann > .w{border-bottom:1px dashed transparent;transition:border-color .35s ease,color .35s ease;padding-bottom:1px}
-html[data-mode="immersive"] .ann > .w{border-bottom-color:var(--accent-line)}
-.ann .chip{position:absolute;left:0;top:-1.55em;font-family:var(--term);font-size:8.5px;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--accent);background:color-mix(in srgb,var(--bg) 82%,transparent);border:1px solid var(--accent-line);border-radius:3px;
-  padding:2px 6px;white-space:nowrap;pointer-events:none;opacity:0;transform:translateY(4px);transition:opacity .4s ease,transform .4s ease;
-  box-shadow:0 2px 10px color-mix(in srgb,var(--bg2) 60%,transparent)}
-.ann .chip::before{content:"";position:absolute;left:11px;bottom:-4px;width:7px;height:7px;
-  border-right:1px solid var(--accent-line);border-bottom:1px solid var(--accent-line);background:color-mix(in srgb,var(--bg) 82%,transparent);transform:rotate(45deg)}
-html[data-mode="immersive"] .ann.seen .chip{opacity:.96;transform:translateY(0)}
-.ann.warn .chip{color:var(--alert);border-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
-.ann.warn .chip::before{border-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
+.ann{position:relative;white-space:nowrap}
+.ann > .w{border-bottom:1px dashed transparent;transition:border-color .3s ease,color .3s ease;padding-bottom:1px}
+html[data-mode="immersive"] .ann{cursor:pointer}
+html[data-mode="immersive"] .ann > .w{border-bottom-color:color-mix(in srgb,var(--accent) 42%,var(--rule))}
+/* chip = a readable pop-up centred above the word; shown one at a time via .show */
+.ann .chip{position:absolute;left:50%;bottom:calc(100% + 9px);z-index:20;
+  font-family:var(--term);font-size:11.5px;font-weight:500;line-height:1;letter-spacing:.11em;text-transform:uppercase;
+  color:var(--accent);background:color-mix(in srgb,var(--ink) 10%,var(--bg));
+  border:1px solid color-mix(in srgb,currentColor 55%,var(--rule));border-radius:8px;padding:6px 11px;white-space:nowrap;pointer-events:none;
+  opacity:0;transform:translateX(-50%) translateY(8px) scale(.8);transform-origin:bottom center;
+  transition:opacity .18s ease,transform .3s cubic-bezier(.2,1.6,.3,1);
+  box-shadow:0 10px 26px color-mix(in srgb,#000 42%,transparent),0 0 20px color-mix(in srgb,currentColor 26%,transparent)}
+.ann .chip::before{content:"";position:absolute;left:50%;bottom:-4px;margin-left:-4px;width:8px;height:8px;
+  background:color-mix(in srgb,var(--ink) 10%,var(--bg));
+  border-right:1px solid color-mix(in srgb,currentColor 55%,var(--rule));border-bottom:1px solid color-mix(in srgb,currentColor 55%,var(--rule));transform:rotate(45deg)}
+html[data-mode="immersive"] .ann.show .chip{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}
+html[data-mode="immersive"] .ann.show > .w{border-bottom-style:solid;color:var(--accent);text-shadow:0 0 12px color-mix(in srgb,currentColor 42%,transparent)}
+.ann.warn .chip{color:var(--alert);border-color:color-mix(in srgb,var(--alert) 60%,var(--rule))}
+.ann.warn .chip::before{border-color:color-mix(in srgb,var(--alert) 60%,var(--rule))}
 html[data-mode="immersive"] .ann.warn > .w{border-bottom-color:color-mix(in srgb,var(--alert) 55%,var(--rule))}
-.ann.self .chip{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
-.ann.self .chip::before{border-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
-html[data-mode="immersive"] .ann.self > .w{border-bottom-color:color-mix(in srgb,var(--amber) 50%,var(--rule))}
-html[data-mode="faraday"] .ann .chip{opacity:0 !important;transform:translateY(4px) !important}
-html[data-mode="faraday"] .ann > .w{border-bottom-color:transparent !important}
+html[data-mode="immersive"] .ann.warn.show > .w{color:var(--alert)}
+.ann.self .chip{color:var(--amber);border-color:color-mix(in srgb,var(--amber) 55%,var(--rule))}
+.ann.self .chip::before{border-color:color-mix(in srgb,var(--amber) 55%,var(--rule))}
+html[data-mode="immersive"] .ann.self > .w{border-bottom-color:color-mix(in srgb,var(--amber) 55%,var(--rule))}
+html[data-mode="immersive"] .ann.self.show > .w{color:var(--amber)}
+html[data-mode="faraday"] .ann .chip{opacity:0 !important;transform:translateX(-50%) translateY(6px) scale(.84) !important}
+html[data-mode="faraday"] .ann > .w{border-bottom-color:transparent !important;color:inherit !important}
+html[data-mode="faraday"] .ann{cursor:auto}
 
 /* ============================================================
    END-OF-CHAPTER PAGER — server-rendered prev/next (works JS-off).
@@ -380,9 +399,7 @@ html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
   .reg{width:14px;height:14px}
   .reg.tl{top:7px;left:7px}.reg.tr{top:7px;right:7px}.reg.bl{bottom:7px;left:7px}.reg.br{bottom:7px;right:7px}
   .ticker{display:none}
-  .ann .chip{position:static;display:inline-block;margin-left:5px;top:auto;left:auto;transform:none;opacity:0;font-size:7.5px;padding:1px 4px}
-  .ann .chip::before{display:none}
-  html[data-mode="immersive"] .ann.seen .chip{opacity:.9;transform:none}
+  .ann .chip{font-size:10.5px;padding:4px 9px;letter-spacing:.08em}
   main.reader{padding-top:calc(42px + 4vh)}
   :root{--fs:1.1rem}
 }
