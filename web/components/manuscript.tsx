@@ -2,6 +2,7 @@ import ReactMarkdown, { type Components } from "react-markdown";
 import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
+import { rehypeAnnotate } from "@/lib/annotations";
 
 /**
  * In-world markup renderer.
@@ -103,11 +104,15 @@ export function preprocess(src: string): string {
   return s;
 }
 
-export function Manuscript({ source }: { source: string }) {
+export function Manuscript({ source, annotate = false }: { source: string; annotate?: boolean }) {
+  // AR annotation is additive decoration applied to the parsed tree (never the
+  // source). rehype-raw must run first so the in-world tags exist as elements
+  // the annotator can recognise and skip. Off by default (e.g. the epigraph).
+  const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
-      rehypePlugins={[rehypeRaw]}
+      rehypePlugins={rehypePlugins}
       components={COMPONENTS}
     >
       {preprocess(source)}
