@@ -6,11 +6,10 @@ This repository holds the **manuscript**, the public **story bible** — the "ru
 game" for the world it's set in — and the **reader engine** that publishes it online at
 **https://01000001-overload.com**.
 
-## The world, in one rule
+## Not quite Hard Sci-Fi
 
-The whole world runs on a single premise: **one** technological leapfrog — a nanodust
-brain–machine interface — with everything else extrapolated from today's technology. No
-second miracle. If you want to understand how the world works, or build your own story on
+This whole world runs on a single premise: **one** technological leapfrog — a nanodust
+brain–machine interface — with everything else extrapolated from today's technology. This leapfrog is the only *miracle* of technology. Everything else is taken to its **extreme** conclusions, in a far future deliberately left undated. If you want to understand how the world works, or build your own story on
 the same rules, start with the rulebook in [`canon/`](canon/README.md).
 
 ## Map of the project
@@ -34,8 +33,7 @@ after it are being written. New chapters appear on the site as they're finished.
 
 ## Working conventions
 
-- **Language:** British English throughout (the notes were translated from the author's
-  original Italian/English).
+- **Language:** British English throughout.
 - **Source of truth:** edit the Markdown here; the manuscript is never machine-rewritten.
 - **Canon is single-sourced:** the rules live in `canon/`, invented terms in `dictionary/`,
   people in `characters/`, places in `worldbuilding/`. If you coin something while writing,
