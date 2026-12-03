@@ -160,9 +160,9 @@ The man’s other hand is outstretched, skeletal fingers trembling in the cold, 
 
 *[all that wear in less than a century]* he thinks.
 
-Michael knows such deterioration happens quickly. Only biological humans are allowed to live on Earth, and after the welding they’re granted a similar period to adjust to their synthetic selves: two hundred fifty years in total, biological and synthetic combined. After that, everyone must relocate elsewhere in the solar system: the Moon for those nostalgic enough to want Earth in their sky, Mars for the pragmatic, or farther out for the dreamers.
+Michael knows such deterioration happens quickly. Only biological humans are allowed to live on Earth, and after the welding they’re granted a similar period to adjust to their synthetic selves: two centuries in total, biological and synthetic combined. After that, everyone must relocate elsewhere in the solar system: the Moon for those nostalgic enough to want Earth in their sky, Mars for the pragmatic, or farther out for the dreamers.
 
-Real estate on Earth is scarce, with its dense cities and vast nature reserves. With lifespans stretching indefinitely, the AIs managing the Mindframe had to enforce a simple, seemingly fair rule: each person can remain on Earth for their first two centuries, then make space for new generations. After all, anyone can live off-world and still spend most of their time in virtual realms that can recreate any setting, including Earth itself.
+Real estate on Earth is scarce, with its dense cities and vast nature reserves. With the mind persisting indefinitely from backup, the AIs managing the Mindframe had to enforce a simple, seemingly fair rule: each person can remain on Earth for their first two centuries, then make space for new generations. After all, anyone can live off-world and still spend most of their time in virtual realms that can recreate any setting, including Earth itself.
 
 The man’s gaze flicks up, catching Michael’s eye with a glimmer of surprise, maybe defiance.
 
@@ -330,7 +330,7 @@ The newcomer stares into the server room, mesmerised by the speed and precision 
 
 The others, though, veterans of this particular show, spot it immediately. They’ve seen Michael’s party trick a hundred times, but not a live alert cutting through it. One by one, their focus drifts from Michael to the translucent window in their visual fields, the reporter’s voice fading in with quiet urgency:
 
-<alert src="news:live !important;" output="fov:fixed;"> **BREAKING NEWS:** "A small group of asteroids is on a collision course with the far side of the Moon. It remains unclear why the monitoring system failed to alert authorities sooner, and there now appears to be insufficient time to intercept the objects. The swarm is expected to impact near the Fermi Plains within moments — a sparsely populated area known for its shipyards, which are likely to suffer substantial damage, estimated in the billions of Terras (Ŧ).
+<alert src="news:live !important;" output="fov:fixed;"> **BREAKING NEWS:** "A small group of asteroids is on a collision course with the far side of the Moon. It remains unclear why the monitoring system failed to alert authorities sooner, and there now appears to be insufficient time to intercept the objects. The swarm is expected to impact near the Fermi Planes within moments — a sparsely populated area known for its shipyards, which are likely to suffer substantial damage, estimated in the billions of Terras (Ŧ).
 
 There is concern within the medical community, as one of the Moon’s largest brainfarms lies in the swarm’s path. However, no casualties are expected: the Ministry of Infrastructure confirms that all backups are active and fully operational..."
 

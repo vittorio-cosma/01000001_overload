@@ -30,7 +30,7 @@ The near side is the **main residence zone for synthetic life** (Synths / Borgs)
 
 ### Plato
 
-**Plato** is a city built inside or around the **Plato crater**, near the Moon's north pole. It is one of the earliest lunar cities, owing its founding advantage to the well-lit conditions at high northern latitudes — polar craters' rims receive near-continuous sunlight, enabling reliable solar energy generation.
+**Plato** is a city built inside the lava-flooded **Plato crater**, on the northern near side at the edge of Mare Imbrium (~52°N). It is one of the earliest lunar cities, its founding advantage the crater's broad, flat basalt floor — easy ground for large-scale construction — and the near side's permanent view of Earth, the same draw that made the near side the Moon's residential heart. *(True "peaks of eternal light" lie only at the poles — see **Shackleton**, below.)*
 
 > ❓ Open (author): Is Plato primarily a synthetic settlement, a mixed population, or human-dominated?
 
