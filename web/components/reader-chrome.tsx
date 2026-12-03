@@ -429,9 +429,15 @@ export function ReaderChrome({
     };
   }, [slug, s.mode]);
 
-  // Telemetry — ambient, Immersive + motion only; paused when hidden; cleaned up.
+  // Telemetry — Immersive only; paused when hidden; cleaned up. The Cognitive
+  // Load gauge reports *reading position*, so it must fill as you scroll even
+  // under reduced-motion (it's an indicator, not a flourish). Under motion it
+  // eases toward the scroll target with an ambient ripple + the fake ad-tech
+  // readouts churn on a timer; under reduced-motion it snaps straight to the
+  // scroll position on each scroll and the ambient churn is suppressed.
   useEffect(() => {
-    if (s.mode !== "immersive" || reduced()) return;
+    if (s.mode !== "immersive") return;
+    const motion = !reduced();
     let tick = 0;
     let load = 20;
     const run = () => {
@@ -441,8 +447,8 @@ export function ReaderChrome({
       const p = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
       // Scroll-dominant: ~20% at the top climbing to ~90% by the chapter's end,
       // so the bar visibly "loads up" as you read (OVERLOAD lands near the finish).
-      const target = 20 + p * 0.68 + Math.sin(tick / 4) * 4;
-      load += (target - load) * 0.4;
+      const target = 20 + p * 0.68 + (motion ? Math.sin(tick / 4) * 4 : 0);
+      load += (target - load) * (motion ? 0.4 : 1);
       const lv = Math.round(Math.max(12, Math.min(96, load)));
       if (loadFill.current) {
         loadFill.current.style.width = lv + "%";
@@ -451,13 +457,31 @@ export function ReaderChrome({
       if (loadPct.current) loadPct.current.textContent = String(lv);
       if (loadState.current) loadState.current.textContent = lv > 74 ? "OVERLOAD" : lv > 52 ? "ELEVATED" : "NOMINAL";
       if (flags.current) flags.current.textContent = String(document.querySelectorAll(".ann.pinged").length);
+      if (!motion) return; // reduced-motion: gauge tracks scroll, but no ambient churn
       if (capture.current) capture.current.textContent = 12 + ((tick * 7) % 40) + "/min";
       if (bids.current) bids.current.textContent = 300 + ((tick * 13) % 90) + "/s";
       if (uplink.current) uplink.current.textContent = (97 + (Math.sin(tick / 5) + 1)).toFixed(1) + "%";
     };
-    const iv = setInterval(run, 700);
     run();
-    return () => clearInterval(iv);
+    if (motion) {
+      const iv = setInterval(run, 700);
+      return () => clearInterval(iv);
+    }
+    // Reduced-motion: no polling/animation — repaint the gauge as the reader
+    // scrolls (rAF-throttled so we never thrash layout on a fast scroll).
+    let raf = 0;
+    const onScroll = () => {
+      if (raf) return;
+      raf = requestAnimationFrame(() => {
+        raf = 0;
+        run();
+      });
+    };
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => {
+      window.removeEventListener("scroll", onScroll);
+      if (raf) cancelAnimationFrame(raf);
+    };
   }, [s.mode]);
 
   // Panel/sheet: Escape unwinds sheet → panel; a tap on the page toggles chrome
