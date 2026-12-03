@@ -136,8 +136,8 @@ Alternative considered: regenerate via Edge Config (cheaper reads, but write-rat
 
 1. ✅ **Scaffold** — Next.js 16 + Tailwind v4 in `/web`; `story.config.ts`; MIT `web/LICENSE`; prebuild content sync. *(Done — branch `feat/reader-website`.)*
 2. ✅ **Reader core** — chapter discovery + in-world markup renderer (`react-markdown` + `rehype-raw`, not MDX — see note), cover + chapter nav, Faraday Mode, Literata typography, a11y baseline, resume + progress. *(Done — readable book online; all 6 chapters render.)*
-3. **Modes + resume** — Immersive shell, mode toggle persistence (resume already shipped in Phase 2).
-4. **World layer** — in-world tag renderer upgraded to glow, Layer A algorithmic chaos, fixed registry, widgets/animation (apply `/ui-ux-pro-max`, `/gsap-*`).
+3. ✅ **Modes + resume** — Immersive shell + mode toggle persistence. *(Done — PR #9; resume shipped in Phase 2.)*
+4. **World layer** *(partial — PR #9)* — **shipped:** in-world tag glow, dark Mindframe HUD with a cognitive-load gauge, canon-safe AR annotation (render-time term→chip registry in `web/lib/annotations.ts` — never mutates the manuscript), decode-boot opening animation, palette set, responsive nav. **Remaining:** Layer A seeded-RNG algorithmic chaos, the fixed registry (`story.config.ts → fixed[]`), ambient widgets (apply `/ui-ux-pro-max`, `/gsap-*`).
 5. **Regeneration** — Vercel KV pool, Haiku Route Handler, cooldown/budget/kill-switch, cron floor.
 6. **Fork kit** — fork docs, sample story, final license polish (`story.config.ts` landed in Phase 1).
 
@@ -151,6 +151,10 @@ Alternative considered: regenerate via Edge Config (cheaper reads, but write-rat
 ---
 
 ## 10. Decisions
+
+**Shipped 2026-12-03:**
+- **Immersive mode + world layer (partial)** landed via **PR #9** (`fix/immersive-polish`, squashed to `main`): dual-mode skin, palette set, Mindframe HUD cognitive-load gauge, canon-safe AR annotation, decode-boot opening animation, responsive nav. See §9 phases 3–4.
+- **Reader-reported polish** fixed in the same PR: an accidental strikethrough-formatting artifact in ch1's horse passage restored to plain prose (manuscript correction, not a canon change); the load gauge now visibly climbs with scroll; AR annotation chips are legible in **both** light and dark (were near-black-on-near-black in dark).
 
 **Resolved 2026-12-02:**
 - **Interaction model** → ephemeral, cookie-persisted, no backend (§6).
