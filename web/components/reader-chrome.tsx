@@ -287,16 +287,14 @@ export function ReaderChrome({
     return () => window.removeEventListener("scroll", onScroll);
   }, [slug, chapters, panelOpen, sheetOpen, setChrome]);
 
-  // Decode boot — Immersive + phosphor + dark, once per session, motion only.
+  // Decode boot — the opening animation. Every Immersive visitor gets it once
+  // per session, in whatever palette/theme (the overlay uses semantic tokens so
+  // it reads in light + dark). Skipped in Faraday and under reduced-motion.
   useEffect(() => {
     const boot = bootRef.current;
     if (!boot) return;
     const H = document.documentElement;
-    const eligible =
-      H.dataset.mode === "immersive" &&
-      H.dataset.palette === "phosphor" &&
-      H.dataset.theme === "dark" &&
-      !reduced();
+    const eligible = H.dataset.mode === "immersive" && !reduced();
     let sessionBooted = false;
     try {
       sessionBooted = sessionStorage.getItem(BOOTED) === "1";
@@ -331,21 +329,105 @@ export function ReaderChrome({
     };
   }, []);
 
-  // AR annotation bloom — reveal chips as charged words scroll into view.
+  // AR annotation — charged words "ping" ONE AT A TIME. Each pops a readable
+  // chip the first time it scrolls into view, holds, then fades; the next
+  // follows. Never two chips at once. Tap a word to replay its chip. Immersive
+  // + motion only; Faraday/reduced-motion get a plain static reveal (no pop).
   useEffect(() => {
+    if (s.mode !== "immersive") return;
     const anns = Array.from(document.querySelectorAll<HTMLElement>(".ann"));
     if (!anns.length) return;
-    if (!("IntersectionObserver" in window)) {
-      anns.forEach((a) => a.classList.add("seen"));
-      return;
+    const hasIO = "IntersectionObserver" in window;
+
+    // Reduced-motion / no IO: reveal statically on scroll-in, no pop, no hide.
+    if (reduced() || !hasIO) {
+      if (!hasIO) {
+        anns.forEach((a) => a.classList.add("show", "pinged"));
+        return;
+      }
+      const io = new IntersectionObserver(
+        (ents) =>
+          ents.forEach((e) => {
+            if (e.isIntersecting) {
+              (e.target as HTMLElement).classList.add("show", "pinged");
+              io.unobserve(e.target);
+            }
+          }),
+        { rootMargin: "-8% 0px -14% 0px" },
+      );
+      anns.forEach((a) => io.observe(a));
+      return () => io.disconnect();
     }
+
+    // Motion: a single-slot queue so only one chip is ever visible.
+    const queue: HTMLElement[] = [];
+    let showing: HTMLElement | null = null;
+    let holdT: ReturnType<typeof setTimeout> | null = null;
+    let gapT: ReturnType<typeof setTimeout> | null = null;
+    const HOLD = 2300; // chip visible
+    const GAP = 300; // breath between chips (covers the exit transition)
+
+    const clearTimers = () => {
+      if (holdT) clearTimeout(holdT);
+      if (gapT) clearTimeout(gapT);
+      holdT = gapT = null;
+    };
+    const next = () => {
+      if (showing || !queue.length) return;
+      present(queue.shift()!);
+    };
+    const present = (el: HTMLElement) => {
+      showing = el;
+      el.classList.add("show", "pinged");
+      holdT = setTimeout(() => {
+        el.classList.remove("show");
+        gapT = setTimeout(() => {
+          showing = null;
+          next();
+        }, GAP);
+      }, HOLD);
+    };
+    const enqueue = (el: HTMLElement) => {
+      if (el === showing || queue.includes(el)) return;
+      queue.push(el);
+      next();
+    };
+    // Tap a word → show its chip now (cut any current chip short first).
+    const replay = (e: Event) => {
+      const el = e.currentTarget as HTMLElement;
+      if (el === showing) return;
+      const qi = queue.indexOf(el);
+      if (qi >= 0) queue.splice(qi, 1);
+      clearTimers();
+      if (showing) showing.classList.remove("show");
+      showing = null;
+      gapT = setTimeout(() => present(el), 220);
+    };
+
     const io = new IntersectionObserver(
-      (ents) => ents.forEach((e) => e.isIntersecting && e.target.classList.add("seen")),
-      { rootMargin: "-8% 0px -16% 0px" },
+      (ents) =>
+        ents.forEach((e) => {
+          if (e.isIntersecting) {
+            enqueue(e.target as HTMLElement);
+            io.unobserve(e.target); // queue once from scrolling
+          }
+        }),
+      // No threshold: fire as soon as the word enters the central reading band
+      // so a fast scroll never skips one (a short inline span rarely hits a high
+      // ratio between scroll steps).
+      { rootMargin: "-10% 0px -15% 0px" },
     );
-    anns.forEach((a) => io.observe(a));
-    return () => io.disconnect();
-  }, [slug]);
+    anns.forEach((a) => {
+      io.observe(a);
+      a.addEventListener("click", replay);
+    });
+
+    return () => {
+      io.disconnect();
+      clearTimers();
+      anns.forEach((a) => a.removeEventListener("click", replay));
+    };
+  }, [slug, s.mode]);
 
   // Telemetry — ambient, Immersive + motion only; paused when hidden; cleaned up.
   useEffect(() => {
@@ -360,10 +442,13 @@ export function ReaderChrome({
       const target = 28 + p * 0.42 + Math.sin(tick / 3) * 6;
       load += (target - load) * 0.25;
       const lv = Math.round(Math.max(12, Math.min(96, load)));
-      if (loadFill.current) loadFill.current.style.width = lv + "%";
+      if (loadFill.current) {
+        loadFill.current.style.width = lv + "%";
+        loadFill.current.classList.toggle("hot", lv > 74);
+      }
       if (loadPct.current) loadPct.current.textContent = String(lv);
       if (loadState.current) loadState.current.textContent = lv > 74 ? "OVERLOAD" : lv > 52 ? "ELEVATED" : "NOMINAL";
-      if (flags.current) flags.current.textContent = String(document.querySelectorAll(".ann.seen").length);
+      if (flags.current) flags.current.textContent = String(document.querySelectorAll(".ann.pinged").length);
       if (capture.current) capture.current.textContent = 12 + ((tick * 7) % 40) + "/min";
       if (bids.current) bids.current.textContent = 300 + ((tick * 13) % 90) + "/s";
       if (uplink.current) uplink.current.textContent = (97 + (Math.sin(tick / 5) + 1)).toFixed(1) + "%";
@@ -388,7 +473,7 @@ export function ReaderChrome({
     };
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
-      if (t.closest("a,button,.panel,.sheet,.dock,header.bar")) return;
+      if (t.closest("a,button,.panel,.sheet,.dock,header.bar,.ann")) return;
       if (window.getSelection && String(window.getSelection())) return;
       if (panelOpen) return setPanelOpen(false);
       if (sheetOpen) return setSheetOpen(false);
