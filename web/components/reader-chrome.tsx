@@ -433,14 +433,16 @@ export function ReaderChrome({
   useEffect(() => {
     if (s.mode !== "immersive" || reduced()) return;
     let tick = 0;
-    let load = 34;
+    let load = 20;
     const run = () => {
       if (document.hidden) return;
       tick++;
       const h = document.documentElement.scrollHeight - window.innerHeight;
       const p = h > 0 ? Math.min(100, Math.max(0, (window.scrollY / h) * 100)) : 0;
-      const target = 28 + p * 0.42 + Math.sin(tick / 3) * 6;
-      load += (target - load) * 0.25;
+      // Scroll-dominant: ~20% at the top climbing to ~90% by the chapter's end,
+      // so the bar visibly "loads up" as you read (OVERLOAD lands near the finish).
+      const target = 20 + p * 0.68 + Math.sin(tick / 4) * 4;
+      load += (target - load) * 0.4;
       const lv = Math.round(Math.max(12, Math.min(96, load)));
       if (loadFill.current) {
         loadFill.current.style.width = lv + "%";
@@ -453,7 +455,7 @@ export function ReaderChrome({
       if (bids.current) bids.current.textContent = 300 + ((tick * 13) % 90) + "/s";
       if (uplink.current) uplink.current.textContent = (97 + (Math.sin(tick / 5) + 1)).toFixed(1) + "%";
     };
-    const iv = setInterval(run, 1400);
+    const iv = setInterval(run, 700);
     run();
     return () => clearInterval(iv);
   }, [s.mode]);
