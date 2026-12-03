@@ -14,10 +14,8 @@ Because it's one person's creative work, the repository stays closed to direct c
 - **Pull requests** from anyone other than the author are closed automatically.
 - **Issues** are disabled.
 
-This isn't about keeping people at arm's length. It's about keeping the authorship clean:
-if outside edits were merged in, whoever wrote them would hold copyright in those lines, and
-the book would no longer be the work of a single hand. Keeping the repository closed is what
-lets the novel remain wholly its author's.
+This isn't about keeping people at arm's length. It's about keeping the authorship clean. Keeping the repository closed is what
+lets the novel remain wholly as originally intended.
 
 So there is nothing to contribute *here* — but there is a great deal you can do *with* the
 work.
