@@ -8,7 +8,7 @@ export const story = {
   title: "01000001 · Overload",
   author: "Vittorio Cosma",
   description:
-    "A near-future novel of an overloaded, AI-saturated world — read it, and feel it.",
+    "A near-future novel of an overloaded, AI-saturated world.",
 
   /** Canonical production URL (no trailing slash). Used for metadata, Open
    *  Graph, sitemap, and robots. A fork changes this to its own domain. */
