@@ -309,7 +309,7 @@ The complex AI that rules the world; every decision is taken and enforced by it.
 analyses the consciousness of all humanity flowing through the Mindframe every
 instant, assessing public values and the moral compass on every issue, and uses this
 to guide decisions — more a social construct than a political one (no parties, no
-debate). Its decisions are final, reflecting the majority; minorities have a hard
+debate). Its decisions are final and reflect the majority; minorities have a hard
 time. A small group, the **Elders**, watch over the decision process.
 
 ### CIS

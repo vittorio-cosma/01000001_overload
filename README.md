@@ -9,8 +9,8 @@ game" for the world it's set in — and the **reader engine** that publishes it 
 ## Not quite Hard Sci-Fi
 
 This whole world runs on a single premise: **one** technological leapfrog — a nanodust
-brain–machine interface — with everything else extrapolated from today's technology. This leapfrog is the only *miracle* of technology. Everything else is taken to its **extreme** conclusions, in a far future deliberately left undated. If you want to understand how the world works, or build your own story on
-the same rules, start with the rulebook in [`canon/`](canon/README.md).
+brain–machine interface — with everything else extrapolated from today's technology. This leapfrog is the only *miracle* of technology. Everything else is taken to its **extreme** conclusions, in a far future deliberately left undated. If you want to understand how the world works, or write your own story set in it, start
+with the rulebook in [`canon/`](canon/README.md).
 
 ## Map of the project
 
@@ -41,11 +41,11 @@ after it are being written. New chapters appear on the site as they're finished.
 - **Published online:** the repo deploys from `main` to
   **https://01000001-overload.com** (Vercel).
 
-## Read it, or fork it
+## Read it, or write in it
 
 The reader engine lives in [`web/`](web/README.md) and reads the manuscript straight from
-`chapters/`. To publish your **own** story on this world's rules — one grant, strict
-extrapolation — see [`canon/04-forking-your-own-story.md`](canon/04-forking-your-own-story.md).
+`chapters/`. To write your own story set in this universe and publish it with the same
+engine, see [`canon/04-forking-your-own-story.md`](canon/04-forking-your-own-story.md).
 
 ## Licence
 
