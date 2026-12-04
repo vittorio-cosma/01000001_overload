@@ -8,7 +8,7 @@ For society-level detail on Earth's governance and the role of the CIS, see [`..
 
 ## New York
 
-**Michael "Mike" Ward** was born and raised in New York. It is where he spent most of his life, and it serves as the primary ground-level setting for his story.
+**Michael "Mike" Ward** was born and raised in New York. He spent most of his life there, and it's the primary ground-level setting for his story.
 
 New York is also home to two of the novel's most important institutional locations: Caine's HQ and the CIS headquarters.
 

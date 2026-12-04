@@ -27,7 +27,7 @@ communication. From that one bridge, everything else follows.
 
 ## Hard limits — the rules that constrain every scene
 
-These are the load-bearing constraints. Break them and the world breaks.
+These are the load-bearing constraints, and the world only holds together while they do.
 
 - **No faster-than-light anything.** A mind travels as **data at light-speed only** —
   minutes across the inner system, longer to the outer reaches. Never instant, never
