@@ -42,7 +42,7 @@ Venus is **not terraformed** and is **uninhabited**. Its atmosphere is corrosive
 
 ## The Oort Cloud
 
-The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost reaches of the solar system — functions as a **natural human settlement** and a **legal twilight zone**. It is a refuge: far enough from the Central System that CIS authority is tenuous or absent, attracting those who live outside (or in defiance of) the law.
+The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost reaches of the solar system — is where humans settle beyond the law, a **legal twilight zone**. It is a refuge: far enough from the Central System that CIS authority is tenuous or absent, attracting those who live outside (or in defiance of) the law.
 
 > ❓ Open (author): What kinds of communities or factions inhabit the Oort Cloud? Any named settlements?
 

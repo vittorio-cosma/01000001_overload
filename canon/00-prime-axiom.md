@@ -1,6 +1,6 @@
 # 00 · The Prime Axiom
 
-The whole world rests on a single house rule. Everything else is consequence.
+The whole world rests on a single house rule, from which everything else follows.
 
 ## The one grant
 

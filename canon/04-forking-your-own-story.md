@@ -82,4 +82,4 @@ world together, whoever is writing and whatever the grant turns out to be. Files
 [`00`](00-prime-axiom.md), [`01`](01-whats-out.md) and [`02`](02-nanodust-mechanics.md) show
 how it was done here.
 
-Read it, or write in it. The invitation is real either way.
+Read it, or write in it. Both doors are genuinely open.

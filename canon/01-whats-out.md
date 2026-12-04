@@ -30,8 +30,7 @@ inner system, longer outward, never instant); matter barely moves at all.
 No alien life, no microbes, no "alien virus." Humanity is alone in its solar system.
 
 *Why it's out:* another separate impossibility — and the book's conflicts are meant to be
-**entirely human.** There is no outside force to blame or to rally against; the trouble is
-us.
+**entirely human.** There is no outside force to blame or to rally against.
 
 ---
 
