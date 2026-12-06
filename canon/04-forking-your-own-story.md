@@ -1,85 +1,56 @@
 # 04 · Fork Your Own Story
 
-This world is built to hold more than one story. You do not need to invent a universe to
-tell a new tale inside this one; you need its rules, and a corner of the solar system no one has written yet. 
-This page is for writing your own story set in *Overload* and publishing it with the same engine that runs the
-novel.
+This world holds more than one story by design, so you don't have to invent a whole universe to tell a new one. You need two things instead: the rules this world runs on, and a corner of the net nobody has written in yet. This page is about both. It's how you write a story set in *Overload* and publish it on the same engine that runs the novel, and, if the setting isn't what you're after, how to take that engine somewhere else.
 
 ## What you inherit, and may not bend
 
-Write here and you take the world's spine whole. These are fixed:
+Five things come with the world. Keep all five and whatever you write stays recognisably part of it; break one and you've quietly written a different book.
 
-- **The one grant.** A full-fidelity read/write brain–machine interface, built from
-  nanodust: one leapfrog over present-day technology, and only one (see
-  [`00-prime-axiom.md`](00-prime-axiom.md)).
-- **The cuts.** No cure for ageing, no faster-than-light travel or signal, no aliens. Each
-  is a second miracle the world refuses, so your story refuses it too (see
-  [`01-whats-out.md`](01-whats-out.md)).
-- **The system and its limits.** Backup, restore, hosting, and the continuous link; and the
-  walls around them: matter moves slowly, a mind travels only as light-speed data, the link
-  breaks only at bodily death or behind shielding, altering a memory is taboo, and a mind
-  dies for good only when its Core and Virtual Core die together (see
-  [`02-nanodust-mechanics.md`](02-nanodust-mechanics.md)).
-- **The society.** The Mindframe tuned to the collective mind, Baptism at eleven, the
-  two-century Earth lifecycle, the Welding, and the Monks with their Council (see
-  [`03-world-and-society.md`](03-world-and-society.md)).
-- **The lexicon and the voice.** Canonical terms live in one place, the
-  [`glossary`](../dictionary/glossary.md); the house voice is set in
-  [`style/`](../style/README.md). A Synth is a Synth, and your prose should sound like it
-  belongs on the same shelf as the novel.
+- **One technological leap.** The world grants exactly one thing that isn't possible today: a full-fidelity, read/write brain–machine interface, grown from injected nanodust that bridges your neurons to outside computers. Everything else is extrapolated from present technologies and trends, with no additional leap forward. You get the one *technological miracle* and no second one, however badly a given scene would like another (see [`00-prime-axiom.md`](00-prime-axiom.md)).
+
+- **The cuts.** Some familiar science-fiction furniture is deliberately missing. Nobody has cured ageing, nothing travels or signals faster than light, and there are no aliens anywhere. Each of those would take its own separate *miracle*, and a second *miracle* is the one thing the world refuses, so they stay out (see [`01-whats-out.md`](01-whats-out.md)).
+
+- **The system, and the walls around it.** The read/write link is the engine the whole world runs on, so it's worth knowing what it can do and its limitations. Because the link reads a mind in full, it can save that mind like a file; and because it can write a saved mind back into a new body, death stops being the end and becomes something you recover from, waking up from your last save (this is backup-continuity, and makes everyone with a back-up virtually immortal). Depending on the hardware, a machine can host a human mind, or an AI, in a physical body, or just run its software from a datacentre, while the mind roams around an infinite set of virtual worlds. At the same time, everyone stays connected to the shared Mindframe and the open net every waking moment.
+  The limits around this setup matter just as much. A mind is only data, and data can't outrun light, so crossing the solar system takes minutes or hours of transmission and never a single instant. Similarly, minds are quick and cheap while matter stays slow and costly, which is why people travel between planets as signals while almost nothing solid moves at all - if not for slow cargo ships that take months and years to complete their journeys, long scheduled in advance. The link between the primary brain (whether biological or synthetic) and each back-up holds only while the body stays clear of shielding, so a person can be cut off or stranded - albeit this is quite a rare occurance. Editing another mind's memories is possible, and it's one of the deepest taboo the world has. A mind only dies for good when both of its halves, the Core and the Virtual Core, the brain and its back-up, die together, so losing just one still leaves a way back (see [`02-nanodust-mechanics.md`](02-nanodust-mechanics.md)).
+
+- **The society.** The world these rules built has its own fixed furniture: 
+the Mindframe tuned to the collective mind, 
+the Baptism that links every child at eleven, 
+the Welding, 
+the Monks who tend all of it alongside their Council 
+(see [`03-world-and-society.md`](03-world-and-society.md)).
+
+- **The words, and the voice.** There's one home for canonical terms, the [`glossary`](../dictionary/glossary.md), and one place that sets the voice and style of this novel, [`style/`](../style/README.md). 
 
 ## What is yours to invent
 
-Everything the canon does not fix. Your characters, and how they think. Your patch of the
-system: a mining moon, a virtual city, a frontier habitat the novel never visits. Your
-plot — a crime, a quiet love story, a slow argument about who still counts as a person. You
-may coin a word or name a place on one condition: single-source it. Add the term to the
-glossary and the place to worldbuilding in the same pass, so nothing is invented twice (the
-convention is in the [root README](../README.md)). Extend the world; do not contradict it.
+Everything the canon doesn't nail down is yours to make up. That starts with your characters and the particular way each of them thinks, and it runs through your own patch of the net or the solar system: a mining moon the book never reaches, a virtual city built for a single purpose, a frontier habitat out past the edge of the maps, or just an apartment block in a city readers already know. Your plot is yours too, and we encourage exploring psychoogical, social and political issues linked to both this specific settings and seemingly immutable nature of man.
+
+You can invent new words and name new places, on a single condition: write each one down in exactly one place. A new term goes in the glossary and a new location goes in worldbuilding, both in the same pass, so you never end up inventing the same thing twice under two slightly different names (the [root README](../README.md) spells out the convention). The job is to extend the world, never to overwrite what's already true in it.
 
 ## The one discipline
 
-The rule that keeps a story feeling like *this* world rather than some other: every strange
-thing traces back to the grant. Before you write a new power in, ask whether it reaches from
-the present plus the read/write link. If it needs a second miracle, it is not in the world,
-however badly the plot wants it.
-
-Keep the limits when they cost you something, especially then. The walls are what make a
-character's choices matter. If a rescue across the system could be instant it carries no
-weight, so let it stay a light-speed data-transfer and make the waiting minutes the drama.
-If a memory could be wiped clean the taboo against it would mean nothing, so hold the taboo.
-Pay the price the world charges, and the scene is worth more for it.
+If there's a single habit that keeps a story feeling like *this* world instead of some neighbouring one it's this: keeping the limits when they cost you a scene you wanted, because those are exactly the moments the walls and limitations of this world make it special.
 
 ## Publishing it in the engine
 
-The reader engine carries a different story with no code changes:
+The reader engine will carry a completely different story without a line of code changing. Three steps:
 
-1. Put your chapters in [`../chapters/`](../chapters/) as Markdown, one file per chapter.
-2. Edit [`../web/story.config.ts`](../web/story.config.ts): your title, your name, your
-   description, your canonical URL.
-3. Deploy. The engine finds your chapters, estimates their reading time, renders the
-   in-world markup, and ships the reader.
+1. Put your chapters in [`../chapters/`](../chapters/) as Markdown files, one chapter per file.
+2. Open [`../web/story.config.ts`](../web/story.config.ts) and set your own title, your name, your description, and the canonical URL you'll publish at.
+3. Deploy. From there the engine takes over: it picks up your chapters, works out how long each one takes to read, renders the in-world markup the way it does for the novel, and serves the whole thing as a finished reader.
 
-Full instructions are in [`../web/README.md`](../web/README.md).
+If you want the detail behind any of that, it's in [`../web/README.md`](../web/README.md).
 
 ## What you may share, and how
 
-- **The engine** ([`../web/`](../web/README.md)) is **MIT.** Run it for your story, modify
-  it, ship it commercially if you wish.
-- **This world** — its canon, its lexicon, and the novel's prose — is **CC BY-NC 4.0.**
-  Write your *Overload* story and share it for free, with attribution; do not sell a product
-  built on the author's world or text. See the [`LICENSE`](../LICENSE).
+The engine and the world are two different things under two different licences, and that split is the whole point, so don't blur them:
 
-Fan fiction, translations, and your own stories set in this universe are welcome on those
-terms, and warmly (see [`.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md)).
+- **The engine** ([`../web/`](../web/README.md)) is **MIT.** Run it for your own story, rewrite as much of it as you like, and build a commercial product on top of it if that's where you're headed. It's yours.
+- **The world** (its canon, its lexicon, and the novel's actual prose) is **CC BY-NC 4.0.** Write your *Overload* story and share it freely as long as you credit the source, but don't sell a product built on the author's world or words. The full terms are in the [`LICENSE`](../LICENSE).
+
+Fan fiction, translations, and your own stories set in this universe are all welcome under those terms, and welcome in earnest rather than grudgingly (the [`.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md) explains how to send one in).
 
 ## Or build a world of your own
 
-If you want your own universe instead of this one, the engine is still yours: take it and
-go. Keep one habit from the way this world was built — grant a single impossibility, then
-extrapolate everything else honestly from the present. That is what holds a speculative
-world together, whoever is writing and whatever the grant turns out to be. Files
-[`00`](00-prime-axiom.md), [`01`](01-whats-out.md) and [`02`](02-nanodust-mechanics.md) show
-how it was done here.
-
-Read it, or write in it. Both doors are genuinely open.
+Maybe none of this setting appeals and you just want the machinery. That's fair; the engine is MIT, so take it and go. If you carry one lesson out the door with it, make it the method rather than the world: grant yourself a single impossibility, choose it deliberately, then work out everything that follows as honestly as you can from the present we already live in. That is an excellent way to hold a speculative world together no matter who builds it or what they decide to grant. Files [`00`](00-prime-axiom.md), [`01`](01-whats-out.md), and [`02`](02-nanodust-mechanics.md) are that method carried out once in full, so they double as a worked example to read before you try your own.

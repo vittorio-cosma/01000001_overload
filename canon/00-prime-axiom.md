@@ -9,7 +9,7 @@ The whole world rests on a single house rule, from which everything else follows
 > assumed.**
 
 That is the only thing the world asks you to accept that isn't feasible today. One
-leapfrog, and no more.
+leapfrog, one *miracle* and no more.
 
 ## The extrapolation law
 
@@ -30,9 +30,9 @@ Everything the story needs falls out of the one grant:
   can tap the collective stream of thought.
 - **Copy** a running brain-state → minds can be **hosted on machines**: AIs, synthetic
   bodies, virtual worlds.
-- **Restore** a backup into a new body → **death becomes mundane, not conquered.** You
+- **Restore** a backup into a new body → **death becomes mundane.** You
   are reborn from your last backup. This is **backup-continuity, not biological
-  immortality** (see [`01-whats-out.md`](01-whats-out.md)).
+  immortality** (see [`01-whats-out.md`](01-whats-out.md)). Once the biological body dies, it dies for good. Only the mind survives.
 
 None of these is a separate grant; each is a direct result of a full-fidelity read/write
 link to the brain.
