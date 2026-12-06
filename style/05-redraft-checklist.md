@@ -54,3 +54,14 @@ Run this against **every chapter**, especially when bringing the later chapters
 ## Before marking a chapter "done"
 - [ ] Re-read once for **rhythm** (read the openings and closings aloud).
 - [ ] Update the author's status notes.
+
+## Author voice calibration (`07` §9)
+- [ ] **Plain over grand:** systems described by what they *do* and their *limits*, not
+      *grants/refuses, walls, powers*.
+- [ ] **Ornament cut, information kept:** clever flourishes removed, while concrete
+      mechanism and honest caveats are put back where the prose had gone generic.
+- [ ] **Claims scoped to the truth:** true universals stay absolute (*everyone*, not
+      *almost everyone*); one-of-many claims are scaled (*one of the deepest*, not *the
+      deepest*).
+- [ ] **Bible/canon register:** the rulebook speaks as *we* and names the thematic
+      ambition rather than listing toy examples.

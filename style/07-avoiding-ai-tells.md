@@ -225,3 +225,46 @@ The recurring patterns and the fix — name the change, give the thought, ground
 image. A silence with *content*, a gesture that carries a second truth the dialogue does
 not, the narrator's earned philosophical aside: all stay. The target is only the **empty**
 gesture — the one that survives deletion with nothing lost.
+
+## 9. Calibration from the author's own edits
+
+Distilled from the author's hand-pass over the rulebook prose (`canon/04`, Dec 2026).
+These sharpen the plain-voice preference above and apply across the project's prose —
+narration and, especially, the **bible/canon register** (§6). They refine the earlier
+sections; they are not exceptions to them.
+
+- **Plain function over grandeur.** Describe a capability by what it *does* and a
+  constraint by what it *limits*; reach past the dramatic abstraction for the working
+  word. This is §3's "tapestry" instinct applied to the systems register.
+  > ✗ *it's worth knowing what it grants and what it refuses*
+  > ✓ *it's worth knowing what it can do and its limitations*
+  > ✗ *The walls around those powers matter just as much*
+  > ✓ *The limits around this setup matter just as much*
+
+- **The knife falls on ornament, not on information.** Cut the clever turn and the
+  flourish that exists only to sound good; never cut the concrete fact under it. Thinning
+  the decoration and thinning the content are different acts (see the next rule).
+  > ✗ *a city readers already half-know*  → ✓ *a city readers already know*
+  > ✗ *your prose should read like it belongs on the shelf next to the novel rather than landing there by accident*  → cut
+
+- **Add the real specific, and the honest caveat.** Where generic prose has smoothed a
+  fact flat, put the mechanism and the exception back. A qualifying clause that carries
+  information is the opposite of a hedge; keep it (contrast §4, which kills *empty*
+  softeners).
+  > ✗ *people travel as signals while almost nothing solid moves at all*
+  > ✓ *people travel between planets as signals while almost nothing solid moves at all, bar the slow cargo ships that take months or years, scheduled long in advance*
+  > ✗ *a running mind on a machine, as an AI or inside a virtual world*
+  > ✓ *depending on the hardware, a machine can host a human mind or an AI, in a physical body or as software in a datacentre, while the mind roams an infinite set of virtual worlds*
+
+- **Scope every claim to the truth.** Keep an absolute that is genuinely absolute; scale
+  down a superlative that is really one-of-several. Precision, not timidity — this is
+  about the *scope* of a claim, not the reflexive hedging §4 bans.
+  > ✗ *almost everyone stays connected to the Mindframe*  → ✓ *everyone stays connected to the Mindframe* (no exception; the lone unlinked mind is the rare, story-making case)
+  > ✗ *the deepest taboo the world has* / *that is what holds a speculative world together*
+  > ✓ *one of the deepest taboos the world has* / *an excellent way to hold a speculative world together*
+
+- **The rulebook speaks as "we," and names the ambition.** In the bible/canon docs (not
+  the narrative), the invitation is editorial and plain: say what kinds of story the world
+  is *for* rather than dressing it in toy plot examples.
+  > ✗ *whether it's a marriage coming apart under backup law or a long argument about who still counts as a person*
+  > ✓ *we encourage exploring the psychological, social and political questions this setting raises, and what it says about the seemingly immutable nature of man*
