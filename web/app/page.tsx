@@ -4,6 +4,7 @@ import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ContinueReading } from "@/components/continue-reading";
 import { TocProgress } from "@/components/toc-progress";
+import { GlitchLayer } from "@/components/glitch-layer";
 
 function epigraphOf(front: string | null): string | null {
   if (!front) return null;
@@ -23,8 +24,9 @@ export default function Home() {
 
   return (
     <main className="landing" id="main">
+      <GlitchLayer variant="landing" />
       <p className="mark">A novel</p>
-      <h1>{story.title}</h1>
+      <h1 data-glitch-text={story.title}>{story.title}</h1>
       <p className="byline">by {story.author}</p>
 
       {epigraph ? (
