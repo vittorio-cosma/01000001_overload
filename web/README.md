@@ -25,6 +25,7 @@ which copies the manuscript from `../chapters` into `content/chapters`
 | Chapter discovery (order, title, reading time) | `lib/chapters.ts` |
 | In-world markup renderer (`<alert>`, `<net>`, `<strm>`, feed-speech…) | `components/manuscript.tsx` |
 | Faraday reader chrome (themes, readability panel, progress, resume) | `components/reader-chrome.tsx` |
+| Interference layer (per-visit seeded glitch bursts, Immersive only) | `components/glitch-layer.tsx`, `lib/glitch.ts` |
 | Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |
 | Single fork edit-point (title, author, content path) | `story.config.ts` |
 
@@ -37,8 +38,9 @@ tags are transformed on a _copy_ at render time; the source files in
 The default reader is a Kindle-like, mobile-first "Focus" reader: dark / light /
 sepia, adjustable text size, line spacing, font (incl. a dyslexia-friendly
 option) and width — all in one compact panel behind the **Aa** button, persisted
-in the reader's own browser. (The animated "Immersive" skin lands in a later
-phase.)
+in the reader's own browser. (The animated **Immersive** skin is live on top:
+telemetry HUD, AR annotation, decode boot, and a per-visit seeded interference
+layer of rare glitch bursts. Faraday strips all of it.)
 
 ## Fork it
 
