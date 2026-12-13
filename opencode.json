@@ -1,0 +1,19 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "lmstudio": {
+      "options": {
+        "baseURL": "http://localhost:1234/v1"
+      },
+      "models": {
+        "qwen/qwen2.5-coder-14b": {
+          "max_tokens": 8000,
+          "context_length": 16000,
+          "evaluation_batch_size": 1024,
+          "offload_gpu_usage": 16
+        }
+      }
+    }
+  },
+  "model": "lmstudio/qwen/qwen2.5-coder-14b"
+}
