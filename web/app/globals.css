@@ -443,6 +443,75 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:calc(-.7 * var(--gl-split)) 
   35%{transform:translateX(2px) rotate(calc(var(--rot,0deg) + 1.8deg))}
   70%{transform:translateX(-2px) rotate(calc(var(--rot,0deg) - 1.4deg))}}
 
+/* VARIED REACTIONS (feature 1) — each random (non-semantic) sticker carries one
+   personality, re-rolled when its slot recycles. Semantic motifs, FIG. plates
+   and the Watcher keep the restrained table above. All animation-based, so
+   reduced-motion degrades them to instant state changes; the engine disables the
+   pinball physics and the dodge outright under reduced-motion. */
+.gl-cutout.dodging{transition:translate .32s cubic-bezier(.3,1.35,.5,1)}
+.gl-cutout.fly{z-index:3;cursor:grabbing}
+.gl-cutout.squish{animation:glsquish .36s ease-out both}
+@keyframes glsquish{0%{transform:rotate(var(--rot,0deg)) scale(1,1)}
+  35%{transform:rotate(var(--rot,0deg)) scale(1.22,.64)}
+  70%{transform:rotate(var(--rot,0deg)) scale(.9,1.1)}
+  100%{transform:rotate(var(--rot,0deg)) scale(1,1)}}
+.gl-cutout.spin{animation:glspin .62s cubic-bezier(.4,0,.2,1) both}
+@keyframes glspin{0%{transform:rotate(var(--rot,0deg)) scale(1)}
+  60%{transform:rotate(calc(var(--rot,0deg) + 300deg)) scale(1.08)}
+  100%{transform:rotate(calc(var(--rot,0deg) + 360deg)) scale(1)}}
+.gl-cutout.magnet{animation:glmagnet .52s steps(8) both}
+@keyframes glmagnet{0%,100%{transform:translate(0,0) rotate(var(--rot,0deg))}
+  20%{transform:translate(3px,-2px) rotate(calc(var(--rot,0deg) + 3deg))}
+  40%{transform:translate(-3px,2px) rotate(calc(var(--rot,0deg) - 3deg))}
+  60%{transform:translate(2px,2px) rotate(calc(var(--rot,0deg) + 2deg))}
+  80%{transform:translate(-2px,-1px) rotate(calc(var(--rot,0deg) - 2deg))}}
+.gl-cutout.inflate{animation:glinflate .56s ease-in both}
+@keyframes glinflate{0%{opacity:.93;transform:rotate(var(--rot,0deg)) scale(1)}
+  72%{opacity:1;transform:rotate(var(--rot,0deg)) scale(1.5)}
+  86%{opacity:1;transform:rotate(var(--rot,0deg)) scale(1.62)}
+  100%{opacity:0;transform:rotate(var(--rot,0deg)) scale(.2)}}
+.gl-cutout.shatter{animation:glshatter .46s steps(5) both}
+@keyframes glshatter{0%{opacity:1;transform:rotate(var(--rot,0deg)) scale(1)}
+  40%{opacity:.6;transform:translate(3px,-2px) rotate(calc(var(--rot,0deg) + 8deg)) scale(1.05)}
+  100%{opacity:0;transform:translate(-5px,6px) rotate(calc(var(--rot,0deg) - 14deg)) scale(.7)}}
+
+/* MOTION PERSONALITIES (rework) — each random (non-semantic) sticker gets one
+   ambient behaviour, re-rolled when its slot recycles. 'still' sits; 'bounce' and
+   'flyer' are driven by the shared JS integrator, which owns their `translate` —
+   so all three switch the gldrift sway OFF. Semantic motifs, FIG. plates and the
+   Watcher carry no m-* class, so they keep gldrift above. Under reduced-motion the
+   integrator never starts and `animation:none !important` applies regardless, so
+   every sticker is effectively still — the 1–5 budget + gutter spread still hold. */
+.gl-cutout.m-still,.gl-cutout.m-bounce,.gl-cutout.m-flyer{animation:none}
+
+/* SCROLL LIFECYCLE (feature 2) — a sticker leaves its slot with a varied exit;
+   a fresh one takes the slot with a varied entrance. --gx is the outward (toward
+   the frame edge) direction for the slide variants. The slot and its React key
+   are reused, so no node remounts — the exit holds opacity 0 until the swap, and
+   the entrance starts from opacity 0, so the reposition never flashes. */
+.gl-cutout.glout-fade{animation:gloutfade .34s ease-in both}
+@keyframes gloutfade{to{opacity:0;transform:rotate(var(--rot,0deg)) scale(.86)}}
+.gl-cutout.glout-slide{animation:gloutslide .34s ease-in both}
+@keyframes gloutslide{to{opacity:0;transform:translateX(var(--gx,40px)) rotate(var(--rot,0deg))}}
+.gl-cutout.glout-glitch{animation:gloutglitch .34s steps(5) both}
+@keyframes gloutglitch{0%{opacity:.93}
+  30%{opacity:.4;transform:translate(5px,0) rotate(var(--rot,0deg)) scale(1.04,.9)}
+  60%{opacity:.6;transform:translate(-6px,2px) rotate(var(--rot,0deg)) scale(.92,1.05)}
+  100%{opacity:0;transform:translate(3px,0) rotate(var(--rot,0deg))}}
+.gl-cutout.glout-peel{animation:glpeeloff .5s ease-in both}
+.gl-cutout.glin-fade{animation:glinfade .5s ease-out both}
+@keyframes glinfade{from{opacity:0;transform:rotate(var(--rot,0deg)) scale(.88)}
+  to{opacity:.93;transform:rotate(var(--rot,0deg)) scale(1)}}
+.gl-cutout.glin-slide{animation:glinslide .5s cubic-bezier(.2,.9,.3,1.2) both}
+@keyframes glinslide{from{opacity:0;transform:translateX(var(--gx,40px)) rotate(var(--rot,0deg))}
+  to{opacity:.93;transform:translateX(0) rotate(var(--rot,0deg))}}
+.gl-cutout.glin-glitch{animation:glinglitch .5s steps(6) both}
+@keyframes glinglitch{0%{opacity:0;transform:translate(-6px,0) rotate(var(--rot,0deg)) scale(1.1,.8)}
+  40%{opacity:1;transform:translate(4px,0) rotate(var(--rot,0deg)) scale(.9,1.08)}
+  70%{opacity:.6;transform:translate(-3px,0) rotate(var(--rot,0deg))}
+  100%{opacity:.93;transform:translate(0,0) rotate(var(--rot,0deg))}}
+.gl-cutout.glin-slap{animation:glslap .5s steps(5) both}
+
 /* SPOT INK (A) — the halftone dots take one of the source frame's neon stabs,
    heat-pooled at roll time; the print densifies as the gauge climbs. Colour
    only — survives reduced-motion untouched. */
@@ -454,6 +523,20 @@ html[data-heat="overload"] .spotdot{opacity:.85}
    (CSS fill outranks the SVG presentation attribute) */
 html[data-palette="cb-deuteran"] .spotdot,html[data-palette="cb-tritan"] .spotdot,
 html[data-palette="cb-deuteran"] .foildot,html[data-palette="cb-tritan"] .foildot{fill:var(--accent)}
+
+/* PALETTE FOLLOW — the icons answer the reader's colour choice (top-right menu),
+   subtly and in their own way. The die-cut paper stays white (a physical sticker
+   pasted over the page), but the halftone PRINT takes a whisper of the palette
+   --accent — the classic B&W dots pick up a hint of it, the neon spot dots are
+   nudged a touch toward it (keeping their stab of colour) — and in Immersive each
+   sticker carries a faint accent-tinted shadow, so the whole collage belongs to
+   whatever palette is chosen, in both light and dark. (cb above swings the spot
+   dots fully to --accent; --accent is defined per palette × theme.) */
+.inkdot{fill:color-mix(in srgb,var(--accent) 24%,#17150f)}
+.spotdot{fill:color-mix(in srgb,var(--accent) 18%,var(--spot,#e6287d))}
+html[data-mode="immersive"] .gl-cutout{
+  filter:drop-shadow(0 3px 9px rgba(0,0,0,.38))
+         drop-shadow(0 0 6px color-mix(in srgb,var(--accent) 20%,transparent))}
 /* holo-foil paper — three inks under a slow shimmer (flourish: dies politely
    under reduced-motion, the three-colour print stays) */
 .gl-cutout.foil svg{animation:glfoil 7s ease-in-out infinite}
@@ -509,6 +592,11 @@ html[data-glitch="slice"] .gl-tape.flash,html[data-glitch="heavy"] .gl-tape.flas
 @keyframes gltapein{0%{opacity:0;transform:translateX(-6px) rotate(var(--rot,0deg))}
   30%{opacity:1;transform:translateX(3px) rotate(var(--rot,0deg))}
   100%{opacity:1;transform:rotate(var(--rot,0deg))}}
+/* scroll churn (feature 2) — a base strip fades out, retunes + repositions,
+   then tapes back in. Lighter than the sticker churn (D3: stickers lead). */
+.gl-tape.tout{animation:gltapeout .3s ease-in both}
+@keyframes gltapeout{to{opacity:0;transform:translateY(-6px) rotate(var(--rot,0deg))}}
+.gl-tape.tin{animation:gltapein .42s steps(4) both}
 html[data-glitch] .gl-tape{text-shadow:calc(-.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 60%,transparent),calc(.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-c) 60%,transparent)}
 
 /* interference stamp — pixel-type system note on the heavy tear */

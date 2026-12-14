@@ -117,11 +117,90 @@ export type CutoutSpec = {
   hero?: boolean; // a FIG. plate — the collage grown up to exhibit scale
   cap?: string; // the plate's caption strip (FIG. 01 · METRO)
   watcher?: boolean; // the mascot eye — iris tracks the pointer, never swapped out
+  gf: number; // gutter fraction 0–1 — how far out across the gutter this sits (self-clamps on narrow screens)
+  motion?: MotionKind; // ambient behaviour — rolled only for the random (non-sem) scatter; sem/FIG/Watcher keep gldrift
+  react?: ReactionKind; // click/press personality — rolled only for the random (non-sem) scatter
   /* runtime fields set by the pointer engine (glitch-layer.tsx), never rolled */
   home?: { x: number; y: number }; // px offset from the seeded base after the reader drags it
+  placed?: boolean; // the reader dragged + dropped it here — exempt from scroll churn
   gone?: boolean; // peeled off — hidden until its respawn timer replaces it
   born?: boolean; // just pasted — plays the slap-down entrance once
+  exiting?: ExitKind; // churning out on scroll — plays a varied exit, then the slot refills
+  enter?: EnterKind; // just churned in — plays a varied entrance once
 };
+
+/** The click/press personality of a random (non-semantic) sticker: a different
+    reaction on each element, re-rolled whenever the slot takes a fresh sticker.
+    Semantic motifs, FIG. plates and the Watcher keep the restrained table. */
+export type ReactionKind =
+  | "carry" // press + follow, clamped to the prose wall (the original drag)
+  | "pinball" // a tap flings it with momentum; it bounces off the wall + edges
+  | "squish" // compresses under the cursor, then rebounds
+  | "dodge" // darts to a fresh gutter spot — the click "misses"
+  | "spin" // a hard spin in place
+  | "shatter" // glitches apart and a fresh design pastes in
+  | "inflate" // balloons up and pops, then the slot refills
+  | "magnet" // jitters toward the cursor, then settles
+  | "nothing"; // a dead sticker is part of the joke
+
+const REACTION_W: readonly (readonly [ReactionKind, number])[] = [
+  ["carry", 20],
+  ["pinball", 16],
+  ["squish", 16],
+  ["dodge", 12],
+  ["spin", 10],
+  ["magnet", 10],
+  ["shatter", 6],
+  ["inflate", 6],
+  ["nothing", 4],
+];
+
+export function rollReaction(rng: Rng): ReactionKind {
+  let r = rng() * REACTION_W.reduce((s, [, w]) => s + w, 0);
+  for (const [k, w] of REACTION_W) {
+    r -= w;
+    if (r <= 0) return k;
+  }
+  return "carry";
+}
+
+/** The ambient behaviour of a random (non-semantic) sticker, re-rolled when its
+    slot recycles. Semantic motifs, FIG. plates and the Watcher keep the gentle
+    gldrift sway instead (motion is left undefined for them).
+      · still   — sits where it's placed; no ambient motion.
+      · bounce  — roams its gutter slowly, reflecting off the walls (never the prose).
+      · flyer   — a rare fast vertical whizz up or down the gutter, then it's gone. */
+export type MotionKind = "still" | "bounce" | "flyer";
+
+const MOTION_W: readonly (readonly [MotionKind, number])[] = [
+  ["still", 35],
+  ["bounce", 45],
+  ["flyer", 1], // ≈1 in ~81 — the rare whizz-by
+];
+
+export function rollMotion(rng: Rng): MotionKind {
+  let r = rng() * MOTION_W.reduce((s, [, w]) => s + w, 0);
+  for (const [k, w] of MOTION_W) {
+    r -= w;
+    if (r <= 0) return k;
+  }
+  return "still";
+}
+
+/** Outward floor for the gutter spread (B0): every sticker sits at least this
+    fraction of the available gutter out from the column edge, so the population
+    fans across the whole gutter instead of hugging the prose. Even spread with a
+    slight outward bias (mean ≈ 0.56). Tunable. */
+export const GUTTER_FLOOR = 0.12;
+
+/** Churn animation vocabularies — a random exit as a sticker leaves on scroll,
+    a random entrance as the fresh one takes the slot. */
+export type ExitKind = "fade" | "slide" | "glitch" | "peel";
+export type EnterKind = "fade" | "slide" | "glitch" | "slap";
+const EXITS: readonly ExitKind[] = ["fade", "slide", "glitch", "peel"];
+const ENTERS: readonly EnterKind[] = ["fade", "slide", "glitch", "slap"];
+export const pickExit = (rng: Rng): ExitKind => EXITS[Math.floor(rng() * EXITS.length)];
+export const pickEnter = (rng: Rng): EnterKind => ENTERS[Math.floor(rng() * ENTERS.length)];
 
 /** Torn broadcast strips — emergency-feed authority text taped at the frame edges. */
 export type TapeSpec = {
@@ -134,6 +213,9 @@ export type TapeSpec = {
   tone: "ink" | "paper" | "alert";
   flash: boolean; // burst-only: taped up while data-glitch is set
   fdur: number; // s — dropout flicker period
+  /* runtime — the scroll churn retunes + repositions a strip in place */
+  exiting?: boolean; // fading out before the slot takes a fresh line
+  enter?: boolean; // just retuned in — plays the tape-in entrance once
 };
 
 export type Scatter = { glyphs: GlyphSpec[]; cutouts: CutoutSpec[]; tapes: TapeSpec[] };
@@ -203,7 +285,37 @@ export function rollCutout(rng: Rng, picked?: StickerPick, progress = 0): Cutout
     wob: between(rng, -5, 5),
     ink: rollSpot(rng, progress),
     foil: rng() < 0.05,
+    gf: GUTTER_FLOOR + rng() * (1 - GUTTER_FLOOR),
+    motion: p.sem ? undefined : rollMotion(rng),
+    react: p.sem ? undefined : rollReaction(rng),
   };
+}
+
+/** The motif "category" for the one-per-screen rule (the author's: never two of
+    the same kind on screen at once). The open eye, the shut eye and the Watcher
+    all read as one "eye", so the Watcher — the iris that tracks the pointer — is
+    the only eye you ever see at a time. Works on a StickerPick or a CutoutSpec. */
+export function catOf(c: { kind: number; sem?: boolean; watcher?: boolean }): string {
+  if (c.watcher) return "eye";
+  if (c.sem) return `s${c.kind}`;
+  return c.kind === 0 || c.kind === 1 ? "eye" : `l${c.kind}`;
+}
+
+/** Pick a sticker whose category isn't already on screen — the one-per-screen
+    rule. Re-rolls the pick (bounded) until it lands a fresh category, falling
+    back to the last roll if every try collides (never happens at the 1–5 live
+    budget vs. 28 families). Draws from the same seeded stream as pickSticker, so
+    seed purity holds (Math.random lives only in rollSeed). */
+export function pickUnique(
+  rng: Rng,
+  sem: ChapterSemantics | null,
+  progress: number,
+  taken: ReadonlySet<string>,
+  tries = 8,
+): StickerPick {
+  let p = pickSticker(rng, sem, progress);
+  for (let k = 0; k < tries && taken.has(catOf(p)); k++) p = pickSticker(rng, sem, progress);
+  return p;
 }
 
 /** Broadcast-strip copy — the register of a feed that wants you calm. HUD text, not canon prose. */
@@ -260,6 +372,7 @@ export function rollSibling(rng: Rng, parent: CutoutSpec, picked?: StickerPick, 
     side: parent.side,
     top: Math.min(88, Math.max(4, parent.top + (rng() - 0.5) * 16)),
     size: Math.max(34, parent.size * (0.45 + rng() * 0.2)),
+    gf: parent.gf, // a sibling pastes at the same gutter depth as its parent
   };
 }
 
@@ -275,7 +388,9 @@ export function makeScatter(
   progress = 0,
 ): Scatter {
   const glyphs: GlyphSpec[] = [];
-  const nG = variant === "landing" ? 10 : Math.min(84, Math.round((8 + rng() * 4) * pages));
+  // Thinned (D1c): the faint glyphs are supporting texture, not the headline —
+  // landing a seeded 2–5, reader scales down with chapter length.
+  const nG = variant === "landing" ? 2 + Math.floor(rng() * 4) : Math.min(30, Math.round((2 + rng() * 2) * pages));
   for (let i = 0; i < nG; i++) {
     glyphs.push({
       ch: sem?.glyphs?.length && rng() < 0.25 ? pick(rng, sem.glyphs) : pick(rng, GLYPHS),
@@ -288,13 +403,24 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  const nC = variant === "landing" ? 9 : 7;
-  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress), progress));
+  // One motif family per screen (the author's rule): the Watcher owns the "eye"
+  // category (reserved below), so the random roll + the plates each take a
+  // category nothing else on screen has (pickUnique). The on-screen random-sticker
+  // budget is a seeded 1–5 (C1) for both variants; the scroll churn keeps the live
+  // count breathing inside that range (D5), deduped the same way.
+  const taken = new Set<string>(["eye"]); // the Watcher, always added below, holds it
+  const nC = 1 + Math.floor(rng() * 5);
+  for (let i = 0; i < nC; i++) {
+    const p = pickUnique(rng, sem, progress, taken);
+    taken.add(catOf(p));
+    cutouts.push(rollCutout(rng, p, progress));
+  }
   // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
   // field guide. Chapters only; CSS keeps them for wide screens.
   const nP = variant === "reader" ? (rng() < 0.7 ? 1 : 2) : 0;
   for (let i = 0; i < nP; i++) {
-    const p = pickSticker(rng, sem, progress);
+    const p = pickUnique(rng, sem, progress, taken);
+    taken.add(catOf(p));
     cutouts.push({
       ...rollCutout(rng, p, progress),
       hero: true,
@@ -302,6 +428,8 @@ export function makeScatter(
       top: between(rng, 12, 62),
       ampx: between(rng, 6, 14),
       dur: between(rng, 12, 20),
+      gf: 0, // a plate keeps its tuned exhibit hang — no gutter spread
+      motion: undefined, // a plate keeps the gentle gldrift sway, never bounce/flyer
       cap: `FIG. ${String(i + 1).padStart(2, "0")}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`,
     });
   }
@@ -311,6 +439,7 @@ export function makeScatter(
     watcher: true,
     foil: false,
     size: between(rng, 72, 112),
+    motion: undefined, // the Watcher is the one constant — it drifts, never bounces or flies
   });
   const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, progress)).map((t) => t.text) : undefined;
   const tapes: TapeSpec[] = [];
