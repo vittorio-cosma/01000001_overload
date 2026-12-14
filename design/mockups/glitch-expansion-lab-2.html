@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Interference expansion · level 2: integration</title>
+<style>
+  :root{
+    /* source-grounded inks (tC_FB086zH0 key frame) */
+    --black:#101018; --teal:#183030; --maroon:#301824;
+    --red:#ff0033; --cyan:#12c8c8; --magenta:#e6287d; --orange:#f0a030; --mint:#64f0c8; --royal:#2a3cc8;
+    --paper:#f0ede3; --inkc:#17150f; --stick:#fdfcf7;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+    --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+    /* gallery chrome */
+    --chrome-bg:#0a0b0f; --chrome-panel:#12151d; --chrome-ink:#e7ecf5; --chrome-dim:#8a93a6; --chrome-line:rgba(130,150,185,.16);
+    /* stage ground (toggled) — mirrors the site's neutral palette */
+    --stage:#0c0d10; --stage2:#060708; --prose:#e4e6ea; --prose-soft:#868b95; --rule:#22252c; --accent:#5bc2a8; --alert:#ff7a6b; --amber:#ffcf6b;
+  }
+  body.light{
+    --stage:#f4f0e8; --stage2:#efe9dd; --prose:#211d18; --prose-soft:#6b6557; --rule:#ddd4c3; --accent:#1f6f8f; --alert:#b23a2e; --amber:#9a6a12;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--chrome-bg);color:var(--chrome-ink);font-family:var(--serif)}
+
+  header{padding:26px 30px 8px}
+  header .k{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--cyan);text-transform:uppercase}
+  header h1{font-weight:500;font-size:28px;margin:6px 0 4px}
+  header p{color:var(--chrome-dim);margin:0 0 4px;font-family:var(--mono);font-size:12.5px;line-height:1.65;max-width:76ch}
+  header b{color:var(--chrome-ink)}
+
+  .toolbar{display:flex;gap:10px;align-items:center;padding:10px 30px 16px;flex-wrap:wrap}
+  .toolbar button{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome-ink);
+    background:transparent;border:1px solid var(--chrome-line);border-radius:999px;padding:8px 14px;cursor:pointer}
+  .toolbar button[aria-pressed="true"]{background:var(--cyan);color:#02121a;border-color:var(--cyan)}
+  .toolbar .note{font-family:var(--mono);font-size:11px;color:var(--chrome-dim)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:0 30px 26px}
+  @media(max-width:1220px){.grid{grid-template-columns:1fr}}
+  .cell{background:var(--chrome-panel);border:1px solid var(--chrome-line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .cell .bar{padding:13px 16px;border-bottom:1px solid var(--chrome-line)}
+  .cell .bar b{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase}
+  .cell .bar span.t{display:block;font-size:17px;margin-top:3px}
+  .cell .bar small{display:block;color:var(--chrome-dim);font-family:var(--mono);font-size:11px;margin-top:4px;line-height:1.55}
+  .cell .bar small em{color:var(--chrome-ink);font-style:normal}
+
+  /* ---- the site's own chrome, miniaturised (wordmark · readout · gauge) ---- */
+  .sitebar{display:flex;align-items:center;gap:14px;padding:8px 14px;font-family:var(--mono);
+    background:var(--stage);border-bottom:1px solid var(--rule)}
+  .wordmark{display:flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--prose-soft)}
+  .wordmark .dot{width:6px;height:6px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent)}
+  .wordmark .sys{color:var(--accent)}
+  .sitebar .sp{flex:1}
+  .readout{font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:var(--prose-soft);white-space:nowrap}
+  .readout .v{color:var(--accent)}
+  .gaugebox{width:120px}
+  .gaugebox .lbl{font-size:8.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--prose-soft);margin-bottom:3px;display:flex;justify-content:space-between}
+  .gaugebox .bar2{height:8px;border:1px solid var(--rule);border-radius:5px;overflow:hidden;background:transparent}
+  .gaugebox .fill{height:100%;background:var(--accent)}
+  .gaugebox .fill.hot{background:linear-gradient(90deg,var(--accent),var(--alert))}
+
+  /* ---- stage ---- */
+  .stage{position:relative;height:470px;overflow:hidden;
+    background:radial-gradient(120% 90% at 50% -8%,var(--stage2),var(--stage) 60%)}
+  .stage .scan{position:absolute;inset:0;opacity:.5;pointer-events:none;
+    background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(120,180,170,.05) 2px 3px)}
+  .stage .bezel{position:absolute;inset:0;pointer-events:none;z-index:9;
+    background:radial-gradient(135% 100% at 50% 42%,transparent 62%,rgba(0,0,0,.45));
+    box-shadow:inset 5px 0 22px -12px rgba(255,0,51,.5),inset -5px 0 22px -12px rgba(18,200,200,.5)}
+  .column{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:290px;padding:26px 0;z-index:5;
+    display:flex;flex-direction:column;justify-content:center}
+  .column p{font-size:14px;line-height:1.75;color:var(--prose);margin:0 0 13px;font-family:var(--serif)}
+  .column h4{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--prose-soft);margin:0 0 12px}
+
+  /* live annotation chip (the real .ann/.chip idiom) */
+  .ann{position:relative;white-space:nowrap;border-bottom:1px solid var(--accent);color:var(--accent);cursor:default}
+  .ann .chip{position:absolute;left:50%;bottom:calc(100% + 8px);transform:translateX(-50%);z-index:20;
+    font:400 9px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;white-space:nowrap;
+    color:var(--accent);background:var(--stage);border:1px solid var(--accent);border-radius:6px;padding:4px 7px}
+
+  .piece{position:absolute}
+  .gutter{position:absolute;top:0;bottom:0;width:calc(50% - 145px - 6px);overflow:hidden;pointer-events:none;z-index:4}
+  .gutter.l{left:0} .gutter.r{right:0}
+
+  .sticker{position:relative;display:block;border-radius:7px;background:var(--paper);
+    box-shadow:0 0 0 5px var(--stick),0 3px 9px rgba(0,0,0,.45)}
+  .sticker::before{content:"";position:absolute;inset:0;border-radius:7px;opacity:.55;
+    background-image:radial-gradient(var(--dot,#17150f) 28%,transparent 29%);background-size:6px 6px}
+  .sticker svg{position:relative;display:block}
+  .sticker.holo{background:linear-gradient(120deg,#f0ede3 30%,#e8f0ff 45%,#ffe8f4 55%,#e8fff4 65%,#f0ede3 80%)}
+
+  .tape{position:absolute;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;text-transform:uppercase;
+    padding:5px 9px;white-space:nowrap;z-index:6;
+    clip-path:polygon(0 8%,2% 0,98% 2%,100% 12%,99% 50%,100% 90%,97% 100%,3% 98%,0 86%)}
+  .tape.ink{background:#17150f;color:#f0ede3}
+  .tape.alert{background:#17150f;color:var(--red)}
+  .tape.cyan{background:var(--teal);color:var(--mint)}
+
+  /* tiny annotation labels pointing at ideas */
+  .tag{position:absolute;z-index:8;font-family:var(--mono);font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;
+    color:var(--chrome-dim);background:rgba(10,11,15,.78);border:1px solid var(--chrome-line);border-radius:5px;padding:3px 6px;max-width:150px;line-height:1.45}
+  body.light .tag{background:rgba(255,255,255,.82);color:#555;border-color:rgba(0,0,0,.14)}
+  .tag i{color:var(--cyan);font-style:normal}
+
+  /* elements ribbon under each stage */
+  .ribbon{display:flex;gap:14px;padding:10px 14px 13px;border-top:1px solid var(--chrome-line);flex-wrap:wrap;background:var(--chrome-panel)}
+  .ribbon .el{font-family:var(--mono);font-size:9.5px;color:var(--chrome-dim);letter-spacing:.06em;line-height:1.5;max-width:170px}
+  .ribbon .el b{display:block;color:var(--chrome-ink);font-size:10px;letter-spacing:.12em;text-transform:uppercase}
+
+  /* mascot bench */
+  .bench{padding:4px 30px 26px}
+  .bench h2{font-weight:500;font-size:21px;margin:10px 0 4px}
+  .bench > p{color:var(--chrome-dim);font-family:var(--mono);font-size:12px;max-width:76ch;line-height:1.6;margin:0 0 14px}
+  .bgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+  @media(max-width:1100px){.bgrid{grid-template-columns:1fr 1fr}}
+  .bcard{background:var(--chrome-panel);border:1px solid var(--chrome-line);border-radius:12px;padding:14px;text-align:center}
+  .bcard .art{height:120px;display:flex;align-items:center;justify-content:center;background:var(--stage);border-radius:9px;margin-bottom:10px;position:relative;overflow:hidden}
+  .bcard b{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--cyan)}
+  .bcard p{font-family:var(--mono);font-size:10.5px;color:var(--chrome-dim);line-height:1.55;margin:6px 0 0;text-align:left}
+  .bcard p em{color:var(--chrome-ink);font-style:normal}
+
+  footer{color:var(--chrome-dim);font-family:var(--mono);font-size:12px;padding:0 30px 50px;line-height:1.75;max-width:100ch}
+  footer b{color:var(--chrome-ink)} footer code{color:var(--mint)}
+
+  @media (prefers-reduced-motion: no-preference){
+    .flick{animation:flick 3.4s steps(2) infinite}
+    @keyframes flick{0%,86%{opacity:1}88%,92%{opacity:.35}94%,100%{opacity:1}}
+    .sheen{position:relative;overflow:hidden}
+    .sheen::after{content:"";position:absolute;inset:-40%;transform:rotate(18deg);
+      background:linear-gradient(100deg,transparent 42%,rgba(255,255,255,.5) 50%,transparent 58%);
+      animation:sheen 4.5s ease-in-out infinite}
+    @keyframes sheen{0%,55%{translate:-120% 0}85%,100%{translate:120% 0}}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="k">/design · interference · expansion level 2 — integration</div>
+    <h1>The four directions, embedded in the identity we already have</h1>
+    <p>Level 1 (<b>glitch-expansion-lab.html</b>) asked <b>what colour language</b>. This asks <b>how each direction plugs into
+    the live site</b>: the MINDFRAME wordmark + HUD readouts, the cognitive-load gauge (NOMINAL→ELEVATED→OVERLOAD), the
+    accent/alert/amber annotation chips, the <b>01000001 → A</b> boot decode, the six reading palettes — and the layer that
+    now exists: zoned <b>semantic</b> motifs per chapter and <b>pointer reactions</b> (click: jolt/peel/wink/sibling · drag with
+    the never-cross-the-prose wall). Each panel shows the site's own chrome catching the direction. Source stays
+    tC_FB086zH0: dark teal/maroon ground, neon stabs, flat glitch blocks, chroma split, oil-slick eyes.</p>
+  </header>
+
+  <div class="toolbar">
+    <button id="btn-dark" aria-pressed="true">Dark ground</button>
+    <button id="btn-light" aria-pressed="false">Light ground</button>
+    <span class="note">the big eye in panel A follows your pointer — the reaction engine this rides on is already live</span>
+  </div>
+
+  <div class="grid">
+
+    <!-- ============== A · SPOT-INK — ink heat follows the load gauge ============== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction A+ · Spot-Ink Collage</b><span class="t">Ink heat follows the Cognitive Load</span>
+        <small>One seeded neon ink per sticker — and the ink <em>temperature tracks the load gauge</em>: NOMINAL rolls cool inks
+        (cyan/mint/royal), OVERLOAD rolls hot (red/magenta/orange). Colour becomes a pressure readout, not decoration.
+        Chips keep their accent/alert/amber tones; sticker inks are the same wheel, so AR layer + collage read as one family.</small>
+      </div>
+      <div class="sitebar">
+        <span class="wordmark"><span class="dot"></span><span class="sys">MINDFRAME</span>&nbsp;· rdr#01000001</span>
+        <span class="sp"></span>
+        <span class="readout">INK TEMP <span class="v" style="color:#12c8c8">COOL</span></span>
+        <div class="gaugebox"><div class="lbl"><span>COGNITIVE LOAD</span><span>34 · NOMINAL</span></div>
+          <div class="bar2"><div class="fill" style="width:34%"></div></div></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <div class="gutter l">
+          <!-- THE WATCHER — mascot candidate 1: the eye promoted to character; iris tracks pointer -->
+          <span class="piece sticker" style="top:36px;left:22px;--dot:#2a3cc8">
+            <svg width="112" height="68" viewBox="0 0 120 72" aria-hidden>
+              <defs><linearGradient id="ir2a" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e6287d"/><stop offset=".4" stop-color="#2a3cc8"/>
+                <stop offset=".7" stop-color="#12c8c8"/><stop offset="1" stop-color="#64f0c8"/></linearGradient></defs>
+              <path d="M8 36 Q60 8 112 36 Q60 64 8 36 Z" fill="none" stroke="#17150f" stroke-width="4"/>
+              <clipPath id="eyc2a"><path d="M8 36 Q60 8 112 36 Q60 64 8 36 Z"/></clipPath>
+              <g clip-path="url(#eyc2a)" class="track-iris">
+                <circle cx="60" cy="36" r="17" fill="url(#ir2a)"/>
+                <circle cx="60" cy="36" r="7.5" fill="#17150f"/><circle cx="55" cy="31" r="2.6" fill="#f0ede3"/>
+              </g>
+            </svg>
+          </span>
+          <span class="tag" style="top:108px;left:26px"><i>THE WATCHER</i> · iris follows your pointer · click = wink (reaction table is live)</span>
+          <!-- semantic metro sticker in cool cyan ink, zone-labelled -->
+          <span class="piece sticker" style="top:188px;left:40px;--dot:#12c8c8;transform:rotate(-6deg)">
+            <svg width="86" height="48" viewBox="0 0 120 72" aria-hidden>
+              <rect x="12" y="18" width="96" height="34" rx="12" fill="none" stroke="#12c8c8" stroke-width="5"/>
+              <g fill="#12c8c8"><rect x="22" y="26" width="14" height="12" rx="2"/><rect x="42" y="26" width="14" height="12" rx="2"/><rect x="62" y="26" width="14" height="12" rx="2"/><rect x="82" y="26" width="14" height="12" rx="2"/></g>
+              <rect x="12" y="54" width="96" height="3" fill="#12c8c8"/>
+            </svg>
+          </span>
+          <span class="tag" style="top:244px;left:36px">semantic · ch1 metro · zone 0–22% · <i>cool ink while load is NOMINAL</i></span>
+          <!-- pin badge -->
+          <span class="piece sticker" style="top:316px;left:70px;--dot:#f0a030;border-radius:50%">
+            <svg width="46" height="46" viewBox="0 0 72 72" aria-hidden>
+              <circle cx="36" cy="36" r="26" fill="none" stroke="#f0a030" stroke-width="5"/>
+              <text x="36" y="40" text-anchor="middle" style="font:700 15px var(--mono)" fill="#f0a030">01</text>
+            </svg>
+          </span>
+          <span class="tag" style="top:366px;left:40px">pin badge · chapter number · enamel register</span>
+        </div>
+        <div class="gutter r">
+          <!-- holo-foil sticker — the oil-slick finish as a rare backing variant -->
+          <span class="piece sticker holo sheen" style="top:50px;right:34px;--dot:#17150f;transform:rotate(7deg)">
+            <svg width="78" height="52" viewBox="0 0 120 72" aria-hidden>
+              <path d="M60 9 L108 62 L12 62 Z" fill="none" stroke="#17150f" stroke-width="6" stroke-linejoin="round"/>
+              <path d="M42 48 Q60 37 78 48 Q60 59 42 48 Z" fill="#17150f"/><circle cx="60" cy="48" r="4.4" fill="#f0ede3"/>
+            </svg>
+          </span>
+          <span class="tag" style="top:112px;right:30px"><i>holo-foil</i> backing · rare roll (~4%) · the video's iridescence as a finish, any family</span>
+          <!-- CMYK misregister chapter number -->
+          <span class="piece" style="top:192px;right:52px;font-family:var(--mono);font-weight:700;font-size:40px;letter-spacing:.04em">
+            <span style="position:absolute;color:#12c8c8;transform:translate(-2.5px,-1.5px)">CH·01</span>
+            <span style="position:absolute;color:#e6287d;transform:translate(2.5px,1.5px)">CH·01</span>
+            <span style="position:relative;color:var(--prose)">CH·01</span>
+          </span>
+          <span class="tag" style="top:248px;right:40px">chapter numbers print <i>off-register</i> — CMYK plates slipping, every header</span>
+          <!-- registration cross -->
+          <span class="piece" style="top:320px;right:60px;color:var(--prose-soft);opacity:.8">
+            <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden><g stroke="currentColor" stroke-width="1.5" fill="none">
+              <circle cx="17" cy="17" r="9"/><path d="M17 0 V34 M0 17 H34"/></g></svg>
+          </span>
+          <span class="tag" style="top:358px;right:34px">registration crosses join the glyph scatter</span>
+        </div>
+        <span class="piece tape cyan" style="bottom:18px;left:18px;transform:rotate(-2deg)">PLEASE STAND BY</span>
+        <div class="column">
+          <h4>Immersive · load NOMINAL · inks run cool</h4>
+          <p>He surfaced into the carriage the way you surface from deep water, with the <span class="ann">cognitive load<span class="chip">COGNITIVE LOAD · AR</span></span> already climbing before he had opened his eyes.</p>
+          <p>The stickers ran cool this morning, cyan and mint, the colours of a feed that still believed itself calm.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+      <div class="ribbon">
+        <span class="el"><b>ink ↔ gauge</b>cool wheel at NOMINAL, hot wheel past 74 — the collage visibly heats as you read toward the chapter's end</span>
+        <span class="el"><b>palette-aware</b>phosphor biases mint/cyan inks; sepia biases orange/red; cb-deuteran/tritan swap magenta+red for safe pairs</span>
+        <span class="el"><b>mascot</b>THE WATCHER — the existing headline motif promoted, not a new character; wink + pointer-tracking ride the live reaction engine</span>
+        <span class="el"><b>new elements</b>holo-foil backing · pin badges · CMYK misregister numerals · registration crosses</span>
+      </div>
+    </div>
+
+    <!-- ============== B · BROADCAST — chapter = channel ============== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction B+ · Broadcast in Colour</b><span class="t">Chapter = channel · colour follows OVERLOAD</span>
+        <small>The site's reading furniture becomes broadcast furniture: chapter number = <em>channel bug</em>, chapter title =
+        <em>lower-third caption</em>, chapter change = channel-zap static, REC timecode = your reading session. Colour amount is
+        gated by the load gauge — NOMINAL mono, ELEVATED duotone, OVERLOAD full colour. The boot decode is the tune-in.</small>
+      </div>
+      <div class="sitebar">
+        <span class="wordmark"><span class="dot" style="background:var(--red);box-shadow:0 0 6px var(--red)"></span><span class="sys" style="color:var(--red)">MINDFRAME</span>&nbsp;· rdr#01000001</span>
+        <span class="sp"></span>
+        <span class="readout">REC ● <span class="v">00:14:32</span> SESSION</span>
+        <div class="gaugebox"><div class="lbl"><span>COGNITIVE LOAD</span><span style="color:var(--alert)">88 · OVERLOAD</span></div>
+          <div class="bar2"><div class="fill hot" style="width:88%"></div></div></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <!-- SMPTE strips -->
+        <div class="piece" style="top:0;bottom:0;left:0;width:14px;background:linear-gradient(180deg,#f0a030 0 14%,#64f0c8 14% 28%,#2a3cc8 28% 42%,#e6287d 42% 56%,#12c8c8 56% 70%,#ff0033 70% 84%,#101018 84% 100%);opacity:.9"></div>
+        <div class="piece" style="top:0;bottom:0;right:0;width:14px;background:linear-gradient(180deg,#101018 0 16%,#ff0033 16% 30%,#12c8c8 30% 44%,#e6287d 44% 58%,#2a3cc8 58% 72%,#64f0c8 72% 86%,#f0a030 86% 100%);opacity:.9"></div>
+        <!-- channel bug -->
+        <span class="piece flick" style="top:16px;right:28px;font-family:var(--mono);font-size:13px;letter-spacing:.14em;color:var(--prose);z-index:7">CH 01 ▌</span>
+        <span class="tag" style="top:40px;right:26px">channel bug = chapter number · nav = <i>zapping</i>, transition = channel-change static</span>
+        <!-- lower-third chapter title -->
+        <div class="piece" style="left:30px;right:30px;bottom:58px;z-index:7">
+          <div style="position:relative;font-family:var(--mono);font-weight:700;font-size:21px;letter-spacing:.08em;color:#f0ede3;background:#101018;border-left:10px solid var(--red);padding:9px 14px;clip-path:polygon(0 0,100% 4%,99.5% 100%,.5% 96%)">
+            <span style="position:absolute;inset:9px 14px;color:#ff0033;transform:translateX(-2.5px)" aria-hidden>A MONOTONOUS LIFE</span>
+            <span style="position:absolute;inset:9px 14px;color:#2a3cc8;transform:translateX(2.5px)" aria-hidden>A MONOTONOUS LIFE</span>
+            <span style="position:relative">A MONOTONOUS LIFE</span>
+          </div>
+          <div style="font-family:var(--mono);font-size:9px;letter-spacing:.22em;color:var(--prose-soft);margin-top:5px">EMERGENCY READ · 01000001 · FEED 7 LIVE</div>
+        </div>
+        <span class="tag" style="bottom:22px;left:30px">chapter header = <i>lower-third</i> · 3-way RGB split on entry, then settles</span>
+        <div class="gutter l">
+          <!-- THE ANCHOR — mascot candidate 2 -->
+          <span class="piece sticker" style="top:44px;left:30px;--dot:#17150f">
+            <svg width="104" height="120" viewBox="0 0 104 120" aria-hidden>
+              <g fill="#17150f"><rect x="30" y="46" width="44" height="40" rx="9"/><rect x="24" y="50" width="12" height="30" rx="6" transform="rotate(12 30 65)"/><rect x="68" y="50" width="12" height="30" rx="6" transform="rotate(-12 74 65)"/><rect x="36" y="86" width="12" height="26" rx="6"/><rect x="56" y="86" width="12" height="26" rx="6"/></g>
+              <rect x="40" y="52" width="24" height="6" fill="#f0ede3"/><path d="M52 58 L48 70 L52 66 L56 70 Z" fill="#f0ede3"/>
+              <rect x="26" y="6" width="52" height="38" rx="5" fill="#17150f"/>
+              <rect x="32" y="12" width="40" height="26" fill="#101018"/>
+              <g><rect x="34" y="14" width="9" height="22" fill="#ff0033"/><rect x="43" y="14" width="9" height="22" fill="#2a3cc8"/><rect x="52" y="14" width="9" height="22" fill="#64f0c8"/><rect x="61" y="14" width="9" height="22" fill="#e6287d"/></g>
+              <path d="M38 6 L30 -2 M66 6 L74 -2" stroke="#17150f" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </span>
+          <span class="tag" style="top:172px;left:28px"><i>THE ANCHOR</i> · TV-head presenter — fronts heavy tears holding PLEASE STAND BY; face = per-palette static</span>
+          <!-- datamosh blocks -->
+          <span class="piece" style="top:250px;left:36px;width:76px;height:48px;background:#2a3cc8;box-shadow:6px 6px #ff0033,12px 12px #64f0c8"></span>
+          <span class="tag" style="top:312px;left:34px">datamosh blocks · burst-only · gated: mono → duotone → full colour by load</span>
+        </div>
+        <div class="gutter r">
+          <!-- test card with the A glyph -->
+          <span class="piece sticker" style="top:96px;right:30px;--dot:#17150f">
+            <svg width="108" height="76" viewBox="0 0 120 84" aria-hidden>
+              <rect x="8" y="6" width="104" height="72" rx="7" fill="none" stroke="#17150f" stroke-width="5"/>
+              <g><rect x="14" y="12" width="13" height="38" fill="#f0a030"/><rect x="27" y="12" width="13" height="38" fill="#64f0c8"/><rect x="40" y="12" width="13" height="38" fill="#2a3cc8"/><rect x="53" y="12" width="13" height="38" fill="#e6287d"/><rect x="66" y="12" width="13" height="38" fill="#12c8c8"/><rect x="79" y="12" width="13" height="38" fill="#ff0033"/><rect x="92" y="12" width="14" height="38" fill="#101018"/></g>
+              <circle cx="60" cy="58" r="16" fill="#101018"/>
+              <text x="60" y="64" text-anchor="middle" style="font:700 19px var(--mono)" fill="#f0ede3">A</text>
+            </svg>
+          </span>
+          <span class="tag" style="top:188px;right:28px"><i>test card</i> · chapter-change interstitial · centre glyph = the decoded A (01000001)</span>
+          <span class="piece tape alert flick" style="top:268px;right:30px;transform:rotate(3deg)">THIS IS NOT A TEST</span>
+          <span class="piece tape ink" style="top:308px;right:52px;transform:rotate(-2deg)">AWAITING RETRANSMISSION</span>
+        </div>
+        <div class="column">
+          <h4>Immersive · OVERLOAD · full colour unlocked</h4>
+          <p>The feed had stopped pretending. Every <span class="ann" style="border-color:var(--alert);color:var(--alert)">alert<span class="chip" style="color:var(--alert);border-color:var(--alert)">ALERT · STORY TEAR</span></span> came through in colour now, stacked plates of red and royal and mint.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+      <div class="ribbon">
+        <span class="el"><b>chapter = channel</b>CH bug, zap transition, lower-third titles, REC session timecode — the reading chrome itself is the broadcast</span>
+        <span class="el"><b>colour gate</b>NOMINAL mono · ELEVATED duotone · OVERLOAD full colour — loudness is earned by the story's own pressure</span>
+        <span class="el"><b>mascot</b>THE ANCHOR — homage to the video's TV-head; fronts heavy tears + the test card. Borrowed register, used sparingly</span>
+        <span class="el"><b>boot tie-in</b>the existing 01000001→A decode becomes the channel tune-in; the A owns the test-card centre</span>
+      </div>
+    </div>
+
+    <!-- ============== C · COLLAGE GROWS UP — the semantic layer at hero scale ============== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction C+ · The Collage Grows Up</b><span class="t">Hero montage, cast by the chapter's own manifest</span>
+        <small>The semantic layer is live (ch1: metro, horse, asteroids, ad-ant… zoned to reading progress) — so the montage
+        <em>narrates</em>: one hero-scale plate per zone enters at the corners (FIG.-plate register), draggable against the same
+        prose wall, swapped by zone as you scroll. The fixed registry (the EAT SHIT tote) gets its display case here.</small>
+      </div>
+      <div class="sitebar">
+        <span class="wordmark"><span class="dot"></span><span class="sys">MINDFRAME</span>&nbsp;· rdr#01000001</span>
+        <span class="sp"></span>
+        <span class="readout">ZONE <span class="v">0.42–0.54</span> · MOTIF ASTEROIDS</span>
+        <div class="gaugebox"><div class="lbl"><span>COGNITIVE LOAD</span><span>61 · ELEVATED</span></div>
+          <div class="bar2"><div class="fill" style="width:61%"></div></div></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <div class="gutter l">
+          <!-- hero metro plate -->
+          <span class="piece sticker" style="top:30px;left:-18px;--dot:#12c8c8;transform:rotate(-4deg)">
+            <svg width="170" height="92" viewBox="0 0 170 92" aria-hidden>
+              <rect x="10" y="22" width="150" height="48" rx="16" fill="none" stroke="#17150f" stroke-width="6"/>
+              <g fill="#17150f"><rect x="24" y="34" width="22" height="18" rx="3"/><rect x="54" y="34" width="22" height="18" rx="3"/><rect x="84" y="34" width="22" height="18" rx="3"/><rect x="114" y="34" width="22" height="18" rx="3"/></g>
+              <rect x="10" y="74" width="150" height="4" fill="#17150f"/>
+              <circle cx="40" cy="80" r="7" fill="#17150f"/><circle cx="130" cy="80" r="7" fill="#17150f"/>
+              <rect x="142" y="30" width="10" height="8" fill="#12c8c8"/>
+            </svg>
+          </span>
+          <span class="tag" style="top:128px;left:16px"><i>FIG. 1 — THE MONORAIL</i> · hero plate · zone 0–22% · exits as you scroll past</span>
+          <!-- THE AD-ANT — mascot candidate 3, canon-grounded -->
+          <span class="piece sticker" style="top:206px;left:46px;--dot:#e6287d">
+            <svg width="92" height="64" viewBox="0 0 110 76" aria-hidden>
+              <g fill="#17150f">
+                <circle cx="30" cy="48" r="11"/><circle cx="50" cy="44" r="9"/><ellipse cx="70" cy="40" rx="12" ry="9"/>
+                <circle cx="79" cy="30" r="7"/>
+              </g>
+              <circle cx="81.5" cy="28" r="1.8" fill="#f0ede3"/>
+              <path d="M76 24 L71 14 M83 23 L86 13" stroke="#17150f" stroke-width="2.4" stroke-linecap="round"/>
+              <g stroke="#17150f" stroke-width="2.6" stroke-linecap="round">
+                <path d="M26 56 L18 68 M34 57 L31 70 M46 52 L42 66 M55 51 L58 65 M66 48 L64 62 M74 46 L80 58"/></g>
+              <g transform="rotate(-10 92 26)"><rect x="84" y="12" width="22" height="16" rx="2" fill="#e6287d"/>
+              <text x="95" y="24" text-anchor="middle" style="font:700 10px var(--mono)" fill="#f0ede3">AD</text></g>
+            </svg>
+          </span>
+          <span class="tag" style="top:276px;left:34px"><i>THE AD-ANT</i> · canon-grounded (ch1's thuggish ad-ant) · hauls tape lines across the gutter · click = multiplies (sibling reaction, live) · burst = flattened</span>
+          <span class="piece tape ink" style="top:356px;left:28px;transform:rotate(-3deg)">YOUR ATTENTION PLEASE</span>
+        </div>
+        <div class="gutter r">
+          <!-- hero asteroid swarm -->
+          <span class="piece sticker" style="top:40px;right:-10px;--dot:#ff0033;transform:rotate(5deg)">
+            <svg width="150" height="110" viewBox="0 0 150 110" aria-hidden>
+              <g fill="none" stroke="#17150f" stroke-width="5">
+                <circle cx="52" cy="38" r="24"/><circle cx="104" cy="62" r="16"/><circle cx="118" cy="26" r="10"/></g>
+              <g fill="#17150f"><circle cx="44" cy="32" r="5"/><circle cx="60" cy="46" r="7"/><circle cx="100" cy="58" r="4"/><circle cx="121" cy="24" r="3"/></g>
+              <g stroke="#ff0033" stroke-width="3" stroke-linecap="round"><path d="M18 14 L34 24 M10 42 L26 44 M132 80 L144 88 M86 88 L98 92"/></g>
+            </svg>
+          </span>
+          <span class="tag" style="top:158px;right:24px"><i>FIG. 4 — THE SWARM</i> · zone 42–54% + 90–100% · red streaks only in-zone — the montage knows where you are</span>
+          <!-- fixed-registry display case: the tote -->
+          <span class="piece sticker" style="top:238px;right:40px;--dot:#17150f">
+            <svg width="80" height="86" viewBox="0 0 90 96" aria-hidden>
+              <path d="M28 26 Q28 8 45 8 Q62 8 62 26" fill="none" stroke="#17150f" stroke-width="4"/>
+              <rect x="16" y="26" width="58" height="58" rx="5" fill="none" stroke="#17150f" stroke-width="5"/>
+              <text x="45" y="52" text-anchor="middle" style="font:700 11px var(--mono)" fill="#17150f">EAT</text>
+              <text x="45" y="68" text-anchor="middle" style="font:700 11px var(--mono)" fill="#17150f">SHIT</text>
+            </svg>
+          </span>
+          <span class="tag" style="top:330px;right:28px"><i>fixed registry</i> · the tote renders EXACTLY, forever — the montage slot is its display case; never AI, never RNG</span>
+        </div>
+        <div class="column">
+          <h4>Immersive · zone 0.42 · the swarm plate is in</h4>
+          <p>Above the margin the montage had changed again. The train was gone; in its place the <span class="ann">swarm<span class="chip">MOTIF · ZONE 42–54%</span></span> hung in red-streaked halftone, too big to be décor.</p>
+          <p>He dragged the ant away from his paragraph. It walked straight back, hauling its little banner.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+      <div class="ribbon">
+        <span class="el"><b>zone-cast heroes</b>one plate per semantic zone at 150–300px, corner-anchored, FIG. captions; enters/exits with reading progress</span>
+        <span class="el"><b>mascot</b>THE AD-ANT — the one candidate grounded in the manuscript (ch1 motif, family 8 live); a recurring pest, not a brand smile</span>
+        <span class="el"><b>fixed registry</b>the montage slot doubles as the display case for story.config fixed[] artefacts (the tote) — §4 of the plan finally lands</span>
+        <span class="el"><b>interaction</b>heroes drag against the same wall; click swaps the plate for its zone-sibling — all on the live reaction engine</span>
+      </div>
+    </div>
+
+    <!-- ============== D · SPECTRAL — the visit hue joins the HUD ============== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction D+ · Spectral Signal</b><span class="t">The visit hue becomes a HUD fact</span>
+        <small>Each visit seeds one carrier hue (tonight: <em>magenta</em>). It is not just tinting — the identity <em>reports</em> it:
+        a CARRIER readout in the corner HUD, the wordmark dot takes it, chip glows take it, the boot decode tints with it.
+        Saturation rides the load gauge. The pointer carries a local spectral lens in the gutters; dragging smears a prism trail.</small>
+      </div>
+      <div class="sitebar">
+        <span class="wordmark"><span class="dot" style="background:#e6287d;box-shadow:0 0 7px #e6287d"></span><span class="sys" style="color:#e6287d">MINDFRAME</span>&nbsp;· rdr#01000001</span>
+        <span class="sp"></span>
+        <span class="readout">CARRIER <span class="v" style="color:#e6287d">λ MAGENTA · LOCK</span></span>
+        <div class="gaugebox"><div class="lbl"><span>COGNITIVE LOAD</span><span>47 · NOMINAL</span></div>
+          <div class="bar2"><div class="fill" style="width:47%;background:#e6287d"></div></div></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <!-- prismatic tear bands -->
+        <div class="piece" style="top:84px;left:-2%;right:-2%;height:9px;background:linear-gradient(90deg,#ff0033,#f0a030,#64f0c8,#12c8c8,#2a3cc8,#e6287d);opacity:.5;mix-blend-mode:screen"></div>
+        <div class="piece" style="top:328px;left:-2%;right:-2%;height:5px;background:linear-gradient(90deg,#e6287d,#2a3cc8,#12c8c8,#64f0c8,#f0a030,#ff0033);opacity:.4;mix-blend-mode:screen"></div>
+        <!-- visit-hue wash -->
+        <div class="piece" style="top:120px;left:0;width:45%;height:200px;background:radial-gradient(60% 100% at 20% 50%,#e6287d2e,transparent);mix-blend-mode:screen"></div>
+        <div class="gutter l">
+          <!-- mono sticker w/ spectral fringe -->
+          <span class="piece sticker flick" style="top:52px;left:36px;--dot:#17150f">
+            <svg width="90" height="56" viewBox="0 0 120 72" aria-hidden>
+              <path d="M8 36 Q60 10 112 36 Q60 62 8 36 Z" fill="#f0ede3" stroke="#17150f" stroke-width="4"/>
+              <circle cx="60" cy="36" r="9" fill="#17150f"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#ff0033" stroke-width="1.3" transform="translate(-2,0)"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#f0a030" stroke-width="1.1" transform="translate(-1,0)"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#12c8c8" stroke-width="1.3" transform="translate(2,0)"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#2a3cc8" stroke-width="1.1" transform="translate(3,0)"/>
+            </svg>
+          </span>
+          <span class="tag" style="top:122px;left:32px">objects stay mono — the <i>fringe</i> fans 2-colour → spectral; library untouched</span>
+          <!-- pointer lens -->
+          <span class="piece" style="top:208px;left:46px;width:74px;height:74px;border-radius:50%;
+            box-shadow:inset 3px 0 10px -4px #ff003380,inset -3px 0 10px -4px #12c8c880,0 0 0 1px rgba(255,255,255,.08)"></span>
+          <span class="tag" style="top:292px;left:34px"><i>pointer lens</i> · local chromatic aberration follows the cursor through the gutters; drag = prism smear trail</span>
+        </div>
+        <div class="gutter r">
+          <!-- THE DECODED A — mascot candidate 4, identity-derived -->
+          <span class="piece" style="top:64px;right:56px;font-family:var(--mono);font-weight:700;font-size:64px;line-height:1">
+            <span style="position:absolute;color:#ff0033;transform:translate(-4px,0);opacity:.75" aria-hidden>A</span>
+            <span style="position:absolute;color:#12c8c8;transform:translate(4px,0);opacity:.75" aria-hidden>A</span>
+            <span style="position:relative;color:var(--prose)">A</span>
+          </span>
+          <span class="piece" style="top:134px;right:40px;font-family:var(--mono);font-size:9px;letter-spacing:.2em;color:var(--prose-soft)">01000001</span>
+          <span class="tag" style="top:158px;right:28px"><i>THE DECODED A</i> · the boot's own glyph, escaped — a rare split-afterimage in the margins; favicon, 404, loading states</span>
+          <!-- hue-locked tape -->
+          <span class="piece tape" style="top:248px;right:34px;background:#17150f;color:#e6287d;transform:rotate(2deg)">CARRIER LOCKED</span>
+          <span class="tag" style="top:288px;right:40px">one tape per visit prints in the carrier hue</span>
+          <!-- boot strip -->
+          <span class="piece" style="top:340px;right:30px;font-family:var(--mono);font-size:10px;letter-spacing:.18em;color:#e6287d;border:1px solid #e6287d66;padding:5px 9px;background:rgba(16,16,24,.6)">01000001 → A · TUNED</span>
+          <span class="tag" style="top:376px;right:36px">boot decode tints with the visit hue — identity knows tonight's colour</span>
+        </div>
+        <div class="column">
+          <h4>Immersive · carrier: magenta · tomorrow: who knows</h4>
+          <p>The split in the air had more colours than two tonight. The HUD admitted it in the corner, a single readout: <span class="ann" style="border-color:#e6287d;color:#e6287d">carrier locked<span class="chip" style="color:#e6287d;border-color:#e6287d">λ MAGENTA</span></span>.</p>
+          <p>The stickers did not change. Only the light leaking between them did.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+      <div class="ribbon">
+        <span class="el"><b>hue = HUD fact</b>CARRIER readout, wordmark dot, chip glow, boot tint, one hue-locked tape — the identity reports the visit's colour</span>
+        <span class="el"><b>saturation ↔ gauge</b>near-mono at NOMINAL, full prism at OVERLOAD — same pressure principle as B, silent version</span>
+        <span class="el"><b>mascot</b>THE DECODED A — the title glyph as a rare split-afterimage; brand surfaces (favicon · 404 · loading), zero canon risk</span>
+        <span class="el"><b>pointer</b>spectral lens on the cursor, prism smear on drag — rides the live pointer layer, gutters only</span>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ============== mascot bench ============== -->
+  <div class="bench">
+    <h2>The mascot question — four candidates, two of them already ours</h2>
+    <p>None is story canon — they are HUD-register furniture, like the tapes. The ad-ant is the only one grounded in the
+    manuscript (ch1's thuggish ad-ant, already semantic family 8); the Watcher and the Decoded A grow out of identity we
+    already ship; the Anchor is borrowed homage to the video. They are not mutually exclusive — they live at different scales.</p>
+    <div class="bgrid">
+      <div class="bcard">
+        <div class="art">
+          <svg width="110" height="66" viewBox="0 0 120 72" aria-hidden>
+            <defs><linearGradient id="irb" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#e6287d"/><stop offset=".5" stop-color="#2a3cc8"/><stop offset="1" stop-color="#64f0c8"/></linearGradient></defs>
+            <path d="M8 36 Q60 8 112 36 Q60 64 8 36 Z" fill="#f0ede3" stroke="#fdfcf7" stroke-width="7" paint-order="stroke"/>
+            <circle cx="60" cy="36" r="16" fill="url(#irb)"/><circle cx="60" cy="36" r="7" fill="#17150f"/><circle cx="55" cy="31" r="2.4" fill="#f0ede3"/>
+          </svg>
+        </div>
+        <b>The Watcher · fits A</b>
+        <p><em>The eye motif promoted to character.</em> One per visit, larger, iridescent iris that tracks the pointer; wink reaction already live. Zero invention — it is the library's headline turned up. Surveillance made personal.</p>
+      </div>
+      <div class="bcard">
+        <div class="art">
+          <svg width="74" height="94" viewBox="0 0 104 120" aria-hidden>
+            <g fill="#f0ede3" stroke="#fdfcf7" stroke-width="6" paint-order="stroke"><rect x="30" y="46" width="44" height="40" rx="9"/><rect x="26" y="6" width="52" height="38" rx="5"/></g>
+            <rect x="32" y="12" width="40" height="26" fill="#101018"/>
+            <g><rect x="34" y="14" width="10" height="22" fill="#ff0033"/><rect x="44" y="14" width="10" height="22" fill="#2a3cc8"/><rect x="54" y="14" width="9" height="22" fill="#64f0c8"/><rect x="63" y="14" width="9" height="22" fill="#e6287d"/></g>
+            <rect x="40" y="54" width="24" height="7" fill="#17150f"/>
+          </svg>
+        </div>
+        <b>The Anchor · fits B</b>
+        <p><em>The video's TV-head, as our emergency presenter.</em> Fronts heavy tears with a PLEASE STAND BY card; owns the test-card interstitial. Strong homage, weakest "ours" — use sparingly or not at all.</p>
+      </div>
+      <div class="bcard">
+        <div class="art">
+          <svg width="104" height="72" viewBox="0 0 110 76" aria-hidden>
+            <g fill="#17150f"><circle cx="30" cy="48" r="11"/><circle cx="50" cy="44" r="9"/><ellipse cx="70" cy="40" rx="12" ry="9"/><circle cx="79" cy="30" r="7"/></g>
+            <circle cx="81.5" cy="28" r="1.8" fill="#f0ede3"/>
+            <path d="M76 24 L71 14 M83 23 L86 13" stroke="#17150f" stroke-width="2.4" stroke-linecap="round"/>
+            <g stroke="#17150f" stroke-width="2.6" stroke-linecap="round"><path d="M26 56 L18 68 M34 57 L31 70 M46 52 L42 66 M55 51 L58 65 M66 48 L64 62 M74 46 L80 58"/></g>
+            <g transform="rotate(-10 92 26)"><rect x="84" y="12" width="22" height="16" rx="2" fill="#e6287d"/><text x="95" y="24" text-anchor="middle" style="font:700 10px var(--mono)" fill="#f0ede3">AD</text></g>
+          </svg>
+        </div>
+        <b>The Ad-Ant · fits C</b>
+        <p><em>Canon-grounded: ch1's thuggish ad-ant, already drawn (family 8).</em> The world's advertising pest as recurring gag — hauls tape, multiplies when clicked, flattened by bursts. The only candidate the book itself supplies.</p>
+      </div>
+      <div class="bcard">
+        <div class="art">
+          <span style="position:relative;font-family:var(--mono);font-weight:700;font-size:56px;color:var(--prose)">
+            <span style="position:absolute;color:#ff0033;transform:translate(-4px,0);opacity:.75" aria-hidden>A</span>
+            <span style="position:absolute;color:#12c8c8;transform:translate(4px,0);opacity:.75" aria-hidden>A</span>
+            <span style="position:relative">A</span>
+          </span>
+        </div>
+        <b>The Decoded A · fits D</b>
+        <p><em>Identity-derived: 01000001 is the title, and the boot already decodes it to A.</em> A rare RGB-split afterimage in the margins; owns favicon, 404, loading states. Smallest, safest, most "brand" of the four.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <b>Integration spine (all four share it).</b> Colour is never free decoration — it is <b>gated by the cognitive-load gauge</b>
+    (A: ink heat · B: colour amount · D: saturation · C: in-zone accents), so the page literally heats up as a chapter builds, which is
+    the novel's own premise. Everything rides systems that exist: the <code>data-glitch</code> burst contract, the seeded scatter, the
+    semantic zones, the pointer reaction tables. Faraday strips all of it; reduced-motion keeps still dressing only; cb palettes remap
+    the magenta/red pairs. ·
+    <b>Mascots:</b> recommend adopting <b>the Watcher</b> (A — promote what we have) and <b>the Ad-Ant</b> (C — the book supplies it);
+    give <b>the Decoded A</b> the brand surfaces (favicon/404/boot); keep <b>the Anchor</b> as an occasional homage inside heavy tears, or drop it. ·
+    <b>Pairing unchanged:</b> A+D first (now with the load-gauge gate + carrier readout), B+C as the loud phase — C is cheaper than at
+    level 1 because the semantic cast and reaction engine have landed. ·
+    Companion doc: <b>design/glitch-expansion-directions.md</b> §7.
+  </footer>
+
+  <script>
+    const d = document.getElementById('btn-dark'), l = document.getElementById('btn-light');
+    d.onclick = () => { document.body.classList.remove('light'); d.setAttribute('aria-pressed','true'); l.setAttribute('aria-pressed','false'); };
+    l.onclick = () => { document.body.classList.add('light'); l.setAttribute('aria-pressed','true'); d.setAttribute('aria-pressed','false'); };
+    // The Watcher: iris tracks the pointer (the site's reaction engine already supports this register).
+    document.addEventListener('mousemove', (e) => {
+      document.querySelectorAll('.track-iris').forEach((g) => {
+        const svg = g.closest('svg'), r = svg.getBoundingClientRect();
+        const cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+        const dx = e.clientX - cx, dy = e.clientY - cy, m = Math.hypot(dx, dy) || 1;
+        const k = Math.min(9, m / 24);
+        g.style.transform = `translate(${(dx / m) * k}px, ${(dy / m) * k * 0.6}px)`;
+      });
+    }, { passive: true });
+  </script>
+</body>
+</html>
