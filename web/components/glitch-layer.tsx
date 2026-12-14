@@ -9,15 +9,20 @@ import {
   inZone,
   makeScatter,
   mulberry32,
+  pickEnter,
+  pickExit,
   pickRecipe,
   pickSticker,
   rollCarrier,
   rollCutout,
   rollSibling,
   rollSeed,
+  rollTape,
   rollTapeText,
   type CutoutSpec,
+  type EnterKind,
   type GlyphSpec,
+  type ReactionKind,
   type Recipe,
   type Rng,
   type Scatter,
@@ -96,6 +101,23 @@ import { SemanticArt } from "@/components/semantic-art";
 
 const COOLDOWN = 5000; // min gap between story-triggered bursts
 
+// Pinball physics — a tap on a 'pinball' sticker flings it; a shared rAF
+// integrator moves it with friction, bouncing off the prose wall + the viewport
+// edges until it settles. The box is the same one the drift + drag clamp use,
+// so the never-cross-the-prose law holds for the physics too.
+const PIN_FRICTION = 0.93;
+const PIN_BOUNCE = 0.72; // energy kept on a wall bounce
+const PIN_SETTLE = 0.45; // px/frame — below this it comes to rest
+const PIN_TAP_SPEED = 9; // seeded launch speed when tapped (not flicked)
+const PIN_FLICK_CAP = 26; // px/frame — a hard throw is capped
+
+// Scroll-driven lifecycle — the gutter population stays bounded and turns over
+// as the reader scrolls (in-place by slot, so indices never shift).
+const CHURN_PX = 560; // scroll distance between churn events
+const EXIT_MS = 360; // sticker exit animation
+const ENTER_MS = 520; // sticker / tape entrance animation
+const TAPE_EXIT_MS = 300;
+
 function Glyph({ g, i, fixed }: { g: GlyphSpec; i: number; fixed: boolean }) {
   const edge = `calc(50% - var(--measure)/2 - ${Math.round(g.off)}px)`;
   const style: React.CSSProperties = {
@@ -118,7 +140,7 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
   // the sticker is still 10px short of the text column. Approach, turn back.
   const edge = `calc(50% - var(--measure)/2 - ${Math.round(c.size + c.ampx + 10)}px)`;
   const style: React.CSSProperties &
-    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw", string> = {
+    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx", string> = {
     width: c.size,
     height: c.size * 0.6,
     top: `${c.top.toFixed(1)}vh`,
@@ -128,17 +150,21 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     "--adur": `${c.dur.toFixed(2)}s`,
     "--adel": `${c.delay.toFixed(2)}s`,
     "--rw": `${c.wob.toFixed(1)}deg`,
+    // outward (toward the frame edge) — the slide churn variants ride this
+    "--gx": `${c.side === "left" ? -46 : 46}px`,
     ...(c.home ? { translate: `${c.home.x.toFixed(1)}px ${c.home.y.toFixed(1)}px` } : {}),
     ...(c.side === "left" ? { left: edge } : { right: edge }),
   };
   const cls =
     `gl-cutout${c.hero ? " hero" : ""}${c.foil ? " foil" : ""}` +
-    `${c.gone ? " gone" : ""}${c.born ? " slap" : ""}`;
+    `${c.gone ? " gone" : ""}${c.born ? " slap" : ""}` +
+    `${c.exiting ? ` glout-${c.exiting}` : ""}${c.enter ? ` glin-${c.enter}` : ""}`;
   return (
     <span
       className={cls}
       style={style}
       data-gl-cutout={i}
+      {...(c.exiting ? { "data-gl-exit": "" } : {})}
       {...(c.watcher ? { "data-watcher": "" } : {})}
       {...(c.sem && c.kind === 8 ? { "data-ant": "" } : {})}
     >
@@ -189,7 +215,11 @@ function Tape({ t, i }: { t: TapeSpec; i: number }) {
     ...(t.side === "left" ? { left: Math.round(t.edge) } : { right: Math.round(t.edge) }),
   };
   return (
-    <span className={`gl-tape ${t.tone}${t.flash ? " flash" : ""}`} style={style} data-gl-tape={i}>
+    <span
+      className={`gl-tape ${t.tone}${t.flash ? " flash" : ""}${t.exiting ? " tout" : ""}${t.enter ? " tin" : ""}`}
+      style={style}
+      data-gl-tape={i}
+    >
       {t.text}
     </span>
   );
@@ -246,6 +276,25 @@ function clampHome(spec: CutoutSpec, base: DragBase, x: number, y: number) {
   return { x, y };
 }
 
+type Flyer = { el: HTMLElement; x: number; y: number; vx: number; vy: number; base: DragBase; spec: CutoutSpec };
+
+/** The pinball's box: the same limits as the drift + drag clamp, expressed as
+    min/max so the integrator can tell which wall it hit and bounce. */
+function pinballBounds(spec: CutoutSpec, base: DragBase) {
+  const col = columnBox();
+  const vw = window.innerWidth;
+  const vh = window.innerHeight;
+  let minX = -(base.left + base.w * 0.75); // keep ≥25% on-screen
+  let maxX = vw - base.w * 0.25 - base.left;
+  // the inner wall is the column edge, a full drift range short of the prose
+  if (spec.side === "left") maxX = Math.min(maxX, col.left - 10 - spec.ampx - base.left - base.w);
+  else minX = Math.max(minX, col.right + 10 + spec.ampx - base.left);
+  if (maxX < minX) maxX = minX;
+  const minY = -(base.top + base.h * 0.75);
+  const maxY = Math.max(minY, vh - base.h * 0.25 - base.top);
+  return { minX, maxX, minY, maxY };
+}
+
 /** Reading progress 0..1 — the semantic layer's clock. */
 function prog(): number {
   const h = document.documentElement.scrollHeight - window.innerHeight;
@@ -259,12 +308,18 @@ const scrambleText = (rng: Rng, len: number) =>
 type DragState = {
   idx: number;
   el: HTMLElement;
+  react: ReactionKind | null; // null = legacy (semantic / FIG. plate / Watcher)
   sx: number;
   sy: number;
   hx: number;
   hy: number;
   cx: number;
   cy: number;
+  lx: number; // last pointer sample — for a pinball flick's velocity
+  ly: number;
+  lt: number;
+  vx: number;
+  vy: number;
   moved: boolean;
   base: DragBase | null;
 };
@@ -284,12 +339,15 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     scatterRef.current = scatter;
   }); // every commit — pointer events always fire after it
   const rngRef = useRef<Rng>(mulberry32(1)); // replaced with the visit rng on mount
+  const lifeRngRef = useRef<Rng>(mulberry32(2)); // a second seeded stream for the scroll churn
   const burstRef = useRef<((r: Recipe) => void) | null>(null);
   const reducedRef = useRef(false);
   const timersRef = useRef(new Set<ReturnType<typeof setTimeout>>());
   const extrasRef = useRef(0); // "multiply" spawns, capped per visit
   const dragRef = useRef<DragState | null>(null);
   const tapeRef = useRef<TapePress | null>(null);
+  const flyersRef = useRef<Map<number, Flyer>>(new Map()); // pinball stickers in flight
+  const physRef = useRef(0); // the physics rAF handle
 
   /** setTimeout that the unmount cleanup can always sweep. */
   const after = useCallback((ms: number, fn: () => void) => {
@@ -332,7 +390,58 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     [after, sem],
   );
 
-  /** Sticker click — something, nothing, a different thing each time. */
+  /** Fling a sticker: freeze its drift and hand it to the shared integrator.
+      One rAF loop (step) drives every sticker in the flyers map until each
+      settles; a second launch while the loop runs just adds to the map. */
+  const launchPinball = useCallback((el: HTMLElement, idx: number, vx: number, vy: number) => {
+    const spec = scatterRef.current?.cutouts[idx];
+    if (!spec) return;
+    const home = spec.home ?? { x: 0, y: 0 };
+    el.style.animation = "none"; // physics owns the translate while in flight
+    el.classList.add("fly");
+    const r = el.getBoundingClientRect();
+    const base: DragBase = { left: r.left - home.x, top: r.top - home.y, w: r.width, h: r.height };
+    flyersRef.current.set(idx, { el, x: home.x, y: home.y, vx, vy, base, spec });
+    function step() {
+      physRef.current = 0;
+      const flyers = flyersRef.current;
+      flyers.forEach((f, fi) => {
+        f.vx *= PIN_FRICTION;
+        f.vy *= PIN_FRICTION;
+        f.x += f.vx;
+        f.y += f.vy;
+        const b = pinballBounds(f.spec, f.base);
+        if (f.x < b.minX) {
+          f.x = b.minX;
+          f.vx = -f.vx * PIN_BOUNCE;
+        } else if (f.x > b.maxX) {
+          f.x = b.maxX;
+          f.vx = -f.vx * PIN_BOUNCE;
+        }
+        if (f.y < b.minY) {
+          f.y = b.minY;
+          f.vy = -f.vy * PIN_BOUNCE;
+        } else if (f.y > b.maxY) {
+          f.y = b.maxY;
+          f.vy = -f.vy * PIN_BOUNCE;
+        }
+        f.el.style.translate = `${f.x.toFixed(1)}px ${f.y.toFixed(1)}px`;
+        if (Math.hypot(f.vx, f.vy) < PIN_SETTLE) {
+          f.el.style.animation = ""; // drift resumes from the resting offset
+          f.el.classList.remove("fly");
+          const { x, y } = f;
+          flyers.delete(fi);
+          // committed as home, but not 'placed' — a pinballed sticker can still churn
+          setScatter((p) => patchCutout(p, fi, (c) => ({ ...c, home: { x, y } })));
+        }
+      });
+      if (flyers.size) physRef.current = requestAnimationFrame(step);
+    }
+    if (!physRef.current) physRef.current = requestAnimationFrame(step);
+  }, []);
+
+  /** Sticker click — the legacy table (semantic motifs / FIG. plates / Watcher).
+      The random library scatter goes through the per-element reactions below. */
   const cutoutClick = (el: HTMLElement, idx: number) => {
     const rng = rngRef.current;
     const spec = scatterRef.current?.cutouts[idx];
@@ -456,6 +565,126 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     }
   };
 
+  /* ---- per-element reactions for the random (non-semantic) scatter ----
+         Each random sticker carries a `react` personality (rolled in glitch.ts,
+         re-rolled when its slot recycles). Semantic motifs, FIG. plates and the
+         Watcher return null here and keep the restrained cutoutClick table. */
+
+  const reactOf = (spec: CutoutSpec): ReactionKind | null => {
+    if (spec.sem || spec.watcher || spec.hero || spec.gone || spec.exiting) return null;
+    return spec.react ?? "carry";
+  };
+
+  /** A fresh paste drops into a slot with a varied entrance. */
+  const refill = (idx: number, enter: EnterKind) => {
+    const rng = rngRef.current;
+    const fresh = { ...rollCutout(rng, pickSticker(rng, sem, prog()), prog()), enter };
+    setScatter((p) => patchCutout(p, idx, () => fresh));
+    after(ENTER_MS, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, enter: undefined }))));
+  };
+
+  /** Under reduced-motion the lively reactions collapse to an instant swap (or
+      nothing) — a state change, never motion. */
+  const reducedReact = (idx: number) => {
+    const rng = rngRef.current;
+    if (rng() >= 0.55) return;
+    const fresh = rollCutout(rng, pickSticker(rng, sem, prog()), prog());
+    setScatter((p) =>
+      patchCutout(p, idx, (c) => ({ ...fresh, side: c.side, top: c.top, home: c.home, placed: c.placed })),
+    );
+  };
+
+  /** 'dodge' — the sticker darts to a fresh gutter spot so the click misses. */
+  const dodge = (el: HTMLElement, idx: number, spec: CutoutSpec) => {
+    const home = spec.home ?? { x: 0, y: 0 };
+    el.style.animation = "none"; // freeze the drift; the dart lives in `translate`
+    el.classList.add("dodging");
+    const r = el.getBoundingClientRect();
+    const base: DragBase = { left: r.left - home.x, top: r.top - home.y, w: r.width, h: r.height };
+    const rng = rngRef.current;
+    let best = home;
+    let far = -1;
+    for (let k = 0; k < 3; k++) {
+      const want = clampHome(spec, base, (rng() * 2 - 1) * 130, (rng() * 2 - 1) * 90);
+      const d = Math.hypot(want.x - home.x, want.y - home.y);
+      if (d > far) {
+        far = d;
+        best = want;
+      }
+    }
+    el.style.translate = `${best.x.toFixed(1)}px ${best.y.toFixed(1)}px`;
+    const { x, y } = best;
+    after(340, () => {
+      el.classList.remove("dodging");
+      el.style.animation = ""; // drift resumes from the new spot
+      setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, home: { x, y } })));
+    });
+  };
+
+  /** Run a non-draggable sticker's reaction when the press resolves. */
+  const runReaction = (d: DragState) => {
+    const { el, idx, react } = d;
+    if (!scatterRef.current?.cutouts[idx]) return;
+    if (reducedRef.current) return reducedReact(idx);
+    const rng = rngRef.current;
+    switch (react) {
+      case "pinball": {
+        let vx = d.vx;
+        let vy = d.vy;
+        if (!d.moved || Math.hypot(vx, vy) < 2) {
+          // a plain tap: seeded launch in a random direction, the walls do the rest
+          const ang = rng() * Math.PI * 2;
+          const sp = PIN_TAP_SPEED + rng() * 6;
+          vx = Math.cos(ang) * sp;
+          vy = Math.sin(ang) * sp;
+        } else {
+          const m = Math.hypot(vx, vy);
+          if (m > PIN_FLICK_CAP) {
+            vx = (vx / m) * PIN_FLICK_CAP;
+            vy = (vy / m) * PIN_FLICK_CAP;
+          }
+        }
+        launchPinball(el, idx, vx, vy);
+        break;
+      }
+      case "squish":
+        el.classList.add("squish");
+        after(360, () => el.classList.remove("squish"));
+        break;
+      case "spin":
+        el.classList.add("spin");
+        after(620, () => el.classList.remove("spin"));
+        break;
+      case "magnet":
+        el.classList.add("magnet");
+        after(520, () => el.classList.remove("magnet"));
+        break;
+      case "inflate":
+        el.classList.add("inflate");
+        after(560, () => {
+          el.classList.remove("inflate");
+          refill(idx, "slap");
+        });
+        break;
+      case "shatter":
+        el.classList.add("shatter");
+        after(460, () => {
+          el.classList.remove("shatter");
+          refill(idx, "glitch");
+        });
+        break;
+      default: // "nothing" — some stickers are just stickers
+        break;
+    }
+  };
+
+  /** A 'carry' sticker tapped rather than dragged — a small squish of feedback. */
+  const carryTap = (el: HTMLElement, idx: number) => {
+    if (reducedRef.current) return reducedReact(idx);
+    el.classList.add("squish");
+    after(360, () => el.classList.remove("squish"));
+  };
+
   /* ---- root-level pointer delegation (events bubble up from the objects;
          the root itself stays pointer-events:none) ---- */
 
@@ -465,19 +694,33 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     if (t.dataset.glCutout !== undefined) {
       const idx = Number(t.dataset.glCutout);
       const spec = scatterRef.current?.cutouts[idx];
-      if (!spec || spec.gone) return;
+      if (!spec || spec.gone || spec.exiting) return;
+      if (flyersRef.current.has(idx)) return; // already in flight — let it land
+      const react = reactOf(spec);
+      // 'dodge' answers the press itself: it darts away before the click lands.
+      if (react === "dodge" && !reducedRef.current) {
+        e.preventDefault();
+        dodge(t, idx, spec);
+        return;
+      }
       e.preventDefault();
       t.setPointerCapture(e.pointerId);
       const home = spec.home ?? { x: 0, y: 0 };
       dragRef.current = {
         idx,
         el: t,
+        react,
         sx: e.clientX,
         sy: e.clientY,
         hx: home.x,
         hy: home.y,
         cx: home.x,
         cy: home.y,
+        lx: e.clientX,
+        ly: e.clientY,
+        lt: e.timeStamp,
+        vx: 0,
+        vy: 0,
         moved: false,
         base: null,
       };
@@ -493,21 +736,35 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     if (d) {
       const dx = e.clientX - d.sx;
       const dy = e.clientY - d.sy;
+      // keep a running pointer velocity (≈px/frame) in case this is a pinball flick
+      const dt = Math.max(1, e.timeStamp - d.lt);
+      d.vx = ((e.clientX - d.lx) / dt) * 16;
+      d.vy = ((e.clientY - d.ly) / dt) * 16;
+      d.lx = e.clientX;
+      d.ly = e.clientY;
+      d.lt = e.timeStamp;
+      const carries = d.react === "carry" || d.react === null;
       if (!d.moved) {
         if (Math.hypot(dx, dy) < 5) return; // click until proven drag
         d.moved = true;
-        d.el.style.animation = "none"; // freeze the drift so the base is exact
-        const r = d.el.getBoundingClientRect();
-        d.base = { left: r.left - d.hx, top: r.top - d.hy, w: r.width, h: r.height };
-        d.el.classList.add("held");
+        if (carries) {
+          d.el.style.animation = "none"; // freeze the drift so the base is exact
+          const r = d.el.getBoundingClientRect();
+          d.base = { left: r.left - d.hx, top: r.top - d.hy, w: r.width, h: r.height };
+          d.el.classList.add("held");
+        }
       }
-      const spec = scatterRef.current?.cutouts[d.idx];
-      if (!spec || !d.base) return;
-      const want = clampHome(spec, d.base, d.hx + dx, d.hy + dy);
-      d.cx = want.x;
-      d.cy = want.y;
-      // `translate` composes with the keyframed `transform` — no fighting
-      d.el.style.translate = `${want.x.toFixed(1)}px ${want.y.toFixed(1)}px`;
+      // only the draggable personalities follow the pointer; the rest record the
+      // gesture (for a flick) and do their thing on release.
+      if (carries && d.base) {
+        const spec = scatterRef.current?.cutouts[d.idx];
+        if (!spec) return;
+        const want = clampHome(spec, d.base, d.hx + dx, d.hy + dy);
+        d.cx = want.x;
+        d.cy = want.y;
+        // `translate` composes with the keyframed `transform` — no fighting
+        d.el.style.translate = `${want.x.toFixed(1)}px ${want.y.toFixed(1)}px`;
+      }
       return;
     }
     const tp = tapeRef.current;
@@ -523,16 +780,25 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     const d = dragRef.current;
     if (d) {
       dragRef.current = null;
-      d.el.style.animation = "";
-      if (d.moved) {
-        d.el.classList.remove("held");
-        d.el.classList.add("slap");
-        const el = d.el;
-        after(540, () => el.classList.remove("slap"));
-        const { idx, cx, cy } = d;
-        setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, home: { x: cx, y: cy } })));
+      const carries = d.react === "carry" || d.react === null;
+      if (carries) {
+        d.el.style.animation = "";
+        if (d.moved) {
+          // a real drag — drop it here and remember (exempt from churn)
+          d.el.classList.remove("held");
+          d.el.classList.add("slap");
+          const el = d.el;
+          after(540, () => el.classList.remove("slap"));
+          const { idx, cx, cy } = d;
+          setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, home: { x: cx, y: cy }, placed: true })));
+        } else if (d.react === null) {
+          cutoutClick(d.el, d.idx); // legacy table — semantic / FIG. plate / Watcher
+        } else {
+          carryTap(d.el, d.idx); // a 'carry' sticker tapped, not dragged
+        }
       } else {
-        cutoutClick(d.el, d.idx);
+        // pinball / squish / spin / inflate / shatter / magnet
+        runReaction(d);
       }
       return;
     }
@@ -560,8 +826,12 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   };
 
   useEffect(() => {
-    const rng = mulberry32(rollSeed());
+    const seed = rollSeed();
+    const rng = mulberry32(seed);
     rngRef.current = rng;
+    // A second, independent stream for the scroll churn, so turning the gutter
+    // over never shifts the seeded click-reaction sequence.
+    lifeRngRef.current = mulberry32((seed ^ 0x9e3779b9) >>> 0);
     reducedRef.current = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
     // The visit's carrier hue — globals.css maps the name to its hex; the HUD
     // reports it (CARRIER λ). Colour only, so it stays on under reduced-motion.
@@ -612,6 +882,9 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       burstRef.current = null;
       dragRef.current = null;
       tapeRef.current = null;
+      if (physRef.current) cancelAnimationFrame(physRef.current);
+      physRef.current = 0;
+      flyersRef.current.clear();
       delete document.documentElement.dataset.carrier;
     };
 
@@ -669,7 +942,9 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (recipe === "heavy") {
         // A heavy tear can flatten an ad-ant — squashed under the static,
         // then the flash of a later beat pastes a fresh design over it.
-        const ants = rootRef.current?.querySelectorAll<HTMLElement>("[data-gl-cutout][data-ant]:not(.gone):not(.held)");
+        const ants = rootRef.current?.querySelectorAll<HTMLElement>(
+          "[data-gl-cutout][data-ant]:not(.gone):not(.held):not(.fly):not([data-gl-exit])",
+        );
         if (ants?.length && rng() < 0.6) {
           const ant = ants[Math.floor(rng() * ants.length)];
           ant.classList.add("flat");
@@ -698,7 +973,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       // and a heavy tear likes to cameo the Anchor.
       if (recipe !== "micro" || rng() < 0.15) {
         const pool = rootRef.current?.querySelectorAll<HTMLElement>(
-          "[data-gl-cutout]:not(.gone):not(.held):not([data-watcher]):not(.flat)",
+          "[data-gl-cutout]:not(.gone):not(.held):not([data-watcher]):not(.flat):not(.fly):not([data-gl-exit])",
         );
         if (pool && pool.length) {
           const el = pool[Math.floor(rng() * pool.length)];
@@ -729,6 +1004,72 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     };
     schedule(true);
 
+    // Scroll-driven lifecycle — the gutter population stays bounded and turns
+    // over as the reader scrolls. In-place by slot (so indices never shift), on
+    // the second rng stream. Dragged ('placed') stickers, FIG. plates and the
+    // Watcher persist; a pinballed/dodged sticker (home but not placed) can still
+    // churn. Reduced-motion never reaches here — the budget alone keeps it calm.
+    const churnOnce = () => {
+      const cur = scatterRef.current;
+      if (!cur) return;
+      const lrng = lifeRngRef.current;
+      const dragIdx = dragRef.current?.idx;
+      const elig = cur.cutouts
+        .map((c, i) => ({ c, i }))
+        .filter(
+          ({ c, i }) =>
+            !c.watcher &&
+            !c.hero &&
+            !c.gone &&
+            !c.placed &&
+            !c.exiting &&
+            !c.born &&
+            i !== dragIdx &&
+            !flyersRef.current.has(i),
+        );
+      if (elig.length) {
+        const victim = elig[Math.floor(lrng() * elig.length)].i;
+        const exit = pickExit(lrng);
+        setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, exiting: exit })));
+        after(EXIT_MS, () => {
+          const enter = pickEnter(lrng);
+          const fresh = { ...rollCutout(lrng, pickSticker(lrng, sem, prog()), prog()), enter };
+          setScatter((p) => patchCutout(p, victim, () => fresh));
+          after(ENTER_MS, () => setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, enter: undefined }))));
+        });
+      }
+      // tapes ride lighter — now and then one retunes + repositions in place
+      if (lrng() < 0.4) {
+        const tbase = cur.tapes.map((t, i) => ({ t, i })).filter(({ t }) => !t.flash && !t.exiting);
+        if (tbase.length) {
+          const ti = tbase[Math.floor(lrng() * tbase.length)].i;
+          setScatter((p) => patchTape(p, ti, (t) => ({ ...t, exiting: true })));
+          after(TAPE_EXIT_MS, () => {
+            const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, prog())).map((t) => t.text) : undefined;
+            const fresh = { ...rollTape(lrng, false, lines), enter: true };
+            setScatter((p) => patchTape(p, ti, () => fresh));
+            after(ENTER_MS, () => setScatter((p) => patchTape(p, ti, (t) => ({ ...t, enter: undefined }))));
+          });
+        }
+      }
+    };
+    let lastChurnY = window.scrollY;
+    let churnAcc = 0;
+    let churnRaf = 0;
+    const onChurn = () => {
+      if (churnRaf) return;
+      churnRaf = requestAnimationFrame(() => {
+        churnRaf = 0;
+        const y = window.scrollY;
+        churnAcc += Math.abs(y - lastChurnY);
+        lastChurnY = y;
+        if (churnAcc < CHURN_PX) return;
+        churnAcc = 0;
+        churnOnce();
+      });
+    };
+    window.addEventListener("scroll", onChurn, { passive: true });
+
     // Story-triggered — an in-world alert entering the viewport can tear the
     // feed (with a cooldown so a cluster of alerts doesn't strobe).
     const alerts = document.querySelectorAll('span.iw[data-kind="alert"]');
@@ -752,6 +1093,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (burstT) clearTimeout(burstT);
       if (nextT) clearTimeout(nextT);
       io?.disconnect();
+      window.removeEventListener("scroll", onChurn);
+      if (churnRaf) cancelAnimationFrame(churnRaf);
       document.removeEventListener("mousemove", onIris);
       if (irisRaf) cancelAnimationFrame(irisRaf);
       delete H.dataset.glitch;

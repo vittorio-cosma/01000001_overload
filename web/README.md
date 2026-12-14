@@ -25,7 +25,7 @@ which copies the manuscript from `../chapters` into `content/chapters`
 | Chapter discovery (order, title, reading time) | `lib/chapters.ts` |
 | In-world markup renderer (`<alert>`, `<net>`, `<strm>`, feed-speech…) | `components/manuscript.tsx` |
 | Faraday reader chrome (themes, readability panel, progress, resume) | `components/reader-chrome.tsx` |
-| Interference layer (seeded bursts; glyphs ride with the prose, stickers drift in the gutters, broadcast tape at the edges; Immersive only) | `components/glitch-layer.tsx`, `lib/glitch.ts` |
+| Interference layer (seeded bursts; glyphs ride with the prose, stickers drift in the gutters with a per-element pointer reaction each — dodge, carry, pinball-with-physics and more — broadcast tape at the edges; a bounded population that churns in and out as you scroll; Immersive only) | `components/glitch-layer.tsx`, `lib/glitch.ts` |
 | Collage sticker library (28 motif families, 156 discrete designs; dev audit sheet at `/dev/glitch-gallery`) | `components/cutout-art.tsx` |
 | Semantic layer (per-chapter motif + tape manifests zoned to reading progress) | `lib/semantics.ts`, `components/semantic-art.tsx` |
 | Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |

@@ -117,11 +117,59 @@ export type CutoutSpec = {
   hero?: boolean; // a FIG. plate — the collage grown up to exhibit scale
   cap?: string; // the plate's caption strip (FIG. 01 · METRO)
   watcher?: boolean; // the mascot eye — iris tracks the pointer, never swapped out
+  react?: ReactionKind; // click/press personality — rolled only for the random (non-sem) scatter
   /* runtime fields set by the pointer engine (glitch-layer.tsx), never rolled */
   home?: { x: number; y: number }; // px offset from the seeded base after the reader drags it
+  placed?: boolean; // the reader dragged + dropped it here — exempt from scroll churn
   gone?: boolean; // peeled off — hidden until its respawn timer replaces it
   born?: boolean; // just pasted — plays the slap-down entrance once
+  exiting?: ExitKind; // churning out on scroll — plays a varied exit, then the slot refills
+  enter?: EnterKind; // just churned in — plays a varied entrance once
 };
+
+/** The click/press personality of a random (non-semantic) sticker: a different
+    reaction on each element, re-rolled whenever the slot takes a fresh sticker.
+    Semantic motifs, FIG. plates and the Watcher keep the restrained table. */
+export type ReactionKind =
+  | "carry" // press + follow, clamped to the prose wall (the original drag)
+  | "pinball" // a tap flings it with momentum; it bounces off the wall + edges
+  | "squish" // compresses under the cursor, then rebounds
+  | "dodge" // darts to a fresh gutter spot — the click "misses"
+  | "spin" // a hard spin in place
+  | "shatter" // glitches apart and a fresh design pastes in
+  | "inflate" // balloons up and pops, then the slot refills
+  | "magnet" // jitters toward the cursor, then settles
+  | "nothing"; // a dead sticker is part of the joke
+
+const REACTION_W: readonly (readonly [ReactionKind, number])[] = [
+  ["carry", 20],
+  ["pinball", 16],
+  ["squish", 16],
+  ["dodge", 12],
+  ["spin", 10],
+  ["magnet", 10],
+  ["shatter", 6],
+  ["inflate", 6],
+  ["nothing", 4],
+];
+
+export function rollReaction(rng: Rng): ReactionKind {
+  let r = rng() * REACTION_W.reduce((s, [, w]) => s + w, 0);
+  for (const [k, w] of REACTION_W) {
+    r -= w;
+    if (r <= 0) return k;
+  }
+  return "carry";
+}
+
+/** Churn animation vocabularies — a random exit as a sticker leaves on scroll,
+    a random entrance as the fresh one takes the slot. */
+export type ExitKind = "fade" | "slide" | "glitch" | "peel";
+export type EnterKind = "fade" | "slide" | "glitch" | "slap";
+const EXITS: readonly ExitKind[] = ["fade", "slide", "glitch", "peel"];
+const ENTERS: readonly EnterKind[] = ["fade", "slide", "glitch", "slap"];
+export const pickExit = (rng: Rng): ExitKind => EXITS[Math.floor(rng() * EXITS.length)];
+export const pickEnter = (rng: Rng): EnterKind => ENTERS[Math.floor(rng() * ENTERS.length)];
 
 /** Torn broadcast strips — emergency-feed authority text taped at the frame edges. */
 export type TapeSpec = {
@@ -134,6 +182,9 @@ export type TapeSpec = {
   tone: "ink" | "paper" | "alert";
   flash: boolean; // burst-only: taped up while data-glitch is set
   fdur: number; // s — dropout flicker period
+  /* runtime — the scroll churn retunes + repositions a strip in place */
+  exiting?: boolean; // fading out before the slot takes a fresh line
+  enter?: boolean; // just retuned in — plays the tape-in entrance once
 };
 
 export type Scatter = { glyphs: GlyphSpec[]; cutouts: CutoutSpec[]; tapes: TapeSpec[] };
@@ -203,6 +254,7 @@ export function rollCutout(rng: Rng, picked?: StickerPick, progress = 0): Cutout
     wob: between(rng, -5, 5),
     ink: rollSpot(rng, progress),
     foil: rng() < 0.05,
+    react: p.sem ? undefined : rollReaction(rng),
   };
 }
 
@@ -275,7 +327,7 @@ export function makeScatter(
   progress = 0,
 ): Scatter {
   const glyphs: GlyphSpec[] = [];
-  const nG = variant === "landing" ? 10 : Math.min(84, Math.round((8 + rng() * 4) * pages));
+  const nG = variant === "landing" ? 10 : Math.min(60, Math.round((5 + rng() * 3) * pages));
   for (let i = 0; i < nG; i++) {
     glyphs.push({
       ch: sem?.glyphs?.length && rng() < 0.25 ? pick(rng, sem.glyphs) : pick(rng, GLYPHS),
@@ -288,7 +340,7 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  const nC = variant === "landing" ? 9 : 7;
+  const nC = variant === "landing" ? 9 : 5;
   for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress), progress));
   // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
   // field guide. Chapters only; CSS keeps them for wide screens.
