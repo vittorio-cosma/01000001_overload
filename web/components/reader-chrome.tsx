@@ -139,6 +139,8 @@ export function ReaderChrome({
   const flags = useRef<HTMLSpanElement>(null);
   const bids = useRef<HTMLSpanElement>(null);
   const uplink = useRef<HTMLSpanElement>(null);
+  const rec = useRef<HTMLSpanElement>(null);
+  const carrier = useRef<HTMLSpanElement>(null);
 
   const phone = () =>
     typeof window !== "undefined" && window.matchMedia("(max-width:640px)").matches;
@@ -307,6 +309,9 @@ export function ReaderChrome({
       sessionStorage.setItem(BOOTED, "1");
     } catch {}
     boot.removeAttribute("hidden");
+    // tune-in: a breath of static before the decode locks (styles in globals)
+    boot.classList.add("tune");
+    const tuneT = setTimeout(() => boot.classList.remove("tune"), 520);
     const TARGET = "01000001";
     let frames = 0;
     const end = () => boot.setAttribute("hidden", "");
@@ -326,6 +331,7 @@ export function ReaderChrome({
     return () => {
       clearInterval(iv);
       clearTimeout(failsafe);
+      clearTimeout(tuneT);
     };
   }, []);
 
@@ -456,16 +462,32 @@ export function ReaderChrome({
       }
       if (loadPct.current) loadPct.current.textContent = String(lv);
       if (loadState.current) loadState.current.textContent = lv > 74 ? "OVERLOAD" : lv > 52 ? "ELEVATED" : "NOMINAL";
+      // HEAT — the gauge gates the interference colour (lib/glitch.ts keeps a
+      // pure twin of this maths). An indicator, so it tracks under
+      // reduced-motion too; globals.css only maps it to static colour.
+      document.documentElement.dataset.heat = lv > 74 ? "overload" : lv > 52 ? "elevated" : "nominal";
+      if (carrier.current) {
+        const c = document.documentElement.dataset.carrier;
+        carrier.current.textContent = c ? `${c} · LOCK` : "SCANNING";
+      }
       if (flags.current) flags.current.textContent = String(document.querySelectorAll(".ann.pinged").length);
       if (!motion) return; // reduced-motion: gauge tracks scroll, but no ambient churn
       if (capture.current) capture.current.textContent = 12 + ((tick * 7) % 40) + "/min";
       if (bids.current) bids.current.textContent = 300 + ((tick * 13) % 90) + "/s";
       if (uplink.current) uplink.current.textContent = (97 + (Math.sin(tick / 5) + 1)).toFixed(1) + "%";
+      if (rec.current) {
+        const sec = Math.round(tick * 0.7);
+        const p2 = (n: number) => String(n).padStart(2, "0");
+        rec.current.textContent = `${p2(Math.floor(sec / 60))}:${p2(sec % 60)}`;
+      }
     };
     run();
     if (motion) {
       const iv = setInterval(run, 700);
-      return () => clearInterval(iv);
+      return () => {
+        clearInterval(iv);
+        delete document.documentElement.dataset.heat;
+      };
     }
     // Reduced-motion: no polling/animation — repaint the gauge as the reader
     // scrolls (rAF-throttled so we never thrash layout on a fast scroll).
@@ -481,6 +503,7 @@ export function ReaderChrome({
     return () => {
       window.removeEventListener("scroll", onScroll);
       if (raf) cancelAnimationFrame(raf);
+      delete document.documentElement.dataset.heat;
     };
   }, [s.mode]);
 
@@ -589,6 +612,7 @@ export function ReaderChrome({
   };
 
   const modeLabel = s.mode === "immersive" ? "Immersive" : "Faraday";
+  const chNo = chapters.find((c) => c.slug === slug)?.order;
 
   return (
     <>
@@ -706,12 +730,13 @@ export function ReaderChrome({
         <div className="frame" />
         <i className="reg tl" /><i className="reg tr" /><i className="reg bl" /><i className="reg br" />
         <div className="readout tl">
-          <span className="ln"><span className="d" /><span className="k">SUBJECT</span> <span className="v">M. — rdr#01000001</span></span>
+          <span className="ln"><span className="d" /><span className="k">SUBJECT</span> <span className="v">M. — rdr#01000001</span>{chNo != null && <> · <span className="k">CH</span> <span className="v">{String(chNo).padStart(2, "0")}</span></>}</span>
           <span className="ln"><span className="k">UPLINK</span> <span className="v" ref={uplink}>98.2%</span> · <span className="k">CAPTURE</span> <span className="v" ref={capture}>—</span></span>
         </div>
         <div className="readout bl">
           <span className="ln"><span className="k">AD BIDS</span> <span className="v" ref={bids}>317/s</span></span>
           <span className="ln extra"><span className="k">PROVIDER</span> <span className="v">insura49</span> · <span className="k">FLAGS</span> <span className="v" ref={flags}>0</span></span>
+          <span className="ln"><span className="k">REC ●</span> <span className="v" ref={rec}>00:00</span> · <span className="k">CARRIER λ</span> <span className="v" ref={carrier}>SCANNING</span></span>
         </div>
         <div className="gauge">
           <div className="lbl">Cognitive Load</div>

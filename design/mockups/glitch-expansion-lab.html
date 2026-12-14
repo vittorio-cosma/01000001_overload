@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>01000001 · Overload — Interference: colour-expansion lab · 4 directions</title>
+<style>
+  :root{
+    /* grounded from the source key frame (tC_FB086zH0) */
+    --black:#101018; --teal:#183030; --maroon:#301824;
+    --red:#ff0033; --cyan:#12c8c8; --magenta:#e6287d; --orange:#f0a030; --mint:#64f0c8; --royal:#2a3cc8;
+    --paper:#f0ede3; --ink:#17150f; --stick:#fdfcf7;
+    --mono:"SF Mono",ui-monospace,Menlo,monospace;
+    --serif:"Iowan Old Style","Palatino Linotype",Georgia,serif;
+    /* gallery chrome */
+    --chrome-bg:#0a0b0f; --chrome-panel:#12151d; --chrome-ink:#e7ecf5; --chrome-dim:#8a93a6; --chrome-line:rgba(130,150,185,.16);
+    /* stage ground (toggled) */
+    --stage:#0c0d10; --stage2:#060708; --prose:#e4e6ea; --prose-soft:#868b95; --rule:#22252c;
+  }
+  body.light{
+    --stage:#f4f0e8; --stage2:#efe9dd; --prose:#211d18; --prose-soft:#6b6557; --rule:#ddd4c3;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--chrome-bg);color:var(--chrome-ink);font-family:var(--serif)}
+
+  header{padding:26px 30px 8px}
+  header .k{font-family:var(--mono);font-size:12px;letter-spacing:.28em;color:var(--cyan);text-transform:uppercase}
+  header h1{font-weight:500;font-size:28px;margin:6px 0 4px}
+  header p{color:var(--chrome-dim);margin:0 0 4px;font-family:var(--mono);font-size:12.5px;letter-spacing:.02em;line-height:1.6;max-width:70ch}
+  header b{color:var(--chrome-ink)}
+
+  .toolbar{display:flex;gap:10px;align-items:center;padding:10px 30px 4px;flex-wrap:wrap}
+  .toolbar button{font-family:var(--mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--chrome-ink);
+    background:transparent;border:1px solid var(--chrome-line);border-radius:999px;padding:8px 14px;cursor:pointer}
+  .toolbar button[aria-pressed="true"]{background:var(--cyan);color:#02121a;border-color:var(--cyan)}
+  .toolbar .sp{flex:1}
+  .toolbar .note{font-family:var(--mono);font-size:11px;color:var(--chrome-dim)}
+
+  /* grounded source palette strip */
+  .swatches{display:flex;flex-wrap:wrap;gap:8px;padding:12px 30px 18px}
+  .sw{display:flex;align-items:center;gap:8px;font-family:var(--mono);font-size:10.5px;color:var(--chrome-dim);letter-spacing:.04em}
+  .sw i{width:26px;height:26px;border-radius:6px;display:block;border:1px solid var(--chrome-line)}
+
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;padding:6px 30px 70px}
+  @media(max-width:1180px){.grid{grid-template-columns:1fr}}
+  .cell{background:var(--chrome-panel);border:1px solid var(--chrome-line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .cell .bar{padding:13px 16px;border-bottom:1px solid var(--chrome-line)}
+  .cell .bar b{font-family:var(--mono);font-size:11px;letter-spacing:.16em;color:var(--cyan);text-transform:uppercase}
+  .cell .bar span{display:block;font-size:17px;margin-top:3px}
+  .cell .bar small{display:block;color:var(--chrome-dim);font-family:var(--mono);font-size:11px;margin-top:4px;line-height:1.5}
+  .cell .bar .inks{display:flex;gap:5px;margin-top:9px}
+  .cell .bar .inks i{width:16px;height:16px;border-radius:4px;display:block;border:1px solid rgba(255,255,255,.15)}
+
+  /* the stage: a sample reader column with gutters, on the toggled ground */
+  .stage{position:relative;height:420px;overflow:hidden;
+    background:radial-gradient(120% 90% at 50% -8%,var(--stage2),var(--stage) 60%)}
+  .stage .scan{position:absolute;inset:0;opacity:.5;pointer-events:none;
+    background:repeating-linear-gradient(0deg,transparent 0 2px,rgba(120,180,170,.05) 2px 3px)}
+  .stage .bezel{position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(135% 100% at 50% 42%,transparent 62%,rgba(0,0,0,.45));
+    box-shadow:inset 5px 0 22px -12px rgba(255,0,51,.5),inset -5px 0 22px -12px rgba(18,200,200,.5)}
+  .column{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);width:300px;padding:30px 0;
+    display:flex;flex-direction:column;justify-content:center}
+  .column p{font-size:14.5px;line-height:1.8;color:var(--prose);margin:0 0 14px;font-family:var(--serif)}
+  .column .ann{border-bottom:1px dotted var(--prose-soft)}
+  .column h4{font-family:var(--mono);font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--prose-soft);margin:0 0 14px}
+
+  /* collage pieces live in the gutters, never over the column */
+  .gutter{position:absolute;top:0;bottom:0;width:calc(50% - 150px - 6px);overflow:hidden;pointer-events:none}
+  .gutter.l{left:0} .gutter.r{right:0}
+  .piece{position:absolute}
+
+  /* ---- sticker chrome: die-cut paper + halftone dots, per-direction tint ---- */
+  .sticker{position:relative;display:block;border-radius:7px;
+    background:var(--paper);
+    box-shadow:0 0 0 5px var(--stick),0 3px 9px rgba(0,0,0,.45)}
+  .sticker::before{content:"";position:absolute;inset:0;border-radius:7px;opacity:.6;
+    background-image:radial-gradient(var(--dot,#17150f) 28%,transparent 29%);background-size:6px 6px}
+  .sticker svg{position:relative;display:block}
+  .tape{position:absolute;font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;
+    padding:5px 9px;white-space:nowrap;
+    clip-path:polygon(0 8%,2% 0,98% 2%,100% 12%,99% 50%,100% 90%,97% 100%,3% 98%,0 86%)}
+  .tape.ink{background:#17150f;color:#f0ede3}
+  .tape.alert{background:#17150f;color:var(--red)}
+  .tape.cyan{background:var(--teal);color:var(--mint)}
+
+  /* burst band — a static read of the "during-burst" look for each direction */
+  .burst{position:absolute;left:-2%;right:-2%;height:46px;mix-blend-mode:screen;pointer-events:none}
+  .caption{position:absolute;left:0;right:0;text-align:center;font-family:var(--mono);font-weight:700;
+    font-size:30px;letter-spacing:.06em;color:var(--prose)}
+
+  footer{color:var(--chrome-dim);font-family:var(--mono);font-size:12px;padding:0 30px 50px;line-height:1.75;max-width:95ch}
+  footer b{color:var(--chrome-ink)}
+  footer code{color:var(--mint)}
+  @media (prefers-reduced-motion: no-preference){
+    .flick{animation:flick 3.2s steps(2) infinite}
+    @keyframes flick{0%,86%{opacity:1}88%,92%{opacity:.35}94%,100%{opacity:1}}
+  }
+</style>
+</head>
+<body>
+  <header>
+    <div class="k">/design · interference · colour expansion</div>
+    <h1>Bigger, and more colour — four directions, in line with the source</h1>
+    <p>Each panel dresses the <b>same sample reader column</b> with one proposed expansion of the glitch-collage layer,
+    over the Immersive ground. Grounded in the key frame of Rational Animations' <b>EMERGENCY VIDEO</b> (tC_FB086zH0):
+    a dark <b>teal-vs-maroon</b> ground with <b>neon stabs</b>, flat-colour TV static, chroma-split tear and oil-slick eyes.
+    The collage stays in the gutters and never crosses the prose. Written detail: <b>design/glitch-expansion-directions.md</b>.</p>
+  </header>
+
+  <div class="toolbar">
+    <button id="btn-dark" aria-pressed="true">Dark ground</button>
+    <button id="btn-light" aria-pressed="false">Light ground</button>
+    <span class="sp"></span>
+    <span class="note">burst bands shown static · real layer fires them in &lt;0.8s, Faraday + reduced-motion strip the lot</span>
+  </div>
+
+  <div class="swatches">
+    <span class="sw"><i style="background:#101018"></i>#101018 black</span>
+    <span class="sw"><i style="background:#183030"></i>#183030 teal</span>
+    <span class="sw"><i style="background:#301824"></i>#301824 maroon</span>
+    <span class="sw"><i style="background:#ff0033"></i>#ff0033 red</span>
+    <span class="sw"><i style="background:#12c8c8"></i>#12c8c8 cyan</span>
+    <span class="sw"><i style="background:#e6287d"></i>#e6287d magenta</span>
+    <span class="sw"><i style="background:#f0a030"></i>#f0a030 orange</span>
+    <span class="sw"><i style="background:#64f0c8"></i>#64f0c8 mint</span>
+    <span class="sw"><i style="background:#2a3cc8"></i>#2a3cc8 royal</span>
+  </div>
+
+  <div class="grid">
+
+    <!-- ===================== A · SPOT-INK COLLAGE ===================== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction A</b><span>Spot-Ink Collage</span>
+        <small>The stickers gain colour. Each prints in one seeded neon spot-ink; the hero eyes go oil-slick iridescent. Same die-cut, same gutters.</small>
+        <div class="inks"><i style="background:#ff0033"></i><i style="background:#12c8c8"></i><i style="background:#e6287d"></i><i style="background:#64f0c8"></i><i style="background:#f0a030"></i></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <!-- gutter collage -->
+        <div class="gutter l">
+          <!-- iridescent eye -->
+          <span class="piece sticker" style="top:38px;left:30px;--dot:#2a3cc8">
+            <svg width="92" height="58" viewBox="0 0 120 72" aria-hidden>
+              <defs><linearGradient id="irisA" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#e6287d"/><stop offset=".4" stop-color="#2a3cc8"/>
+                <stop offset=".7" stop-color="#12c8c8"/><stop offset="1" stop-color="#64f0c8"/>
+              </linearGradient></defs>
+              <path d="M8 36 Q60 10 112 36 Q60 62 8 36 Z" fill="none" stroke="#17150f" stroke-width="4"/>
+              <clipPath id="eyeA"><path d="M8 36 Q60 10 112 36 Q60 62 8 36 Z"/></clipPath>
+              <g clip-path="url(#eyeA)"><circle cx="60" cy="36" r="17" fill="url(#irisA)"/>
+              <circle cx="60" cy="36" r="7" fill="#17150f"/><circle cx="55" cy="31" r="2.6" fill="#f0ede3"/></g>
+            </svg>
+          </span>
+          <!-- warning triangle in emergency red -->
+          <span class="piece sticker" style="top:150px;left:60px;--dot:#ff0033;transform:rotate(-8deg)">
+            <svg width="66" height="56" viewBox="0 0 120 72" aria-hidden>
+              <path d="M60 9 L108 62 L12 62 Z" fill="none" stroke="#ff0033" stroke-width="7" stroke-linejoin="round"/>
+              <rect x="56.6" y="26" width="6.8" height="20" rx="3.2" fill="#ff0033"/><circle cx="60" cy="54" r="3.8" fill="#ff0033"/>
+            </svg>
+          </span>
+          <!-- reticle in cyan -->
+          <span class="piece sticker" style="top:250px;left:24px;--dot:#12c8c8">
+            <svg width="70" height="48" viewBox="0 0 120 72" aria-hidden>
+              <g stroke="#12c8c8" stroke-width="3.4" fill="none"><circle cx="60" cy="36" r="19"/>
+              <path d="M60 8 V17 M60 55 V64 M32 36 H41 M79 36 H88"/></g><circle cx="60" cy="36" r="4" fill="#12c8c8"/>
+            </svg>
+          </span>
+        </div>
+        <div class="gutter r">
+          <!-- hand in magenta -->
+          <span class="piece sticker" style="top:60px;right:40px;--dot:#e6287d;transform:rotate(10deg)">
+            <svg width="60" height="60" viewBox="0 0 120 72" aria-hidden>
+              <g fill="#e6287d"><rect x="55" y="12" width="10" height="26" rx="5"/><rect x="42" y="31" width="34" height="24" rx="10"/><circle cx="41" cy="41" r="7"/></g>
+            </svg>
+          </span>
+          <!-- second iris eye, mint -->
+          <span class="piece sticker" style="top:180px;right:30px;--dot:#64f0c8">
+            <svg width="86" height="54" viewBox="0 0 120 72" aria-hidden>
+              <path d="M8 36 Q60 12 112 36 Q60 60 8 36 Z" fill="none" stroke="#17150f" stroke-width="4"/>
+              <clipPath id="eyeA2"><path d="M8 36 Q60 12 112 36 Q60 60 8 36 Z"/></clipPath>
+              <g clip-path="url(#eyeA2)"><circle cx="60" cy="36" r="16" fill="url(#irisA)"/><circle cx="60" cy="36" r="6.5" fill="#17150f"/></g>
+            </svg>
+          </span>
+          <!-- barcode orange -->
+          <span class="piece sticker" style="top:285px;right:54px;--dot:#f0a030;transform:rotate(-5deg)">
+            <svg width="64" height="40" viewBox="0 0 120 72" aria-hidden>
+              <g fill="#f0a030"><rect x="24" y="20" width="4" height="32"/><rect x="31" y="20" width="6" height="32"/><rect x="41" y="20" width="3" height="32"/><rect x="48" y="20" width="7" height="32"/><rect x="60" y="20" width="4" height="32"/><rect x="68" y="20" width="6" height="32"/><rect x="79" y="20" width="3" height="32"/><rect x="86" y="20" width="6" height="32"/></g>
+            </svg>
+          </span>
+        </div>
+        <!-- tapes -->
+        <span class="piece tape alert" style="top:20px;left:16px;transform:rotate(-3deg)">EMERGENCY BROADCAST</span>
+        <span class="piece tape cyan" style="bottom:22px;right:18px;transform:rotate(2deg)">DO NOT ADJUST YOUR FEED</span>
+        <!-- prose -->
+        <div class="column">
+          <h4>Immersive · chapter sample</h4>
+          <p>He surfaced into the carriage the way you surface from deep water, with the <span class="ann">cognitive load</span> already climbing before he had opened his eyes.</p>
+          <p>The feed wanted him calm. It always wanted him calm. Somewhere behind the glass a hundred stickers turned over and would not look away.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+    </div>
+
+    <!-- ===================== B · BROADCAST IN COLOUR ===================== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction B</b><span>Broadcast in Colour</span>
+        <small>The burst goes full colour and bigger. Flat-colour datamosh blocks, 3-way RGB split, SMPTE bars and a channel-change wash on heavy tears.</small>
+        <div class="inks"><i style="background:#ff0033"></i><i style="background:#2a3cc8"></i><i style="background:#64f0c8"></i><i style="background:#e6287d"></i><i style="background:#f0a030"></i></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <!-- SMPTE colour-bar strips at the frame edges -->
+        <div class="piece" style="top:0;bottom:0;left:0;width:16px;background:linear-gradient(180deg,#f0a030 0 14%,#64f0c8 14% 28%,#2a3cc8 28% 42%,#e6287d 42% 56%,#12c8c8 56% 70%,#ff0033 70% 84%,#101018 84% 100%);opacity:.9"></div>
+        <div class="piece" style="top:0;bottom:0;right:0;width:16px;background:linear-gradient(180deg,#101018 0 16%,#ff0033 16% 30%,#12c8c8 30% 44%,#e6287d 44% 58%,#2a3cc8 58% 72%,#64f0c8 72% 86%,#f0a030 86% 100%);opacity:.9"></div>
+        <!-- datamosh flat-colour blocks (like the TV-head screen) -->
+        <div class="gutter l">
+          <span class="piece" style="top:70px;left:40px;width:84px;height:60px;background:#2a3cc8;box-shadow:6px 6px #ff0033,12px 12px #64f0c8"></span>
+          <span class="piece" style="top:230px;left:30px;width:70px;height:46px;background:#e6287d;box-shadow:-5px 5px #12c8c8"></span>
+          <!-- CRT test-card sticker -->
+          <span class="piece sticker" style="top:300px;left:52px;--dot:#64f0c8">
+            <svg width="72" height="50" viewBox="0 0 120 72" aria-hidden>
+              <rect x="26" y="4" width="68" height="64" rx="12" fill="none" stroke="#64f0c8" stroke-width="6"/>
+              <g><rect x="36" y="15" width="9" height="32" fill="#ff0033"/><rect x="46" y="15" width="9" height="32" fill="#f0a030"/><rect x="56" y="15" width="9" height="32" fill="#64f0c8"/><rect x="66" y="15" width="9" height="32" fill="#12c8c8"/><rect x="76" y="15" width="9" height="32" fill="#2a3cc8"/></g>
+            </svg>
+          </span>
+        </div>
+        <div class="gutter r">
+          <span class="piece" style="top:120px;right:46px;width:90px;height:54px;background:#64f0c8;box-shadow:-6px 6px #e6287d,-12px 12px #2a3cc8"></span>
+          <span class="piece" style="top:250px;right:34px;width:64px;height:64px;background:#ff0033;box-shadow:5px 5px #12c8c8"></span>
+        </div>
+        <!-- 3-way RGB split title -->
+        <div class="caption" style="top:120px">
+          <span style="position:absolute;left:0;right:0;color:#ff0033;transform:translateX(-4px);opacity:.85">STAND BY</span>
+          <span style="position:absolute;left:0;right:0;color:#2a3cc8;transform:translateX(4px);opacity:.85">STAND BY</span>
+          <span style="position:relative">STAND BY</span>
+        </div>
+        <!-- heavy-tear colour wash band -->
+        <div class="burst" style="top:210px;background:linear-gradient(90deg,#ff003366,#2a3cc866,#64f0c866);height:64px"></div>
+        <span class="piece tape alert" style="top:20px;right:40px;transform:rotate(3deg)">SIGNAL LOST</span>
+        <div class="column">
+          <h4>Immersive · heavy burst</h4>
+          <p>The screen where his face should be unrolled a <span class="ann">channel</span> he had not chosen, flat colour stacked in hard-edged blocks.</p>
+          <p>Red over blue over green, each a frame out of register, the whole broadcast tearing sideways and then, abruptly, still.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+    </div>
+
+    <!-- ===================== C · THE COLLAGE GROWS UP ===================== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction C</b><span>The Collage Grows Up</span>
+        <small>Scale and composition. Hero-scale montage anchored to the corners: the TV-head figure, the screaming profile, a poster-sized hand. Driven by chapter zones.</small>
+        <div class="inks"><i style="background:#183030"></i><i style="background:#301824"></i><i style="background:#12c8c8"></i><i style="background:#e6287d"></i></div>
+      </div>
+      <div class="stage">
+        <div class="scan"></div>
+        <!-- hero montage: big halftone shapes, corner-anchored, low opacity behind -->
+        <div class="gutter l">
+          <!-- big engraved hand reaching up -->
+          <span class="piece sticker" style="top:200px;left:-6px;--dot:#12c8c8;opacity:.96">
+            <svg width="150" height="150" viewBox="0 0 120 120" aria-hidden>
+              <g fill="#183030" stroke="#12c8c8" stroke-width="3">
+                <rect x="50" y="10" width="14" height="46" rx="7"/><rect x="34" y="12" width="13" height="40" rx="6"/><rect x="66" y="12" width="13" height="40" rx="6"/>
+                <rect x="30" y="46" width="60" height="44" rx="16"/></g>
+            </svg>
+          </span>
+        </div>
+        <div class="gutter r">
+          <!-- screaming profile face, hero scale -->
+          <span class="piece sticker" style="top:-10px;right:-14px;--dot:#e6287d;opacity:.96">
+            <svg width="150" height="150" viewBox="0 0 120 120" aria-hidden>
+              <path d="M30 8 Q96 6 96 56 Q96 104 40 112 Q70 88 60 60 Q52 36 30 8 Z" fill="#301824" stroke="#e6287d" stroke-width="3"/>
+              <path d="M74 44 Q92 40 92 60 Q92 82 70 84 Q58 84 60 70 Q72 70 72 58 Q72 48 74 44 Z" fill="#f0ede3"/>
+              <g fill="#301824"><rect x="72" y="58" width="4" height="9"/><rect x="78" y="58" width="4" height="9"/><rect x="84" y="58" width="4" height="9"/></g>
+              <ellipse cx="60" cy="34" rx="7" ry="4" fill="#f0ede3"/><circle cx="60" cy="34" r="2.4" fill="#301824"/>
+            </svg>
+          </span>
+        </div>
+        <!-- the man-with-TV-head, centre-ish but clamped to the lower frame, behind -->
+        <span class="piece" style="bottom:-8px;left:50%;transform:translateX(-50%);opacity:.5">
+          <svg width="150" height="130" viewBox="0 0 120 120" aria-hidden>
+            <g fill="#183030" stroke="#12c8c8" stroke-width="2.5">
+              <rect x="40" y="2" width="42" height="34" rx="4"/><rect x="34" y="40" width="54" height="40" rx="10"/>
+              <rect x="30" y="80" width="20" height="36" rx="8" transform="rotate(14 40 98)"/><rect x="72" y="80" width="20" height="36" rx="8" transform="rotate(-14 82 98)"/></g>
+            <g><rect x="46" y="8" width="30" height="22" fill="#101018"/>
+              <path d="M48 26 Q58 14 68 24 Q74 10 74 20" fill="none" stroke="#e6287d" stroke-width="3"/>
+              <rect x="50" y="11" width="6" height="6" fill="#64f0c8"/><rect x="62" y="18" width="6" height="6" fill="#ff0033"/></g>
+          </svg>
+        </span>
+        <span class="piece tape ink" style="top:22px;left:20px;transform:rotate(-2deg)">PLEASE STAND BY</span>
+        <div class="column">
+          <h4>Immersive · hero montage</h4>
+          <p>Above the <span class="ann">Faraday</span> cage the figures hung where the collage pinned them, too big to be décor and too still to be alive.</p>
+          <p>A hand reaching. A mouth open on a word the feed had muted. A man whose head was a screen, falling very slowly past the edge of the page.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+    </div>
+
+    <!-- ===================== D · SPECTRAL SIGNAL ===================== -->
+    <div class="cell">
+      <div class="bar">
+        <b>Direction D</b><span>Spectral Signal</span>
+        <small>Colour in the pure signal. The red/cyan split fans into a prismatic fringe; each visit seeds one dominant interference hue. Objects unchanged.</small>
+        <div class="inks"><i style="background:#ff0033"></i><i style="background:#f0a030"></i><i style="background:#64f0c8"></i><i style="background:#12c8c8"></i><i style="background:#2a3cc8"></i><i style="background:#e6287d"></i></div>
+      </div>
+      <div class="stage" id="stageD">
+        <div class="scan"></div>
+        <!-- spectral tear bands -->
+        <div class="piece" style="top:90px;left:-2%;right:-2%;height:10px;background:linear-gradient(90deg,#ff0033,#f0a030,#64f0c8,#12c8c8,#2a3cc8,#e6287d);opacity:.5;mix-blend-mode:screen"></div>
+        <div class="piece" style="top:300px;left:-2%;right:-2%;height:6px;background:linear-gradient(90deg,#e6287d,#2a3cc8,#12c8c8,#64f0c8,#f0a030,#ff0033);opacity:.4;mix-blend-mode:screen"></div>
+        <!-- monochrome stickers (unchanged library) + spectral edge fringe -->
+        <div class="gutter l">
+          <span class="piece sticker flick" style="top:50px;left:40px;--dot:#17150f">
+            <svg width="84" height="52" viewBox="0 0 120 72" aria-hidden>
+              <path d="M8 36 Q60 12 112 36 Q60 60 8 36 Z" fill="#f0ede3" stroke="#17150f" stroke-width="4"/>
+              <circle cx="60" cy="36" r="9" fill="#17150f"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#ff0033" stroke-width="1.4" transform="translate(-1.6,0)"/>
+              <circle cx="60" cy="36" r="9" fill="none" stroke="#12c8c8" stroke-width="1.4" transform="translate(1.6,0)"/>
+            </svg>
+          </span>
+          <span class="piece sticker" style="top:200px;left:30px;--dot:#17150f">
+            <svg width="68" height="44" viewBox="0 0 120 72" aria-hidden>
+              <rect x="10" y="14" width="100" height="44" rx="18" fill="#f0ede3" stroke="#17150f" stroke-width="4"/>
+              <polyline points="20,36 40,36 48,18 56,54 64,30 72,36 100,36" fill="none" stroke="#17150f" stroke-width="3.4" stroke-linejoin="round"/>
+            </svg>
+          </span>
+        </div>
+        <div class="gutter r">
+          <span class="piece sticker" style="top:120px;right:36px;--dot:#17150f">
+            <svg width="60" height="60" viewBox="0 0 120 72" aria-hidden>
+              <rect x="26" y="4" width="68" height="64" rx="12" fill="#f0ede3" stroke="#17150f" stroke-width="4"/>
+              <circle cx="60" cy="28" r="18" fill="#17150f"/><rect x="50" y="40" width="20" height="13" rx="4" fill="#17150f"/>
+              <circle cx="53" cy="25" r="4.6" fill="#f0ede3"/><circle cx="67" cy="25" r="4.6" fill="#f0ede3"/>
+            </svg>
+          </span>
+          <span class="piece sticker flick" style="top:260px;right:48px;--dot:#17150f">
+            <svg width="70" height="46" viewBox="0 0 120 72" aria-hidden>
+              <circle cx="60" cy="36" r="30" fill="#f0ede3" stroke="#17150f" stroke-width="4"/>
+              <g stroke="#17150f" stroke-width="3" fill="none"><circle cx="60" cy="36" r="17"/><path d="M60 10 V18 M60 54 V62 M34 36 H42 M78 36 H86"/></g>
+            </svg>
+          </span>
+        </div>
+        <!-- per-visit hue wash -->
+        <div class="burst" style="top:150px;height:120px;background:radial-gradient(60% 100% at 30% 50%,#e6287d33,transparent);mix-blend-mode:screen"></div>
+        <span class="piece tape ink" style="bottom:24px;left:22px;transform:rotate(-2deg)">NO CARRIER</span>
+        <div class="column">
+          <h4>Immersive · this visit runs magenta</h4>
+          <p>The split in the air had more colours than two. It fanned, the way oil fans on water, and settled a <span class="ann">hue</span> over the whole room.</p>
+          <p>Tomorrow it would be a different colour. The stickers did not change. Only the light leaking between them did.</p>
+        </div>
+        <div class="bezel"></div>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <b>How each maps to the code.</b>
+    <b>A · Spot-Ink</b> — one seeded ink per sticker in <code>cutout-art.tsx</code> + the semantic library; an oil-slick gradient on the eye family. Touches the pattern fill + a new <code>ink</code> field in <code>CutoutSpec</code>. Lowest risk, most faithful, both themes. ·
+    <b>B · Broadcast</b> — new burst recipes in <code>glitch.ts</code> + CSS: datamosh blocks, 3-way split, SMPTE strips. Loudest; stays burst-brief, reduced-motion + Faraday gated. ·
+    <b>C · Grows Up</b> — hero-scale families + a corner-anchored montage slot; best driven by the <b>semantic</b> manifest (chapter zones). Biggest departure; legibility rests on the clamp. ·
+    <b>D · Spectral</b> — chroma-split becomes a spectral fringe + a per-visit <code>--hue</code> seed in <code>glitch.ts</code>. Objects untouched; cheapest colour win. <br>
+    <b>They compose.</b> A+D is the calm, faithful pairing (coloured stickers, spectral signal, no new objects). B+C is the maximalist one (loud broadcast + hero montage). Pick one to prototype into the real layer, or a graft.
+  </footer>
+
+  <script>
+    const d = document.getElementById('btn-dark'), l = document.getElementById('btn-light');
+    d.onclick = () => { document.body.classList.remove('light'); d.setAttribute('aria-pressed','true'); l.setAttribute('aria-pressed','false'); };
+    l.onclick = () => { document.body.classList.add('light'); l.setAttribute('aria-pressed','true'); d.setAttribute('aria-pressed','false'); };
+  </script>
+</body>
+</html>

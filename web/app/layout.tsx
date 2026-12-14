@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Literata, Geist, Geist_Mono, Share_Tech_Mono, JetBrains_Mono } from "next/font/google";
+import { Literata, Geist, Geist_Mono, Share_Tech_Mono, JetBrains_Mono, Silkscreen } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { story } from "@/story.config";
@@ -10,6 +10,8 @@ const mono = Geist_Mono({ variable: "--font-mono", subsets: ["latin"], display: 
 // Terminal face for the Immersive HUD / boot; code face for the decode bits.
 const term = Share_Tech_Mono({ variable: "--font-term", subsets: ["latin"], weight: "400", display: "swap" });
 const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"], display: "swap" });
+// Pixel face for the interference layer's stamps + margin glyphs.
+const pixel = Silkscreen({ variable: "--font-pixel", subsets: ["latin"], weight: "400", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL(story.url),
@@ -83,7 +85,7 @@ export default function RootLayout({
       data-palette="neutral"
       data-font="serif"
       data-width="normal"
-      className={`${serif.variable} ${sans.variable} ${mono.variable} ${term.variable} ${code.variable}`}
+      className={`${serif.variable} ${sans.variable} ${mono.variable} ${term.variable} ${code.variable} ${pixel.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />

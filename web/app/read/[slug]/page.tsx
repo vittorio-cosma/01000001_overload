@@ -5,6 +5,7 @@ import { excerpt, getChapter, getChapters, getChapterSlugs } from "@/lib/chapter
 import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
+import { GlitchLayer } from "@/components/glitch-layer";
 
 export function generateStaticParams() {
   return getChapterSlugs().map((slug) => ({ slug }));
@@ -67,13 +68,14 @@ export default async function ChapterPage({
         prev={prev ? { slug: prev.slug, title: prev.title } : null}
         next={next ? { slug: next.slug, title: next.title } : null}
       />
+      <GlitchLayer slug={slug} />
 
       <main className="reader" id="main">
         <p className="kicker">
           Chapter {chapter.order}
           {chapter.code ? ` · ${chapter.code}` : ""}
         </p>
-        <h1>{chapter.title}</h1>
+        <h1 data-glitch-text={chapter.title}>{chapter.title}</h1>
         <div className="hr" />
         <article className="prose">
           <Manuscript source={body} annotate />
