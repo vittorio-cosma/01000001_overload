@@ -6,13 +6,14 @@ import {
   BURST_MS,
   GLYPHS,
   STAMPS,
+  catOf,
   inZone,
   makeScatter,
   mulberry32,
   pickEnter,
   pickExit,
   pickRecipe,
-  pickSticker,
+  pickUnique,
   rollCarrier,
   rollCutout,
   rollSibling,
@@ -159,7 +160,7 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     `calc(50% - var(--measure)/2 - ${reserve}px` +
     ` - var(--gf) * max(0px, 50vw - var(--measure)/2 - ${reserve}px - ${GUTTER_SPREAD_MARGIN}px))`;
   const style: React.CSSProperties &
-    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx" | "--gf", string> = {
+    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx" | "--gf" | "--spot", string> = {
     width: c.size,
     height: c.size * 0.6,
     top: `${c.top.toFixed(1)}vh`,
@@ -170,6 +171,10 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     "--adel": `${c.delay.toFixed(2)}s`,
     "--rw": `${c.wob.toFixed(1)}deg`,
     "--gf": `${(c.gf ?? 0).toFixed(3)}`,
+    // the seeded spot ink, handed to CSS so the palette can tint it a touch
+    // (the halftone dots follow the reader's colour — subtly). Unused by classic
+    // (B&W) stickers, which take the palette via .inkdot instead.
+    "--spot": c.ink ?? "#e6287d",
     // outward (toward the frame edge) — the slide churn variants ride this
     "--gx": `${c.side === "left" ? -46 : 46}px`,
     ...(c.home ? { translate: `${c.home.x.toFixed(1)}px ${c.home.y.toFixed(1)}px` } : {}),
@@ -178,10 +183,15 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
   // Ambient motion personality (random scatter only). still → sits (animation
   // off); bounce/flyer → the JS integrator owns their translate (animation off
   // too). Semantic motifs, FIG. plates and the Watcher carry no m-* class, so the
-  // base .gl-cutout gldrift sway still runs for them.
+  // base .gl-cutout gldrift sway still runs for them. While a sticker is churning
+  // (exiting/entering) the m-* class is dropped so its `animation:none` can never
+  // compete with the glout-/glin- entrance+exit — that animation owns the slot
+  // until the churn finishes (and the motion map excludes exiting/entering slots,
+  // so this matches the JS state exactly).
+  const churning = !!(c.exiting || c.enter);
   const cls =
     `gl-cutout${c.hero ? " hero" : ""}${c.foil ? " foil" : ""}` +
-    `${c.motion ? ` m-${c.motion}` : ""}` +
+    `${c.motion && !churning ? ` m-${c.motion}` : ""}` +
     `${c.gone ? " gone" : ""}${c.born ? " slap" : ""}` +
     `${c.exiting ? ` glout-${c.exiting}` : ""}${c.enter ? ` glin-${c.enter}` : ""}`;
   return (
@@ -212,7 +222,7 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
               {c.ink ? (
                 <circle cx="3" cy="3" r={c.dot.toFixed(2)} className="spotdot" fill={c.ink} />
               ) : (
-                <circle cx="3" cy="3" r={c.dot.toFixed(2)} fill={INK} opacity=".55" />
+                <circle cx="3" cy="3" r={c.dot.toFixed(2)} className="inkdot" fill={INK} opacity=".55" />
               )}
             </pattern>
           )}
@@ -397,6 +407,19 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     timersRef.current.add(t);
   }, []);
 
+  /** The motif categories currently on screen (one-per-screen rule). Every fresh
+      roll — churn-in, reaction refill, jolt swap, flyer recycle — picks a family
+      none of these holds, so no two of a kind ever show at once and the Watcher
+      stays the only eye. `except` is the slot being refilled (its old category
+      doesn't block its own replacement). Reads the ref, so it's stable. */
+  const takenCats = useCallback((except: number): Set<string> => {
+    const s = new Set<string>();
+    scatterRef.current?.cutouts.forEach((c, i) => {
+      if (i !== except && !c.gone) s.add(catOf(c));
+    });
+    return s;
+  }, []);
+
   /** Jolt flash + swap in a fresh design (same spot — the gutters stay calm).
       The re-roll reads the reading position, so swaps pull in-zone motifs and
       heat-pooled inks. A FIG. plate keeps its hanging (geometry + caption
@@ -407,7 +430,9 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       el.classList.add("jolt");
       after(300, () => {
         const rng = rngRef.current;
-        const p = forced ?? pickSticker(rng, sem, prog());
+        // a non-forced swap keeps one-per-screen; a forced cameo (the Anchor on a
+        // heavy tear) is deliberate and skips the dedup.
+        const p = forced ?? pickUnique(rng, sem, prog(), takenCats(idx));
         const next = rollCutout(rng, p, prog());
         setScatter((prev) =>
           patchCutout(prev, idx, (c) => ({
@@ -426,7 +451,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       });
       after(660, () => el.classList.remove("jolt"));
     },
-    [after, sem],
+    [after, sem, takenCats],
   );
 
   /** The one ambient integrator. A single rAF loop drives every element in the
@@ -516,7 +541,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
           const lrng = lifeRngRef.current;
           after(1400 + Math.floor(lrng() * 3600), () => {
             const r2 = lifeRngRef.current;
-            const fresh = { ...rollCutout(r2, pickSticker(r2, sem, prog()), prog()), enter: pickEnter(r2) };
+            const pk = pickUnique(r2, sem, prog(), takenCats(idx));
+            const fresh = { ...rollCutout(r2, pk, prog()), enter: pickEnter(r2) };
             setScatter((p) => patchCutout(p, idx, () => fresh));
             after(ENTER_MS, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, enter: undefined }))));
           });
@@ -526,7 +552,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (m.size) physRef.current = requestAnimationFrame(run);
     };
     physRef.current = requestAnimationFrame(run);
-  }, [after, sem]);
+  }, [after, sem, takenCats]);
 
   /** Keep the motion map in step with the scatter: register every eligible
       bounce / flyer slot, drop ones that churned out, became still, were dragged
@@ -645,15 +671,17 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       });
       after(20000 + Math.floor(rng() * 40000), () => {
         const r2 = rngRef.current;
-        const fresh = { ...rollCutout(r2, pickSticker(r2, sem, prog()), prog()), born: true };
+        const fresh = { ...rollCutout(r2, pickUnique(r2, sem, prog(), takenCats(idx)), prog()), born: true };
         setScatter((p) => patchCutout(p, idx, () => fresh));
         after(700, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, born: false }))));
       });
     } else if (r < 0.67) {
-      // multiply — a smaller sibling slaps down nearby (two extras max/visit)
+      // multiply — a smaller sibling slaps down nearby (two extras max/visit).
+      // The sibling takes a family nothing on screen already has (one-per-screen);
+      // the Ad-Ant's own multiply, above, is the one deliberate same-kind exception.
       if (extrasRef.current >= 2) return joltSwap(el, idx);
       extrasRef.current += 1;
-      const sib = { ...rollSibling(rng, spec, pickSticker(rng, sem, prog()), prog()), born: true };
+      const sib = { ...rollSibling(rng, spec, pickUnique(rng, sem, prog(), takenCats(-1)), prog()), born: true };
       setScatter((p) => (p ? { ...p, cutouts: [...p.cutouts, sib] } : p));
       after(700, () =>
         setScatter((p) => (p ? { ...p, cutouts: p.cutouts.map((c) => (c.born ? { ...c, born: false } : c)) } : p)),
@@ -747,9 +775,10 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   /** A fresh paste drops into a slot with a varied entrance. */
   const refill = (idx: number, enter: EnterKind) => {
     const rng = rngRef.current;
-    const fresh = { ...rollCutout(rng, pickSticker(rng, sem, prog()), prog()), enter };
-    setScatter((p) => patchCutout(p, idx, () => fresh));
-    after(ENTER_MS, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, enter: undefined }))));
+    const p = pickUnique(rng, sem, prog(), takenCats(idx));
+    const fresh = { ...rollCutout(rng, p, prog()), enter };
+    setScatter((pr) => patchCutout(pr, idx, () => fresh));
+    after(ENTER_MS, () => setScatter((pr) => patchCutout(pr, idx, (c) => ({ ...c, enter: undefined }))));
   };
 
   /** Under reduced-motion the lively reactions collapse to an instant swap (or
@@ -757,7 +786,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   const reducedReact = (idx: number) => {
     const rng = rngRef.current;
     if (rng() >= 0.55) return;
-    const fresh = rollCutout(rng, pickSticker(rng, sem, prog()), prog());
+    const fresh = rollCutout(rng, pickUnique(rng, sem, prog(), takenCats(idx)), prog());
     setScatter((p) =>
       patchCutout(p, idx, (c) => ({ ...fresh, side: c.side, top: c.top, home: c.home, placed: c.placed })),
     );
@@ -1227,7 +1256,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
         setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, exiting: exit })));
         after(EXIT_MS, () => {
           const enter = pickEnter(lrng);
-          const fresh = { ...rollCutout(lrng, pickSticker(lrng, sem, prog()), prog()), enter };
+          const pk = pickUnique(lrng, sem, prog(), takenCats(victim));
+          const fresh = { ...rollCutout(lrng, pk, prog()), enter };
           setScatter((p) => patchCutout(p, victim, () => fresh));
           after(ENTER_MS, () => setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, enter: undefined }))));
         });
@@ -1322,7 +1352,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       flickEl?.classList.remove("gl-flick");
       cleanBase();
     };
-  }, [variant, sem, joltSwap, after, reconcileMotion]);
+  }, [variant, sem, joltSwap, after, reconcileMotion, takenCats]);
 
   // Keep the ambient motion map reconciled with the scatter after every commit —
   // churn-ins, reaction refills and flyer recycles all surface here. reconcileMotion

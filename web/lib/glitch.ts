@@ -291,6 +291,33 @@ export function rollCutout(rng: Rng, picked?: StickerPick, progress = 0): Cutout
   };
 }
 
+/** The motif "category" for the one-per-screen rule (the author's: never two of
+    the same kind on screen at once). The open eye, the shut eye and the Watcher
+    all read as one "eye", so the Watcher — the iris that tracks the pointer — is
+    the only eye you ever see at a time. Works on a StickerPick or a CutoutSpec. */
+export function catOf(c: { kind: number; sem?: boolean; watcher?: boolean }): string {
+  if (c.watcher) return "eye";
+  if (c.sem) return `s${c.kind}`;
+  return c.kind === 0 || c.kind === 1 ? "eye" : `l${c.kind}`;
+}
+
+/** Pick a sticker whose category isn't already on screen — the one-per-screen
+    rule. Re-rolls the pick (bounded) until it lands a fresh category, falling
+    back to the last roll if every try collides (never happens at the 1–5 live
+    budget vs. 28 families). Draws from the same seeded stream as pickSticker, so
+    seed purity holds (Math.random lives only in rollSeed). */
+export function pickUnique(
+  rng: Rng,
+  sem: ChapterSemantics | null,
+  progress: number,
+  taken: ReadonlySet<string>,
+  tries = 8,
+): StickerPick {
+  let p = pickSticker(rng, sem, progress);
+  for (let k = 0; k < tries && taken.has(catOf(p)); k++) p = pickSticker(rng, sem, progress);
+  return p;
+}
+
 /** Broadcast-strip copy — the register of a feed that wants you calm. HUD text, not canon prose. */
 export const TAPES = [
   "PLEASE STAND BY",
@@ -376,15 +403,24 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  // The on-screen random-sticker budget is a seeded 1–5 (C1) for both variants;
-  // the scroll churn keeps the live count breathing inside that range (D5).
+  // One motif family per screen (the author's rule): the Watcher owns the "eye"
+  // category (reserved below), so the random roll + the plates each take a
+  // category nothing else on screen has (pickUnique). The on-screen random-sticker
+  // budget is a seeded 1–5 (C1) for both variants; the scroll churn keeps the live
+  // count breathing inside that range (D5), deduped the same way.
+  const taken = new Set<string>(["eye"]); // the Watcher, always added below, holds it
   const nC = 1 + Math.floor(rng() * 5);
-  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress), progress));
+  for (let i = 0; i < nC; i++) {
+    const p = pickUnique(rng, sem, progress, taken);
+    taken.add(catOf(p));
+    cutouts.push(rollCutout(rng, p, progress));
+  }
   // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
   // field guide. Chapters only; CSS keeps them for wide screens.
   const nP = variant === "reader" ? (rng() < 0.7 ? 1 : 2) : 0;
   for (let i = 0; i < nP; i++) {
-    const p = pickSticker(rng, sem, progress);
+    const p = pickUnique(rng, sem, progress, taken);
+    taken.add(catOf(p));
     cutouts.push({
       ...rollCutout(rng, p, progress),
       hero: true,
