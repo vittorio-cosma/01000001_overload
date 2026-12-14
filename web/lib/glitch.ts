@@ -17,6 +17,15 @@
  * In a chapter the rolls keep a loose grip on the prose: the chapter manifest
  * (lib/semantics.ts) zones motifs and tape lines to reading progress, and
  * whatever is in zone takes most picks — the rest stays generic noise.
+ *
+ * COLOUR (design/glitch-expansion-directions.md, all four directions merged):
+ * the source frame's neon stabs arrive as seeded spot inks on the halftone
+ * paper, pooled by HEAT — the cognitive-load tier of the reading position —
+ * so the collage prints cool while the gauge is NOMINAL and runs hot at
+ * OVERLOAD. One CARRIER hue is rolled per visit (the signal the whole visit
+ * rides on); a few stickers get holo-foil paper; a chapter hangs one or two
+ * captioned FIG. plates; and the Watcher — the mascot eye — is always
+ * somewhere, iris on the pointer.
  */
 
 import type { ChapterSemantics } from "./semantics";
@@ -42,6 +51,40 @@ const pick = <T,>(rng: Rng, xs: readonly T[]): T => xs[Math.floor(rng() * xs.len
 const between = (rng: Rng, lo: number, hi: number) => lo + rng() * (hi - lo);
 
 export type Variant = "reader" | "landing";
+
+/* ---- heat: the cognitive-load tier of a reading position ----
+   Mirrors the gauge maths in reader-chrome.tsx (lv ≈ 20 + progress·68;
+   NOMINAL ≤52 < ELEVATED ≤74 < OVERLOAD). The chrome owns the live DOM
+   attribute (data-heat); this pure twin lets the rolls read the same clock. */
+export type Heat = 0 | 1 | 2;
+export function heatOf(progress: number): Heat {
+  const lv = 20 + progress * 68;
+  return lv > 74 ? 2 : lv > 52 ? 1 : 0;
+}
+
+/** The source frame's neon stabs, pooled by heat: cool inks while the gauge
+    is NOMINAL, warm from ELEVATED, hot at OVERLOAD (red twice — it leads). */
+const SPOT_INKS: readonly (readonly string[])[] = [
+  ["#12c8c8", "#64f0c8", "#2a3cc8"],
+  ["#12c8c8", "#64f0c8", "#f0a030", "#e6287d"],
+  ["#f0a030", "#e6287d", "#ff0033", "#ff0033"],
+];
+
+/** Spot-colour a sticker's halftone ink — or leave it classic B&W print. */
+export function rollSpot(rng: Rng, progress: number): string | undefined {
+  if (rng() < 0.42) return undefined;
+  return pick(rng, SPOT_INKS[heatOf(progress)]);
+}
+
+/** Per-visit carrier — the one hue this visit's signal rides on. The engine
+    sets it as data-carrier on <html>; globals.css maps the name to its hex
+    (and folds it back to the palette accent under the cb palettes); the HUD
+    reports it as CARRIER λ. */
+export const CARRIERS = ["RED", "ORANGE", "MINT", "CYAN", "ROYAL", "MAGENTA"] as const;
+export type Carrier = (typeof CARRIERS)[number];
+export function rollCarrier(rng: Rng): Carrier {
+  return pick(rng, CARRIERS);
+}
 
 /** Margin scatter — bitmap glyphs in the gutters outside the measure. */
 export type GlyphSpec = {
@@ -69,6 +112,11 @@ export type CutoutSpec = {
   dur: number; // s — one drift leg
   delay: number; // s (negative: starts mid-leg so the fleet never moves in step)
   wob: number; // deg of rotation wobble across a leg
+  ink?: string; // spot-colour halftone ink (heat-pooled) — undefined = classic B&W print
+  foil?: boolean; // holo-foil paper: the dots cycle three inks under a slow shimmer
+  hero?: boolean; // a FIG. plate — the collage grown up to exhibit scale
+  cap?: string; // the plate's caption strip (FIG. 01 · METRO)
+  watcher?: boolean; // the mascot eye — iris tracks the pointer, never swapped out
   /* runtime fields set by the pointer engine (glitch-layer.tsx), never rolled */
   home?: { x: number; y: number }; // px offset from the seeded base after the reader drags it
   gone?: boolean; // peeled off — hidden until its respawn timer replaces it
@@ -90,10 +138,15 @@ export type TapeSpec = {
 
 export type Scatter = { glyphs: GlyphSpec[]; cutouts: CutoutSpec[]; tapes: TapeSpec[] };
 
-export const GLYPHS = ["▲", "▼", "■", "▞", "▚", "╳", "01000001", "0100", "◤", "▙"] as const;
+/** "A" is the decoded register (01000001 → A); "+" is a registration cross. */
+export const GLYPHS = ["▲", "▼", "■", "▞", "▚", "╳", "01000001", "0100", "◤", "▙", "A", "+"] as const;
 
 /** Keep in sync with FAMILIES.length in components/cutout-art.tsx. */
-export const MOTIF_POOL = 27;
+export const MOTIF_POOL = 28;
+
+/** The broadcast anchor (TV-head) — heavy tears like to cameo it. Keep in
+    sync with its index in components/cutout-art.tsx. */
+export const ANCHOR_KIND = 27;
 
 /** Eyes headline the collage; the rest of the library shares the remainder. */
 function pickKind(rng: Rng): number {
@@ -108,7 +161,7 @@ export function inZone(zones: readonly Zone[], progress: number): boolean {
   return zones.some(([a, b]) => progress >= a && progress <= b);
 }
 type Zone = readonly [number, number];
-export type StickerPick = { kind: number; sem: boolean };
+export type StickerPick = { kind: number; sem: boolean; key?: string };
 
 /**
  * Pick a sticker design. When the chapter declares motifs for this stretch of
@@ -123,15 +176,16 @@ export function pickSticker(rng: Rng, sem: ChapterSemantics | null, progress: nu
       let r = rng() * live.reduce((s, m) => s + m.weight, 0);
       for (const m of live) {
         r -= m.weight;
-        if (r <= 0) return { kind: m.kind, sem: true };
+        if (r <= 0) return { kind: m.kind, sem: true, key: m.key };
       }
-      return { kind: live[live.length - 1].kind, sem: true };
+      const last = live[live.length - 1];
+      return { kind: last.kind, sem: true, key: last.key };
     }
   }
   return { kind: pickKind(rng), sem: false };
 }
 
-export function rollCutout(rng: Rng, picked?: StickerPick): CutoutSpec {
+export function rollCutout(rng: Rng, picked?: StickerPick, progress = 0): CutoutSpec {
   const p = picked ?? { kind: pickKind(rng), sem: false };
   return {
     kind: p.kind,
@@ -147,6 +201,8 @@ export function rollCutout(rng: Rng, picked?: StickerPick): CutoutSpec {
     dur: between(rng, 7, 15),
     delay: -between(rng, 0, 12),
     wob: between(rng, -5, 5),
+    ink: rollSpot(rng, progress),
+    foil: rng() < 0.05,
   };
 }
 
@@ -197,8 +253,8 @@ export function rollTape(rng: Rng, flash: boolean, extra?: readonly string[]): T
 }
 
 /** A smaller sticker pasted next to its parent — the "multiply" poke reaction. */
-export function rollSibling(rng: Rng, parent: CutoutSpec, picked?: StickerPick): CutoutSpec {
-  const c = rollCutout(rng, picked);
+export function rollSibling(rng: Rng, parent: CutoutSpec, picked?: StickerPick, progress = 0): CutoutSpec {
+  const c = rollCutout(rng, picked, progress);
   return {
     ...c,
     side: parent.side,
@@ -233,7 +289,29 @@ export function makeScatter(
   }
   const cutouts: CutoutSpec[] = [];
   const nC = variant === "landing" ? 9 : 7;
-  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress)));
+  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress), progress));
+  // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
+  // field guide. Chapters only; CSS keeps them for wide screens.
+  const nP = variant === "reader" ? (rng() < 0.7 ? 1 : 2) : 0;
+  for (let i = 0; i < nP; i++) {
+    const p = pickSticker(rng, sem, progress);
+    cutouts.push({
+      ...rollCutout(rng, p, progress),
+      hero: true,
+      size: between(rng, 150, 235),
+      top: between(rng, 12, 62),
+      ampx: between(rng, 6, 14),
+      dur: between(rng, 12, 20),
+      cap: `FIG. ${String(i + 1).padStart(2, "0")}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`,
+    });
+  }
+  // The Watcher — the mascot eye, always somewhere, iris on the pointer.
+  cutouts.push({
+    ...rollCutout(rng, { kind: 0, sem: false }, progress),
+    watcher: true,
+    foil: false,
+    size: between(rng, 72, 112),
+  });
   const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, progress)).map((t) => t.text) : undefined;
   const tapes: TapeSpec[] = [];
   const nT = variant === "landing" ? 4 : 3;
@@ -259,4 +337,5 @@ export const STAMPS = [
   "PACKET LOSS",
   "SIGNAL REACQUIRED",
   "FEED INTEGRITY 61%",
+  "CARRIER LOST",
 ] as const;

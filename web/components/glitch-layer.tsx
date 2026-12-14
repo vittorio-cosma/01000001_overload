@@ -2,6 +2,7 @@
 
 import { useCallback, useEffect, useRef, useState } from "react";
 import {
+  ANCHOR_KIND,
   BURST_MS,
   GLYPHS,
   STAMPS,
@@ -10,6 +11,7 @@ import {
   mulberry32,
   pickRecipe,
   pickSticker,
+  rollCarrier,
   rollCutout,
   rollSibling,
   rollSeed,
@@ -19,11 +21,12 @@ import {
   type Recipe,
   type Rng,
   type Scatter,
+  type StickerPick,
   type TapeSpec,
   type Variant,
 } from "@/lib/glitch";
 import { SEMANTICS, type ChapterSemantics } from "@/lib/semantics";
-import { CutoutArt, INK, PAPER } from "@/components/cutout-art";
+import { CutoutArt, INK, PAPER, WatcherArt } from "@/components/cutout-art";
 import { SemanticArt } from "@/components/semantic-art";
 
 /**
@@ -65,6 +68,18 @@ import { SemanticArt } from "@/components/semantic-art";
  * Triggers: AMBIENT (seeded schedule, leaning in once the Cognitive Load
  * gauge runs hot), SEEDED (the scatter above), STORY (an in-world alert
  * entering the viewport can tear the feed), POINTER (the reactions above).
+ *
+ * COLOUR (all four expansion directions, merged — see
+ * design/glitch-expansion-directions.md §7): stickers print with heat-pooled
+ * spot inks on the halftone dots (A); a per-visit CARRIER hue rides on
+ * <html data-carrier> and the alert tapes + datamosh blocks take it (D);
+ * bursts land flat datamosh blocks and the chroma split widens with
+ * <html data-heat> (B, set by the chrome's gauge); one or two captioned FIG.
+ * plates hang in the gutters at exhibit scale (C). Mascots: the Watcher (eye,
+ * iris on the pointer, winks on a click, never swapped), the Ad-Ant (sem kind
+ * 8 — multiplies when poked, a heavy tear can flatten one), the Anchor
+ * (library kind 27 — heavy tears like to cameo it), and the decoded A in the
+ * glyph pool.
  *
  * Guard rails: the engine never fires bursts in Faraday or under
  * reduced-motion (the still set dressing survives reduced-motion; CSS strips
@@ -116,20 +131,50 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     ...(c.home ? { translate: `${c.home.x.toFixed(1)}px ${c.home.y.toFixed(1)}px` } : {}),
     ...(c.side === "left" ? { left: edge } : { right: edge }),
   };
-  const cls = `gl-cutout${c.gone ? " gone" : ""}${c.born ? " slap" : ""}`;
+  const cls =
+    `gl-cutout${c.hero ? " hero" : ""}${c.foil ? " foil" : ""}` +
+    `${c.gone ? " gone" : ""}${c.born ? " slap" : ""}`;
   return (
-    <span className={cls} style={style} data-gl-cutout={i}>
+    <span
+      className={cls}
+      style={style}
+      data-gl-cutout={i}
+      {...(c.watcher ? { "data-watcher": "" } : {})}
+      {...(c.sem && c.kind === 8 ? { "data-ant": "" } : {})}
+    >
       <svg viewBox="0 0 120 72" width="100%" height="100%" aria-hidden>
         <defs>
           {/* paper + dots: the sticker stays paper-white in both themes, like
-              a physical cutout pasted over the page */}
-          <pattern id={pid} width="6" height="6" patternUnits="userSpaceOnUse">
-            <rect width="6" height="6" fill={PAPER} />
-            <circle cx="3" cy="3" r={c.dot.toFixed(2)} fill={INK} opacity=".55" />
-          </pattern>
+              a physical cutout pasted over the page. The dots are the print:
+              classic ink, one seeded spot ink (heat-pooled), or — foil paper —
+              three inks cycling under the CSS shimmer. */}
+          {c.foil ? (
+            <pattern id={pid} width="9" height="9" patternUnits="userSpaceOnUse">
+              <rect width="9" height="9" fill={PAPER} />
+              <circle cx="2" cy="2" r={(c.dot * 0.9).toFixed(2)} className="foildot" fill="#12c8c8" />
+              <circle cx="6.5" cy="4.5" r={(c.dot * 0.9).toFixed(2)} className="foildot" fill="#e6287d" />
+              <circle cx="3.5" cy="7" r={(c.dot * 0.9).toFixed(2)} className="foildot" fill="#f0a030" />
+            </pattern>
+          ) : (
+            <pattern id={pid} width="6" height="6" patternUnits="userSpaceOnUse">
+              <rect width="6" height="6" fill={PAPER} />
+              {c.ink ? (
+                <circle cx="3" cy="3" r={c.dot.toFixed(2)} className="spotdot" fill={c.ink} />
+              ) : (
+                <circle cx="3" cy="3" r={c.dot.toFixed(2)} fill={INK} opacity=".55" />
+              )}
+            </pattern>
+          )}
         </defs>
-        {c.sem ? <SemanticArt kind={c.kind} vs={c.vs} pid={pid} /> : <CutoutArt kind={c.kind} vs={c.vs} pid={pid} />}
+        {c.watcher && c.kind === 0 ? (
+          <WatcherArt vs={c.vs} pid={pid} />
+        ) : c.sem ? (
+          <SemanticArt kind={c.kind} vs={c.vs} pid={pid} />
+        ) : (
+          <CutoutArt kind={c.kind} vs={c.vs} pid={pid} />
+        )}
       </svg>
+      {c.cap && <i className="gl-cap">{c.cap}</i>}
     </span>
   );
 }
@@ -256,14 +301,31 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   }, []);
 
   /** Jolt flash + swap in a fresh design (same spot — the gutters stay calm).
-      The re-roll reads the reading position, so swaps pull in-zone motifs. */
+      The re-roll reads the reading position, so swaps pull in-zone motifs and
+      heat-pooled inks. A FIG. plate keeps its hanging (geometry + caption
+      number) and only changes what it exhibits. `forced` lets a burst cameo a
+      specific design (the Anchor). */
   const joltSwap = useCallback(
-    (el: HTMLElement, idx: number) => {
+    (el: HTMLElement, idx: number, forced?: StickerPick) => {
       el.classList.add("jolt");
       after(300, () => {
         const rng = rngRef.current;
-        const next = rollCutout(rng, pickSticker(rng, sem, prog()));
-        setScatter((p) => patchCutout(p, idx, (c) => ({ ...next, side: c.side, top: c.top, home: c.home })));
+        const p = forced ?? pickSticker(rng, sem, prog());
+        const next = rollCutout(rng, p, prog());
+        setScatter((prev) =>
+          patchCutout(prev, idx, (c) => ({
+            ...next,
+            side: c.side,
+            top: c.top,
+            home: c.home,
+            hero: c.hero,
+            size: c.hero ? c.size : next.size,
+            ampx: c.hero ? c.ampx : next.ampx,
+            cap: c.hero
+              ? `${(c.cap ?? "FIG. 01").split(" · ")[0]}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`
+              : undefined,
+          })),
+        );
       });
       after(660, () => el.classList.remove("jolt"));
     },
@@ -275,6 +337,24 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     const rng = rngRef.current;
     const spec = scatterRef.current?.cutouts[idx];
     if (!spec || spec.gone) return;
+    // The Watcher always winks — it is watching you back, not a lottery.
+    if (spec.watcher) {
+      setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, kind: 1 })));
+      after(1100, () =>
+        setScatter((p) => patchCutout(p, idx, (c) => (c.kind === 1 && !c.sem ? { ...c, kind: 0 } : c))),
+      );
+      return;
+    }
+    // The Ad-Ant answers in character: poke it and it usually multiplies.
+    if (spec.sem && spec.kind === 8 && extrasRef.current < 2 && rng() < 0.72) {
+      extrasRef.current += 1;
+      const sib = { ...rollSibling(rng, spec, { kind: 8, sem: true, key: "ant" }, prog()), born: true };
+      setScatter((p) => (p ? { ...p, cutouts: [...p.cutouts, sib] } : p));
+      after(700, () =>
+        setScatter((p) => (p ? { ...p, cutouts: p.cutouts.map((c) => (c.born ? { ...c, born: false } : c)) } : p)),
+      );
+      return;
+    }
     const r = rng();
     if (r < 0.4) {
       joltSwap(el, idx);
@@ -287,7 +367,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       });
       after(20000 + Math.floor(rng() * 40000), () => {
         const r2 = rngRef.current;
-        const fresh = { ...rollCutout(r2, pickSticker(r2, sem, prog())), born: true };
+        const fresh = { ...rollCutout(r2, pickSticker(r2, sem, prog()), prog()), born: true };
         setScatter((p) => patchCutout(p, idx, () => fresh));
         after(700, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, born: false }))));
       });
@@ -295,7 +375,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       // multiply — a smaller sibling slaps down nearby (two extras max/visit)
       if (extrasRef.current >= 2) return joltSwap(el, idx);
       extrasRef.current += 1;
-      const sib = { ...rollSibling(rng, spec, pickSticker(rng, sem, prog())), born: true };
+      const sib = { ...rollSibling(rng, spec, pickSticker(rng, sem, prog()), prog()), born: true };
       setScatter((p) => (p ? { ...p, cutouts: [...p.cutouts, sib] } : p));
       after(700, () =>
         setScatter((p) => (p ? { ...p, cutouts: p.cutouts.map((c) => (c.born ? { ...c, born: false } : c)) } : p)),
@@ -483,6 +563,9 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     const rng = mulberry32(rollSeed());
     rngRef.current = rng;
     reducedRef.current = window.matchMedia("(prefers-reduced-motion:reduce)").matches;
+    // The visit's carrier hue — globals.css maps the name to its hex; the HUD
+    // reports it (CARRIER λ). Colour only, so it stays on under reduced-motion.
+    document.documentElement.dataset.carrier = rollCarrier(rng);
     const pages =
       variant === "reader"
         ? Math.max(1, document.documentElement.scrollHeight / Math.max(1, window.innerHeight))
@@ -529,6 +612,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       burstRef.current = null;
       dragRef.current = null;
       tapeRef.current = null;
+      delete document.documentElement.dataset.carrier;
     };
 
     // Reduced-motion: still set dressing + scroll tracking, never a burst.
@@ -540,6 +624,27 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     let flickEl: HTMLElement | null = null;
     let lastBurst = 0;
 
+    // The Watcher's iris leans toward the pointer (motion only — under
+    // reduced-motion the eye just watches, straight ahead).
+    let irisRaf = 0;
+    const onIris = (e: MouseEvent) => {
+      if (irisRaf) return;
+      irisRaf = requestAnimationFrame(() => {
+        irisRaf = 0;
+        rootRef.current?.querySelectorAll<SVGGElement>(".gl-iris").forEach((g) => {
+          const svg = g.ownerSVGElement;
+          if (!svg) return;
+          const r = svg.getBoundingClientRect();
+          const dx = e.clientX - (r.left + r.width / 2);
+          const dy = e.clientY - (r.top + r.height / 2);
+          const m = Math.hypot(dx, dy) || 1;
+          const k = Math.min(7, m / 26);
+          g.style.transform = `translate(${((dx / m) * k).toFixed(1)}px,${((dy / m) * k * 0.6).toFixed(1)}px)`;
+        });
+      });
+    };
+    document.addEventListener("mousemove", onIris, { passive: true });
+
     const burst = (recipe: Recipe) => {
       // Mode can flip mid-session; CSS hides the layer in Faraday but don't
       // even set the attribute (it also styles the chrome + titles).
@@ -548,8 +653,31 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       // The tracking-error bands land somewhere new every time.
       rootRef.current?.style.setProperty("--gs1", `${Math.round(10 + rng() * 70)}vh`);
       rootRef.current?.style.setProperty("--gs2", `${Math.round(10 + rng() * 76)}vh`);
+      // …and so do the flat datamosh blocks (colours live in CSS: carrier + stabs).
+      const R = rootRef.current?.style;
+      if (R) {
+        for (let k = 1; k <= 3; k++) {
+          R.setProperty(`--mo${k}x`, `${Math.round(rng() * 90)}vw`);
+          R.setProperty(`--mo${k}y`, `${Math.round(4 + rng() * 88)}vh`);
+          R.setProperty(`--mo${k}w`, `${Math.round(30 + rng() * 150)}px`);
+          R.setProperty(`--mo${k}h`, `${Math.round(8 + rng() * 40)}px`);
+        }
+      }
       if (recipe === "heavy" && stampRef.current) {
         stampRef.current.textContent = STAMPS[Math.floor(rng() * STAMPS.length)];
+      }
+      if (recipe === "heavy") {
+        // A heavy tear can flatten an ad-ant — squashed under the static,
+        // then the flash of a later beat pastes a fresh design over it.
+        const ants = rootRef.current?.querySelectorAll<HTMLElement>("[data-gl-cutout][data-ant]:not(.gone):not(.held)");
+        if (ants?.length && rng() < 0.6) {
+          const ant = ants[Math.floor(rng() * ants.length)];
+          ant.classList.add("flat");
+          after(2600, () => {
+            ant.classList.remove("flat");
+            joltSwap(ant, Number(ant.dataset.glCutout));
+          });
+        }
       }
       if (recipe !== "micro") {
         // One charged word flickers — additive shadow on the existing .ann
@@ -565,12 +693,17 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
         }
       }
       // Jolt a sticker on most bursts; the flash covers a design swap, so the
-      // collage keeps turning over fresh pastes from the library.
+      // collage keeps turning over fresh pastes from the library. The Watcher
+      // is never swapped (it is the one constant), the flattened ant is busy,
+      // and a heavy tear likes to cameo the Anchor.
       if (recipe !== "micro" || rng() < 0.15) {
-        const pool = rootRef.current?.querySelectorAll<HTMLElement>("[data-gl-cutout]:not(.gone):not(.held)");
+        const pool = rootRef.current?.querySelectorAll<HTMLElement>(
+          "[data-gl-cutout]:not(.gone):not(.held):not([data-watcher]):not(.flat)",
+        );
         if (pool && pool.length) {
           const el = pool[Math.floor(rng() * pool.length)];
-          joltSwap(el, Number(el.dataset.glCutout));
+          const cameo = recipe === "heavy" && rng() < 0.3;
+          joltSwap(el, Number(el.dataset.glCutout), cameo ? { kind: ANCHOR_KIND, sem: false, key: "anchor" } : undefined);
         }
       }
       H.dataset.glitch = recipe;
@@ -619,11 +752,13 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (burstT) clearTimeout(burstT);
       if (nextT) clearTimeout(nextT);
       io?.disconnect();
+      document.removeEventListener("mousemove", onIris);
+      if (irisRaf) cancelAnimationFrame(irisRaf);
       delete H.dataset.glitch;
       flickEl?.classList.remove("gl-flick");
       cleanBase();
     };
-  }, [variant, sem, joltSwap]);
+  }, [variant, sem, joltSwap, after]);
 
   return (
     <div
@@ -640,6 +775,9 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       <div className="gl-noise" />
       <div className="gl-slice s1" />
       <div className="gl-slice s2" />
+      <div className="gl-mosh m1" />
+      <div className="gl-mosh m2" />
+      <div className="gl-mosh m3" />
       <span className="gl-stamp" ref={stampRef}>
         UPLINK DEGRADED
       </span>

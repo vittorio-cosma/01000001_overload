@@ -61,7 +61,35 @@ html:not([data-palette]){--bg:#f4f0e8;--bg2:#efe9dd;--ink:#211d18;--soft:#6b6557
   --ink-faint:color-mix(in srgb,var(--ink) 45%,transparent);
 
   --pixel:var(--font-pixel),var(--font-term),ui-monospace,monospace; /* interference stamps + margin glyphs */
+
+  /* interference colour system — the source frame's neon stabs
+     (design/glitch-expansion-directions.md). Three split channels for the
+     chroma tear; --gl-split widens with the cognitive-load heat; --gl-carrier
+     is the visit's hue, mapped from data-carrier below. */
+  --gl-r:#ff0033;
+  --gl-c:#12c8c8;
+  --gl-m:#e6287d;
+  --gl-split:1.5px;
+  --gl-carrier:#12c8c8;
 }
+
+/* HEAT — the cognitive-load gauge gates the colour (set as data-heat by the
+   chrome): the split widens and the spot inks print denser as the chapter
+   builds toward OVERLOAD. Colour only — nothing here moves. */
+html[data-heat="elevated"]{--gl-split:2.1px}
+html[data-heat="overload"]{--gl-split:3px}
+
+/* CARRIER — the per-visit hue the signal rides on (set as data-carrier by the
+   glitch engine; the HUD reports it as CARRIER λ). */
+html[data-carrier="RED"]{--gl-carrier:#ff0033}
+html[data-carrier="ORANGE"]{--gl-carrier:#f0a030}
+html[data-carrier="MINT"]{--gl-carrier:#64f0c8}
+html[data-carrier="CYAN"]{--gl-carrier:#12c8c8}
+html[data-carrier="ROYAL"]{--gl-carrier:#4656e8}
+html[data-carrier="MAGENTA"]{--gl-carrier:#e6287d}
+/* colour-blind palettes: carrier + split channels fold back to palette tokens */
+html[data-palette="cb-deuteran"],html[data-palette="cb-tritan"]{
+  --gl-carrier:var(--accent);--gl-r:var(--alert);--gl-c:var(--accent);--gl-m:var(--amber)}
 
 /* reader-chosen typeface + measure (both modes) */
 html[data-font="serif"] body{--ff:var(--serif)}
@@ -104,6 +132,13 @@ html[data-theme="dark"] .boot .bits{text-shadow:0 0 14px color-mix(in srgb,var(-
 .boot .glyph.on{opacity:1;transform:scale(1);transition:opacity .4s ease,transform .4s ease}
 html[data-theme="dark"] .boot .glyph.on{text-shadow:0 0 30px color-mix(in srgb,var(--accent) 45%,transparent)}
 .boot .cap{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:var(--soft);font-family:var(--term)}
+/* tune-in (B) — the boot opens with a breath of static before the decode
+   locks (boot already skips under reduced-motion, so this never plays there) */
+.boot.tune::before{content:"";position:absolute;inset:0;pointer-events:none;
+  background:repeating-linear-gradient(0deg,transparent 0 2px,color-mix(in srgb,var(--ink) 12%,transparent) 2px 3px),
+    linear-gradient(90deg,color-mix(in srgb,var(--gl-r) 10%,transparent),transparent 34%,transparent 66%,color-mix(in srgb,var(--gl-c) 10%,transparent));
+  animation:gltune .5s steps(5) both}
+@keyframes gltune{0%{opacity:1}70%{opacity:.45}100%{opacity:0}}
 
 /* CRT scanlines — PHOSPHOR + dark + Immersive only */
 .scan{position:fixed;inset:0;z-index:12;pointer-events:none;opacity:0;transition:opacity .4s ease;
@@ -309,9 +344,11 @@ html[data-mode="immersive"] .glitchfx{display:block}
 .gl-vignette{position:absolute;inset:0;
   background:radial-gradient(140% 105% at 50% 42%,transparent 64%,color-mix(in srgb,var(--ink) 10%,transparent))}
 .gl-vignette::before{content:"";position:absolute;inset:0;opacity:.45;
-  box-shadow:inset 4px 0 18px -12px rgba(255,45,85,.5),inset -4px 0 18px -12px rgba(0,210,255,.5)}
+  box-shadow:inset 4px 0 18px -12px color-mix(in srgb,var(--gl-r) 50%,transparent),inset -4px 0 18px -12px color-mix(in srgb,var(--gl-c) 50%,transparent)}
 html[data-theme="light"] .gl-vignette::before{opacity:.25}
 html[data-palette="phosphor"][data-theme="dark"] .gl-vignette::before{opacity:.7}
+html[data-heat="overload"] .gl-vignette::before{opacity:.65}
+html[data-heat="overload"][data-theme="light"] .gl-vignette::before{opacity:.4}
 
 /* tape grain — barely-there at rest, flares colour-static during a burst */
 .gl-noise{position:absolute;inset:-30%;background-size:170px;opacity:.025;
@@ -323,17 +360,18 @@ html[data-glitch="heavy"] .gl-noise{opacity:.3}
 
 /* tracking error — displacement bands slash across the page, then settle */
 .gl-slice{position:absolute;left:-2%;right:-2%;height:12px;opacity:0;top:var(--gs1);
-  border-top:1px solid rgba(255,45,85,.55);border-bottom:1px solid rgba(0,210,255,.55);
+  border-top:1px solid color-mix(in srgb,var(--gl-r) 55%,transparent);border-bottom:1px solid color-mix(in srgb,var(--gl-c) 55%,transparent);
   background:color-mix(in srgb,var(--ink) 7%,transparent)}
 .gl-slice.s2{top:var(--gs2);height:7px}
 html[data-glitch="slice"] .gl-slice,html[data-glitch="heavy"] .gl-slice{animation:glslice .46s steps(5) both}
 html[data-glitch="slice"] .gl-slice.s2,html[data-glitch="heavy"] .gl-slice.s2{animation-duration:.4s;animation-delay:.05s}
 @keyframes glslice{0%{opacity:0;transform:translateX(-16px)}20%{opacity:.55;transform:translateX(10px)}55%{opacity:.4;transform:translateX(-6px)}100%{opacity:0;transform:translateX(0)}}
 
-/* the chrome itself catches the interference — brief, HUD stays legible */
-html[data-glitch] .wordmark{text-shadow:-1.5px 0 rgba(255,45,85,.65),1.5px 0 rgba(0,210,255,.65)}
-html[data-glitch] .readout{text-shadow:-1px 0 rgba(255,45,85,.5),1px 0 rgba(0,210,255,.5)}
-html[data-glitch="heavy"] .gauge .bar{box-shadow:-2px 0 0 rgba(255,45,85,.4),2px 0 0 rgba(0,210,255,.4)}
+/* the chrome itself catches the interference — brief, HUD stays legible.
+   Three split channels; the offset rides --gl-split, so it widens with heat. */
+html[data-glitch] .wordmark{text-shadow:calc(-1 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 65%,transparent),var(--gl-split) 0 color-mix(in srgb,var(--gl-c) 65%,transparent),0 var(--gl-split) color-mix(in srgb,var(--gl-m) 40%,transparent)}
+html[data-glitch] .readout{text-shadow:calc(-.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 50%,transparent),calc(.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-c) 50%,transparent)}
+html[data-glitch="heavy"] .gauge .bar{box-shadow:calc(-1.3 * var(--gl-split)) 0 0 color-mix(in srgb,var(--gl-r) 40%,transparent),calc(1.3 * var(--gl-split)) 0 0 color-mix(in srgb,var(--gl-c) 40%,transparent)}
 
 /* chapter + cover titles — RGB-split copies tear out of the title on a burst */
 h1[data-glitch-text]{position:relative;z-index:0}
@@ -341,8 +379,8 @@ h1[data-glitch-text]{position:relative;z-index:0}
    the title three times (older browsers drop the pseudo entirely — fine) */
 h1[data-glitch-text]::before,h1[data-glitch-text]::after{content:attr(data-glitch-text) / "";
   position:absolute;inset:0;z-index:-1;opacity:0;pointer-events:none}
-html[data-mode="immersive"][data-glitch] h1[data-glitch-text]::before{color:#ff2d55;animation:gltearA .42s steps(4) both}
-html[data-mode="immersive"][data-glitch] h1[data-glitch-text]::after{color:#00d2ff;animation:gltearB .42s steps(4) both}
+html[data-mode="immersive"][data-glitch] h1[data-glitch-text]::before{color:var(--gl-r);animation:gltearA .42s steps(4) both}
+html[data-mode="immersive"][data-glitch] h1[data-glitch-text]::after{color:var(--gl-c);text-shadow:2px 1px color-mix(in srgb,var(--gl-m) 65%,transparent);animation:gltearB .42s steps(4) both}
 @keyframes gltearA{0%{opacity:.6;clip-path:inset(4% 0 72% 0);transform:translate(-4px,0)}
   50%{opacity:.6;clip-path:inset(28% 0 38% 0);transform:translate(-2px,1px)}
   100%{opacity:0;clip-path:inset(60% 0 8% 0);transform:translate(-1px,0)}}
@@ -351,7 +389,7 @@ html[data-mode="immersive"][data-glitch] h1[data-glitch-text]::after{color:#00d2
   100%{opacity:0;clip-path:inset(10% 0 64% 0);transform:translate(1px,0)}}
 
 /* a charged word flickers — additive shadows only, always readable */
-html[data-mode="immersive"] .gl-flick{text-shadow:-1.6px 0 rgba(255,45,85,.8),1.6px 0 rgba(0,210,255,.8)}
+html[data-mode="immersive"] .gl-flick{text-shadow:calc(-1.1 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 80%,transparent),calc(1.1 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-c) 80%,transparent),0 calc(1.1 * var(--gl-split)) color-mix(in srgb,var(--gl-m) 50%,transparent)}
 
 /* margin scatter — bitmap glyphs in the gutters (wide screens only). In a
    chapter they sit on a document-height track (.gl-flow) that the engine
@@ -361,7 +399,7 @@ html[data-mode="immersive"] .gl-flick{text-shadow:-1.6px 0 rgba(255,45,85,.8),1.
   pointer-events:auto;cursor:pointer;padding:6px;margin:-6px}
 .gl-glyph.acc{color:var(--accent);opacity:.18}
 .glitchfx.landing .gl-glyph{opacity:.2}
-html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1px 0 rgba(0,210,255,.5)}
+html[data-glitch] .gl-glyph{opacity:.42;text-shadow:calc(-.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 50%,transparent),calc(.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-c) 50%,transparent)}
 
 /* halftone stickers — the collage library, always on: each drifts on its own
    seeded path in the gutters, eases toward the text column and turns back
@@ -405,6 +443,52 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1p
   35%{transform:translateX(2px) rotate(calc(var(--rot,0deg) + 1.8deg))}
   70%{transform:translateX(-2px) rotate(calc(var(--rot,0deg) - 1.4deg))}}
 
+/* SPOT INK (A) — the halftone dots take one of the source frame's neon stabs,
+   heat-pooled at roll time; the print densifies as the gauge climbs. Colour
+   only — survives reduced-motion untouched. */
+.spotdot{opacity:.6}
+html[data-heat="nominal"] .spotdot{opacity:.48}
+html[data-heat="overload"] .spotdot{opacity:.85}
+.foildot{opacity:.55}
+/* cb palettes: the seeded ink hexes fold back to the palette accent too
+   (CSS fill outranks the SVG presentation attribute) */
+html[data-palette="cb-deuteran"] .spotdot,html[data-palette="cb-tritan"] .spotdot,
+html[data-palette="cb-deuteran"] .foildot,html[data-palette="cb-tritan"] .foildot{fill:var(--accent)}
+/* holo-foil paper — three inks under a slow shimmer (flourish: dies politely
+   under reduced-motion, the three-colour print stays) */
+.gl-cutout.foil svg{animation:glfoil 7s ease-in-out infinite}
+@keyframes glfoil{0%,100%{filter:saturate(1) brightness(1)}50%{filter:saturate(1.65) brightness(1.1)}}
+
+/* THE WATCHER — the mascot eye's iris leans toward the pointer */
+.gl-iris{transition:transform .16s ease-out}
+
+/* FIG. PLATES (C) — the collage grown up to exhibit scale, captioned like a
+   field guide. Wide screens only: below 1100px the gutter can't hold one. */
+.gl-cutout.hero{opacity:.96;filter:drop-shadow(0 8px 22px rgba(0,0,0,.42))}
+.gl-cap{position:absolute;left:50%;bottom:-19px;transform:translateX(-50%);
+  font:400 8.5px var(--pixel);font-style:normal;letter-spacing:.2em;white-space:nowrap;
+  color:#17150f;background:#f0ede3;padding:3px 8px;box-shadow:0 2px 6px rgba(0,0,0,.3)}
+@media (max-width:1099px){.gl-cutout.hero{display:none}}
+
+/* the ad-ant a heavy tear lands on gets flattened — squashed under the static
+   until a later flash pastes a fresh design over it */
+.gl-cutout.flat{animation:glflat 2.6s steps(4) both}
+@keyframes glflat{0%{transform:rotate(var(--rot,0deg)) scaleY(1)}
+  10%,90%{transform:rotate(var(--rot,0deg)) scaleY(.24) translateY(16px)}
+  100%{opacity:.6;transform:rotate(var(--rot,0deg)) scaleY(.3) translateY(14px)}}
+
+/* DATAMOSH (B) — flat spot-colour blocks land somewhere new on every tear:
+   m1 rides the carrier, m2/m3 take the split channels. Sub-half-second and
+   translucent — a colour wash, never an occlusion. */
+.gl-mosh{position:absolute;opacity:0;pointer-events:none;mix-blend-mode:screen}
+html[data-theme="light"] .gl-mosh{mix-blend-mode:multiply}
+.gl-mosh.m1{left:var(--mo1x,18vw);top:var(--mo1y,30vh);width:var(--mo1w,90px);height:var(--mo1h,16px);background:var(--gl-carrier)}
+.gl-mosh.m2{left:var(--mo2x,62vw);top:var(--mo2y,58vh);width:var(--mo2w,60px);height:var(--mo2h,12px);background:var(--gl-c)}
+.gl-mosh.m3{left:var(--mo3x,74vw);top:var(--mo3y,18vh);width:var(--mo3w,120px);height:var(--mo3h,24px);background:var(--gl-m)}
+html[data-glitch="slice"] .gl-mosh,html[data-glitch="heavy"] .gl-mosh{animation:glmosh .42s steps(3) both}
+html[data-glitch="heavy"] .gl-mosh{animation-duration:.56s}
+@keyframes glmosh{0%{opacity:0;transform:translateX(-8px)}25%{opacity:.5}65%{opacity:.3;transform:translateX(5px)}100%{opacity:0}}
+
 /* broadcast tape — torn authority strips taped at the frame edges. The strip
    is clamped to the gutter (the excess torn off mid-word) so it can never
    reach the prose; .flash ones only get taped up while a burst is live. */
@@ -417,14 +501,15 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1p
   animation:gltapedrop var(--fdur,9s) steps(1) infinite}
 .gl-tape.ink{background:#17150f;color:#f0ede3}
 .gl-tape.paper{background:#f0ede3;color:#17150f}
-.gl-tape.alert{background:#17150f;color:#ff2d55}
+/* the alert tone rides the visit's carrier hue (D) */
+.gl-tape.alert{background:#17150f;color:var(--gl-carrier,#ff2d55)}
 @keyframes gltapedrop{0%,91%{opacity:.9}92%,95%{opacity:.2}96%,100%{opacity:.9}}
 .gl-tape.flash{opacity:0;animation:none;pointer-events:none}
 html[data-glitch="slice"] .gl-tape.flash,html[data-glitch="heavy"] .gl-tape.flash{opacity:1;animation:gltapein .42s steps(4) both}
 @keyframes gltapein{0%{opacity:0;transform:translateX(-6px) rotate(var(--rot,0deg))}
   30%{opacity:1;transform:translateX(3px) rotate(var(--rot,0deg))}
   100%{opacity:1;transform:rotate(var(--rot,0deg))}}
-html[data-glitch] .gl-tape{text-shadow:-1px 0 rgba(255,45,85,.6),1px 0 rgba(0,210,255,.6)}
+html[data-glitch] .gl-tape{text-shadow:calc(-.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-r) 60%,transparent),calc(.7 * var(--gl-split)) 0 color-mix(in srgb,var(--gl-c) 60%,transparent)}
 
 /* interference stamp — pixel-type system note on the heavy tear */
 .gl-stamp{position:absolute;top:86px;right:36px;opacity:0;font-family:var(--pixel);font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:var(--alert);
@@ -432,7 +517,7 @@ html[data-glitch] .gl-tape{text-shadow:-1px 0 rgba(255,45,85,.6),1px 0 rgba(0,21
 html[data-glitch="heavy"] .gl-stamp{animation:glstamp .8s steps(6) both}
 @keyframes glstamp{0%{opacity:0;transform:translateX(5px)}15%,80%{opacity:1;transform:none}100%{opacity:0}}
 
-@media (max-width:899px){.gl-glyph,.gl-cutout,.gl-tape{display:none}}
+@media (max-width:899px){.gl-glyph,.gl-cutout,.gl-tape,.gl-mosh{display:none}}
 @media (max-width:640px){.gl-stamp{top:58px;right:12px}}
 
 /* ============================================================
@@ -520,6 +605,17 @@ html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
 .continue{display:block;margin:0 auto 1.4rem;padding:12px 18px;border:1px solid var(--rule);border-radius:12px;text-decoration:none;
   color:var(--ink);font:400 12px var(--term);letter-spacing:.06em;max-width:24rem}
 .continue b{color:var(--accent)}
+
+/* ---------- 404 — the test card (the decoded A's brand surface) ---------- */
+.testcard{min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2rem;text-align:center;padding:8vh var(--gutter)}
+.testcard .bars{display:flex;width:min(420px,80vw);height:22px;border:1px solid var(--rule);border-radius:3px;overflow:hidden}
+.testcard .bars i{flex:1}
+.testcard .bars.flip{transform:scaleX(-1)}
+.testcard .bits{font-family:var(--code);font-size:13px;letter-spacing:.3em;color:var(--accent)}
+.testcard .a{font-family:var(--code);font-weight:700;font-size:clamp(72px,20vw,150px);line-height:1.1;color:var(--ink);
+  text-shadow:-2px 0 color-mix(in srgb,var(--gl-r) 55%,transparent),2px 0 color-mix(in srgb,var(--gl-c) 55%,transparent)}
+.testcard .cap{font-family:var(--pixel);font-size:11px;letter-spacing:.26em;text-transform:uppercase;color:var(--soft)}
+.testcard .line{color:var(--soft);max-width:26rem;margin:0}
 
 /* resume chip */
 .resume{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom));z-index:45;

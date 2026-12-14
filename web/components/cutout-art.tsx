@@ -5,10 +5,12 @@ import { mulberry32, type Rng } from "@/lib/glitch";
  *
  * Every cutout is the same physical object: a halftone paper sticker with a
  * white die-cut border, pasted over the page. What is printed on it comes
- * from this registry — 27 motif families, each with its own discrete design
+ * from this registry — 28 motif families, each with its own discrete design
  * axes (gaze, spike count, screen content…) plus continuous seeded jitter,
  * so no two pasted stickers are ever quite the same. The discrete design
- * space alone is DESIGN_COUNT (112) distinct graphics.
+ * space alone is DESIGN_COUNT (156) distinct graphics. The ink itself can be
+ * spot-coloured per paste (the engine tints the halftone dots, heat-pooled);
+ * some eyes print oil-slick iridescent, straight off the source frame.
  *
  * Keep MOTIF_POOL in lib/glitch.ts in sync with FAMILIES.length here.
  * Audit the whole library at /dev/glitch-gallery (dev builds only).
@@ -29,6 +31,15 @@ export const sticker = (pid: string) => ({
 
 export const ch = <T,>(r: Rng, xs: readonly T[]): T => xs[Math.floor(r() * xs.length)];
 export const f1 = (n: number) => Number(n.toFixed(1));
+
+/** Oil-slick film — the iridescent sheen on the source frame's eyes. */
+const Slick = ({ id }: { id: string }) => (
+  <linearGradient id={id} x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stopColor="#12c8c8" />
+    <stop offset=".5" stopColor="#e6287d" />
+    <stop offset="1" stopColor="#f0a030" />
+  </linearGradient>
+);
 
 /* Sticker backings — the handful of die-cut shapes everything prints on. */
 export const Disc = ({ pid, r = 31 }: { pid: string; r?: number }) => (
@@ -71,11 +82,12 @@ export type Family = { name: string; designs: number; draw: Draw };
 const FAMILIES_LIST: Family[] = [
   {
     name: "eye",
-    designs: 40, // 4 lids × 5 gazes × bloodshot or clear
+    designs: 80, // 4 lids × 5 gazes × bloodshot or clear × ink or oil-slick iris
     draw: (r, pid) => {
       const lid = ch(r, [4, 10, 16, 21] as const);
       const [gx, gy] = ch(r, [[0, 0], [-9, 0], [8, 0], [0, -6], [0, 5]] as const);
       const blood = r() < 0.5;
+      const slick = r() < 0.4;
       const iris = 11 + r() * 7;
       const d = `M8 36 Q60 ${lid} 112 36 Q60 ${72 - lid} 8 36 Z`;
       return (
@@ -94,6 +106,12 @@ const FAMILIES_LIST: Family[] = [
           <g clipPath={`url(#${pid}x)`}>
             <circle cx={60 + gx} cy={36 + gy} r={f1(iris)} fill={INK} />
             <circle cx={60 + gx} cy={36 + gy} r={f1(iris)} fill={`url(#${pid})`} opacity=".18" />
+            {slick && (
+              <>
+                <Slick id={`${pid}ir`} />
+                <circle cx={60 + gx} cy={36 + gy} r={f1(iris)} fill={`url(#${pid}ir)`} opacity=".5" />
+              </>
+            )}
             <circle cx={f1(60 + gx - iris * 0.35)} cy={f1(36 + gy - iris * 0.35)} r={f1(iris * 0.26)} fill={PAPER} />
           </g>
         </>
@@ -676,6 +694,45 @@ const FAMILIES_LIST: Family[] = [
       </>
     ),
   },
+  {
+    // The Anchor — the broadcast mascot: a suit with a CRT for a head.
+    // Keep ANCHOR_KIND in lib/glitch.ts in sync with this index (27).
+    name: "anchor",
+    designs: 4, // screen: static or an eye × tie or mic pin
+    draw: (r, pid) => {
+      const eyeOn = r() < 0.5;
+      const mic = r() < 0.5;
+      const specks = [];
+      if (!eyeOn) {
+        for (let i = 0; i < 12; i++) {
+          specks.push(
+            <rect key={i} x={f1(41 + r() * 36)} y={f1(11 + r() * 22)} width="2.2" height="2.2" fill={PAPER} />,
+          );
+        }
+      }
+      return (
+        <>
+          <path d="M24 64 Q28 44 60 44 Q92 44 96 64 Z" {...sticker(pid)} />
+          <rect x="36" y="5" width="48" height="35" rx="5" {...sticker(pid)} />
+          <rect x="39" y="8" width="42" height="29" rx="3" fill={INK} />
+          {eyeOn ? (
+            <>
+              <path d="M46 22.5 Q60 13 74 22.5 Q60 32 46 22.5 Z" fill={PAPER} />
+              <circle cx="60" cy="22.5" r="4" fill={INK} />
+            </>
+          ) : (
+            specks
+          )}
+          <path d="M51 46 L60 57 L69 46" stroke={INK} strokeWidth="3" fill="none" strokeLinejoin="round" />
+          {mic ? (
+            <circle cx="60" cy="59" r="3.2" fill={INK} />
+          ) : (
+            <polygon points="57.2 48 62.8 48 61.6 62 58.4 62" fill={INK} />
+          )}
+        </>
+      );
+    },
+  },
 ];
 
 export const FAMILIES: readonly Family[] = FAMILIES_LIST;
@@ -685,4 +742,37 @@ export const DESIGN_COUNT = FAMILIES_LIST.reduce((s, fam) => s + fam.designs, 0)
 export function CutoutArt({ kind, vs, pid }: { kind: number; vs: number; pid: string }) {
   const fam = FAMILIES_LIST[kind % FAMILIES_LIST.length];
   return <>{fam.draw(mulberry32(vs), pid)}</>;
+}
+
+/** The Watcher — the mascot eye. Same die-cut object as the library eyes,
+    but its pupil sits in a .gl-iris group the engine translates toward the
+    pointer, and the iris always prints oil-slick. One per visit; never
+    swapped out by a burst. */
+export function WatcherArt({ vs, pid }: { vs: number; pid: string }) {
+  const r = mulberry32(vs);
+  const blood = r() < 0.4;
+  const iris = 12 + r() * 5;
+  const d = "M8 36 Q60 8 112 36 Q60 64 8 36 Z";
+  return (
+    <>
+      <clipPath id={`${pid}x`}>
+        <path d={d} />
+      </clipPath>
+      <path d={d} {...sticker(pid)} />
+      {blood && (
+        <g stroke={INK} strokeWidth="1.5" opacity=".6" fill="none" clipPath={`url(#${pid}x)`}>
+          <path d="M15 36q9 -4 18 -2" />
+          <path d="M105 36q-9 4 -18 2" />
+        </g>
+      )}
+      <g clipPath={`url(#${pid}x)`}>
+        <g className="gl-iris">
+          <circle cx="60" cy="36" r={f1(iris)} fill={INK} />
+          <Slick id={`${pid}ir`} />
+          <circle cx="60" cy="36" r={f1(iris)} fill={`url(#${pid}ir)`} opacity=".45" />
+          <circle cx={f1(60 - iris * 0.35)} cy={f1(36 - iris * 0.35)} r={f1(iris * 0.26)} fill={PAPER} />
+        </g>
+      </g>
+    </>
+  );
 }
