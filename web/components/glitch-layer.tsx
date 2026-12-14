@@ -111,6 +111,17 @@ const PIN_SETTLE = 0.45; // px/frame — below this it comes to rest
 const PIN_TAP_SPEED = 9; // seeded launch speed when tapped (not flicked)
 const PIN_FLICK_CAP = 26; // px/frame — a hard throw is capped
 
+// Ambient motion personalities (the rework) — a per-element `motion` (glitch.ts)
+// drives the shared integrator below. 'bounce' roams its gutter slowly and
+// reflects off the same box the pinball + drag use (never the prose); 'flyer' is
+// the rare fast vertical whizz up/down the gutter, then it's gone and its slot
+// recycles. Speeds are peripheral by design — a roam, not a bumper-car.
+const BOUNCE_SPEED = 0.5; // px/frame — slow, near-frictionless ambient roam
+const FLYER_SPEED = 11; // px/frame — the rare fast whizz
+const FLYER_SPEED_JITTER = 5; // px/frame of seeded variation on top
+const FLYER_OFF = 28; // px past the viewport edge before a flyer recycles
+const GUTTER_SPREAD_MARGIN = 8; // px shy of the frame the outermost sticker sits (B0)
+
 // Scroll-driven lifecycle — the gutter population stays bounded and turns over
 // as the reader scrolls (in-place by slot, so indices never shift).
 const CHURN_PX = 560; // scroll distance between churn events
@@ -136,11 +147,19 @@ function Glyph({ g, i, fixed }: { g: GlyphSpec; i: number; fixed: boolean }) {
 /** A halftone sticker from the library — drawn inline, seeded per paste. */
 function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
   const pid = `gl-ht-${i}`;
-  // Base position leaves drift headroom: at the innermost point of its leg
-  // the sticker is still 10px short of the text column. Approach, turn back.
-  const edge = `calc(50% - var(--measure)/2 - ${Math.round(c.size + c.ampx + 10)}px)`;
+  // Base position leaves drift headroom: at the innermost point of its leg the
+  // sticker is still 10px short of the text column (approach, turn back). On top
+  // of that reserve, --gf fans the sticker OUTWARD across the whole gutter (B0),
+  // so the population stops hugging the prose. The outward term is self-clamping:
+  // max(0px, …) collapses the spread to zero on a narrow gutter (today's look, no
+  // overflow). It only ever increases clearance from the column — never-cross-the-
+  // prose is untouched (the reserve term is unchanged).
+  const reserve = Math.round(c.size + c.ampx + 10);
+  const edge =
+    `calc(50% - var(--measure)/2 - ${reserve}px` +
+    ` - var(--gf) * max(0px, 50vw - var(--measure)/2 - ${reserve}px - ${GUTTER_SPREAD_MARGIN}px))`;
   const style: React.CSSProperties &
-    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx", string> = {
+    Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx" | "--gf", string> = {
     width: c.size,
     height: c.size * 0.6,
     top: `${c.top.toFixed(1)}vh`,
@@ -150,13 +169,19 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     "--adur": `${c.dur.toFixed(2)}s`,
     "--adel": `${c.delay.toFixed(2)}s`,
     "--rw": `${c.wob.toFixed(1)}deg`,
+    "--gf": `${(c.gf ?? 0).toFixed(3)}`,
     // outward (toward the frame edge) — the slide churn variants ride this
     "--gx": `${c.side === "left" ? -46 : 46}px`,
     ...(c.home ? { translate: `${c.home.x.toFixed(1)}px ${c.home.y.toFixed(1)}px` } : {}),
     ...(c.side === "left" ? { left: edge } : { right: edge }),
   };
+  // Ambient motion personality (random scatter only). still → sits (animation
+  // off); bounce/flyer → the JS integrator owns their translate (animation off
+  // too). Semantic motifs, FIG. plates and the Watcher carry no m-* class, so the
+  // base .gl-cutout gldrift sway still runs for them.
   const cls =
     `gl-cutout${c.hero ? " hero" : ""}${c.foil ? " foil" : ""}` +
+    `${c.motion ? ` m-${c.motion}` : ""}` +
     `${c.gone ? " gone" : ""}${c.born ? " slap" : ""}` +
     `${c.exiting ? ` glout-${c.exiting}` : ""}${c.enter ? ` glin-${c.enter}` : ""}`;
   return (
@@ -276,7 +301,20 @@ function clampHome(spec: CutoutSpec, base: DragBase, x: number, y: number) {
   return { x, y };
 }
 
-type Flyer = { el: HTMLElement; x: number; y: number; vx: number; vy: number; base: DragBase; spec: CutoutSpec };
+/** One element under the shared ambient integrator. 'pinball' is a click-flung
+    sticker (friction + settle); 'bounce' is a slow continuous roam; 'flyer' is a
+    fast vertical streak that recycles when it leaves the viewport. */
+type MotionKindRt = "pinball" | "bounce" | "flyer";
+type MotionEntry = {
+  el: HTMLElement;
+  x: number;
+  y: number;
+  vx: number;
+  vy: number;
+  base: DragBase;
+  spec: CutoutSpec;
+  kind: MotionKindRt;
+};
 
 /** The pinball's box: the same limits as the drift + drag clamp, expressed as
     min/max so the integrator can tell which wall it hit and bounce. */
@@ -346,8 +384,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   const extrasRef = useRef(0); // "multiply" spawns, capped per visit
   const dragRef = useRef<DragState | null>(null);
   const tapeRef = useRef<TapePress | null>(null);
-  const flyersRef = useRef<Map<number, Flyer>>(new Map()); // pinball stickers in flight
-  const physRef = useRef(0); // the physics rAF handle
+  const motionRef = useRef<Map<number, MotionEntry>>(new Map()); // bounce / flyer / in-flight pinball
+  const physRef = useRef(0); // the shared ambient-integrator rAF handle
   const dodgingRef = useRef<Set<number>>(new Set()); // slots mid-dodge — excluded from churn
 
   /** setTimeout that the unmount cleanup can always sweep. */
@@ -391,22 +429,28 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     [after, sem],
   );
 
-  /** Fling a sticker: freeze its drift and hand it to the shared integrator.
-      One rAF loop (step) drives every sticker in the flyers map until each
-      settles; a second launch while the loop runs just adds to the map. */
-  const launchPinball = useCallback((el: HTMLElement, idx: number, vx: number, vy: number) => {
-    const spec = scatterRef.current?.cutouts[idx];
-    if (!spec) return;
-    const home = spec.home ?? { x: 0, y: 0 };
-    el.style.animation = "none"; // physics owns the translate while in flight
-    el.classList.add("fly");
-    const r = el.getBoundingClientRect();
-    const base: DragBase = { left: r.left - home.x, top: r.top - home.y, w: r.width, h: r.height };
-    flyersRef.current.set(idx, { el, x: home.x, y: home.y, vx, vy, base, spec });
-    function step() {
+  /** The one ambient integrator. A single rAF loop drives every element in the
+      motion map by its kind, reading bounds live each frame (robust to resize):
+        · pinball — click-flung: friction, bounce off the box, settle to rest.
+        · bounce  — slow continuous roam, reflecting off the box at constant speed.
+        · flyer   — fast vertical streak; recycles its slot when it leaves the frame.
+      The box is pinballBounds — the SAME wall the drift + drag use — so bounce and
+      flyer honour never-cross-the-prose exactly as the pinball does. The loop idles
+      (no rAF) when the map is empty, and only ever runs when motion isn't reduced
+      (reconcileMotion + launchPinball are the only things that start it, and both
+      gate on reducedRef). */
+  const step = useCallback(() => {
+    if (physRef.current || !motionRef.current.size) return; // already running / nothing to drive
+    const run = () => {
       physRef.current = 0;
-      const flyers = flyersRef.current;
-      flyers.forEach((f, fi) => {
+      // idle in Faraday (the layer is display:none there, so rects are zero) and
+      // resume when the reader flips back to Immersive (the MutationObserver below
+      // re-reconciles, which restarts the loop with fresh bases).
+      if (document.documentElement.dataset.mode !== "immersive") return;
+      const m = motionRef.current;
+      const vh = window.innerHeight;
+      m.forEach((f, fi) => {
+        if (f.kind === "pinball") {
         f.vx *= PIN_FRICTION;
         f.vy *= PIN_FRICTION;
         f.x += f.vx;
@@ -431,15 +475,139 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
           f.el.style.animation = ""; // drift resumes from the resting offset
           f.el.classList.remove("fly");
           const { x, y } = f;
-          flyers.delete(fi);
+          m.delete(fi);
           // committed as home, but not 'placed' — a pinballed sticker can still churn
           setScatter((p) => patchCutout(p, fi, (c) => ({ ...c, home: { x, y } })));
         }
-      });
-      if (flyers.size) physRef.current = requestAnimationFrame(step);
-    }
-    if (!physRef.current) physRef.current = requestAnimationFrame(step);
-  }, []);
+      } else if (f.kind === "bounce") {
+        f.x += f.vx;
+        f.y += f.vy;
+        const b = pinballBounds(f.spec, f.base);
+        // reflect at constant speed (near-frictionless roam) — stay inside the box
+        if (f.x < b.minX) {
+          f.x = b.minX;
+          f.vx = Math.abs(f.vx);
+        } else if (f.x > b.maxX) {
+          f.x = b.maxX;
+          f.vx = -Math.abs(f.vx);
+        }
+        if (f.y < b.minY) {
+          f.y = b.minY;
+          f.vy = Math.abs(f.vy);
+        } else if (f.y > b.maxY) {
+          f.y = b.maxY;
+          f.vy = -Math.abs(f.vy);
+        }
+        f.el.style.translate = `${f.x.toFixed(1)}px ${f.y.toFixed(1)}px`;
+      } else {
+        // flyer — streak up/down its own gutter (vx stays 0, so it never nears the
+        // prose); when it clears the viewport, the slot recycles.
+        f.y += f.vy;
+        f.el.style.translate = `${f.x.toFixed(1)}px ${f.y.toFixed(1)}px`;
+        const vtop = f.base.top + f.y;
+        if (vtop + f.base.h < -FLYER_OFF || vtop > vh + FLYER_OFF) {
+          f.el.style.translate = "";
+          f.el.style.animation = "";
+          m.delete(fi);
+          const idx = fi;
+          // D5 breathing — the slot empties for a beat (live count dips), then a
+          // fresh sticker enters, so the random population wanders within [1, 5].
+          setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, gone: true, home: undefined })));
+          const lrng = lifeRngRef.current;
+          after(1400 + Math.floor(lrng() * 3600), () => {
+            const r2 = lifeRngRef.current;
+            const fresh = { ...rollCutout(r2, pickSticker(r2, sem, prog()), prog()), enter: pickEnter(r2) };
+            setScatter((p) => patchCutout(p, idx, () => fresh));
+            after(ENTER_MS, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, enter: undefined }))));
+          });
+        }
+      }
+    });
+      if (m.size) physRef.current = requestAnimationFrame(run);
+    };
+    physRef.current = requestAnimationFrame(run);
+  }, [after, sem]);
+
+  /** Keep the motion map in step with the scatter: register every eligible
+      bounce / flyer slot, drop ones that churned out, became still, were dragged
+      or placed, or whose personality changed. In-flight pinballs are never touched
+      (they manage their own lifetime). Runs after every commit (the effect below)
+      and after reactions that don't themselves re-render. Launch params come from
+      the churn's second stream (lifeRng), so the click-reaction sequence is
+      undisturbed, and Math.random still lives only in rollSeed. */
+  const reconcileMotion = useCallback(() => {
+    if (reducedRef.current) return;
+    if (document.documentElement.dataset.mode !== "immersive") return; // no ambient work in Faraday
+    const cur = scatterRef.current;
+    const root = rootRef.current;
+    if (!cur || !root) return;
+    const m = motionRef.current;
+    const dragIdx = dragRef.current?.idx;
+    const eligible = (c: CutoutSpec | undefined, i: number) =>
+      !!c &&
+      (c.motion === "bounce" || c.motion === "flyer") &&
+      !c.gone &&
+      !c.exiting &&
+      !c.enter &&
+      !c.placed &&
+      i !== dragIdx;
+    // drop stale / mismatched ambient entries (leave in-flight pinballs alone)
+    m.forEach((f, i) => {
+      if (f.kind === "pinball") return;
+      const c = cur.cutouts[i];
+      if (!eligible(c, i) || f.kind !== c?.motion) {
+        if (!c?.home) f.el.style.translate = ""; // React owns translate when a home is set
+        f.el.style.animation = "";
+        m.delete(i);
+      }
+    });
+    // register newly-eligible bounce / flyer slots
+    cur.cutouts.forEach((c, i) => {
+      if (!eligible(c, i) || m.has(i)) return;
+      const el = root.querySelector<HTMLElement>(`[data-gl-cutout="${i}"]`);
+      if (!el) return;
+      const home = c.home ?? { x: 0, y: 0 };
+      const r = el.getBoundingClientRect();
+      const base: DragBase = { left: r.left - home.x, top: r.top - home.y, w: r.width, h: r.height };
+      const lrng = lifeRngRef.current;
+      if (c.motion === "bounce") {
+        const ang = lrng() * Math.PI * 2;
+        m.set(i, {
+          el,
+          x: home.x,
+          y: home.y,
+          vx: Math.cos(ang) * BOUNCE_SPEED,
+          vy: Math.sin(ang) * BOUNCE_SPEED,
+          base,
+          spec: c,
+          kind: "bounce",
+        });
+      } else {
+        const dir = lrng() < 0.5 ? -1 : 1;
+        const sp = FLYER_SPEED + lrng() * FLYER_SPEED_JITTER;
+        m.set(i, { el, x: home.x, y: home.y, vx: 0, vy: dir * sp, base, spec: c, kind: "flyer" });
+      }
+    });
+    step();
+  }, [step]);
+
+  /** Fling a sticker: freeze its drift and hand it to the shared integrator as a
+      'pinball' entry. A launch while the loop is already running just adds to the
+      map; the loop keeps driving every entry until each settles or recycles. */
+  const launchPinball = useCallback(
+    (el: HTMLElement, idx: number, vx: number, vy: number) => {
+      const spec = scatterRef.current?.cutouts[idx];
+      if (!spec) return;
+      const home = spec.home ?? { x: 0, y: 0 };
+      el.style.animation = "none"; // physics owns the translate while in flight
+      el.classList.add("fly");
+      const r = el.getBoundingClientRect();
+      const base: DragBase = { left: r.left - home.x, top: r.top - home.y, w: r.width, h: r.height };
+      motionRef.current.set(idx, { el, x: home.x, y: home.y, vx, vy, base, spec, kind: "pinball" });
+      step();
+    },
+    [step],
+  );
 
   /** Sticker click — the legacy table (semantic motifs / FIG. plates / Watcher).
       The random library scatter goes through the per-element reactions below. */
@@ -652,15 +820,24 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       }
       case "squish":
         el.classList.add("squish");
-        after(360, () => el.classList.remove("squish"));
+        after(360, () => {
+          el.classList.remove("squish");
+          reconcileMotion();
+        });
         break;
       case "spin":
         el.classList.add("spin");
-        after(620, () => el.classList.remove("spin"));
+        after(620, () => {
+          el.classList.remove("spin");
+          reconcileMotion();
+        });
         break;
       case "magnet":
         el.classList.add("magnet");
-        after(520, () => el.classList.remove("magnet"));
+        after(520, () => {
+          el.classList.remove("magnet");
+          reconcileMotion();
+        });
         break;
       case "inflate":
         el.classList.add("inflate");
@@ -677,6 +854,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
         });
         break;
       default: // "nothing" — some stickers are just stickers
+        reconcileMotion(); // but a bounce/flyer resumes its ambient roam
         break;
     }
   };
@@ -685,7 +863,10 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   const carryTap = (el: HTMLElement, idx: number) => {
     if (reducedRef.current) return reducedReact(idx);
     el.classList.add("squish");
-    after(360, () => el.classList.remove("squish"));
+    after(360, () => {
+      el.classList.remove("squish");
+      reconcileMotion(); // resume ambient motion if this slot is a bounce/flyer
+    });
   };
 
   /* ---- root-level pointer delegation (events bubble up from the objects;
@@ -698,7 +879,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       const idx = Number(t.dataset.glCutout);
       const spec = scatterRef.current?.cutouts[idx];
       if (!spec || spec.gone || spec.exiting || spec.enter) return; // not mid-churn / entrance
-      if (flyersRef.current.has(idx)) return; // already in flight — let it land
+      if (motionRef.current.get(idx)?.kind === "pinball") return; // already in flight — let it land
+      motionRef.current.delete(idx); // pause any ambient roam while this gesture / reaction runs
       const react = reactOf(spec);
       // 'dodge' answers the press itself: it darts away before the click lands.
       if (react === "dodge" && !reducedRef.current) {
@@ -819,6 +1001,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       d.el.style.animation = "";
       d.el.classList.remove("held");
       d.el.style.translate = `${d.hx}px ${d.hy}px`; // back to the committed home
+      reconcileMotion(); // resume ambient motion if this slot is a bounce/flyer
     }
     tapeRef.current = null;
   };
@@ -887,7 +1070,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       tapeRef.current = null;
       if (physRef.current) cancelAnimationFrame(physRef.current);
       physRef.current = 0;
-      flyersRef.current.clear();
+      motionRef.current.clear();
       dodgingRef.current.clear();
       delete document.documentElement.dataset.carrier;
     };
@@ -1020,8 +1203,12 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       const dragIdx = dragRef.current?.idx;
       const elig = cur.cutouts
         .map((c, i) => ({ c, i }))
-        .filter(
-          ({ c, i }) =>
+        .filter(({ c, i }) => {
+          // a bounce sticker can still churn (it drops out of the motion map the
+          // moment it starts its exit, via reconcileMotion); an in-flight pinball
+          // or a streaking flyer is left alone until it lands / recycles itself.
+          const mk = motionRef.current.get(i)?.kind;
+          return (
             !c.watcher &&
             !c.hero &&
             !c.gone &&
@@ -1029,9 +1216,11 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
             !c.exiting &&
             !c.born &&
             i !== dragIdx &&
-            !flyersRef.current.has(i) &&
-            !dodgingRef.current.has(i),
-        );
+            mk !== "pinball" &&
+            mk !== "flyer" &&
+            !dodgingRef.current.has(i)
+          );
+        });
       if (elig.length) {
         const victim = elig[Math.floor(lrng() * elig.length)].i;
         const exit = pickExit(lrng);
@@ -1075,6 +1264,30 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     };
     window.addEventListener("scroll", onChurn, { passive: true });
 
+    // Keep ambient bases fresh across viewport resizes. The collage layer is
+    // position:fixed, so only a resize (never a scroll) moves a cutout's rect:
+    // drop the bounce/flyer entries (in-flight pinballs keep their own base) and
+    // let reconcileMotion re-register them against the new layout. Bounds are read
+    // live each frame, so the never-cross-the-prose wall is always current.
+    let resizeRaf = 0;
+    const onResize = () => {
+      if (resizeRaf) return;
+      resizeRaf = requestAnimationFrame(() => {
+        resizeRaf = 0;
+        motionRef.current.forEach((f, i) => {
+          if (f.kind !== "pinball") motionRef.current.delete(i);
+        });
+        reconcileMotion();
+      });
+    };
+    window.addEventListener("resize", onResize, { passive: true });
+
+    // The reader can flip Faraday ⇄ Immersive at any time. reconcileMotion idles
+    // the integrator in Faraday; restart it (with fresh, now-visible bases) when
+    // the reader returns to Immersive.
+    const modeObs = new MutationObserver(() => reconcileMotion());
+    modeObs.observe(document.documentElement, { attributes: true, attributeFilter: ["data-mode"] });
+
     // Story-triggered — an in-world alert entering the viewport can tear the
     // feed (with a cooldown so a cluster of alerts doesn't strobe).
     const alerts = document.querySelectorAll('span.iw[data-kind="alert"]');
@@ -1100,13 +1313,23 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       io?.disconnect();
       window.removeEventListener("scroll", onChurn);
       if (churnRaf) cancelAnimationFrame(churnRaf);
+      window.removeEventListener("resize", onResize);
+      if (resizeRaf) cancelAnimationFrame(resizeRaf);
+      modeObs.disconnect();
       document.removeEventListener("mousemove", onIris);
       if (irisRaf) cancelAnimationFrame(irisRaf);
       delete H.dataset.glitch;
       flickEl?.classList.remove("gl-flick");
       cleanBase();
     };
-  }, [variant, sem, joltSwap, after]);
+  }, [variant, sem, joltSwap, after, reconcileMotion]);
+
+  // Keep the ambient motion map reconciled with the scatter after every commit —
+  // churn-ins, reaction refills and flyer recycles all surface here. reconcileMotion
+  // early-returns under reduced-motion, so this never starts the loop in that mode.
+  useEffect(() => {
+    reconcileMotion();
+  }, [scatter, reconcileMotion]);
 
   return (
     <div

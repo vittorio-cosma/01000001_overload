@@ -475,6 +475,15 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:calc(-.7 * var(--gl-split)) 
   40%{opacity:.6;transform:translate(3px,-2px) rotate(calc(var(--rot,0deg) + 8deg)) scale(1.05)}
   100%{opacity:0;transform:translate(-5px,6px) rotate(calc(var(--rot,0deg) - 14deg)) scale(.7)}}
 
+/* MOTION PERSONALITIES (rework) — each random (non-semantic) sticker gets one
+   ambient behaviour, re-rolled when its slot recycles. 'still' sits; 'bounce' and
+   'flyer' are driven by the shared JS integrator, which owns their `translate` —
+   so all three switch the gldrift sway OFF. Semantic motifs, FIG. plates and the
+   Watcher carry no m-* class, so they keep gldrift above. Under reduced-motion the
+   integrator never starts and `animation:none !important` applies regardless, so
+   every sticker is effectively still — the 1–5 budget + gutter spread still hold. */
+.gl-cutout.m-still,.gl-cutout.m-bounce,.gl-cutout.m-flyer{animation:none}
+
 /* SCROLL LIFECYCLE (feature 2) — a sticker leaves its slot with a varied exit;
    a fresh one takes the slot with a varied entrance. --gx is the outward (toward
    the frame edge) direction for the slide variants. The slot and its React key

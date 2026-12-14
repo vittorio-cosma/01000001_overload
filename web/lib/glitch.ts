@@ -117,6 +117,8 @@ export type CutoutSpec = {
   hero?: boolean; // a FIG. plate — the collage grown up to exhibit scale
   cap?: string; // the plate's caption strip (FIG. 01 · METRO)
   watcher?: boolean; // the mascot eye — iris tracks the pointer, never swapped out
+  gf: number; // gutter fraction 0–1 — how far out across the gutter this sits (self-clamps on narrow screens)
+  motion?: MotionKind; // ambient behaviour — rolled only for the random (non-sem) scatter; sem/FIG/Watcher keep gldrift
   react?: ReactionKind; // click/press personality — rolled only for the random (non-sem) scatter
   /* runtime fields set by the pointer engine (glitch-layer.tsx), never rolled */
   home?: { x: number; y: number }; // px offset from the seeded base after the reader drags it
@@ -161,6 +163,35 @@ export function rollReaction(rng: Rng): ReactionKind {
   }
   return "carry";
 }
+
+/** The ambient behaviour of a random (non-semantic) sticker, re-rolled when its
+    slot recycles. Semantic motifs, FIG. plates and the Watcher keep the gentle
+    gldrift sway instead (motion is left undefined for them).
+      · still   — sits where it's placed; no ambient motion.
+      · bounce  — roams its gutter slowly, reflecting off the walls (never the prose).
+      · flyer   — a rare fast vertical whizz up or down the gutter, then it's gone. */
+export type MotionKind = "still" | "bounce" | "flyer";
+
+const MOTION_W: readonly (readonly [MotionKind, number])[] = [
+  ["still", 35],
+  ["bounce", 45],
+  ["flyer", 1], // ≈1 in ~81 — the rare whizz-by
+];
+
+export function rollMotion(rng: Rng): MotionKind {
+  let r = rng() * MOTION_W.reduce((s, [, w]) => s + w, 0);
+  for (const [k, w] of MOTION_W) {
+    r -= w;
+    if (r <= 0) return k;
+  }
+  return "still";
+}
+
+/** Outward floor for the gutter spread (B0): every sticker sits at least this
+    fraction of the available gutter out from the column edge, so the population
+    fans across the whole gutter instead of hugging the prose. Even spread with a
+    slight outward bias (mean ≈ 0.56). Tunable. */
+export const GUTTER_FLOOR = 0.12;
 
 /** Churn animation vocabularies — a random exit as a sticker leaves on scroll,
     a random entrance as the fresh one takes the slot. */
@@ -254,6 +285,8 @@ export function rollCutout(rng: Rng, picked?: StickerPick, progress = 0): Cutout
     wob: between(rng, -5, 5),
     ink: rollSpot(rng, progress),
     foil: rng() < 0.05,
+    gf: GUTTER_FLOOR + rng() * (1 - GUTTER_FLOOR),
+    motion: p.sem ? undefined : rollMotion(rng),
     react: p.sem ? undefined : rollReaction(rng),
   };
 }
@@ -312,6 +345,7 @@ export function rollSibling(rng: Rng, parent: CutoutSpec, picked?: StickerPick, 
     side: parent.side,
     top: Math.min(88, Math.max(4, parent.top + (rng() - 0.5) * 16)),
     size: Math.max(34, parent.size * (0.45 + rng() * 0.2)),
+    gf: parent.gf, // a sibling pastes at the same gutter depth as its parent
   };
 }
 
@@ -327,7 +361,9 @@ export function makeScatter(
   progress = 0,
 ): Scatter {
   const glyphs: GlyphSpec[] = [];
-  const nG = variant === "landing" ? 10 : Math.min(60, Math.round((5 + rng() * 3) * pages));
+  // Thinned (D1c): the faint glyphs are supporting texture, not the headline —
+  // landing a seeded 2–5, reader scales down with chapter length.
+  const nG = variant === "landing" ? 2 + Math.floor(rng() * 4) : Math.min(30, Math.round((2 + rng() * 2) * pages));
   for (let i = 0; i < nG; i++) {
     glyphs.push({
       ch: sem?.glyphs?.length && rng() < 0.25 ? pick(rng, sem.glyphs) : pick(rng, GLYPHS),
@@ -340,7 +376,9 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  const nC = variant === "landing" ? 9 : 5;
+  // The on-screen random-sticker budget is a seeded 1–5 (C1) for both variants;
+  // the scroll churn keeps the live count breathing inside that range (D5).
+  const nC = 1 + Math.floor(rng() * 5);
   for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress), progress));
   // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
   // field guide. Chapters only; CSS keeps them for wide screens.
@@ -354,6 +392,8 @@ export function makeScatter(
       top: between(rng, 12, 62),
       ampx: between(rng, 6, 14),
       dur: between(rng, 12, 20),
+      gf: 0, // a plate keeps its tuned exhibit hang — no gutter spread
+      motion: undefined, // a plate keeps the gentle gldrift sway, never bounce/flyer
       cap: `FIG. ${String(i + 1).padStart(2, "0")}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`,
     });
   }
@@ -363,6 +403,7 @@ export function makeScatter(
     watcher: true,
     foil: false,
     size: between(rng, 72, 112),
+    motion: undefined, // the Watcher is the one constant — it drifts, never bounces or flies
   });
   const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, progress)).map((t) => t.text) : undefined;
   const tapes: TapeSpec[] = [];
