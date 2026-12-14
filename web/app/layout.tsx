@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Literata, Geist, Geist_Mono, Share_Tech_Mono, JetBrains_Mono } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { story } from "@/story.config";
 
@@ -92,6 +93,7 @@ export default function RootLayout({
           Skip to text
         </a>
         {children}
+        <Analytics />
       </body>
     </html>
   );
