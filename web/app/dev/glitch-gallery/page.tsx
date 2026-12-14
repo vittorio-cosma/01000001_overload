@@ -1,5 +1,6 @@
 import { notFound } from "next/navigation";
 import { CutoutArt, DESIGN_COUNT, FAMILIES, INK, PAPER } from "@/components/cutout-art";
+import { TAPES } from "@/lib/glitch";
 
 /**
  * Dev-only audit sheet for the interference sticker library: every motif
@@ -57,6 +58,37 @@ export default function GlitchGallery() {
           </div>
         </section>
       ))}
+      <section>
+        <h2
+          style={{
+            fontSize: 12,
+            marginTop: 30,
+            marginBottom: 10,
+            letterSpacing: ".16em",
+            textTransform: "uppercase",
+            opacity: 0.8,
+          }}
+        >
+          broadcast tape <span style={{ opacity: 0.55 }}>— {TAPES.length} lines + seeded timecodes · three tones</span>
+        </h2>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: 10, alignItems: "center" }}>
+          {TAPES.map((t, i) => (
+            <span
+              key={t}
+              className={`gl-tape ${(["ink", "paper", "alert"] as const)[i % 3]}`}
+              style={{
+                position: "static",
+                maxWidth: "none",
+                animation: "none",
+                fontSize: 10,
+                transform: `rotate(${(i % 5) - 2}deg)`,
+              }}
+            >
+              {t}
+            </span>
+          ))}
+        </div>
+      </section>
     </main>
   );
 }
