@@ -348,6 +348,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   const tapeRef = useRef<TapePress | null>(null);
   const flyersRef = useRef<Map<number, Flyer>>(new Map()); // pinball stickers in flight
   const physRef = useRef(0); // the physics rAF handle
+  const dodgingRef = useRef<Set<number>>(new Set()); // slots mid-dodge — excluded from churn
 
   /** setTimeout that the unmount cleanup can always sweep. */
   const after = useCallback((ms: number, fn: () => void) => {
@@ -597,6 +598,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
   /** 'dodge' — the sticker darts to a fresh gutter spot so the click misses. */
   const dodge = (el: HTMLElement, idx: number, spec: CutoutSpec) => {
     const home = spec.home ?? { x: 0, y: 0 };
+    dodgingRef.current.add(idx); // churn must not replace this slot mid-dart
     el.style.animation = "none"; // freeze the drift; the dart lives in `translate`
     el.classList.add("dodging");
     const r = el.getBoundingClientRect();
@@ -617,6 +619,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     after(340, () => {
       el.classList.remove("dodging");
       el.style.animation = ""; // drift resumes from the new spot
+      dodgingRef.current.delete(idx);
       setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, home: { x, y } })));
     });
   };
@@ -694,7 +697,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
     if (t.dataset.glCutout !== undefined) {
       const idx = Number(t.dataset.glCutout);
       const spec = scatterRef.current?.cutouts[idx];
-      if (!spec || spec.gone || spec.exiting) return;
+      if (!spec || spec.gone || spec.exiting || spec.enter) return; // not mid-churn / entrance
       if (flyersRef.current.has(idx)) return; // already in flight — let it land
       const react = reactOf(spec);
       // 'dodge' answers the press itself: it darts away before the click lands.
@@ -885,6 +888,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (physRef.current) cancelAnimationFrame(physRef.current);
       physRef.current = 0;
       flyersRef.current.clear();
+      dodgingRef.current.clear();
       delete document.documentElement.dataset.carrier;
     };
 
@@ -1025,7 +1029,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
             !c.exiting &&
             !c.born &&
             i !== dragIdx &&
-            !flyersRef.current.has(i),
+            !flyersRef.current.has(i) &&
+            !dodgingRef.current.has(i),
         );
       if (elig.length) {
         const victim = elig[Math.floor(lrng() * elig.length)].i;
