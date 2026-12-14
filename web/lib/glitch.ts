@@ -40,8 +40,10 @@ export type GlyphSpec = {
   accent: boolean;
 };
 
-/** Halftone sticker cutouts — the collage eyes that peek in during bursts. */
+/** Halftone sticker cutouts — collage graphics that peek in during bursts. */
 export type CutoutSpec = {
+  kind: number; // motif family in components/cutout-art.tsx
+  vs: number; // variant seed — the family's discrete + continuous choices
   side: "left" | "right";
   top: number; // vh
   size: number; // px (width; height follows)
@@ -53,6 +55,30 @@ export type CutoutSpec = {
 export type Scatter = { glyphs: GlyphSpec[]; cutouts: CutoutSpec[] };
 
 const GLYPHS = ["▲", "▼", "■", "▞", "▚", "╳", "01000001", "0100", "◤", "▙"] as const;
+
+/** Keep in sync with FAMILIES.length in components/cutout-art.tsx. */
+export const MOTIF_POOL = 27;
+
+/** Eyes headline the collage; the rest of the library shares the remainder. */
+function pickKind(rng: Rng): number {
+  const r = rng();
+  if (r < 0.3) return 0; // open eye
+  if (r < 0.36) return 1; // closed eye
+  return 2 + Math.floor(rng() * (MOTIF_POOL - 2));
+}
+
+export function rollCutout(rng: Rng, stay: boolean): CutoutSpec {
+  return {
+    kind: pickKind(rng),
+    vs: Math.floor(rng() * 0xffffffff),
+    side: rng() < 0.5 ? "left" : "right",
+    top: between(rng, 16, 74),
+    size: between(rng, 52, 96),
+    rot: between(rng, -18, 18),
+    dot: between(rng, 1.1, 1.8),
+    stay,
+  };
+}
 
 export function makeScatter(rng: Rng, variant: Variant): Scatter {
   const glyphs: GlyphSpec[] = [];
@@ -69,16 +95,9 @@ export function makeScatter(rng: Rng, variant: Variant): Scatter {
     });
   }
   const cutouts: CutoutSpec[] = [];
-  const nC = variant === "landing" ? 3 : 2;
+  const nC = variant === "landing" ? 5 : 3;
   for (let i = 0; i < nC; i++) {
-    cutouts.push({
-      side: rng() < 0.5 ? "left" : "right",
-      top: between(rng, 16, 74),
-      size: between(rng, 52, 96),
-      rot: between(rng, -18, 18),
-      dot: between(rng, 1.1, 1.8),
-      stay: variant === "landing" && i === 0,
-    });
+    cutouts.push(rollCutout(rng, variant === "landing" && i < 2));
   }
   return { glyphs, cutouts };
 }

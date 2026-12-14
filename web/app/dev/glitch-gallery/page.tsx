@@ -1,0 +1,62 @@
+import { notFound } from "next/navigation";
+import { CutoutArt, DESIGN_COUNT, FAMILIES, INK, PAPER } from "@/components/cutout-art";
+
+/**
+ * Dev-only audit sheet for the interference sticker library: every motif
+ * family, six seeds each, so the whole design space can be eyeballed in one
+ * scroll. 404s in production — this is a workbench, not a page.
+ */
+
+export const metadata = { title: "Interference gallery (dev)" };
+
+const SEEDS = [11, 211, 3011, 40111, 500011, 6000011];
+
+export default function GlitchGallery() {
+  if (process.env.NODE_ENV === "production") notFound();
+  return (
+    <main style={{ padding: "48px 24px 96px", maxWidth: 1180, margin: "0 auto", fontFamily: "var(--term)" }}>
+      <h1 style={{ fontSize: 17, letterSpacing: ".1em", textTransform: "uppercase" }}>
+        Interference — sticker library
+      </h1>
+      <p style={{ opacity: 0.7, fontSize: 13, maxWidth: 640 }}>
+        {FAMILIES.length} motif families · {DESIGN_COUNT} discrete designs · endless seeded
+        variation on top. Six seeds per family below. Dev builds only.
+      </p>
+      {FAMILIES.map((fam, k) => (
+        <section key={fam.name}>
+          <h2
+            style={{
+              fontSize: 12,
+              marginTop: 30,
+              marginBottom: 10,
+              letterSpacing: ".16em",
+              textTransform: "uppercase",
+              opacity: 0.8,
+            }}
+          >
+            {fam.name}{" "}
+            <span style={{ opacity: 0.55 }}>
+              — {fam.designs} design{fam.designs > 1 ? "s" : ""}
+            </span>
+          </h2>
+          <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 12 }}>
+            {SEEDS.map((s, i) => {
+              const pid = `gal-${k}-${i}`;
+              return (
+                <svg key={i} viewBox="0 0 120 72" style={{ width: "100%" }} aria-hidden>
+                  <defs>
+                    <pattern id={pid} width="6" height="6" patternUnits="userSpaceOnUse">
+                      <rect width="6" height="6" fill={PAPER} />
+                      <circle cx="3" cy="3" r={1.1 + ((s + i) % 5) * 0.15} fill={INK} opacity=".55" />
+                    </pattern>
+                  </defs>
+                  <CutoutArt kind={k} vs={s * 7919 + k * 104729} pid={pid} />
+                </svg>
+              );
+            })}
+          </div>
+        </section>
+      ))}
+    </main>
+  );
+}

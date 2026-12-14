@@ -26,6 +26,7 @@ which copies the manuscript from `../chapters` into `content/chapters`
 | In-world markup renderer (`<alert>`, `<net>`, `<strm>`, feed-speech…) | `components/manuscript.tsx` |
 | Faraday reader chrome (themes, readability panel, progress, resume) | `components/reader-chrome.tsx` |
 | Interference layer (per-visit seeded glitch bursts, Immersive only) | `components/glitch-layer.tsx`, `lib/glitch.ts` |
+| Collage sticker library (27 motif families, 112 discrete designs; dev audit sheet at `/dev/glitch-gallery`) | `components/cutout-art.tsx` |
 | Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |
 | Single fork edit-point (title, author, content path) | `story.config.ts` |
 

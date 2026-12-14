@@ -7,6 +7,7 @@ import {
   makeScatter,
   mulberry32,
   pickRecipe,
+  rollCutout,
   rollSeed,
   type CutoutSpec,
   type GlyphSpec,
@@ -14,15 +15,17 @@ import {
   type Scatter,
   type Variant,
 } from "@/lib/glitch";
+import { CutoutArt, INK, PAPER } from "@/components/cutout-art";
 
 /**
  * INTERFERENCE — the glitch-collage layer (Immersive only).
  *
  * In-world this is signal interference on the MINDFRAME uplink: rare bursts of
- * tracking error, chroma split and tape grain, with halftone sticker-eyes that
- * peek in from the gutters on the heavy tears. Everything is dressed per visit
- * from one seed (see lib/glitch.ts) and driven by a single data-glitch
- * attribute on <html> — the visuals themselves are pure CSS.
+ * tracking error, chroma split and tape grain, with halftone stickers from the
+ * collage library (components/cutout-art.tsx — eyes above all) that peek in
+ * from the gutters on the bigger tears, each peek a freshly seeded design.
+ * Everything is dressed per visit from one seed (see lib/glitch.ts) and driven
+ * by a single data-glitch attribute on <html> — the visuals are pure CSS.
  *
  * Three triggers, per the author's brief:
  *   · AMBIENT  — rare bursts on a seeded schedule; more frequent once the
@@ -54,8 +57,8 @@ function Glyph({ g }: { g: GlyphSpec }) {
   );
 }
 
-/** A halftone sticker-eye, drawn inline so each one can differ per seed. */
-function EyeCutout({ c, i }: { c: CutoutSpec; i: number }) {
+/** A halftone sticker from the library — drawn inline, seeded per paste. */
+function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
   const pid = `gl-ht-${i}`;
   const edge = `calc(50% - var(--measure)/2 - ${Math.round(c.size * 0.9)}px)`;
   const style: React.CSSProperties & { "--rot": string } = {
@@ -66,27 +69,17 @@ function EyeCutout({ c, i }: { c: CutoutSpec; i: number }) {
     ...(c.side === "left" ? { left: edge } : { right: edge }),
   };
   return (
-    <span className={c.stay ? "gl-cutout stay" : "gl-cutout"} style={style} data-gl-cutout>
+    <span className={c.stay ? "gl-cutout stay" : "gl-cutout"} style={style} data-gl-cutout={i}>
       <svg viewBox="0 0 120 72" width="100%" height="100%" aria-hidden>
         <defs>
           {/* paper + dots: the sticker stays paper-white in both themes, like
               a physical cutout pasted over the page */}
           <pattern id={pid} width="6" height="6" patternUnits="userSpaceOnUse">
-            <rect width="6" height="6" fill="#f0ede3" />
-            <circle cx="3" cy="3" r={c.dot.toFixed(2)} fill="#17150f" opacity=".55" />
+            <rect width="6" height="6" fill={PAPER} />
+            <circle cx="3" cy="3" r={c.dot.toFixed(2)} fill={INK} opacity=".55" />
           </pattern>
         </defs>
-        <path
-          d="M8 36 Q60 2 112 36 Q60 70 8 36 Z"
-          fill={`url(#${pid})`}
-          stroke="#fdfcf7"
-          strokeWidth="7"
-          strokeLinejoin="round"
-          paintOrder="stroke"
-        />
-        <circle cx="60" cy="36" r="17" fill="#17150f" />
-        <circle cx="60" cy="36" r="17" fill={`url(#${pid})`} opacity=".18" />
-        <circle cx="54" cy="30" r="5" fill="#f0ede3" />
+        <CutoutArt kind={c.kind} vs={c.vs} pid={pid} />
       </svg>
     </span>
   );
@@ -138,12 +131,24 @@ export function GlitchLayer({ variant = "reader" }: { variant?: Variant }) {
           flickEl.classList.add("gl-flick");
         }
       }
-      if (recipe === "heavy") {
+      if (recipe === "heavy" || (recipe === "slice" && rng() < 0.4)) {
         const eyes = rootRef.current?.querySelectorAll<HTMLElement>("[data-gl-cutout]:not(.stay)");
         if (eyes && eyes.length) {
           const eye = eyes[Math.floor(rng() * eyes.length)];
           eye.classList.add("peek");
-          peekT = setTimeout(() => eye.classList.remove("peek"), 1550);
+          peekT = setTimeout(() => {
+            eye.classList.remove("peek");
+            // Re-dress the slot once it's hidden again: the next peek pastes a
+            // fresh design from the library (same spot, so the gutters stay calm).
+            const idx = Number(eye.dataset.glCutout);
+            setScatter((prev) => {
+              if (!prev || !prev.cutouts[idx] || prev.cutouts[idx].stay) return prev;
+              const cutouts = prev.cutouts.slice();
+              const old = cutouts[idx];
+              cutouts[idx] = { ...rollCutout(rng, false), side: old.side, top: old.top };
+              return { ...prev, cutouts };
+            });
+          }, 1550);
         }
       }
       H.dataset.glitch = recipe;
@@ -210,7 +215,7 @@ export function GlitchLayer({ variant = "reader" }: { variant?: Variant }) {
         <Glyph key={i} g={g} />
       ))}
       {scatter?.cutouts.map((c, i) => (
-        <EyeCutout key={i} c={c} i={i} />
+        <Cutout key={i} c={c} i={i} />
       ))}
     </div>
   );
