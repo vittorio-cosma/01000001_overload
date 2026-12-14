@@ -68,7 +68,7 @@ export default async function ChapterPage({
         prev={prev ? { slug: prev.slug, title: prev.title } : null}
         next={next ? { slug: next.slug, title: next.title } : null}
       />
-      <GlitchLayer />
+      <GlitchLayer slug={slug} />
 
       <main className="reader" id="main">
         <p className="kicker">

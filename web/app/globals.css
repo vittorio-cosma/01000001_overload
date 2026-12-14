@@ -357,7 +357,8 @@ html[data-mode="immersive"] .gl-flick{text-shadow:-1.6px 0 rgba(255,45,85,.8),1.
    chapter they sit on a document-height track (.gl-flow) that the engine
    translates against the scroll, so the marks ride with the prose. */
 .gl-flow{position:absolute;left:0;right:0;top:0;height:0;will-change:transform}
-.gl-glyph{position:absolute;font-family:var(--pixel);color:var(--soft);opacity:.13;line-height:1;letter-spacing:.14em;white-space:nowrap;user-select:none}
+.gl-glyph{position:absolute;font-family:var(--pixel);color:var(--soft);opacity:.13;line-height:1;letter-spacing:.14em;white-space:nowrap;user-select:none;
+  pointer-events:auto;cursor:pointer;padding:6px;margin:-6px}
 .gl-glyph.acc{color:var(--accent);opacity:.18}
 .glitchfx.landing .gl-glyph{opacity:.2}
 html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1px 0 rgba(0,210,255,.5)}
@@ -368,6 +369,7 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1p
    covers a fresh paste from the library. */
 .gl-cutout{position:absolute;opacity:.93;filter:drop-shadow(0 3px 9px rgba(0,0,0,.38));
   transform:rotate(var(--rot,0deg));will-change:transform;
+  pointer-events:auto;cursor:grab;touch-action:none;
   animation:gldrift var(--adur,9s) ease-in-out var(--adel,0s) infinite alternate}
 @keyframes gldrift{from{transform:translate(0,0) rotate(var(--rot,0deg))}
   to{transform:translate(var(--ax,0px),var(--ay,0px)) rotate(calc(var(--rot,0deg) + var(--rw,0deg)))}}
@@ -377,11 +379,38 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1p
   60%{opacity:1;transform:translate(3px,-2px) rotate(var(--rot,0deg))}
   100%{opacity:.93;transform:translate(0,0) rotate(var(--rot,0deg))}}
 
+/* poke — the collage answers the pointer. Reactions are animation classes so
+   reduced-motion (which kills all animation) degrades them to instant state
+   changes. The drag offset lives in the `translate` property, composing with
+   the keyframed `transform` instead of fighting it. */
+.gl-cutout.held{cursor:grabbing;z-index:3;scale:1.06;animation:none;
+  filter:drop-shadow(0 16px 26px rgba(0,0,0,.5))}
+.gl-cutout.gone{display:none}
+.gl-cutout.slap{animation:glslap .5s steps(5) both}
+@keyframes glslap{0%{opacity:0;transform:scale(1.35) rotate(var(--rot,0deg))}
+  55%{opacity:1;transform:scale(.93) rotate(var(--rot,0deg))}
+  100%{opacity:.93;transform:scale(1) rotate(var(--rot,0deg))}}
+.gl-cutout.peel{animation:glpeeloff .86s ease-in both}
+@keyframes glpeeloff{0%{opacity:.93;transform:rotate(var(--rot,0deg))}
+  25%{opacity:1;transform:translate(2px,-4px) rotate(calc(var(--rot,0deg) + 7deg)) scale(1.04)}
+  100%{opacity:0;transform:translate(-6px,64px) rotate(calc(var(--rot,0deg) + 26deg)) scale(.88)}}
+.gl-cutout.flinch{animation:glflinch .44s steps(5) both}
+@keyframes glflinch{0%,100%{transform:rotate(var(--rot,0deg))}
+  30%{transform:translate(-4px,1px) rotate(calc(var(--rot,0deg) - 5deg))}
+  65%{transform:translate(4px,-2px) rotate(calc(var(--rot,0deg) + 4deg))}}
+.gl-tape.drop{animation:gltapehit .4s steps(3) both}
+@keyframes gltapehit{0%,100%{opacity:.9}45%{opacity:.12}}
+.gl-tape.tug{animation:gltug .34s steps(4) both}
+@keyframes gltug{0%,100%{transform:rotate(var(--rot,0deg))}
+  35%{transform:translateX(2px) rotate(calc(var(--rot,0deg) + 1.8deg))}
+  70%{transform:translateX(-2px) rotate(calc(var(--rot,0deg) - 1.4deg))}}
+
 /* broadcast tape — torn authority strips taped at the frame edges. The strip
    is clamped to the gutter (the excess torn off mid-word) so it can never
    reach the prose; .flash ones only get taped up while a burst is live. */
 .gl-tape{position:absolute;font-family:var(--pixel);line-height:1;letter-spacing:.18em;text-transform:uppercase;
   white-space:nowrap;overflow:hidden;padding:5px 10px;user-select:none;opacity:.9;
+  pointer-events:auto;cursor:pointer;
   max-width:calc(50vw - var(--measure)/2 - 40px);
   transform:rotate(var(--rot,0deg));
   clip-path:polygon(0 8%,2% 0,98% 2%,100% 12%,99% 50%,100% 90%,97% 100%,3% 98%,0 86%);
@@ -390,7 +419,7 @@ html[data-glitch] .gl-glyph{opacity:.42;text-shadow:-1px 0 rgba(255,45,85,.5),1p
 .gl-tape.paper{background:#f0ede3;color:#17150f}
 .gl-tape.alert{background:#17150f;color:#ff2d55}
 @keyframes gltapedrop{0%,91%{opacity:.9}92%,95%{opacity:.2}96%,100%{opacity:.9}}
-.gl-tape.flash{opacity:0;animation:none}
+.gl-tape.flash{opacity:0;animation:none;pointer-events:none}
 html[data-glitch="slice"] .gl-tape.flash,html[data-glitch="heavy"] .gl-tape.flash{opacity:1;animation:gltapein .42s steps(4) both}
 @keyframes gltapein{0%{opacity:0;transform:translateX(-6px) rotate(var(--rot,0deg))}
   30%{opacity:1;transform:translateX(3px) rotate(var(--rot,0deg))}

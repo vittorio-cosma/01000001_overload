@@ -19,7 +19,7 @@ export const PAPER = "#f0ede3";
 const STICK = "#fdfcf7";
 
 /** The die-cut: halftone fill + fat white border behind the silhouette. */
-const sticker = (pid: string) => ({
+export const sticker = (pid: string) => ({
   fill: `url(#${pid})`,
   stroke: STICK,
   strokeWidth: 7,
@@ -27,20 +27,20 @@ const sticker = (pid: string) => ({
   paintOrder: "stroke" as const,
 });
 
-const ch = <T,>(r: Rng, xs: readonly T[]): T => xs[Math.floor(r() * xs.length)];
-const f1 = (n: number) => Number(n.toFixed(1));
+export const ch = <T,>(r: Rng, xs: readonly T[]): T => xs[Math.floor(r() * xs.length)];
+export const f1 = (n: number) => Number(n.toFixed(1));
 
 /* Sticker backings — the handful of die-cut shapes everything prints on. */
-const Disc = ({ pid, r = 31 }: { pid: string; r?: number }) => (
+export const Disc = ({ pid, r = 31 }: { pid: string; r?: number }) => (
   <circle cx="60" cy="36" r={r} {...sticker(pid)} />
 );
-const Loz = ({ pid }: { pid: string }) => (
+export const Loz = ({ pid }: { pid: string }) => (
   <rect x="10" y="14" width="100" height="44" rx="18" {...sticker(pid)} />
 );
-const Sq = ({ pid }: { pid: string }) => (
+export const Sq = ({ pid }: { pid: string }) => (
   <rect x="26" y="4" width="68" height="64" rx="12" {...sticker(pid)} />
 );
-const Tri = ({ pid }: { pid: string }) => (
+export const Tri = ({ pid }: { pid: string }) => (
   <path d="M60 7 L109 63 L11 63 Z" {...sticker(pid)} />
 );
 

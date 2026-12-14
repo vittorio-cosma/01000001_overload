@@ -13,7 +13,13 @@
  *               always on, each adrift on its own path in the gutters.
  *   · TAPES   — torn broadcast strips: the authority voice of an emergency
  *               feed, taped at the frame edges.
+ *
+ * In a chapter the rolls keep a loose grip on the prose: the chapter manifest
+ * (lib/semantics.ts) zones motifs and tape lines to reading progress, and
+ * whatever is in zone takes most picks — the rest stays generic noise.
  */
+
+import type { ChapterSemantics } from "./semantics";
 
 export type Rng = () => number;
 
@@ -50,7 +56,8 @@ export type GlyphSpec = {
 
 /** Halftone sticker cutouts — always-on collage graphics adrift in the gutters. */
 export type CutoutSpec = {
-  kind: number; // motif family in components/cutout-art.tsx
+  kind: number; // motif family in components/cutout-art.tsx (or semantic-art.tsx when sem)
+  sem?: boolean; // true → kind indexes SEM_FAMILIES in components/semantic-art.tsx
   vs: number; // variant seed — the family's discrete + continuous choices
   side: "left" | "right";
   top: number; // vh
@@ -62,6 +69,10 @@ export type CutoutSpec = {
   dur: number; // s — one drift leg
   delay: number; // s (negative: starts mid-leg so the fleet never moves in step)
   wob: number; // deg of rotation wobble across a leg
+  /* runtime fields set by the pointer engine (glitch-layer.tsx), never rolled */
+  home?: { x: number; y: number }; // px offset from the seeded base after the reader drags it
+  gone?: boolean; // peeled off — hidden until its respawn timer replaces it
+  born?: boolean; // just pasted — plays the slap-down entrance once
 };
 
 /** Torn broadcast strips — emergency-feed authority text taped at the frame edges. */
@@ -79,7 +90,7 @@ export type TapeSpec = {
 
 export type Scatter = { glyphs: GlyphSpec[]; cutouts: CutoutSpec[]; tapes: TapeSpec[] };
 
-const GLYPHS = ["▲", "▼", "■", "▞", "▚", "╳", "01000001", "0100", "◤", "▙"] as const;
+export const GLYPHS = ["▲", "▼", "■", "▞", "▚", "╳", "01000001", "0100", "◤", "▙"] as const;
 
 /** Keep in sync with FAMILIES.length in components/cutout-art.tsx. */
 export const MOTIF_POOL = 27;
@@ -92,9 +103,39 @@ function pickKind(rng: Rng): number {
   return 2 + Math.floor(rng() * (MOTIF_POOL - 2));
 }
 
-export function rollCutout(rng: Rng): CutoutSpec {
+/** Is the reading position inside any of the zones? */
+export function inZone(zones: readonly Zone[], progress: number): boolean {
+  return zones.some(([a, b]) => progress >= a && progress <= b);
+}
+type Zone = readonly [number, number];
+export type StickerPick = { kind: number; sem: boolean };
+
+/**
+ * Pick a sticker design. When the chapter declares motifs for this stretch of
+ * the text they take most rolls (~65%, weight-proportional); the remainder —
+ * and any stretch with nothing in zone — stays generic library noise, so the
+ * collage echoes the prose without turning into illustration.
+ */
+export function pickSticker(rng: Rng, sem: ChapterSemantics | null, progress: number): StickerPick {
+  if (sem && rng() < 0.65) {
+    const live = sem.motifs.filter((m) => inZone(m.zones, progress));
+    if (live.length) {
+      let r = rng() * live.reduce((s, m) => s + m.weight, 0);
+      for (const m of live) {
+        r -= m.weight;
+        if (r <= 0) return { kind: m.kind, sem: true };
+      }
+      return { kind: live[live.length - 1].kind, sem: true };
+    }
+  }
+  return { kind: pickKind(rng), sem: false };
+}
+
+export function rollCutout(rng: Rng, picked?: StickerPick): CutoutSpec {
+  const p = picked ?? { kind: pickKind(rng), sem: false };
   return {
-    kind: pickKind(rng),
+    kind: p.kind,
+    sem: p.sem,
     vs: Math.floor(rng() * 0xffffffff),
     side: rng() < 0.5 ? "left" : "right",
     top: between(rng, 14, 76),
@@ -127,11 +168,20 @@ export const TAPES = [
 
 const pad2 = (n: number) => String(n).padStart(2, "0");
 
-export function rollTape(rng: Rng, flash: boolean): TapeSpec {
-  const text =
-    rng() < 0.22
-      ? `REC ● ${pad2(Math.floor(rng() * 24))}:${pad2(Math.floor(rng() * 60))}:${pad2(Math.floor(rng() * 60))}`
-      : pick(rng, TAPES);
+/**
+ * One pool for every tape pick — the scatter roll and the click-retune both
+ * draw from here. `extra` carries the chapter's in-zone lines: when present
+ * they take about half the picks, the rest stays the generic broadcast pool.
+ */
+export function rollTapeText(rng: Rng, extra?: readonly string[]): string {
+  if (extra?.length && rng() < 0.5) return pick(rng, extra);
+  return rng() < 0.22
+    ? `REC ● ${pad2(Math.floor(rng() * 24))}:${pad2(Math.floor(rng() * 60))}:${pad2(Math.floor(rng() * 60))}`
+    : pick(rng, TAPES);
+}
+
+export function rollTape(rng: Rng, flash: boolean, extra?: readonly string[]): TapeSpec {
+  const text = rollTapeText(rng, extra);
   const r = rng();
   return {
     text,
@@ -146,16 +196,33 @@ export function rollTape(rng: Rng, flash: boolean): TapeSpec {
   };
 }
 
+/** A smaller sticker pasted next to its parent — the "multiply" poke reaction. */
+export function rollSibling(rng: Rng, parent: CutoutSpec, picked?: StickerPick): CutoutSpec {
+  const c = rollCutout(rng, picked);
+  return {
+    ...c,
+    side: parent.side,
+    top: Math.min(88, Math.max(4, parent.top + (rng() - 0.5) * 16)),
+    size: Math.max(34, parent.size * (0.45 + rng() * 0.2)),
+  };
+}
+
 /**
  * Dress a visit. `pages` = document height in viewports (reader only): glyph
  * count scales with chapter length because the glyphs ride with the prose.
  */
-export function makeScatter(rng: Rng, variant: Variant, pages = 1): Scatter {
+export function makeScatter(
+  rng: Rng,
+  variant: Variant,
+  pages = 1,
+  sem: ChapterSemantics | null = null,
+  progress = 0,
+): Scatter {
   const glyphs: GlyphSpec[] = [];
   const nG = variant === "landing" ? 10 : Math.min(84, Math.round((8 + rng() * 4) * pages));
   for (let i = 0; i < nG; i++) {
     glyphs.push({
-      ch: pick(rng, GLYPHS),
+      ch: sem?.glyphs?.length && rng() < 0.25 ? pick(rng, sem.glyphs) : pick(rng, GLYPHS),
       side: rng() < 0.5 ? "left" : "right",
       top: variant === "landing" ? between(rng, 12, 86) : between(rng, 1.5, 98.5),
       off: between(rng, 36, 150),
@@ -166,11 +233,12 @@ export function makeScatter(rng: Rng, variant: Variant, pages = 1): Scatter {
   }
   const cutouts: CutoutSpec[] = [];
   const nC = variant === "landing" ? 9 : 7;
-  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng));
+  for (let i = 0; i < nC; i++) cutouts.push(rollCutout(rng, pickSticker(rng, sem, progress)));
+  const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, progress)).map((t) => t.text) : undefined;
   const tapes: TapeSpec[] = [];
   const nT = variant === "landing" ? 4 : 3;
-  for (let i = 0; i < nT; i++) tapes.push(rollTape(rng, false));
-  for (let i = 0; i < 2; i++) tapes.push(rollTape(rng, true));
+  for (let i = 0; i < nT; i++) tapes.push(rollTape(rng, false, lines));
+  for (let i = 0; i < 2; i++) tapes.push(rollTape(rng, true, lines));
   return { glyphs, cutouts, tapes };
 }
 
