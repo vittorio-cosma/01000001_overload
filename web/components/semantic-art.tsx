@@ -462,6 +462,65 @@ const SEM_LIST: Family[] = [
       );
     },
   },
+  {
+    name: "ad",
+    designs: 4, // floating product card, subscribe prompt, NEW! burst, price tag
+    draw: (r, pid) => {
+      const kind = Math.floor(r() * 4);
+      if (kind === 0)
+        return (
+          <>
+            <Sq pid={pid} />
+            <rect x="34" y="14" width="52" height="44" rx="4" fill={INK} />
+            <rect x="39" y="19" width="42" height="18" rx="2" fill={PAPER} />
+            <g fill={PAPER}>
+              <rect x="39" y="41" width="30" height="3.5" rx="1.75" />
+              <rect x="39" y="48" width="22" height="3.5" rx="1.75" />
+            </g>
+            <rect x="63" y="46" width="18" height="9" rx="2.5" fill={PAPER} />
+          </>
+        );
+      if (kind === 1)
+        return (
+          <>
+            <Loz pid={pid} />
+            <rect x="28" y="20" width="48" height="18" rx="9" fill={INK} />
+            <rect x="35" y="27" width="20" height="4" rx="2" fill={PAPER} />
+            <path d="M60 24 l7 5 l-7 5 Z" fill={PAPER} />
+            <path d="M64 40 L64 60 L69 55 L72 61 L75.5 59 L72.5 53 L79 53 Z" fill={INK} />
+          </>
+        );
+      if (kind === 2) {
+        const pts: string[] = [];
+        for (let i = 0; i < 24; i++) {
+          const ang = (Math.PI / 12) * i;
+          const rad = i % 2 === 0 ? 26 : 18;
+          pts.push(`${f1(60 + rad * Math.cos(ang))},${f1(36 + rad * Math.sin(ang))}`);
+        }
+        return (
+          <>
+            <Disc pid={pid} r={28} />
+            <polygon points={pts.join(" ")} fill={INK} />
+            <g fill={PAPER}>
+              <rect x="49" y="33.5" width="22" height="4" rx="2" />
+              <rect x="53" y="27" width="14" height="3" rx="1.5" />
+            </g>
+          </>
+        );
+      }
+      return (
+        <>
+          <Loz pid={pid} />
+          <path d="M32 36 L54 20 L86 30 L78 56 L46 54 Z" fill={INK} />
+          <circle cx="52" cy="29" r="4" fill={PAPER} />
+          <g fill={PAPER}>
+            <rect x="54" y="38" width="22" height="4.5" rx="2" />
+            <rect x="54" y="46" width="13" height="3" rx="1.5" />
+          </g>
+        </>
+      );
+    },
+  },
 ];
 
 export const SEM_FAMILIES: readonly Family[] = SEM_LIST;

@@ -90,6 +90,7 @@ export function SceneGallery() {
   const [overrides, setOverrides] = useState<Partial<Record<LayerKey, number>>>({});
   const [locks, setLocks] = useState<Partial<Record<LayerKey, boolean>>>({});
   const [traitLocks, setTraitLocks] = useState<Record<string, string | number>>({});
+  const [settingTraitLocks, setSettingTraitLocks] = useState<Record<string, string>>({});
   const [gridSeeds, setGridSeeds] = useState<number[]>(() => Array.from({ length: 12 }, (_, i) => hashSeed("scene-gallery", "grid", i)));
   const [copied, setCopied] = useState(false);
 
@@ -99,19 +100,22 @@ export function SceneGallery() {
 
   const palette = useMemo(() => paletteRoles(paletteKey, theme), [paletteKey, theme]);
   const subjectTraits = SUBJECTS[subjectKind].traits;
+  const settingTraitDefs = SETTINGS[settingKind].traits;
 
   const spec = useMemo<SceneSpec>(() => {
     const traits: Record<string, Lockable<string | number>> = {};
     for (const name of Object.keys(subjectTraits)) if (name in traitLocks) traits[name] = traitLocks[name];
+    const sTraits: Record<string, Lockable<string>> = {};
+    if (settingTraitDefs) for (const name of Object.keys(settingTraitDefs)) if (name in settingTraitLocks) sTraits[name] = settingTraitLocks[name];
     return {
       key: "gallery",
       grounding: "dev gallery preview",
       zones: [[0, 1]],
       subject: { kind: subjectKind, traits: Object.keys(traits).length ? traits : undefined },
-      setting: { kind: settingKind },
+      setting: { kind: settingKind, traits: Object.keys(sTraits).length ? sTraits : undefined },
       accents: [{ kind: "readout", anchor: "roof" }],
     };
-  }, [subjectKind, subjectTraits, settingKind, traitLocks]);
+  }, [subjectKind, subjectTraits, settingKind, settingTraitDefs, traitLocks, settingTraitLocks]);
 
   const gridSpec = useMemo<SceneSpec>(
     () => ({
@@ -132,14 +136,14 @@ export function SceneGallery() {
       case "sky":
         return `${resolved.sky.time}, ${resolved.sky.celestial}${resolved.sky.weather !== "clear" ? `, ${resolved.sky.weather}` : ""}`;
       case "setting":
-        return `${resolved.setting.kind}${SETTINGS[resolved.setting.kind].stub ? " · stub" : ""}`;
+        return `${resolved.setting.kind}${resolved.setting.traits.ads ? ` · ads ${resolved.setting.traits.ads}` : ""}${SETTINGS[resolved.setting.kind].stub ? " · stub" : ""}`;
       case "life":
         return resolved.life.kind;
       case "ground":
         return resolved.ground.towers != null ? `${resolved.ground.towers} near` : "—";
       case "subject": {
         const t = resolved.subject.traits;
-        return `${t.carShape} · ${t.cars} car · ${t.windows} · ${t.livery} · ${t.pylon}`;
+        return `${t.style} · ${t.carShape} · ${t.cars} car · ${t.windows} · ${t.livery} · ${t.pylon}`;
       }
       case "accent":
         return resolved.accents[0] ? `${resolved.accents[0].shape}, ${resolved.accents[0].leader}` : "—";
@@ -240,6 +244,37 @@ export function SceneGallery() {
               </button>
             ))}
           </div>
+
+          {settingTraitDefs && (
+            <>
+              <h3 style={h3}>Setting traits</h3>
+              <div style={{ display: "grid", gap: 6 }}>
+                {Object.entries(settingTraitDefs).map(([name, pool]) => (
+                  <label key={name} style={{ display: "grid", gridTemplateColumns: "1fr 130px", alignItems: "center", gap: 8, fontSize: 13 }}>
+                    <span>{name}</span>
+                    <select
+                      value={name in settingTraitLocks ? settingTraitLocks[name] : ""}
+                      onChange={(e) => {
+                        const v = e.target.value;
+                        setSettingTraitLocks((prev) => {
+                          const next = { ...prev };
+                          if (v === "") delete next[name];
+                          else next[name] = v;
+                          return next;
+                        });
+                      }}
+                      style={{ ...btn, padding: "5px 8px" }}
+                    >
+                      <option value="">free</option>
+                      {(pool as readonly string[]).map((opt) => (
+                        <option key={opt} value={opt}>{opt}</option>
+                      ))}
+                    </select>
+                  </label>
+                ))}
+              </div>
+            </>
+          )}
 
           <h3 style={h3}>Subject traits</h3>
           <div style={{ display: "grid", gap: 6 }}>
