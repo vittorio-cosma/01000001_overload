@@ -230,11 +230,10 @@ export const MOTIF_POOL = 28;
     sync with its index in components/cutout-art.tsx. */
 export const ANCHOR_KIND = 27;
 
-/** Eyes headline the collage; the rest of the library shares the remainder. */
+/** The library families (2…27) are the random pool. The eye (kinds 0/1) is reserved
+    for the Watcher — spawned separately and weighted — so pickKind never pastes a
+    static eye: the only eye on screen is ever the pointer-tracking Watcher. */
 function pickKind(rng: Rng): number {
-  const r = rng();
-  if (r < 0.3) return 0; // open eye
-  if (r < 0.36) return 1; // closed eye
   return 2 + Math.floor(rng() * (MOTIF_POOL - 2));
 }
 
@@ -316,6 +315,41 @@ export function pickUnique(
   let p = pickSticker(rng, sem, progress);
   for (let k = 0; k < tries && taken.has(catOf(p)); k++) p = pickSticker(rng, sem, progress);
   return p;
+}
+
+/** The Watcher's spawn weight against the library field. Nothing is pinned — not even
+    the Watcher — so it is spawned like anything else; this weight just makes the eye
+    show up far more than any single other motif (10 vs. one-each across the field).
+    Bump it to keep the Watcher on screen more; drop it to make it a rarer visitor. */
+export const WATCHER_WEIGHT = 10;
+
+/** Build the Watcher — the mascot eye (kind 0, iris on the pointer). Drifts, never
+    bounces or flies; its wink/clicks are handled in the engine, not a motion class. */
+export function makeWatcher(rng: Rng, progress = 0): CutoutSpec {
+  return {
+    ...rollCutout(rng, { kind: 0, sem: false }, progress),
+    watcher: true,
+    foil: false,
+    size: between(rng, 72, 112),
+    motion: undefined,
+  };
+}
+
+/** Spawn a fresh cutout for a slot, deduped by category and weighted. The eye belongs
+    to the Watcher alone: when no eye is on screen, the Watcher gets its WATCHER_WEIGHT
+    shot against the library field (MOTIF_POOL − 2 families, one weight each); otherwise
+    — or when the roll misses — a deduped library/semantic sticker, never an eye. Draws
+    only from `rng`, so seed purity holds. */
+export function spawnCutout(
+  rng: Rng,
+  sem: ChapterSemantics | null,
+  progress: number,
+  taken: ReadonlySet<string>,
+): CutoutSpec {
+  if (!taken.has("eye") && rng() < WATCHER_WEIGHT / (WATCHER_WEIGHT + (MOTIF_POOL - 2)))
+    return makeWatcher(rng, progress);
+  const noEye = taken.has("eye") ? taken : new Set([...taken, "eye"]);
+  return rollCutout(rng, pickUnique(rng, sem, progress, noEye), progress);
 }
 
 /** Broadcast-strip copy — the register of a feed that wants you calm. HUD text, not canon prose. */
@@ -403,23 +437,21 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  // One motif family per screen (the author's rule): the Watcher owns the "eye"
-  // category (reserved below), so the random roll + the plates each take a
-  // category nothing else on screen has (pickUnique). The on-screen random-sticker
-  // budget is a seeded 1–5 (C1) for both variants; the scroll churn keeps the live
-  // count breathing inside that range (D5), deduped the same way.
-  const taken = new Set<string>(["eye"]); // the Watcher, always added below, holds it
-  const nC = 1 + Math.floor(rng() * 5);
-  for (let i = 0; i < nC; i++) {
-    const p = pickUnique(rng, sem, progress, taken);
-    taken.add(catOf(p));
-    cutouts.push(rollCutout(rng, p, progress));
-  }
-  // FIG. plates — one or two in-zone motifs at exhibit scale, captioned like a
-  // field guide. Chapters only; CSS keeps them for wide screens.
-  const nP = variant === "reader" ? (rng() < 0.7 ? 1 : 2) : 0;
-  for (let i = 0; i < nP; i++) {
-    const p = pickUnique(rng, sem, progress, taken);
+  // Nothing is pinned — not even the Watcher. The opening population is a seeded 1–5
+  // TOTAL (C1); each slot is a weighted spawn (spawnCutout: the Watcher is the headline
+  // eye at WATCHER_WEIGHT×, else a deduped library/semantic sticker), so the Watcher
+  // usually opens the page but isn't guaranteed. One motif family per screen still holds
+  // (pickUnique). The scroll churn then breathes this count within 1–5 (D5), culling and
+  // pasting — the Watcher and plates included — one family at a time.
+  const taken = new Set<string>();
+  const budget = 1 + Math.floor(rng() * 5); // 1..5 total, nothing reserved
+  // FIG. plates — big captioned exhibits, chapters only. They take budget slots (never
+  // the eye — that belongs to the Watcher) and can drift out as the reader scrolls. At
+  // most two, and only when the roll leaves real room, so one never lands on a bare screen.
+  let nPlates = 0;
+  if (variant === "reader" && budget >= 3 && rng() < 0.7) nPlates = budget >= 5 && rng() < 0.3 ? 2 : 1;
+  for (let i = 0; i < nPlates; i++) {
+    const p = pickUnique(rng, sem, progress, new Set([...taken, "eye"])); // a plate is never an eye
     taken.add(catOf(p));
     cutouts.push({
       ...rollCutout(rng, p, progress),
@@ -433,14 +465,14 @@ export function makeScatter(
       cap: `FIG. ${String(i + 1).padStart(2, "0")}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`,
     });
   }
-  // The Watcher — the mascot eye, always somewhere, iris on the pointer.
-  cutouts.push({
-    ...rollCutout(rng, { kind: 0, sem: false }, progress),
-    watcher: true,
-    foil: false,
-    size: between(rng, 72, 112),
-    motion: undefined, // the Watcher is the one constant — it drifts, never bounces or flies
-  });
+  // The rest of the opening budget — weighted spawns, so the Watcher (very likely) and
+  // library/semantic stickers fill the remaining slots, one family each.
+  const nRest = budget - nPlates;
+  for (let i = 0; i < nRest; i++) {
+    const c = spawnCutout(rng, sem, progress, taken);
+    taken.add(catOf(c));
+    cutouts.push(c);
+  }
   const lines = sem ? sem.tapes.filter((t) => inZone(t.zones, progress)).map((t) => t.text) : undefined;
   const tapes: TapeSpec[] = [];
   const nT = variant === "landing" ? 4 : 3;

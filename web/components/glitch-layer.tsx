@@ -20,6 +20,7 @@ import {
   rollSeed,
   rollTape,
   rollTapeText,
+  spawnCutout,
   type CutoutSpec,
   type EnterKind,
   type GlyphSpec,
@@ -123,9 +124,15 @@ const FLYER_SPEED_JITTER = 5; // px/frame of seeded variation on top
 const FLYER_OFF = 28; // px past the viewport edge before a flyer recycles
 const GUTTER_SPREAD_MARGIN = 8; // px shy of the frame the outermost sticker sits (B0)
 
-// Scroll-driven lifecycle — the gutter population stays bounded and turns over
-// as the reader scrolls (in-place by slot, so indices never shift).
+// Scroll-driven lifecycle — the live gutter population BREATHES within [CHURN_MIN,
+// CHURN_MAX] as the reader scrolls: each tick slips a sticker in, slips one out, or
+// swaps one in place, so the on-screen count genuinely rises and falls (never below
+// the lone Watcher, never above five). A cull leaves its slot `gone` (hidden, not
+// spliced) and an add wakes a gone slot before it ever appends, so existing indices
+// never shift and the array self-caps at CHURN_MAX.
 const CHURN_PX = 560; // scroll distance between churn events
+const CHURN_MIN = 1; // floor: the Watcher alone
+const CHURN_MAX = 5; // ceiling: the author's five-at-most (Watcher + plates + stickers)
 const EXIT_MS = 360; // sticker exit animation
 const ENTER_MS = 520; // sticker / tape entrance animation
 const TAPE_EXIT_MS = 300;
@@ -541,8 +548,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
           const lrng = lifeRngRef.current;
           after(1400 + Math.floor(lrng() * 3600), () => {
             const r2 = lifeRngRef.current;
-            const pk = pickUnique(r2, sem, prog(), takenCats(idx));
-            const fresh = { ...rollCutout(r2, pk, prog()), enter: pickEnter(r2) };
+            const fresh = { ...spawnCutout(r2, sem, prog(), takenCats(idx)), enter: pickEnter(r2) };
             setScatter((p) => patchCutout(p, idx, () => fresh));
             after(ENTER_MS, () => setScatter((p) => patchCutout(p, idx, (c) => ({ ...c, enter: undefined }))));
           });
@@ -1233,13 +1239,13 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       const elig = cur.cutouts
         .map((c, i) => ({ c, i }))
         .filter(({ c, i }) => {
-          // a bounce sticker can still churn (it drops out of the motion map the
-          // moment it starts its exit, via reconcileMotion); an in-flight pinball
-          // or a streaking flyer is left alone until it lands / recycles itself.
+          // nothing is pinned — the Watcher and FIG. plates churn like any sticker (a
+          // culled Watcher simply respawns later, weighted, via spawnCutout). A bounce
+          // sticker can still churn (it drops out of the motion map the moment it starts
+          // its exit, via reconcileMotion); an in-flight pinball or a streaking flyer is
+          // left alone until it lands / recycles itself.
           const mk = motionRef.current.get(i)?.kind;
           return (
-            !c.watcher &&
-            !c.hero &&
             !c.gone &&
             !c.placed &&
             !c.exiting &&
@@ -1250,14 +1256,52 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
             !dodgingRef.current.has(i)
           );
         });
-      if (elig.length) {
+      // Pick this tick's move so the visible count breathes within [1, 5]. Nothing is
+      // pinned: a cull can thin anything (Watcher and plates included), and an add pastes
+      // a weighted spawn — so the eye comes and goes, just far more often than any other
+      // single motif. Floor one, ceiling five.
+      const visible = cur.cutouts.filter((c) => !c.gone).length; // everything currently on screen
+      const goneSlots = cur.cutouts.map((c, i) => ({ c, i })).filter(({ c }) => c.gone);
+      const canAdd = visible < CHURN_MAX;
+      const canCull = visible > CHURN_MIN && elig.length > 0;
+      let act: "add" | "cull" | "swap" | "none" = "none";
+      if (visible <= CHURN_MIN) act = canAdd ? "add" : "none";
+      else if (visible >= CHURN_MAX) act = canCull ? "cull" : elig.length ? "swap" : "none";
+      else {
+        const r = lrng(); // mid-range: lean on real add/cull so the count actually moves
+        if (r < 0.4 && canAdd) act = "add";
+        else if (r < 0.8 && canCull) act = "cull";
+        else if (elig.length) act = "swap";
+        else if (canAdd) act = "add";
+      }
+
+      if (act === "add") {
+        // wake a hidden slot before appending, so the array self-caps at CHURN_MAX
+        const slot = goneSlots.length ? goneSlots[Math.floor(lrng() * goneSlots.length)].i : cur.cutouts.length;
+        const enter = pickEnter(lrng);
+        const fresh = { ...spawnCutout(lrng, sem, prog(), takenCats(slot)), enter };
+        if (slot < cur.cutouts.length) setScatter((p) => patchCutout(p, slot, () => fresh));
+        else setScatter((p) => (p ? { ...p, cutouts: [...p.cutouts, fresh] } : p));
+        after(ENTER_MS, () => setScatter((p) => patchCutout(p, slot, (c) => ({ ...c, enter: undefined }))));
+      } else if (act === "cull") {
+        // exit, then leave the slot `gone` (hidden) — the count drops by one
+        const victim = elig[Math.floor(lrng() * elig.length)].i;
+        const exit = pickExit(lrng);
+        setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, exiting: exit })));
+        after(EXIT_MS, () => {
+          motionRef.current.delete(victim);
+          setScatter((p) =>
+            patchCutout(p, victim, (c) => ({ ...c, exiting: undefined, gone: true, home: undefined, placed: false })),
+          );
+        });
+      } else if (act === "swap") {
+        // the classic in-place turnover — count unchanged
         const victim = elig[Math.floor(lrng() * elig.length)].i;
         const exit = pickExit(lrng);
         setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, exiting: exit })));
         after(EXIT_MS, () => {
           const enter = pickEnter(lrng);
-          const pk = pickUnique(lrng, sem, prog(), takenCats(victim));
-          const fresh = { ...rollCutout(lrng, pk, prog()), enter };
+          const fresh = { ...spawnCutout(lrng, sem, prog(), takenCats(victim)), enter };
           setScatter((p) => patchCutout(p, victim, () => fresh));
           after(ENTER_MS, () => setScatter((p) => patchCutout(p, victim, (c) => ({ ...c, enter: undefined }))));
         });
