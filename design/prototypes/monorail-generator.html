@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monorail at dawn generator</title>
+<meta name="claude:search" content="A generative illustration studio: one fixed subject, a monorail on its beam, placed over randomly generated layered scenes (city, nature, fantasy, cyber, desert) with random skies, foregrounds, readout tags, sky life, frames and textures. Pick a palette and light or dark, lock layers, reroll each layer or shuffle all, copy the SVG. Like a generative art bible or a layered illustration system.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&family=Saira+Condensed:wght@600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#14161a;--bg2:#1c1f25;--ink:#e9e6df;--mute:#8b9099;--sun:#f2d16b;--alert:#ff3b30;--line:#2a2e36}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.05;margin:0;font-weight:500}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+button{font:inherit;color:inherit;cursor:pointer}
+button:focus-visible{outline:2px solid var(--sun);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{padding:22px 0 14px}
+.top h1{font-size:clamp(30px,4.4vw,48px);font-weight:300}
+.top h1 b{font-weight:700;color:var(--sun)}
+.top p{margin:8px 0 0;color:#c9c6bf;max-width:760px}
+.studio{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:20px;padding-bottom:40px}
+@media(max-width:900px){.studio{grid-template-columns:minmax(0,1fr)}}
+.stage{position:relative;aspect-ratio:16/10;border-radius:6px;overflow:hidden;border:1px solid var(--line);background:#0e1013}
+.stage svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.count{margin-top:12px;color:var(--mute);font-size:14px}
+.count b{color:var(--sun);font-size:20px;font-family:"Space Grotesk",sans-serif}
+.panel{background:var(--bg2);border:1px solid var(--line);border-radius:6px;padding:16px;align-self:start}
+.panel h3{font-size:15px;color:var(--mute);font-family:Inter,sans-serif;font-weight:600;margin:14px 0 8px}
+.panel h3:first-child{margin-top:0}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:#14161a;border-radius:20px;padding:8px 12px;font-size:14px;min-height:40px;display:flex;align-items:center;gap:6px}
+.chip[aria-pressed=true]{border-color:var(--sun);color:var(--sun)}
+.chip i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.dots{display:flex}
+.dots i{margin-left:-3px;border:1px solid #0006}
+.row{display:grid;grid-template-columns:minmax(0,1fr) 44px 44px;gap:6px;align-items:center;padding:6px 0;border-top:1px solid var(--line)}
+.row b{display:block;font-size:14px}
+.row span{display:block;font-size:13px;color:var(--mute);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ib{height:40px;border:1px solid var(--line);background:#14161a;border-radius:6px;font-size:16px}
+.ib[aria-pressed=true]{background:var(--sun);color:#14161a;border-color:var(--sun)}
+.go{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:14px}
+.big{min-height:48px;border-radius:6px;border:0;background:var(--sun);color:#14161a;font-weight:600}
+.ghost{min-height:48px;border-radius:6px;border:1px solid var(--line);background:transparent}
+.hint{font-size:13px;color:var(--mute);margin-top:8px}
+</style>
+<div class="wrap top">
+  <h1><b>The monorail at dawn</b>, generated</h1>
+  <p>One subject that never changes, the monorail on its beam. Everything around it is drawn fresh: sky, scene, foreground, readout tag, sky life, frame and texture, each picked independently.</p>
+</div>
+<div class="wrap studio">
+  <div>
+    <div class="stage" id="stage"></div>
+    <div class="count">Fixed combinations before any random geometry: <b id="combos"></b></div>
+  </div>
+  <div class="panel">
+    <h3>Palette</h3><div class="chips" id="pals"></div>
+    <h3>Theme</h3><div class="chips" id="themes"></div>
+    <h3>Scene</h3><div class="chips" id="biomes"></div>
+    <h3>Layers</h3><div id="rows"></div>
+    <div class="go"><button class="big" id="shuffle">Shuffle unlocked</button><button class="ghost" id="copy">Copy SVG</button></div>
+    <div class="hint">Lock a layer to keep it while the rest change. Space bar shuffles.</div>
+  </div>
+</div>
+
+<style>
+.ex{padding:36px 0;border-top:1px solid var(--line)}
+.ex .h{display:flex;justify-content:space-between;align-items:end;gap:12px;flex-wrap:wrap}
+.ex h2{font-size:clamp(26px,3.6vw,38px)}
+.eg{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,270px),1fr));gap:14px;margin-top:20px}
+.card{padding:0;border:1px solid var(--line);background:var(--bg2);border-radius:6px;overflow:hidden;text-align:left}
+.card .a{position:relative;aspect-ratio:16/10}
+.card svg{position:absolute;inset:0;width:100%;height:100%}
+.card p{margin:0;padding:8px 10px;font-size:13px;color:var(--mute)}
+.card:hover{border-color:var(--sun)}
+</style>
+<section class="ex"><div class="wrap">
+  <div class="h"><h2>Twelve draws from the same system</h2><button class="ghost" id="more" style="padding:0 18px">Draw twelve more</button></div>
+  <div class="eg" id="gallery"></div>
+</div></section>
+
+<style>
+.stack{padding:36px 0 60px;border-top:1px solid var(--line)}
+.stack h2{font-size:clamp(26px,3.6vw,38px)}
+.ls{margin-top:20px;display:grid;gap:8px;max-width:900px}
+.l{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:12px 16px;background:var(--bg2);border-left:4px solid var(--line);border-radius:4px}
+.l.fix{border-left-color:var(--sun)}
+.l b{font-family:"Space Grotesk",sans-serif;font-weight:500}
+.l span{color:#c9c6bf;font-size:15px}
+@media(max-width:600px){.l{grid-template-columns:1fr;gap:2px}}
+</style>
+<section class="stack"><div class="wrap">
+  <h2>How the layers stack, back to front</h2>
+  <div class="ls" id="ls"></div>
+</div></section>
+
+<script>
+{
+const W=800,HZ=380;
+const mix=(a,b,t)=>{const p=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));const A=p(a),B=p(b);return '#'+A.map((v,i)=>Math.round(v+(B[i]-v)*t).toString(16).padStart(2,'0')).join('')};
+const lum=h=>{const p=[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));return (p[0]*.3+p[1]*.59+p[2]*.11)/255};
+const rng=s=>()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};
+const pick=(r,a)=>a[Math.floor(r()*a.length)];
+const f=n=>Math.round(n*10)/10;
+const nseed=()=>Math.floor(Math.random()*1e9);
+
+const PAL={
+ overload:{name:'Overload',dark:{bg:'#14161a',far:'#34363b',mid:'#1d1f22',near:'#0b0c0e',glow:'#f2d16b',train:'#e9e6df',day:'#7f97ad',acc:['#ff3b30','#2f6bff','#f2d16b','#ff47da']},
+  light:{bg:'#ece9e2',far:'#b9b6ae',mid:'#5d6168',near:'#23262b',glow:'#d9a514',train:'#14161a',day:'#a9c4dc',acc:['#ff3b30','#2f6bff','#14161a','#e0359b']}},
+ polar:{name:'Polar',dark:{bg:'#0c1a23',far:'#2b4a5a',mid:'#142a36',near:'#07121a',glow:'#a8e6ff',train:'#eef8fc',day:'#5f8fb0',acc:['#ff6b6b','#a8e6ff','#ffd166','#ffffff']},
+  light:{bg:'#eef5f8',far:'#b5cfda',mid:'#5b8496',near:'#1d3540',glow:'#2f9fd0',train:'#10232c',day:'#bfe1f2',acc:['#e5484d','#0a84c6','#10232c','#f0a202']}},
+ ember:{name:'Ember',dark:{bg:'#1b120e',far:'#4c3124',mid:'#2b1b14',near:'#100906',glow:'#ffb347',train:'#f6e6d0',day:'#c98a5a',acc:['#ff5a36','#ffb347','#7fd1c7','#f6e6d0']},
+  light:{bg:'#f6ebdc',far:'#dcbc9c',mid:'#8a5a3c',near:'#2b1b14',glow:'#e0761b',train:'#2b1b14',day:'#f2c9a0',acc:['#d9381e','#e0761b','#1f8a80','#2b1b14']}},
+ neon:{name:'Neon',dark:{bg:'#0a0614',far:'#2b1a4a',mid:'#160c2b',near:'#05020b',glow:'#00e5ff',train:'#f2ecff',day:'#4b2f8a',acc:['#ff2bd6','#00e5ff','#c6ff00','#ffd400']},
+  light:{bg:'#f1ecff',far:'#cbbcf0',mid:'#6b4fb0',near:'#1c0f38',glow:'#7a2bff',train:'#1c0f38',day:'#d9ccff',acc:['#e000b4','#008fb3','#5b8c00','#1c0f38']}},
+ ink:{name:'Ink',dark:{bg:'#101010',far:'#3a3a3a',mid:'#1f1f1f',near:'#000000',glow:'#ffffff',train:'#ffffff',day:'#6a6a6a',acc:['#ff3b30','#ffffff']},
+  light:{bg:'#f4f1ea',far:'#cfcac0',mid:'#77736b',near:'#151515',glow:'#151515',train:'#151515',day:'#dedad2',acc:['#ff3b30','#151515']}}
+};
+const BIOMES=['city','nature','fantasy','cyber','desert'];
+const TIMES=['dawn','midday','golden hour','dusk','night'];
+const CELS=['sun','moon','twin moons','ringed planet'];
+const SHAPES=['box','pill','brackets','target','ticket','underline'];
+const LEADS=['straight','elbow','dotted','none'];
+const FONTS=[['mono','JetBrains Mono,monospace',700],['grotesk','Space Grotesk,sans-serif',700],['condensed','Saira Condensed,sans-serif',800]];
+const LIFE=['nothing','birds','drones','satellites','airship'];
+const FRAMES=['none','viewfinder','letterbox'];
+const TEX=['clean','scanlines','grain'];
+
+const SKY={
+ 'dawn':P=>[P.bg,mix(P.bg,P.glow,.4),mix(P.glow,'#ffffff',.45)],
+ 'midday':P=>[mix(P.day,P.bg,.3),P.day,mix(P.day,'#ffffff',.5)],
+ 'golden hour':P=>[mix(P.bg,'#7a4a1c',.5),mix(P.glow,'#ff8a3d',.5),P.glow],
+ 'dusk':P=>[P.bg,mix(P.bg,'#6b2d5c',.6),mix('#ff6b4a',P.glow,.4)],
+ 'night':P=>[mix(P.bg,'#000000',.4),P.bg,mix(P.bg,P.day,.25)]
+};
+
+function sky(r,P,o,u){
+ const time=pick(r,TIMES);let cel=pick(r,CELS);if(time==='night'&&cel==='sun')cel='moon';
+ const sx=60+r()*680,sy={'dawn':335+r()*25,'golden hour':290+r()*50,'dusk':340+r()*25,'midday':70+r()*70,'night':70+r()*120}[time];
+ let st=SKY[time](P);if(o.light)st=st.map(c=>mix(c,P.bg,.4));
+ let s=`<defs><linearGradient id="${u}sk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${st[0]}"/><stop offset=".62" stop-color="${st[1]}"/><stop offset="1" stop-color="${st[2]}"/></linearGradient><mask id="${u}mm"><rect x="-60" y="-60" width="120" height="120" fill="#fff"/><circle cx="13" cy="-7" r="27" fill="#000"/></mask></defs><rect width="800" height="${HZ}" fill="url(#${u}sk)"/>`;
+ if(time==='night'||time==='dusk'){const n=time==='night'?130:40;for(let i=0;i<n;i++)s+=`<circle cx="${f(r()*800)}" cy="${f(r()*300)}" r="${f(.4+r()*1.1)}" fill="${o.light?P.near:'#ffffff'}" opacity="${f(.2+r()*.6)}"/>`;}
+ const lc=mix(P.glow,'#ffffff',.6),mc=mix(P.train,P.glow,.2);
+ if(cel==='sun')s+=`<circle cx="${f(sx)}" cy="${f(sy)}" r="95" fill="${P.glow}" opacity=".14"/><circle cx="${f(sx)}" cy="${f(sy)}" r="44" fill="${lc}"/>`;
+ if(cel==='moon')s+=`<g transform="translate(${f(sx)} ${f(sy)})"><circle r="30" fill="${mc}" mask="url(#${u}mm)"/></g>`;
+ if(cel==='twin moons')s+=`<g transform="translate(${f(sx)} ${f(sy)})"><circle r="30" fill="${mc}" mask="url(#${u}mm)"/></g><circle cx="${f(sx+55+r()*40)}" cy="${f(sy-30-r()*30)}" r="11" fill="${mc}" opacity=".85"/>`;
+ if(cel==='ringed planet'){const a=-10-r()*25;s+=`<g transform="translate(${f(sx)} ${f(sy)}) rotate(${f(a)})"><circle r="34" fill="${mix(P.far,P.glow,.35)}"/><ellipse rx="64" ry="13" fill="none" stroke="${lc}" stroke-width="4" opacity=".8"/></g>`;}
+ return {s,time,sx,sy,haze:st[2],label:`${time}, ${cel}`};
+}
+
+function ridge(r,base,amp){let p=[base+(r()-.5)*amp,base+(r()-.5)*amp],a=amp;
+ for(let k=0;k<6;k++){const q=[];for(let i=0;i<p.length-1;i++)q.push(p[i],(p[i]+p[i+1])/2+(r()-.5)*a);q.push(p[p.length-1]);p=q;a*=.55;}
+ const dx=840/(p.length-1);return `M-20 ${HZ} `+p.map((y,i)=>`L${f(-20+i*dx)} ${f(Math.min(y,HZ))}`).join(' ')+` L820 ${HZ}Z`;}
+
+function scene(r,P,o,S){
+ const b=o.biome==='random'?pick(r,BIOMES):o.biome;const hz=k=>mix(P.far,S.haze,.62-.2*k);let s='';
+ if(b==='nature'){[[230,170],[285,120],[328,70]].forEach((v,k)=>s+=`<path d="${ridge(r,v[0],v[1])}" fill="${hz(k)}"/>`);}
+ if(b==='city'){[0,1].forEach(k=>{let x=-10;while(x<810){const w=14+r()*40,h=(k?60:95)+r()*(k?110:170);s+=`<rect x="${f(x)}" y="${f(HZ-h)}" width="${f(w)}" height="${f(h)}" fill="${hz(k)}"/>`;if(r()<.15)s+=`<rect x="${f(x+w/2-1)}" y="${f(HZ-h-30-r()*30)}" width="2" height="60" fill="${hz(k)}"/>`;x+=w+r()*6;}});}
+ if(b==='fantasy'){s+=`<path d="${ridge(r,330,70)}" fill="${hz(1)}"/>`;const n=3+Math.floor(r()*3);for(let i=0;i<n;i++){const cx=60+r()*680,cy=90+r()*150,w=50+r()*110;
+  s+=`<path d="M${f(cx-w/2)} ${f(cy)} Q${f(cx)} ${f(cy-w*.18)} ${f(cx+w/2)} ${f(cy)} L${f(cx+w*.12)} ${f(cy+w*.7)} Z" fill="${hz(0)}"/>`;
+  if(r()<.7){const th=20+r()*40;s+=`<rect x="${f(cx-3)}" y="${f(cy-th-w*.08)}" width="6" height="${f(th)}" fill="${hz(0)}"/><circle cx="${f(cx)}" cy="${f(cy-th-w*.08)}" r="4" fill="${P.glow}" opacity=".8"/>`;}
+  if(r()<.4)s+=`<rect x="${f(cx+w*.2)}" y="${f(cy)}" width="2" height="${f(HZ-cy)}" fill="${P.glow}" opacity=".25"/>`;}}
+ if(b==='cyber'){let x=-10;while(x<810){const w=20+r()*50,h=60+r()*220;s+=`<rect x="${f(x)}" y="${f(HZ-h)}" width="${f(w)}" height="${f(h)}" fill="${hz(0)}" fill-opacity=".35" stroke="${P.glow}" stroke-opacity="${f(.2+r()*.35)}"/>`;
+  for(let y=HZ-h+12;y<HZ;y+=12+Math.floor(r()*10))s+=`<line x1="${f(x)}" x2="${f(x+w)}" y1="${f(y)}" y2="${f(y)}" stroke="${P.glow}" stroke-opacity=".12"/>`;x+=w+8+r()*20;}
+  s+=`<rect y="${HZ-2}" width="800" height="3" fill="${P.glow}" opacity=".7"/>`;}
+ if(b==='desert'){const n=2+Math.floor(r()*3);for(let i=0;i<n;i++){const x=r()*760,w=80+r()*160,h=40+r()*90;s+=`<path d="M${f(x)} ${HZ} L${f(x+w*.15)} ${f(HZ-h)} L${f(x+w*.85)} ${f(HZ-h)} L${f(x+w)} ${HZ}Z" fill="${hz(0)}"/>`;}
+  [0,1].forEach(k=>{let d=`M-20 ${HZ}`,x=-20;const base=HZ-30+k*14;d+=` L-20 ${base}`;while(x<820){const w=120+r()*160;d+=` Q${f(x+w/2)} ${f(base-20-r()*40)} ${f(x+w)} ${f(base+(r()-.5)*10)}`;x+=w;}s+=`<path d="${d} L820 ${HZ}Z" fill="${hz(k+1)}"/>`;});}
+ return {s,b,label:b};
+}
+
+function fore(r,P,o,S,b){
+ const top=o.light?mix(P.far,S.haze,.2):mix(P.mid,S.haze,.25),bot=o.light?P.far:P.bg;
+ let s=`<defs><linearGradient id="${o.u}gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bot}"/></linearGradient></defs><rect y="${HZ}" width="800" height="120" fill="url(#${o.u}gr)"/>`;
+ if(b==='cyber'){for(let x=-400;x<=1200;x+=80)s+=`<line x1="400" y1="${HZ}" x2="${x}" y2="500" stroke="${P.glow}" stroke-opacity=".28"/>`;for(let k=1;k<9;k++){const y=HZ+k*k*1.6;s+=`<line x1="0" x2="800" y1="${f(y)}" y2="${f(y)}" stroke="${P.glow}" stroke-opacity=".22"/>`;}}
+ if(b==='desert')for(let i=0;i<14;i++){const y=HZ+10+r()*105,x=r()*760;s+=`<path d="M${f(x)} ${f(y)} q30 -6 60 0" stroke="${P.near}" stroke-opacity=".3" fill="none"/>`;}
+ if(b==='nature')for(let i=0;i<70;i++){const x=r()*800,y=HZ+6+r()*110;s+=`<line x1="${f(x)}" y1="${f(y)}" x2="${f(x+2)}" y2="${f(y-5)}" stroke="${P.near}" stroke-opacity=".4"/>`;}
+ const night=S.time==='night',L=S.time==='midday'?40:220+r()*140;
+ const sh=(x,w)=>{if(night)return '';const d=(x+w/2)>S.sx?1:-1,h2=Math.min(110,L*.3);const a=d>0?x:x+w,c=d>0?x+w:x;return `<polygon points="${f(a)},${HZ} ${f(c)},${HZ} ${f(c+d*L)},${f(HZ+h2)} ${f(a+d*L*.85)},${f(HZ+h2)}" fill="#000" opacity="${o.light?.18:.5}"/>`};
+ const lit=(x,w)=>(x+w/2)<S.sx?x+w-4:x;let items=[];let n=0;
+ if(b==='city'){n=5+Math.floor(r()*4);for(let i=0;i<n;i++){const w=40+r()*50,h=110+r()*220,x=r()*760;let t=sh(x,w)+`<rect x="${f(x)}" y="${f(HZ-h)}" width="${f(w)}" height="${f(h)}" fill="${P.mid}"/>`;if(!night)t+=`<rect x="${f(lit(x,w))}" y="${f(HZ-h)}" width="4" height="${f(h)}" fill="${P.glow}" opacity=".85"/>`;
+  for(let k=0;k<4+r()*8;k++)t+=`<rect x="${f(x+6+r()*(w-16))}" y="${f(HZ-h+10+r()*(h-20))}" width="7" height="5" fill="${P.glow}" opacity="${night?.9:.5}"/>`;items.push(t);}}
+ if(b==='nature'){n=7+Math.floor(r()*8);for(let i=0;i<n;i++){const z=40+r()*130,x=r()*780,c=mix(P.mid,P.near,r()*.6);let t=sh(x-z*.1,z*.2)+`<rect x="${f(x-3)}" y="${f(HZ-z*.15)}" width="6" height="${f(z*.15)}" fill="${c}"/>`;for(let k=0;k<3;k++){const y=HZ-z*.12-k*z*.26,hw=z*(.32-k*.08);t+=`<polygon points="${f(x-hw)},${f(y)} ${f(x+hw)},${f(y)} ${f(x)},${f(y-z*.42)}" fill="${c}"/>`;}items.push(t);}}
+ if(b==='fantasy'){n=4+Math.floor(r()*5);for(let i=0;i<n;i++){const h=80+r()*200,w=20+r()*26,x=r()*780,c=mix(P.mid,P.glow,.12);items.push(sh(x-w/2,w)+`<polygon points="${f(x-w/2)},${HZ} ${f(x-w/2)},${f(HZ-h*.7)} ${f(x)},${f(HZ-h)} ${f(x+w/2)},${f(HZ-h*.7)} ${f(x+w/2)},${HZ}" fill="${c}"/><polygon points="${f(x)},${f(HZ-h)} ${f(x+w/2)},${f(HZ-h*.7)} ${f(x+w/2)},${HZ} ${f(x)},${HZ}" fill="${P.glow}" opacity=".16"/><circle cx="${f(x)}" cy="${f(HZ-h)}" r="${f(3+r()*4)}" fill="${P.glow}" opacity=".9"/>`);}}
+ if(b==='cyber'){n=5+Math.floor(r()*4);for(let i=0;i<n;i++){const w=30+r()*40,h=100+r()*220,x=r()*770,sx=x+6+r()*(w-12);let t=sh(x,w)+`<rect x="${f(x)}" y="${f(HZ-h)}" width="${f(w)}" height="${f(h)}" fill="${P.mid}"/><rect x="${f(sx)}" y="${f(HZ-h)}" width="2" height="${f(h)}" fill="${P.glow}"/><rect x="${f(x)}" y="${f(HZ-h)}" width="${f(w)}" height="3" fill="${P.glow}"/>`;
+  if(r()<.45)t+=`<ellipse cx="${f(x+w/2)}" cy="${f(HZ-h-26)}" rx="${f(w*.8)}" ry="8" fill="none" stroke="${pick(r,P.acc)}" stroke-width="2" opacity=".8"/>`;items.push(t);}}
+ if(b==='desert'){n=4+Math.floor(r()*5);for(let i=0;i<n;i++){const x=r()*770,c=mix(P.mid,P.near,r()*.4);if(r()<.5){const h=60+r()*110;items.push(sh(x-8,16)+`<rect x="${f(x-8)}" y="${f(HZ-h)}" width="16" height="${f(h)}" rx="8" fill="${c}"/><path d="M${f(x-8)} ${f(HZ-h*.5)} h-14 v-${f(h*.25)}" stroke="${c}" stroke-width="11" fill="none" stroke-linecap="round"/><path d="M${f(x+8)} ${f(HZ-h*.38)} h14 v-${f(h*.3)}" stroke="${c}" stroke-width="11" fill="none" stroke-linecap="round"/>`);}
+  else{let y=HZ,t=sh(x-20,40);for(let k=0;k<3+r()*3;k++){const rx=12+r()*24,ry=10+r()*14;y-=ry;t+=`<ellipse cx="${f(x+(r()-.5)*10)}" cy="${f(y)}" rx="${f(rx)}" ry="${f(ry)}" fill="${c}"/>`;y-=ry*.7;}items.push(t);}}}
+ s+=items.join('');return {s,label:`${n} ${({city:'towers',nature:'pines',fantasy:'crystals',cyber:'data pillars',desert:'cacti and hoodoos'})[b]}`};
+}
+
+function tag(r,P,o){
+ const c=pick(r,P.acc),shape=pick(r,SHAPES),lead=pick(r,LEADS),pos=r()<.6?'above':'below',fo=pick(r,FONTS);
+ const v=(15+r()*9).toFixed(3),val=pick(r,[v+' m','ALT '+v,'H '+(+v).toFixed(1)+'m',v+'m ▲','+'+v]);
+ const fs=fo[0]==='condensed'?22:17,tw=val.length*fs*(fo[0]==='condensed'?.48:.62),pad=8,bh=fs+14,bw=tw+pad*2;
+ const up=pos==='above'?-1:1,y0=pos==='above'?214:244,dist=lead==='none'?14:52;
+ const ey=y0+up*dist;const ex=lead==='elbow'?140:110;
+ const by=pos==='above'?ey-bh:ey,bx=ex-6;const tx=bx+pad,ty=by+bh/2+fs*.36;
+ const txtC=['pill','ticket'].includes(shape)?(lum(c)>.55?'#111111':'#ffffff'):c;
+ let s='';
+ if(lead==='straight')s+=`<line x1="110" y1="${y0}" x2="110" y2="${ey}" stroke="${c}" stroke-width="1.5"/>`;
+ if(lead==='dotted')s+=`<line x1="110" y1="${y0}" x2="110" y2="${ey}" stroke="${c}" stroke-width="2" stroke-dasharray="2 4"/>`;
+ if(lead==='elbow')s+=`<path d="M110 ${y0} V${y0+up*dist*.55} H140 V${ey}" stroke="${c}" stroke-width="1.5" fill="none"/>`;
+ const bg=o.light?'#ffffffcc':'#00000099';
+ if(shape==='box')s+=`<rect x="${f(bx)}" y="${f(by)}" width="${f(bw)}" height="${bh}" fill="${bg}" stroke="${c}"/>`;
+ if(shape==='pill')s+=`<rect x="${f(bx)}" y="${f(by)}" width="${f(bw+8)}" height="${bh}" rx="${bh/2}" fill="${c}"/>`;
+ if(shape==='brackets'){const L=8;s+=`<path d="M${f(bx)} ${f(by+L)}v-${L}h${L} M${f(bx+bw-L)} ${f(by)}h${L}v${L} M${f(bx)} ${f(by+bh-L)}v${L}h${L} M${f(bx+bw-L)} ${f(by+bh)}h${L}v-${L}" stroke="${c}" stroke-width="2" fill="none"/>`;}
+ if(shape==='target')s+=`<circle cx="${ex}" cy="${f(ey)}" r="5" fill="none" stroke="${c}" stroke-width="2"/>`;
+ if(shape==='ticket'){const h=bh,w=bw+8;s+=`<path transform="translate(${f(bx)} ${f(by)})" d="M0 0H${f(w)}V${h/2-6}A6 6 0 0 0 ${f(w)} ${h/2+6}V${h}H0V${h/2+6}A6 6 0 0 0 0 ${h/2-6}Z" fill="${c}"/>`;}
+ if(shape==='underline')s+=`<rect x="${f(bx)}" y="${f(by+bh-3)}" width="${f(bw)}" height="3" fill="${c}"/>`;
+ const tx2=shape==='target'?ex+12:tx+(shape==='pill'||shape==='ticket'?4:0);
+ s+=`<text x="${f(tx2)}" y="${f(ty)}" fill="${txtC}" font-family="${fo[1]}" font-weight="${fo[2]}" font-size="${fs}">${val}</text>`;
+ return {s,label:`${shape}, ${lead}, ${fo[0]}, ${pos}`,c};
+}
+
+function life(r,P,o){const k=pick(r,LIFE);let s='';const col=o.light?P.near:mix(P.near,'#000000',.2);
+ if(k==='birds'){const n=5+Math.floor(r()*8),cx=100+r()*600,cy=60+r()*120;for(let i=0;i<n;i++){const x=cx+(r()-.5)*180,y=cy+(r()-.5)*70,z=4+r()*6;s+=`<path d="M${f(x-z)} ${f(y-z*.4)} Q${f(x-z*.4)} ${f(y-z*.6)} ${f(x)} ${f(y)} Q${f(x+z*.4)} ${f(y-z*.6)} ${f(x+z)} ${f(y-z*.4)}" stroke="${col}" stroke-width="1.8" fill="none"/>`;}}
+ if(k==='drones'){const n=3+Math.floor(r()*4);for(let i=0;i<n;i++){const x=50+r()*700,y=50+r()*150,a=pick(r,P.acc);s+=`<g><rect x="${f(x-9)}" y="${f(y)}" width="18" height="5" rx="2" fill="${col}"/><line x1="${f(x-13)}" x2="${f(x+13)}" y1="${f(y-2)}" y2="${f(y-2)}" stroke="${col}" stroke-width="2"/><circle cx="${f(x)}" cy="${f(y+8)}" r="2.2" fill="${a}"><animate attributeName="opacity" values="1;.1;1" dur="${f(.8+r())}s" repeatCount="indefinite"/></circle></g>`;}}
+ if(k==='satellites'){const n=2+Math.floor(r()*3);for(let i=0;i<n;i++){const y=40+r()*140,x=r()*600;s+=`<line x1="${f(x)}" y1="${f(y)}" x2="${f(x+120+r()*120)}" y2="${f(y-30+r()*20)}" stroke="${o.light?P.near:'#ffffff'}" stroke-opacity=".5" stroke-dasharray="1 6" stroke-width="2"/>`;}}
+ if(k==='airship'){const x=120+r()*560,y=60+r()*90,w=70+r()*50;s+=`<g><animateTransform attributeName="transform" type="translate" values="0 0;24 -4;0 0" dur="14s" repeatCount="indefinite"/><ellipse cx="${f(x)}" cy="${f(y)}" rx="${f(w/2)}" ry="${f(w/6.5)}" fill="${col}"/><rect x="${f(x-10)}" y="${f(y+w/6.5)}" width="20" height="7" fill="${col}"/><polygon points="${f(x-w/2+4)},${f(y)} ${f(x-w/2-10)},${f(y-12)} ${f(x-w/2-10)},${f(y+12)}" fill="${col}"/></g>`;}
+ return {s,label:k};}
+function frame(r,P,o){const k=pick(r,FRAMES);let s='';const c=o.light?P.near:P.train;
+ if(k==='viewfinder')s=`<path d="M30 30h46M30 30v46M770 30h-46M770 30v46M30 470h46M30 470v-46M770 470h-46M770 470v-46" stroke="${c}" stroke-width="3" fill="none" opacity=".75"/><circle cx="752" cy="52" r="5" fill="#ff3b30"><animate attributeName="opacity" values="1;.1;1" dur="1.4s" repeatCount="indefinite"/></circle>`;
+ if(k==='letterbox')s=`<rect width="800" height="38" fill="${P.near}"/><rect y="462" width="800" height="38" fill="${P.near}"/>`;
+ return {s,label:k};}
+function tex(r,P,o){const k=pick(r,TEX);let s='';
+ if(k==='scanlines')s=`<defs><pattern id="${o.u}sc" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".22"/></pattern></defs><rect width="800" height="500" fill="url(#${o.u}sc)"/>`;
+ if(k==='grain'){for(let i=0;i<700;i++)s+=`<rect x="${f(r()*800)}" y="${f(r()*500)}" width="1.6" height="1.6" fill="${r()<.5?'#000':'#fff'}" opacity=".16"/>`;}
+ return {s,label:k};}
+
+function subject(P,o,t){return `<rect x="0" y="246" width="800" height="5" fill="${P.near}"/><g fill="${P.near}"><rect x="120" y="251" width="6" height="129"/><rect x="380" y="251" width="6" height="129"/><rect x="640" y="251" width="6" height="129"/></g>
+<g>${o.still?'':'<animateTransform attributeName="transform" type="translate" from="-260 0" to="860 0" dur="9s" repeatCount="indefinite"/>'}<g ${o.still?'transform="translate(330 0)"':''}><rect x="0" y="214" width="220" height="30" rx="15" fill="${P.train}"/><rect x="18" y="222" width="184" height="9" rx="4" fill="${o.light?mix(P.bg,P.far,.4):P.bg}"/><rect x="30" y="223" width="60" height="7" fill="${P.glow}" opacity=".7"/>${t}</g></g>`;}
+
+const LAY=[['sky','Sky'],['scene','Scene'],['fore','Foreground'],['tag','Readout tag'],['life','Sky life'],['frame','Frame'],['tex','Texture']];
+function build(st,u,still){
+ const P=PAL[st.pal][st.theme],o={light:st.theme==='light',biome:st.biome,u,still};const R=k=>rng(st.seeds[k]);
+ const S=sky(R('sky'),P,o,u),C=scene(R('scene'),P,o,S),F=fore(R('fore'),P,o,S,C.b),T=tag(R('tag'),P,o),Lf=life(R('life'),P,o),Fr=frame(R('frame'),P,o),Tx=tex(R('tex'),P,o);
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice"><rect width="800" height="500" fill="${P.bg}"/>${S.s}${C.s}${Lf.s}${F.s}${subject(P,o,T.s)}${Tx.s}${Fr.s}</svg>`;
+ return {svg,labels:{sky:S.label,scene:C.label,fore:F.label,tag:T.label,life:Lf.label,frame:Fr.label,tex:Tx.label}};
+}
+
+const seeds=()=>Object.fromEntries(LAY.map(l=>[l[0],nseed()]));
+const st={pal:'overload',theme:'dark',biome:'random',seeds:seeds(),locks:{}};
+const stage=document.getElementById('stage');
+function chips(id,items,key){const el=document.getElementById(id);el.innerHTML=items.map(([v,l,x])=>`<button class="chip" data-v="${v}" aria-pressed="${st[key]===v}">${x||''}${l}</button>`).join('');
+ el.onclick=e=>{const b=e.target.closest('button');if(!b)return;st[key]=b.dataset.v;for(const c of el.children)c.setAttribute('aria-pressed',c===b);draw();};}
+chips('pals',Object.entries(PAL).map(([k,p])=>[k,p.name,`<span class="dots">${p.dark.acc.slice(0,3).concat(p.dark.glow).map(c=>`<i style="background:${c}"></i>`).join('')}</span>`]),'pal');
+chips('themes',[['dark','Dark'],['light','Light']],'theme');
+chips('biomes',[['random','Random'],...BIOMES.map(b=>[b,b[0].toUpperCase()+b.slice(1)])],'biome');
+const rows=document.getElementById('rows');
+rows.innerHTML=LAY.map(([k,n])=>`<div class="row"><div><b>${n}</b><span id="l-${k}"></span></div><button class="ib" data-lock="${k}" aria-pressed="false" aria-label="Lock ${n}" title="Lock">⊘</button><button class="ib" data-roll="${k}" aria-label="Reroll ${n}" title="Reroll">↻</button></div>`).join('');
+rows.onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ if(b.dataset.roll){st.seeds[b.dataset.roll]=nseed();draw();}
+ if(b.dataset.lock){const k=b.dataset.lock;st.locks[k]=!st.locks[k];b.setAttribute('aria-pressed',st.locks[k]);b.textContent=st.locks[k]?'■':'⊘';}};
+function draw(){const r=build(st,'m');stage.innerHTML=r.svg;for(const k in r.labels)document.getElementById('l-'+k).textContent=r.labels[k];}
+function shuffle(){for(const [k] of LAY)if(!st.locks[k])st.seeds[k]=nseed();draw();}
+document.getElementById('shuffle').onclick=shuffle;
+addEventListener('keydown',e=>{if(e.code==='Space'&&!/INPUT|TEXTAREA/.test(e.target.tagName)){e.preventDefault();shuffle();}});
+document.getElementById('copy').onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(stage.innerHTML);b.textContent='Copied';}catch(_){b.textContent='Copy blocked';}setTimeout(()=>b.textContent='Copy SVG',1500);};
+
+const accN=Math.max(...Object.values(PAL).map(p=>p.dark.acc.length));
+const combos=Object.keys(PAL).length*2*BIOMES.length*TIMES.length*CELS.length*SHAPES.length*accN*LEADS.length*2*FONTS.length*5*LIFE.length*FRAMES.length*TEX.length;
+document.getElementById('combos').textContent=combos.toLocaleString('en-GB');
+
+const gal=document.getElementById('gallery');let ex=[];
+function gallery(){ex=Array.from({length:12},(_,i)=>{const p=Object.keys(PAL);return {pal:p[Math.floor(Math.random()*p.length)],theme:Math.random()<.7?'dark':'light',biome:BIOMES[i%5],seeds:seeds(),locks:{}};});
+ gal.innerHTML=ex.map((e,i)=>{const r=build(e,'g'+i,true);return `<button class="card" data-i="${i}"><div class="a">${r.svg}</div><p>${PAL[e.pal].name}, ${e.theme}, ${r.labels.scene}, ${r.labels.sky}</p></button>`}).join('');}
+gal.onclick=e=>{const b=e.target.closest('.card');if(!b)return;const g=ex[+b.dataset.i];Object.assign(st,{pal:g.pal,theme:g.theme,biome:g.biome,seeds:{...g.seeds}});
+ for(const [id,key] of [['pals','pal'],['themes','theme'],['biomes','biome']])for(const c of document.getElementById(id).children)c.setAttribute('aria-pressed',c.dataset.v===st[key]);
+ draw();stage.scrollIntoView({behavior:'smooth',block:'center'});};
+document.getElementById('more').onclick=gallery;
+
+const LS=[['Sky','Time of day (5) and a celestial body (4), plus stars at dusk and night. Sets the haze colour and where the light comes from.'],['Scene','The background world: city skyline, mountain ridges, floating islands, wireframe cyber towers or dunes and mesas. Fades into the sky haze.'],['Sky life','Birds, drones, satellite trails, an airship, or nothing.'],['Foreground','Ground texture and the near objects for that scene, with long shadows cast away from the sun.'],['Subject','The monorail, its beam and three pylons. Never random: shape, size and motion are fixed; only the palette recolours it.',1],['Readout tag','Rides on the train. Value, shape (6), colour from the palette accents, leader line (4), font (3), above or below.'],['Texture','Clean, scanlines or grain.'],['Frame','None, viewfinder corners with a recording dot, or letterbox bars.']];
+document.getElementById('ls').innerHTML=LS.map(l=>`<div class="l${l[2]?' fix':''}"><b>${l[0]}</b><span>${l[1]}</span></div>`).join('');
+
+draw();gallery();
+}
+</script>
+</body>
+</html>
