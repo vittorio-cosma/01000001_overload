@@ -28,7 +28,7 @@ import {
   type Time,
   type TraitValues,
 } from "./types";
-import { resolveRng, subSeed, hashSeed, pick, weighted, between, type Rng } from "./rng";
+import { resolveRng, subSeed, hashSeed, pick, weighted, between, int, type Rng } from "./rng";
 import {
   ACCENT_FONTS,
   ACCENT_LEADERS,
@@ -122,17 +122,22 @@ function resolveAccents(rng: Rng, spec: SceneSpec): ResolvedAccent[] {
   if (!spec.accents?.length) return [];
   return spec.accents.map((a) => {
     const pos: "above" | "below" = a.anchor === "underside" ? "below" : "above";
+    const format = a.format ?? "altitude";
     return {
       kind: "readout" as const,
       anchor: a.anchor,
       text: a.text,
+      format,
       shape: pick(rng, ACCENT_SHAPES),
       leader: pick(rng, ACCENT_LEADERS),
       font: pick(rng, ACCENT_FONTS),
       side: rng() < 0.5 ? "left" : "right",
       pos,
       accentIndex: Math.floor(rng() * 4),
-      value: between(rng, 15, 24),
+      // one rng draw either way, so an altitude readout's stream is unchanged.
+      // altitude reads in metres (15–24); bits counts the binary digits revealed,
+      // kept below the "more than a thousand" the terminal shows in full.
+      value: format === "bits" ? int(rng, 64, 960) : between(rng, 15, 24),
     };
   });
 }

@@ -27,6 +27,10 @@ export type AccentProps = {
 
 function readoutText(a: ResolvedAccent, rng: Rng): string {
   if (a.text) return a.text;
+  if (a.format === "bits") {
+    const n = Math.round(a.value); // binary digits revealed on the terminal so far
+    return pick(rng, [`${n} b`, `${n} bits`, `0b ${n}`, `${n} ▲`, `+${n} b`]);
+  }
   const v = a.value.toFixed(2);
   return pick(rng, [`${v} m`, `ALT ${v}`, `H ${a.value.toFixed(1)}m`, `${v}m ▲`, `+${v}`]);
 }

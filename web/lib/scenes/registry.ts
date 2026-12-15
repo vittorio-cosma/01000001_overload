@@ -24,7 +24,9 @@ import type {
   Weather,
 } from "./types";
 import { monorail } from "@/components/scenes/subjects/monorail";
+import { faradayDoor } from "@/components/scenes/subjects/faraday-door";
 import { city } from "@/components/scenes/settings/city";
+import { serverRoom } from "@/components/scenes/settings/server-room";
 
 /* -------------------------------------------------------------- sky pools */
 
@@ -69,6 +71,7 @@ export const FRAMES: readonly FrameKind[] = ["none", "viewfinder", "letterbox"];
 
 export const SUBJECTS: Record<string, Subject> = {
   monorail,
+  "faraday-door": faradayDoor,
 };
 
 /* --------------------------------------------------------------- settings */
@@ -88,6 +91,7 @@ function stub(key: string, label: string): Setting {
 
 export const SETTINGS: Record<string, Setting> = {
   city,
+  "server-room": serverRoom,
   // TODO: port from the prototype when a chapter needs them (see design/prototypes).
   nature: stub("nature", "Nature"),
   fantasy: stub("fantasy", "Fantasy"),

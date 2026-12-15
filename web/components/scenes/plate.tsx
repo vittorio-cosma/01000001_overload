@@ -22,6 +22,7 @@ import { resolveScene } from "@/lib/scenes/resolve";
 import { SETTINGS, SUBJECTS } from "@/lib/scenes/registry";
 import { drawRng } from "@/lib/scenes/rng";
 import { renderSky } from "./layers/sky";
+import { renderRoomLight } from "./layers/room-light";
 import { renderLife } from "./layers/life";
 import { renderAccents } from "./layers/accent";
 import { renderTexture } from "./layers/texture";
@@ -86,7 +87,10 @@ export function ScenePlate({ spec, seed, palette, theme, motion = true, override
       aria-hidden
     >
       {scene && <rect width={fw} height={500} fill={palette.bg} />}
-      {scene && renderSky({ resolved: resolved.sky, rng: draw("sky"), pid, palette, theme }, motion)}
+      {scene &&
+        (setting.interior
+          ? renderRoomLight({ setting: resolved.setting, rng: draw("sky"), pid, palette, theme }, motion)
+          : renderSky({ resolved: resolved.sky, rng: draw("sky"), pid, palette, theme }, motion))}
       {scene && setting.renderBackdrop({ ...settingCtx, rng: draw("setting") })}
       {scene && renderLife({ resolved: resolved.life, rng: draw("life"), pid, palette, theme }, motion)}
       {scene && setting.renderForeground({ ...settingCtx, rng: draw("ground") })}

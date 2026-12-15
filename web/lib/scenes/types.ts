@@ -42,6 +42,10 @@ export type AccentLeader = "straight" | "elbow" | "dotted" | "none";
 export type AccentPos = "above" | "below";
 /** [key, css font-family, weight] — matches the prototype's FONTS table. */
 export type AccentFont = readonly [string, string, number];
+/** How a readout with no canon `text` reads its generated value: an altitude in
+ *  metres (the outdoor default) or a running count of binary digits (an interior
+ *  terminal's "digits revealed" counter). The value itself is still seeded. */
+export type AccentFormat = "altitude" | "bits";
 
 export type TextureKind = "clean" | "scanlines" | "grain";
 export type FrameKind = "none" | "viewfinder" | "letterbox";
@@ -144,6 +148,9 @@ export type Setting = {
   key: string;
   label: string;
   stub?: boolean; // true = declared but no art yet (TODO)
+  /** an interior has no sky: the plate draws a room-light layer in the sky slot
+   *  instead (light source + darkness, carried as this setting's own traits). */
+  interior?: boolean;
   elements: Record<string, { label: string }>; // element types for include / exclude
   traits?: TraitAxes; // optional setting-level axes
   /** resolve the foreground's discrete data (element counts) up front, from the
@@ -155,7 +162,7 @@ export type Setting = {
 
 /* ------------------------------------------------------------- scene spec */
 
-export type AccentSpec = { kind: "readout"; anchor: string; text?: string };
+export type AccentSpec = { kind: "readout"; anchor: string; text?: string; format?: AccentFormat };
 
 /** One illustrated moment. Data only — authored by the /semantic-elements
  *  skill, one per scene, grounded in what the chapter text contains. */
@@ -222,6 +229,7 @@ export type ResolvedAccent = {
   kind: "readout";
   anchor: string;
   text?: string; // canon-locked content, if the spec gave it
+  format: AccentFormat; // how the generated value reads when text is absent
   shape: AccentShape;
   leader: AccentLeader;
   font: AccentFont;

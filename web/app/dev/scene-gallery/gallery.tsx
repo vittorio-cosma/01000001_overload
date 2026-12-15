@@ -101,6 +101,10 @@ export function SceneGallery() {
   const palette = useMemo(() => paletteRoles(paletteKey, theme), [paletteKey, theme]);
   const subjectTraits = SUBJECTS[subjectKind].traits;
   const settingTraitDefs = SETTINGS[settingKind].traits;
+  // the current subject's first anchor, so a readout attaches to a point it
+  // actually has (monorail "roof", faraday-door "window"); the anchor key names
+  // do not vary by trait value, so an empty sample is enough to read them.
+  const subjectAnchor = Object.keys(SUBJECTS[subjectKind].anchors({}))[0] ?? "roof";
 
   const spec = useMemo<SceneSpec>(() => {
     const traits: Record<string, Lockable<string | number>> = {};
@@ -113,9 +117,9 @@ export function SceneGallery() {
       zones: [[0, 1]],
       subject: { kind: subjectKind, traits: Object.keys(traits).length ? traits : undefined },
       setting: { kind: settingKind, traits: Object.keys(sTraits).length ? sTraits : undefined },
-      accents: [{ kind: "readout", anchor: "roof" }],
+      accents: [{ kind: "readout", anchor: subjectAnchor }],
     };
-  }, [subjectKind, subjectTraits, settingKind, settingTraitDefs, traitLocks, settingTraitLocks]);
+  }, [subjectKind, subjectTraits, settingKind, settingTraitDefs, traitLocks, settingTraitLocks, subjectAnchor]);
 
   const gridSpec = useMemo<SceneSpec>(
     () => ({
@@ -124,26 +128,36 @@ export function SceneGallery() {
       zones: [[0, 1]],
       subject: { kind: subjectKind },
       setting: { kind: settingKind },
-      accents: [{ kind: "readout", anchor: "roof" }],
+      accents: [{ kind: "readout", anchor: subjectAnchor }],
     }),
-    [subjectKind, settingKind],
+    [subjectKind, settingKind, subjectAnchor],
   );
 
   const resolved = useMemo(() => resolveScene(spec, base, overrides), [spec, base, overrides]);
 
   const layerValue = (k: LayerKey): string => {
     switch (k) {
-      case "sky":
+      case "sky": {
+        // an interior draws the room-light layer in this slot instead of a sky
+        if (SETTINGS[resolved.setting.kind].interior) {
+          const t = resolved.setting.traits;
+          return `room light · ${t.light ?? "?"} · ${t.darkness ?? "?"} dark`;
+        }
         return `${resolved.sky.time}, ${resolved.sky.celestial}${resolved.sky.weather !== "clear" ? `, ${resolved.sky.weather}` : ""}`;
-      case "setting":
-        return `${resolved.setting.kind}${resolved.setting.traits.ads ? ` · ads ${resolved.setting.traits.ads}` : ""}${SETTINGS[resolved.setting.kind].stub ? " · stub" : ""}`;
+      }
+      case "setting": {
+        const ts = Object.entries(resolved.setting.traits).map(([tk, tv]) => `${tk} ${tv}`).join(", ");
+        return `${resolved.setting.kind}${ts ? ` · ${ts}` : ""}${SETTINGS[resolved.setting.kind].stub ? " · stub" : ""}`;
+      }
       case "life":
         return resolved.life.kind;
-      case "ground":
-        return resolved.ground.towers != null ? `${resolved.ground.towers} near` : "—";
+      case "ground": {
+        const g = Object.entries(resolved.ground);
+        return g.length ? g.map(([gk, gv]) => `${gv} ${gk}`).join(", ") : "-";
+      }
       case "subject": {
         const t = resolved.subject.traits;
-        return `${t.style} · ${t.carShape} · ${t.cars} car · ${t.windows} · ${t.livery} · ${t.pylon}`;
+        return Object.values(t).join(" · ");
       }
       case "accent":
         return resolved.accents[0] ? `${resolved.accents[0].shape}, ${resolved.accents[0].leader}` : "—";
@@ -176,7 +190,7 @@ export function SceneGallery() {
     if (locks.life) lines.push(`  life: ${resolved.life.kind === "none" ? "false" : `"${resolved.life.kind}"`},`);
     if (locks.texture) lines.push(`  texture: "${resolved.texture}",`);
     if (locks.frame) lines.push(`  frame: "${resolved.frame}",`);
-    lines.push('  accents: [{ kind: "readout", anchor: "roof" }],', "}");
+    lines.push(`  accents: [{ kind: "readout", anchor: "${subjectAnchor}" }],`, "}");
     return lines.join("\n");
   };
 
@@ -333,7 +347,7 @@ export function SceneGallery() {
               {(pool as readonly (string | number)[]).map((opt, j) => (
                 <PlateBox key={String(opt)} caption={String(opt)}>
                   <ScenePlate
-                    spec={{ key: "matrix", grounding: "trait audit", zones: [[0, 1]], subject: { kind: subjectKind, traits: { [name]: opt } }, setting: { kind: settingKind }, accents: [{ kind: "readout", anchor: "roof" }] }}
+                    spec={{ key: "matrix", grounding: "trait audit", zones: [[0, 1]], subject: { kind: subjectKind, traits: { [name]: opt } }, setting: { kind: settingKind }, accents: [{ kind: "readout", anchor: subjectAnchor }] }}
                     seed={hashSeed("matrix", name, String(opt))}
                     palette={palette}
                     theme={theme}
@@ -347,6 +361,34 @@ export function SceneGallery() {
           </div>
         ))}
       </section>
+
+      {/* trait matrix per setting (room-light + elements for an interior) */}
+      {settingTraitDefs && (
+        <section style={{ marginTop: 48 }}>
+          <h2 style={{ fontSize: 22 }}>Setting matrix: {SETTINGS[settingKind].label}</h2>
+          <p style={{ color: "var(--soft)", fontSize: 14 }}>One row per setting trait, one plate per option, everything else random. Current subject, palette and theme.</p>
+          {Object.entries(settingTraitDefs).map(([name, pool]) => (
+            <div key={name} style={{ marginTop: 20 }}>
+              <h4 style={{ margin: "0 0 8px", fontSize: 14, color: "var(--soft)" }}>{name}</h4>
+              <div style={{ display: "grid", gridTemplateColumns: `repeat(${(pool as readonly unknown[]).length}, minmax(0, 1fr))`, gap: 12 }}>
+                {(pool as readonly string[]).map((opt, j) => (
+                  <PlateBox key={opt} caption={opt}>
+                    <ScenePlate
+                      spec={{ key: "smatrix", grounding: "setting trait audit", zones: [[0, 1]], subject: { kind: subjectKind }, setting: { kind: settingKind, traits: { [name]: opt } }, accents: [{ kind: "readout", anchor: subjectAnchor }] }}
+                      seed={hashSeed("smatrix", settingKind, name, opt)}
+                      palette={palette}
+                      theme={theme}
+                      motion={false}
+                      pid={`sm-${name}-${j}`}
+                      style={{ position: "absolute", inset: 0 }}
+                    />
+                  </PlateBox>
+                ))}
+              </div>
+            </div>
+          ))}
+        </section>
+      )}
 
       {/* twelve random draws */}
       <section style={{ marginTop: 48 }}>
