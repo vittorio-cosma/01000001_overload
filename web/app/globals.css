@@ -216,7 +216,12 @@ html[data-palette="phosphor"][data-theme="dark"][data-mode="immersive"] .hud .fr
 .readout.bl{bottom:34px;left:30px}
 .readout .d{display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--accent);box-shadow:0 0 6px var(--accent);margin-right:5px;vertical-align:middle;animation:pulse 2.6s ease-in-out infinite}
 @keyframes pulse{0%,100%{opacity:.35}50%{opacity:1}}
-.gauge{position:absolute;bottom:30px;right:34px;width:178px;text-align:right}
+/* Cognitive Load gauge — the one telemetry instrument kept on every screen.
+   A sibling of .hud (not a child), so it can dock into the top chrome band and
+   paint above the bar when it collapses to a compact strip on tablet/phone (see
+   RESPONSIVE). position:fixed replaces the old absolute-within-the-fixed-hud;
+   font/colour/pointer-events mirror what .hud used to provide. */
+.gauge{position:fixed;bottom:30px;right:34px;width:178px;text-align:right;font-family:var(--term);color:var(--soft);pointer-events:none}
 .gauge .lbl{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--soft);margin-bottom:7px}
 .gauge .bar{height:11px;border:1px solid var(--accent-line);border-radius:6px;overflow:hidden;
   background:color-mix(in srgb,var(--rule) 55%,transparent);box-shadow:inset 0 1px 2px color-mix(in srgb,#000 18%,transparent)}
@@ -241,6 +246,7 @@ html[data-palette="phosphor"][data-theme="dark"][data-mode="immersive"] .gauge .
 
 /* FARADAY — strip every world layer so the page reads like a paperback */
 html[data-mode="faraday"] .hud{opacity:0;visibility:hidden}
+html[data-mode="faraday"] .gauge{opacity:0;visibility:hidden}
 html[data-mode="faraday"] .scan{opacity:0}
 html[data-mode="faraday"] .wordmark{visibility:hidden}
 
@@ -716,19 +722,43 @@ html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
 /* ============================================================
    RESPONSIVE
    ============================================================ */
+/* TABLET + PHONE (≤1099px): the floating four-corner HUD only clears the reading
+   column at ~1100px+ (same room the FIG. plates need). Below that, drop the
+   corner readouts + the vertical ticker and DOCK the Cognitive Load gauge into
+   the top chrome band as a compact strip — the one instrument kept on every
+   screen. Light + dark ride the existing tokens; the gauge JS + data-heat and the
+   reduced-motion scroll-tracking are untouched (CSS only reshapes it).
+   Default placement (tablet): a centred strip on its own slim row under the bar.
+   The phone block below re-anchors it to share the bar's row. */
+@media (max-width:1099px){
+  .hud .readout,.ticker{display:none}
+  .gauge{z-index:41;top:calc(env(safe-area-inset-top,0px) + 60px);bottom:auto;left:50%;right:auto;
+    transform:translateX(-50%);width:auto;display:flex;align-items:center;gap:8px;text-align:left;
+    transition:transform .28s ease,opacity .28s ease}
+  .gauge .lbl{margin:0;white-space:nowrap}
+  .gauge .bar{width:64px;height:8px;flex:none}
+  .gauge .pct{margin:0;white-space:nowrap}
+  main.reader{padding-top:calc(72px + 4vh)}
+  /* phone only auto-hides the chrome; this keeps the strip in step with the bar */
+  html[data-chrome="hidden"] .gauge{transform:translate(-50%,-240%);opacity:0}
+}
 /* PHONE: controls move to the bottom dock (thumb zone) */
 @media (max-width:640px){
   nav.dock{display:flex}
   header.bar .ctl-group{display:none}
   .panel{top:auto;bottom:calc(74px + env(safe-area-inset-bottom));right:8px;left:8px;width:auto;max-height:min(60dvh,440px)}
   nav.pager{padding-bottom:calc(8vh + 78px + env(safe-area-inset-bottom))}
-  .gauge{bottom:96px;right:14px;width:104px}
-  .readout.bl{bottom:100px;left:14px;font-size:8.5px}
-  .readout.tl{top:46px;left:14px;font-size:8.5px}
+  /* the load strip shares the bar's row, right-aligned beside the wordmark (the
+     controls live in the dock, so the bar's right side is free); the label is
+     dropped for width — the bar + state word (NOMINAL/ELEVATED/OVERLOAD) carry it */
+  .gauge{top:max(9px,env(safe-area-inset-top));left:auto;right:clamp(12px,3vw,20px);transform:none}
+  .gauge .lbl{display:none}
+  html[data-chrome="hidden"] .gauge{transform:translateY(-200%);opacity:0}
+  /* lift the resume chip above the ~76px dock so the two never collide */
+  .resume{bottom:calc(86px + env(safe-area-inset-bottom))}
   .hud .frame{inset:7px}
   .reg{width:14px;height:14px}
   .reg.tl{top:7px;left:7px}.reg.tr{top:7px;right:7px}.reg.bl{bottom:7px;left:7px}.reg.br{bottom:7px;right:7px}
-  .ticker{display:none}
   .ann .chip{font-size:10.5px;padding:4px 9px;letter-spacing:.08em}
   main.reader{padding-top:calc(42px + 4vh)}
   :root{--fs:1.1rem}

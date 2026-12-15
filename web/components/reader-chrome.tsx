@@ -738,11 +738,6 @@ export function ReaderChrome({
           <span className="ln extra"><span className="k">PROVIDER</span> <span className="v">insura49</span> · <span className="k">FLAGS</span> <span className="v" ref={flags}>0</span></span>
           <span className="ln"><span className="k">REC ●</span> <span className="v" ref={rec}>00:00</span> · <span className="k">CARRIER λ</span> <span className="v" ref={carrier}>SCANNING</span></span>
         </div>
-        <div className="gauge">
-          <div className="lbl">Cognitive Load</div>
-          <div className="bar"><span className="fill" ref={loadFill} /></div>
-          <div className="pct"><span ref={loadPct}>34</span>% · <b ref={loadState}>NOMINAL</b></div>
-        </div>
         <div className="ticker">
           <div className="track">
             {[0, 1].map((pass) =>
@@ -754,6 +749,17 @@ export function ReaderChrome({
             )}
           </div>
         </div>
+      </div>
+
+      {/* COGNITIVE LOAD — the one telemetry instrument kept at every width. A
+          peripheral gauge in the gutter on desktop; a compact strip docked into
+          the top chrome band on tablet/phone (all in CSS). A sibling of the HUD
+          so it can paint above the bar when it docks; still aria-hidden telemetry
+          theatre. The refs below drive it from the scroll effect — unchanged. */}
+      <div className="gauge" aria-hidden>
+        <div className="lbl">Cognitive Load</div>
+        <div className="bar"><span className="fill" ref={loadFill} /></div>
+        <div className="pct"><span ref={loadPct}>34</span>% · <b ref={loadState}>NOMINAL</b></div>
       </div>
 
       {/* BOTTOM DOCK — phone thumb-zone controls (CSS shows it <640px). */}
