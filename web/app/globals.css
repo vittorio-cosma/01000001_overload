@@ -267,6 +267,20 @@ html[data-mode="faraday"] .prose > p:first-child::first-letter{color:var(--ink)}
 html[data-mode="faraday"] .prose blockquote{border-left-color:var(--rule)}
 .prose h2,.prose h3{font-weight:500;letter-spacing:-.01em;margin:2em 0 .6em}
 
+/* SCENE PLATE — an inline illustration between paragraphs (components/scenes).
+   The scene sits in the text column (a window onto the world); the monorail
+   band breaks out to the full page so the beam + train run past the column and
+   the train enters the window from outside it. Width / horizontal offset /
+   height are measured on the client and set inline. Decorative, so it never
+   takes the pointer; CSS strips the whole plate in Faraday like the rest of the
+   world layer. */
+.scene-plate{position:relative;overflow:hidden;margin:2.6em 0;pointer-events:none}
+.scene-plate .sp-scene{position:absolute;top:0;left:50%;transform:translateX(-50%);overflow:hidden;border-radius:4px;
+  box-shadow:0 0 0 1px color-mix(in srgb,var(--ink) 10%,transparent),0 12px 30px -20px color-mix(in srgb,var(--ink) 55%,transparent)}
+.scene-plate .sp-band{position:absolute;top:0;left:0}
+.scene-plate .sp-scene svg,.scene-plate .sp-band svg{display:block;width:100%;height:100%}
+html[data-mode="faraday"] .scene-plate{display:none}
+
 /* ============================================================
    IN-WORLD MARKUP — quiet in Faraday, charged in Immersive.
    ============================================================ */

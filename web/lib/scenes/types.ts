@@ -99,6 +99,10 @@ export type SubjectRenderProps = {
   pid: string; // per-instance id prefix for every SVG id this subject emits
   palette: PaletteRoles;
   motion: boolean;
+  /** horizontal drawing width. Defaults to FRAME.w (the gallery + composite
+   *  plate). The inline reader plate widens this so a subject's full-width parts
+   *  (the beam, pylons and train) span the page while the scene stays column-wide. */
+  frameW?: number;
 };
 
 /** A subject coded once and reused across chapters (monorail, and later more). */
@@ -255,6 +259,7 @@ export function defineSubject<T extends TraitAxes>(s: {
     pid: string;
     palette: PaletteRoles;
     motion: boolean;
+    frameW?: number;
   }) => ReactElement;
 }): Subject {
   return s as unknown as Subject;

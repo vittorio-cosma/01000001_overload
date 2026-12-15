@@ -6,6 +6,7 @@ import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
 import { GlitchLayer } from "@/components/glitch-layer";
+import { inlinePlatesFor } from "@/lib/scenes/inline";
 
 export function generateStaticParams() {
   return getChapterSlugs().map((slug) => ({ slug }));
@@ -78,7 +79,7 @@ export default async function ChapterPage({
         <h1 data-glitch-text={chapter.title}>{chapter.title}</h1>
         <div className="hr" />
         <article className="prose">
-          <Manuscript source={body} annotate />
+          <Manuscript source={body} annotate plates={inlinePlatesFor(slug)} slug={slug} />
         </article>
       </main>
 

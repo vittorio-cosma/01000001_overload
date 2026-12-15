@@ -91,6 +91,35 @@ export default function GlitchGallery() {
           ))}
         </div>
       </section>
+      <section>
+        <h2 style={{ fontSize: 12, marginTop: 44, marginBottom: 10, letterSpacing: ".16em", textTransform: "uppercase", opacity: 0.8 }}>
+          semantic — all families{" "}
+          <span style={{ opacity: 0.55 }}>— {SEM_FAMILIES.length} families · {SEM_COUNT} discrete designs</span>
+        </h2>
+        {SEM_FAMILIES.map((fam, k) => (
+          <div key={fam.name}>
+            <h3 style={{ fontSize: 11, marginTop: 22, marginBottom: 8, letterSpacing: ".16em", textTransform: "uppercase", opacity: 0.8 }}>
+              {fam.name} <span style={{ opacity: 0.55 }}>— {fam.designs} design{fam.designs > 1 ? "s" : ""}</span>
+            </h3>
+            <div style={{ display: "grid", gridTemplateColumns: "repeat(auto-fill, minmax(150px, 1fr))", gap: 12 }}>
+              {SEEDS.map((s, i) => {
+                const pid = `sem-all-${k}-${i}`;
+                return (
+                  <svg key={i} viewBox="0 0 120 72" style={{ width: "100%" }} aria-hidden>
+                    <defs>
+                      <pattern id={pid} width="6" height="6" patternUnits="userSpaceOnUse">
+                        <rect width="6" height="6" fill={PAPER} />
+                        <circle cx="3" cy="3" r={1.1 + ((s + i) % 5) * 0.15} fill={INK} opacity=".55" />
+                      </pattern>
+                    </defs>
+                    <SemanticArt kind={k} vs={s * 7919 + k * 104729} pid={pid} />
+                  </svg>
+                );
+              })}
+            </div>
+          </div>
+        ))}
+      </section>
       {Object.entries(SEMANTICS).map(([slug, sem]) => (
         <section key={slug}>
           <h2

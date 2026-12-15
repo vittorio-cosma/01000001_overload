@@ -17,6 +17,7 @@
 
 import type { CSSProperties } from "react";
 import type { LayerKey, PaletteRoles, SceneSpec, Theme } from "@/lib/scenes/types";
+import { FRAME } from "@/lib/scenes/types";
 import { resolveScene } from "@/lib/scenes/resolve";
 import { SETTINGS, SUBJECTS } from "@/lib/scenes/registry";
 import { drawRng } from "@/lib/scenes/rng";
@@ -37,12 +38,24 @@ export type ScenePlateProps = {
   /** per-instance id prefix; defaults to the seed. Pass a unique one per plate
    *  when several plates share a page. */
   pid?: string;
+  /** Render only part of the plate, so a caller can stack two aligned passes:
+   *  "scene" draws everything except the subject + its accents; "subject" draws
+   *  just the subject band + accents over a transparent base. Omit for the whole
+   *  plate (the gallery + composite). */
+  only?: "scene" | "subject";
+  /** Widen the drawing frame (viewBox width + the subject's full-width parts).
+   *  Defaults to FRAME.w. The inline reader plate passes a page-wide value on the
+   *  "subject" pass so the beam/train run past the column. */
+  frameW?: number;
   style?: CSSProperties;
   className?: string;
 };
 
-export function ScenePlate({ spec, seed, palette, theme, motion = true, overrides, pid: pidProp, style, className }: ScenePlateProps) {
+export function ScenePlate({ spec, seed, palette, theme, motion = true, overrides, pid: pidProp, only, frameW, style, className }: ScenePlateProps) {
   const resolved = resolveScene(spec, seed, overrides);
+  const fw = frameW ?? FRAME.w;
+  const scene = only !== "subject"; // sky, setting, life, texture, frame
+  const subj = only !== "scene"; // subject band + its accents
   const pid = pidProp ?? `sp${seed >>> 0}`;
   const draw = (k: LayerKey) => drawRng(resolved.subSeeds[k]);
 
@@ -62,21 +75,21 @@ export function ScenePlate({ spec, seed, palette, theme, motion = true, override
 
   return (
     <svg
-      viewBox="0 0 800 500"
+      viewBox={`0 0 ${fw} 500`}
       preserveAspectRatio="xMidYMid slice"
       className={className}
       style={{ width: "100%", height: "100%", display: "block", ...style }}
       aria-hidden
     >
-      <rect width={800} height={500} fill={palette.bg} />
-      {renderSky({ resolved: resolved.sky, rng: draw("sky"), pid, palette, theme }, motion)}
-      {setting.renderBackdrop({ ...settingCtx, rng: draw("setting") })}
-      {renderLife({ resolved: resolved.life, rng: draw("life"), pid, palette, theme }, motion)}
-      {setting.renderForeground({ ...settingCtx, rng: draw("ground") })}
-      {subject.render({ resolved: resolved.subject.traits, rng: draw("subject"), pid, palette, motion })}
-      {renderAccents({ accents: resolved.accents, anchors, rng: draw("accent"), pid, palette, theme })}
-      {renderTexture({ resolved: resolved.texture, rng: draw("texture"), pid })}
-      {renderFrame({ resolved: resolved.frame, pid, palette, theme }, motion)}
+      {scene && <rect width={fw} height={500} fill={palette.bg} />}
+      {scene && renderSky({ resolved: resolved.sky, rng: draw("sky"), pid, palette, theme }, motion)}
+      {scene && setting.renderBackdrop({ ...settingCtx, rng: draw("setting") })}
+      {scene && renderLife({ resolved: resolved.life, rng: draw("life"), pid, palette, theme }, motion)}
+      {scene && setting.renderForeground({ ...settingCtx, rng: draw("ground") })}
+      {subj && subject.render({ resolved: resolved.subject.traits, rng: draw("subject"), pid, palette, motion, frameW: fw })}
+      {subj && renderAccents({ accents: resolved.accents, anchors, rng: draw("accent"), pid, palette, theme, frameW: fw })}
+      {scene && renderTexture({ resolved: resolved.texture, rng: draw("texture"), pid })}
+      {scene && renderFrame({ resolved: resolved.frame, pid, palette, theme }, motion)}
     </svg>
   );
 }

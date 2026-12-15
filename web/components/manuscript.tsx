@@ -3,6 +3,8 @@ import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { rehypeAnnotate } from "@/lib/annotations";
+import { InlinePlate } from "@/components/scenes/inline-plate";
+import type { InlinePlacement } from "@/lib/scenes/inline";
 
 /**
  * In-world markup renderer.
@@ -74,6 +76,44 @@ const COMPONENTS = {
   del: Struck,
 } as unknown as Components;
 
+// The leading plain text of a rendered node — enough to recognise which
+// paragraph this is, so a scene plate can be dropped in just before it.
+function leadText(node: ReactNode): string {
+  if (typeof node === "string") return node;
+  if (typeof node === "number") return String(node);
+  if (Array.isArray(node)) {
+    for (const c of node) {
+      const t = leadText(c);
+      if (t) return t;
+    }
+    return "";
+  }
+  if (node && typeof node === "object" && "props" in node) {
+    return leadText((node as { props?: { children?: ReactNode } }).props?.children);
+  }
+  return "";
+}
+
+// A <p> renderer that drops a chapter's scene plate in just before the matching
+// paragraph (match = the paragraph's text starts with a placement's anchor).
+function makeParagraph(plates: InlinePlacement[], slug: string) {
+  function Paragraph({ children, ...props }: ComponentPropsWithoutRef<"p"> & { node?: unknown }) {
+    // react-markdown passes a hast `node` we must not spread onto the DOM <p>.
+    const rest = { ...props };
+    delete (rest as { node?: unknown }).node;
+    const lead = leadText(children as ReactNode).replace(/^\s+/, "");
+    const hit = plates.find((pl) => lead.startsWith(pl.anchor));
+    return (
+      <>
+        {hit && <InlinePlate spec={hit.spec} slug={slug} />}
+        <p {...rest}>{children}</p>
+      </>
+    );
+  }
+  Paragraph.displayName = "ProseParagraph";
+  return Paragraph;
+}
+
 const KNOWN_NAMES = Object.keys(TAG_KINDS);
 const OPEN_TAG = new RegExp(`<(${KNOWN_NAMES.join("|")})\\b([^>]*?)(\\/?)>`, "gi");
 
@@ -104,16 +144,31 @@ export function preprocess(src: string): string {
   return s;
 }
 
-export function Manuscript({ source, annotate = false }: { source: string; annotate?: boolean }) {
+export function Manuscript({
+  source,
+  annotate = false,
+  plates,
+  slug,
+}: {
+  source: string;
+  annotate?: boolean;
+  /** scene plates to drop inline, each before its anchored paragraph */
+  plates?: InlinePlacement[];
+  slug?: string;
+}) {
   // AR annotation is additive decoration applied to the parsed tree (never the
   // source). rehype-raw must run first so the in-world tags exist as elements
   // the annotator can recognise and skip. Off by default (e.g. the epigraph).
   const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
+  const components =
+    plates && plates.length && slug
+      ? ({ ...COMPONENTS, p: makeParagraph(plates, slug) } as unknown as Components)
+      : COMPONENTS;
   return (
     <ReactMarkdown
       remarkPlugins={[remarkGfm]}
       rehypePlugins={rehypePlugins}
-      components={COMPONENTS}
+      components={components}
     >
       {preprocess(source)}
     </ReactMarkdown>

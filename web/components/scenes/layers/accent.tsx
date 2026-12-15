@@ -8,7 +8,7 @@
  * active palette's accents. Drawn on top of the subject.
  */
 
-import { type Anchor, type PaletteRoles, type ResolvedAccent, type Theme } from "@/lib/scenes/types";
+import { FRAME, type Anchor, type PaletteRoles, type ResolvedAccent, type Theme } from "@/lib/scenes/types";
 import { accentColour, lum } from "@/lib/scenes/palette";
 import { pick, f1, type Rng } from "@/lib/scenes/rng";
 
@@ -19,6 +19,10 @@ export type AccentProps = {
   pid: string;
   palette: PaletteRoles;
   theme: Theme;
+  /** drawing width of this pass. When a caller widens the frame (the inline
+   *  reader plate's full-page subject band), the subject re-centres on frameW/2
+   *  but its anchors are in FRAME.w coords, so shift them by the same amount. */
+  frameW?: number;
 };
 
 function readoutText(a: ResolvedAccent, rng: Rng): string {
@@ -27,8 +31,9 @@ function readoutText(a: ResolvedAccent, rng: Rng): string {
   return pick(rng, [`${v} m`, `ALT ${v}`, `H ${a.value.toFixed(1)}m`, `${v}m ▲`, `+${v}`]);
 }
 
-function one(a: ResolvedAccent, anchors: Record<string, Anchor>, rng: Rng, palette: PaletteRoles, theme: Theme, key: number): React.ReactNode {
-  const [ax, ay] = anchors[a.anchor] ?? [400, 214];
+function one(a: ResolvedAccent, anchors: Record<string, Anchor>, rng: Rng, palette: PaletteRoles, theme: Theme, key: number, dx: number): React.ReactNode {
+  const [ax0, ay] = anchors[a.anchor] ?? [400, 214];
+  const ax = ax0 + dx; // re-centre on a widened band (0 when frameW === FRAME.w)
   const c = accentColour(palette, a.accentIndex);
   const light = theme === "light";
   const up = a.pos === "above" ? -1 : 1;
@@ -99,7 +104,8 @@ function one(a: ResolvedAccent, anchors: Record<string, Anchor>, rng: Rng, palet
 }
 
 export function renderAccents(p: AccentProps): React.ReactNode {
-  const { accents, anchors, rng, palette, theme } = p;
+  const { accents, anchors, rng, palette, theme, frameW = FRAME.w } = p;
   if (!accents.length) return null;
-  return <>{accents.map((a, i) => one(a, anchors, rng, palette, theme, i))}</>;
+  const dx = (frameW - FRAME.w) / 2;
+  return <>{accents.map((a, i) => one(a, anchors, rng, palette, theme, i, dx))}</>;
 }
