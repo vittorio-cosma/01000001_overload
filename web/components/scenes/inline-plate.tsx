@@ -117,6 +117,7 @@ export function InlinePlate({ spec, slug }: { spec: SceneSpec; slug: string }) {
           motion={motion}
           only="subject"
           frameW={frameW}
+          frameVW={vw}
           pid={`rp-${spec.key}-band`}
         />
       </div>

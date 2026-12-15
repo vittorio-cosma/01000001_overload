@@ -180,9 +180,15 @@ export const monorail = defineSubject({
     const cars = Number(r.cars) || 1;
     const cx = leadCentreX(cars);
     const h = metrics(String(r.style)).carH;
-    return { roof: [f1(cx), f1(CAR_BOTTOM - h)], underside: [f1(cx), CAR_BOTTOM] };
+    return {
+      roof: [f1(cx), f1(CAR_BOTTOM - h)],
+      underside: [f1(cx), CAR_BOTTOM],
+      // the left pylon's head at the rail: a fixed, off-centre point that does not
+      // ride away with the train, so a rail-height readout can measure it here.
+      pylon: [PYLONS[0], BEAM_Y],
+    };
   },
-  render: ({ resolved, rng, palette, motion, frameW }) => {
+  render: ({ resolved, rng, palette, motion, frameW, frameVW }) => {
     const fw = frameW ?? FRAME.w; // page-wide for the inline reader plate, else the frame
     const cars = Number(resolved.cars) || 1;
     const cw = carWidth(cars);
@@ -208,12 +214,26 @@ export const monorail = defineSubject({
       );
     }
 
+    // The illustration is the text column (FRAME.w units, centred in the band).
+    // The beam and pylons belong to it, not to the whole page: the beam runs the
+    // column's width plus a 30px overhang each side, and the pylons stand within
+    // the column. The train keeps its own page-wide run (below), independent of
+    // this — it still sweeps in from the website edge and out the far side.
+    const colLeft = (fw - FRAME.w) / 2;
+    const colRight = (fw + FRAME.w) / 2;
+    const pad = frameVW ? (30 * fw) / frameVW : 0; // 30 CSS px past the column, in band units
+    const beamStart = colLeft - pad;
+    const beamEnd = colRight + pad;
+    const beamW = beamEnd - beamStart;
+
     // rest position: centred in the (possibly page-wide) frame; travel: slide the
-    // whole train clear across the beam, entering and leaving well off the edges.
+    // whole train clear across the page, entering and leaving well off the edges.
+    // This is the original page-wide run — unchanged, and independent of the
+    // column-bound beam above.
     const restX = f1((fw - len) / 2);
     const fromX = f1(-(len + 60));
     const toX = f1(fw + 60);
-    // keep the train's speed constant however wide the beam runs (reduces to the
+    // keep the train's speed constant however wide the page runs (reduces to the
     // frame-width 8 + len/60 when fw === FRAME.w).
     const dur = f1(((fw + len + 120) * (8 + len / 60)) / (FRAME.w + len + 120));
 
@@ -222,18 +242,19 @@ export const monorail = defineSubject({
     const cy = top + h / 2;
     const scaleM = `matrix(${f1(scale)} 0 0 ${f1(scale)} ${f1(cx * (1 - scale))} ${f1(cy * (1 - scale))})`;
 
-    // pylons at a steady pitch across the whole beam — at FRAME.w this is exactly
-    // the classic [120, 380, 640]; a wider beam simply grows more of them.
+    // pylons stand within the column at the classic pitch — [120, 380, 640],
+    // offset to wherever the column sits in the band.
     const pylonXs: number[] = [];
-    for (let x = PYLONS[0]; x <= fw - PYLONS[0]; x += PYLONS[1] - PYLONS[0]) pylonXs.push(x);
+    for (let x = PYLONS[0]; x <= FRAME.w - PYLONS[0]; x += PYLONS[1] - PYLONS[0]) pylonXs.push(colLeft + x);
     const midIdx = Math.floor(pylonXs.length / 2);
     // nudge the middle pylon a pixel so stations never feel stamped
     const jitter = int(rng, -1, 1);
 
     return (
       <g>
-        {/* beam + pylons sit in frame coords and never move */}
-        <rect x={0} y={BEAM_Y} width={fw} height={BEAM_H} fill={palette.near} />
+        {/* beam + pylons sit in frame coords and never move. The beam spans the
+            text column plus a 30px overhang each side — not the whole page. */}
+        <rect x={f1(beamStart)} y={BEAM_Y} width={f1(beamW)} height={BEAM_H} fill={palette.near} />
         {pylonXs.map((px, i) => (
           <Fragment key={i}>{pylon(String(resolved.pylon), px + (i === midIdx ? jitter : 0), palette.near)}</Fragment>
         ))}

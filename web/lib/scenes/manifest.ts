@@ -33,18 +33,7 @@ export const SCENE_PLATES: Record<string, SceneSpec[]> = {
       // AR adverts always run (never "off"), the rooftop billboard never does.
       setting: { kind: "city", exclude: ["billboard"], traits: { ads: ["sparse", "hero", "glitch"] } },
       sky: { time: "dawn", weather: "clear", celestial: "sun" },
-      accents: [{ kind: "readout", anchor: "roof", text: "21.742M" }], // the rail line's height, flashing by the column
-    },
-    {
-      key: "ch01-monorail-commute",
-      // the monorail named outright: large windows, buzzing 21.742 m above the ground
-      grounding:
-        "The monorail with large windows buzzing 21.742 m above the city at dawn, the view impressive at this hour.",
-      zones: [[0.06, 0.24]],
-      subject: { kind: "monorail", traits: { windows: ["strip", "panoramic"] } }, // large windows; never portholes
-      setting: { kind: "city", exclude: ["billboard"], traits: { ads: ["sparse", "hero", "glitch"] } },
-      sky: { time: "dawn", weather: "clear", celestial: "sun" },
-      accents: [{ kind: "readout", anchor: "roof", text: "21.742M" }], // the digital metre flashing by the rail column
+      accents: [{ kind: "readout", anchor: "pylon", text: "21.742M" }], // the rail's height, tagged at the pylon that holds it up (static, off-centre), not the moving train
     },
   ],
 };
