@@ -103,6 +103,10 @@ export type SubjectRenderProps = {
    *  plate). The inline reader plate widens this so a subject's full-width parts
    *  (the beam, pylons and train) span the page while the scene stays column-wide. */
   frameW?: number;
+  /** the CSS-pixel width `frameW` units are displayed across (the viewport).
+   *  Lets a subject convert a fixed screen measure — e.g. the monorail's 30px
+   *  overhang past the text column — into band units. Only the reader passes it. */
+  frameVW?: number;
 };
 
 /** A subject coded once and reused across chapters (monorail, and later more). */
@@ -156,7 +160,7 @@ export type AccentSpec = { kind: "readout"; anchor: string; text?: string };
 /** One illustrated moment. Data only — authored by the /semantic-elements
  *  skill, one per scene, grounded in what the chapter text contains. */
 export type SceneSpec = {
-  key: string; // "ch01-monorail-commute"
+  key: string; // "ch01-waking-city"
   grounding: string; // one line: what in the text this depicts (audit only, never shown)
   zones: Zone[]; // where in the chapter this moment belongs
   subject: { kind: string; traits?: Record<string, Lockable<string | number>> };
@@ -260,6 +264,7 @@ export function defineSubject<T extends TraitAxes>(s: {
     palette: PaletteRoles;
     motion: boolean;
     frameW?: number;
+    frameVW?: number;
   }) => ReactElement;
 }): Subject {
   return s as unknown as Subject;

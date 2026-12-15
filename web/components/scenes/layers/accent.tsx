@@ -31,13 +31,15 @@ function readoutText(a: ResolvedAccent, rng: Rng): string {
   return pick(rng, [`${v} m`, `ALT ${v}`, `H ${a.value.toFixed(1)}m`, `${v}m ▲`, `+${v}`]);
 }
 
-function one(a: ResolvedAccent, anchors: Record<string, Anchor>, rng: Rng, palette: PaletteRoles, theme: Theme, key: number, dx: number): React.ReactNode {
+function one(a: ResolvedAccent, anchors: Record<string, Anchor>, rng: Rng, palette: PaletteRoles, theme: Theme, key: number, dx: number, fw: number): React.ReactNode {
   const [ax0, ay] = anchors[a.anchor] ?? [400, 214];
   const ax = ax0 + dx; // re-centre on a widened band (0 when frameW === FRAME.w)
   const c = accentColour(palette, a.accentIndex);
   const light = theme === "light";
   const up = a.pos === "above" ? -1 : 1;
-  const dir = a.side === "right" ? 1 : -1;
+  // the tag hangs away from the frame centre, so it never reaches back across the
+  // centred subject (the train); a.side only breaks the tie for a dead-centre anchor.
+  const dir = ax < fw / 2 ? -1 : ax > fw / 2 ? 1 : a.side === "right" ? 1 : -1;
 
   const val = readoutText(a, rng);
   const fs = a.font[0] === "condensed" ? 22 : 17;
@@ -107,5 +109,5 @@ export function renderAccents(p: AccentProps): React.ReactNode {
   const { accents, anchors, rng, palette, theme, frameW = FRAME.w } = p;
   if (!accents.length) return null;
   const dx = (frameW - FRAME.w) / 2;
-  return <>{accents.map((a, i) => one(a, anchors, rng, palette, theme, i, dx))}</>;
+  return <>{accents.map((a, i) => one(a, anchors, rng, palette, theme, i, dx, frameW))}</>;
 }

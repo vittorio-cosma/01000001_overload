@@ -47,11 +47,15 @@ export type ScenePlateProps = {
    *  Defaults to FRAME.w. The inline reader plate passes a page-wide value on the
    *  "subject" pass so the beam/train run past the column. */
   frameW?: number;
+  /** the CSS-pixel width the band is displayed across (the viewport). Passed with
+   *  frameW on the reader's "subject" pass so the subject can size screen-fixed
+   *  details (the monorail's 30px overhang past the column) in band units. */
+  frameVW?: number;
   style?: CSSProperties;
   className?: string;
 };
 
-export function ScenePlate({ spec, seed, palette, theme, motion = true, overrides, pid: pidProp, only, frameW, style, className }: ScenePlateProps) {
+export function ScenePlate({ spec, seed, palette, theme, motion = true, overrides, pid: pidProp, only, frameW, frameVW, style, className }: ScenePlateProps) {
   const resolved = resolveScene(spec, seed, overrides);
   const fw = frameW ?? FRAME.w;
   const scene = only !== "subject"; // sky, setting, life, texture, frame
@@ -86,7 +90,7 @@ export function ScenePlate({ spec, seed, palette, theme, motion = true, override
       {scene && setting.renderBackdrop({ ...settingCtx, rng: draw("setting") })}
       {scene && renderLife({ resolved: resolved.life, rng: draw("life"), pid, palette, theme }, motion)}
       {scene && setting.renderForeground({ ...settingCtx, rng: draw("ground") })}
-      {subj && subject.render({ resolved: resolved.subject.traits, rng: draw("subject"), pid, palette, motion, frameW: fw })}
+      {subj && subject.render({ resolved: resolved.subject.traits, rng: draw("subject"), pid, palette, motion, frameW: fw, frameVW })}
       {subj && renderAccents({ accents: resolved.accents, anchors, rng: draw("accent"), pid, palette, theme, frameW: fw })}
       {scene && renderTexture({ resolved: resolved.texture, rng: draw("texture"), pid })}
       {scene && renderFrame({ resolved: resolved.frame, pid, palette, theme }, motion)}
