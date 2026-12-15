@@ -4,7 +4,9 @@ import rehypeRaw from "rehype-raw";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { rehypeAnnotate } from "@/lib/annotations";
 import { InlinePlate } from "@/components/scenes/inline-plate";
+import { FloatingPlate } from "@/components/scenes/floating/floating-plate";
 import type { InlinePlacement } from "@/lib/scenes/inline";
+import type { FloatingPlacement } from "@/lib/scenes/floating";
 
 /**
  * In-world markup renderer.
@@ -94,18 +96,22 @@ function leadText(node: ReactNode): string {
   return "";
 }
 
-// A <p> renderer that drops a chapter's scene plate in just before the matching
+// A <p> renderer that drops a chapter's scene plates in just before the matching
 // paragraph (match = the paragraph's text starts with a placement's anchor).
-function makeParagraph(plates: InlinePlacement[], slug: string) {
+// Two kinds: an inline plate (a block between paragraphs) and a floating plate
+// (rides the gutter beside the paragraph), both anchored the same way.
+function makeParagraph(plates: InlinePlacement[], floats: FloatingPlacement[], slug: string) {
   function Paragraph({ children, ...props }: ComponentPropsWithoutRef<"p"> & { node?: unknown }) {
     // react-markdown passes a hast `node` we must not spread onto the DOM <p>.
     const rest = { ...props };
     delete (rest as { node?: unknown }).node;
     const lead = leadText(children as ReactNode).replace(/^\s+/, "");
     const hit = plates.find((pl) => lead.startsWith(pl.anchor));
+    const floatHit = floats.find((fl) => lead.startsWith(fl.anchor));
     return (
       <>
         {hit && <InlinePlate spec={hit.spec} slug={slug} />}
+        {floatHit && <FloatingPlate slug={slug} anchorKey={floatHit.anchorKey} />}
         <p {...rest}>{children}</p>
       </>
     );
@@ -148,21 +154,28 @@ export function Manuscript({
   source,
   annotate = false,
   plates,
+  floats,
   slug,
 }: {
   source: string;
   annotate?: boolean;
   /** scene plates to drop inline, each before its anchored paragraph */
   plates?: InlinePlacement[];
+  /** scene plates that float in the gutter, each beside its anchored paragraph */
+  floats?: FloatingPlacement[];
   slug?: string;
 }) {
   // AR annotation is additive decoration applied to the parsed tree (never the
   // source). rehype-raw must run first so the in-world tags exist as elements
   // the annotator can recognise and skip. Off by default (e.g. the epigraph).
   const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
+  const hasPlates = (plates?.length ?? 0) + (floats?.length ?? 0) > 0;
   const components =
-    plates && plates.length && slug
-      ? ({ ...COMPONENTS, p: makeParagraph(plates, slug) } as unknown as Components)
+    hasPlates && slug
+      ? ({
+          ...COMPONENTS,
+          p: makeParagraph(plates ?? [], floats ?? [], slug),
+        } as unknown as Components)
       : COMPONENTS;
   return (
     <ReactMarkdown

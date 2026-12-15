@@ -287,6 +287,18 @@ html[data-mode="faraday"] .prose blockquote{border-left-color:var(--rule)}
 .scene-plate .sp-scene svg,.scene-plate .sp-band svg{display:block;width:100%;height:100%}
 html[data-mode="faraday"] .scene-plate{display:none}
 
+/* FLOATING PLATE — a scene illustration that rides the side gutter and drifts
+   past its anchored paragraph on scroll. Position-fixed; the component sets
+   left/top/size and drives transform+opacity each frame. Decorative, so it never
+   takes the pointer. Its whole identity is motion, so CSS strips it in Faraday
+   (text-only) AND under reduce-motion — the JS also renders nothing in those
+   states; these rules just cover the pre-hydration window so nothing flashes. */
+.fp-anchor{display:inline}
+.float-plate{position:fixed;top:0;left:0;pointer-events:none;will-change:transform,opacity;z-index:-1}
+.float-plate svg{display:block;width:100%;height:100%}
+html[data-mode="faraday"] .float-plate{display:none}
+@media (prefers-reduced-motion:reduce){.float-plate{display:none}}
+
 /* ============================================================
    IN-WORLD MARKUP — quiet in Faraday, charged in Immersive.
    ============================================================ */
