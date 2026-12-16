@@ -8,6 +8,7 @@ import { ReaderChrome } from "@/components/reader-chrome";
 import { GlitchLayer } from "@/components/glitch-layer";
 import { inlinePlatesFor } from "@/lib/scenes/inline";
 import { floatingPlatesFor } from "@/lib/scenes/floating";
+import { feedRevealsFor } from "@/lib/scenes/reveals";
 
 export function generateStaticParams() {
   return getChapterSlugs().map((slug) => ({ slug }));
@@ -85,6 +86,7 @@ export default async function ChapterPage({
             annotate
             plates={inlinePlatesFor(slug)}
             floats={floatingPlatesFor(slug)}
+            reveals={feedRevealsFor(slug)}
             slug={slug}
           />
         </article>
