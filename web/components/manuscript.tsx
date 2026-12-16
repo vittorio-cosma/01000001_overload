@@ -5,8 +5,10 @@ import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { rehypeAnnotate } from "@/lib/annotations";
 import { InlinePlate } from "@/components/scenes/inline-plate";
 import { FloatingPlate } from "@/components/scenes/floating/floating-plate";
+import { FeedReveal } from "@/components/scenes/feed/feed-reveal";
 import type { InlinePlacement } from "@/lib/scenes/inline";
 import type { FloatingPlacement } from "@/lib/scenes/floating";
+import type { FeedRevealPlacement } from "@/lib/scenes/reveals";
 
 /**
  * In-world markup renderer.
@@ -98,9 +100,15 @@ function leadText(node: ReactNode): string {
 
 // A <p> renderer that drops a chapter's scene plates in just before the matching
 // paragraph (match = the paragraph's text starts with a placement's anchor).
-// Two kinds: an inline plate (a block between paragraphs) and a floating plate
-// (rides the gutter beside the paragraph), both anchored the same way.
-function makeParagraph(plates: InlinePlacement[], floats: FloatingPlacement[], slug: string) {
+// Three kinds: an inline plate (a block always between paragraphs), a floating
+// plate (rides the gutter beside the paragraph), and a feed reveal (a collapsed
+// block that opens once when scrolled into view), all anchored the same way.
+function makeParagraph(
+  plates: InlinePlacement[],
+  floats: FloatingPlacement[],
+  reveals: FeedRevealPlacement[],
+  slug: string,
+) {
   function Paragraph({ children, ...props }: ComponentPropsWithoutRef<"p"> & { node?: unknown }) {
     // react-markdown passes a hast `node` we must not spread onto the DOM <p>.
     const rest = { ...props };
@@ -108,10 +116,14 @@ function makeParagraph(plates: InlinePlacement[], floats: FloatingPlacement[], s
     const lead = leadText(children as ReactNode).replace(/^\s+/, "");
     const hit = plates.find((pl) => lead.startsWith(pl.anchor));
     const floatHit = floats.find((fl) => lead.startsWith(fl.anchor));
+    const revealHit = reveals.find((rv) => lead.startsWith(rv.anchor));
     return (
       <>
         {hit && <InlinePlate spec={hit.spec} slug={slug} />}
         {floatHit && <FloatingPlate slug={slug} anchorKey={floatHit.anchorKey} />}
+        {/* last before the <p>, so the reveal's next sibling is this paragraph —
+            its scroll reference for the open trigger. */}
+        {revealHit && <FeedReveal slug={slug} revealKey={revealHit.revealKey} />}
         <p {...rest}>{children}</p>
       </>
     );
@@ -155,6 +167,7 @@ export function Manuscript({
   annotate = false,
   plates,
   floats,
+  reveals,
   slug,
 }: {
   source: string;
@@ -163,18 +176,20 @@ export function Manuscript({
   plates?: InlinePlacement[];
   /** scene plates that float in the gutter, each beside its anchored paragraph */
   floats?: FloatingPlacement[];
+  /** one-shot feed reveals, each opening once before its anchored paragraph */
+  reveals?: FeedRevealPlacement[];
   slug?: string;
 }) {
   // AR annotation is additive decoration applied to the parsed tree (never the
   // source). rehype-raw must run first so the in-world tags exist as elements
   // the annotator can recognise and skip. Off by default (e.g. the epigraph).
   const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
-  const hasPlates = (plates?.length ?? 0) + (floats?.length ?? 0) > 0;
+  const hasPlates = (plates?.length ?? 0) + (floats?.length ?? 0) + (reveals?.length ?? 0) > 0;
   const components =
     hasPlates && slug
       ? ({
           ...COMPONENTS,
-          p: makeParagraph(plates ?? [], floats ?? [], slug),
+          p: makeParagraph(plates ?? [], floats ?? [], reveals ?? [], slug),
         } as unknown as Components)
       : COMPONENTS;
   return (

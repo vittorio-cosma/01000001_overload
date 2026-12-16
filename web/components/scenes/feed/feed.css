@@ -1,0 +1,533 @@
+/*
+ * FEED PLATES — stage + layer styles.
+ *
+ * One ~13s cycle (var(--cycle)) carries the board beat: 0–5% intro wipe, clean
+ * feed, then the feed dims and the gothic board fades in ~80–100% and holds.
+ * Every animation is gated behind .stage[data-motion="on"]; with motion off the
+ * feed is frozen and the board is shown statically (reduced-motion / Faraday).
+ *
+ * Two treatments beyond the neon grade:
+ *  · FINISH (persistent) — a per-plate 1–2 of {grain, stripes, halftone} plus a
+ *    constant slight chromatic aberration. Picked in the stage; always on.
+ *  · STATIC FLASH (transient) — a canvas burst on top, screen-blended, flashed a
+ *    fraction of a second here and there (static-flash.tsx, JS-timed).
+ *
+ * The feed window is a dark cinematic surface in BOTH themes; the theme switch
+ * (data-theme) re-keys the board — dark-glass ad in dark, lighter panel in light.
+ */
+
+.stage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #05060a;
+  border-radius: inherit;
+  isolation: isolate;
+}
+
+/* ---- the clip ---- */
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(1.06);
+  will-change: filter, transform;
+}
+.stage[data-motion="on"] .video {
+  animation: videoJitter var(--cycle) steps(60) infinite;
+}
+@keyframes videoJitter {
+  0%, 78% { transform: scale(1.06) translate(0, 0); }
+  80% { transform: scale(1.07) translate(-0.4%, 0.2%); }
+  82% { transform: scale(1.06) translate(0.3%, -0.2%); }
+  84%, 100% { transform: scale(1.06) translate(0, 0); }
+}
+
+/* ---- neon tint wash (bg + blend set inline from the grade) ---- */
+.tint {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* ============================ FINISH (persistent) ============================ */
+
+/* gritty film grain — animated fine noise */
+.fGrain {
+  position: absolute;
+  inset: -50%;
+  pointer-events: none;
+  opacity: 0.55;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='1.3' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size: 170px 170px;
+}
+.stage[data-motion="on"] .fGrain {
+  animation: grainJitter 0.6s steps(6) infinite;
+}
+@keyframes grainJitter {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-6%, 4%); }
+  40% { transform: translate(5%, -3%); }
+  60% { transform: translate(-3%, -5%); }
+  80% { transform: translate(4%, 3%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* coarse noise — grittier, chunkier COLOUR snow (screen-blended so the RGB
+ * speckle adds light): bigger grain than .fGrain and tinted, not the mono grain,
+ * not the transient flash. Slow churn. */
+.fNoise {
+  position: absolute;
+  inset: -50%;
+  pointer-events: none;
+  opacity: 0.5;
+  mix-blend-mode: screen;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.7' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-size: 200px 200px;
+}
+.stage[data-motion="on"] .fNoise {
+  animation: noiseJitter 0.9s steps(4) infinite;
+}
+@keyframes noiseJitter {
+  0% { transform: translate(0, 0); }
+  33% { transform: translate(8%, -5%); }
+  66% { transform: translate(-6%, 7%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* horizontal stripes — CRT lines with a slow roll */
+.fStripes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.6;
+  mix-blend-mode: overlay;
+  background: repeating-linear-gradient(
+    to bottom,
+    rgba(255, 255, 255, 0.14) 0 1px,
+    rgba(0, 0, 0, 0.5) 1px 3px
+  );
+}
+.stage[data-motion="on"] .fStripes {
+  animation: stripeRoll 7s linear infinite;
+}
+@keyframes stripeRoll {
+  0% { background-position: 0 0; }
+  100% { background-position: 0 3px; }
+}
+
+/* halftone — dot grid */
+.fHalftone {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.55;
+  mix-blend-mode: overlay;
+  background-image:
+    radial-gradient(circle, rgba(255, 255, 255, 0.45) 0 0.8px, transparent 1.6px),
+    radial-gradient(circle, rgba(0, 0, 0, 0.6) 0 1.5px, transparent 2.6px);
+  background-size: 7px 7px, 7px 7px;
+}
+
+/* slight chromatic aberration — red/cyan edge fringe, offset centres */
+.fAberration {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.fAberration::before,
+.fAberration::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: screen;
+}
+.fAberration::before {
+  background: radial-gradient(140% 140% at 46.5% 50%, transparent 50%, rgba(255, 30, 80, 0.32) 100%);
+}
+.fAberration::after {
+  background: radial-gradient(140% 140% at 53.5% 50%, transparent 50%, rgba(40, 210, 255, 0.32) 100%);
+}
+
+/* ======================= GLOBAL GRAIN (two layers) ======================== */
+
+/* A HEAVY, always-on film-grain layer — like a Photoshop "Add Noise" layer on the
+ * finished frame. Distinct from the FINISH grain above (subtle, under the fx,
+ * only sometimes drawn): this is the grit that makes the plate read as one filmed
+ * image. Mono fractalNoise via `overlay` carries the speckle on ANY luminance; a
+ * sparser `screen` turbulence (::after) pops the bright grit on dark areas. BOILS
+ * via a fast step-jitter. Intensity + grain size come per-plate from the seed
+ * (--grain-op / --grain-scale); `data-grain` swaps fine speckle ↔ coarse grit.
+ *
+ * It renders UNDER the board (DOM order) so the board's own panel shields most of
+ * it — the board reads cleanly. A separate LIGHT veil (.grainVeil) rides OVER the
+ * board so it still wears a faint grain and belongs to the same filmed image:
+ * heavy on the feed, light on the board. */
+.grainOverlay {
+  position: absolute;
+  inset: -40%;
+  pointer-events: none;
+  opacity: var(--grain-op, 0.85);
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='go'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23go)'/%3E%3C/svg%3E");
+  background-size: var(--grain-scale, 180px) var(--grain-scale, 180px);
+}
+.grainOverlay::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  mix-blend-mode: screen;
+  opacity: 0.42;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='gc'%3E%3CfeTurbulence type='turbulence' baseFrequency='0.5' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23gc)'/%3E%3C/svg%3E");
+  background-size: calc(var(--grain-scale, 180px) * 1.7) calc(var(--grain-scale, 180px) * 1.7);
+}
+/* coarse variant — bigger, grittier grit; push the bright speckle harder */
+.grainOverlay[data-grain="coarse"]::after { opacity: 0.55; }
+
+/* the LIGHT veil over the board (and everything) — keeps the board inside the
+ * same grain without crushing its text. Fine mono speckle, low opacity. */
+.grainVeil {
+  position: absolute;
+  inset: -40%;
+  pointer-events: none;
+  z-index: 5;
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='gv'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.95' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23gv)'/%3E%3C/svg%3E");
+  background-size: 170px 170px;
+}
+.stage[data-motion="on"] .grainOverlay { animation: grainBoil 0.5s steps(5) infinite; }
+.stage[data-motion="on"] .grainOverlay::after { animation: grainBoil 0.7s steps(4) infinite reverse; }
+.stage[data-motion="on"] .grainVeil { animation: grainBoil 0.55s steps(5) infinite reverse; }
+@keyframes grainBoil {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-7%, 5%); }
+  40% { transform: translate(6%, -4%); }
+  60% { transform: translate(-4%, -6%); }
+  80% { transform: translate(5%, 4%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* ---- shade — slow drifting shadow (the dark half of light-and-shade) ---- */
+.shades {
+  position: absolute;
+  inset: -30%;
+  pointer-events: none;
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  background:
+    radial-gradient(45% 55% at 30% 38%, rgba(0, 0, 0, 0.6), transparent 60%),
+    radial-gradient(42% 52% at 76% 72%, rgba(0, 0, 0, 0.5), transparent 60%);
+}
+.stage[data-motion="on"] .shades {
+  animation: shadeDrift calc(var(--cycle) * 1.6) ease-in-out infinite alternate;
+}
+@keyframes shadeDrift {
+  0% { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(7%, -5%) scale(1.12); }
+}
+
+/* ---- vignette + board-phase dim ---- */
+.vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 45%, transparent 55%, rgba(0, 0, 0, 0.6) 100%);
+}
+.dim {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #000;
+  opacity: 0;
+}
+.stage[data-motion="on"] .dim { animation: dimIn var(--cycle) infinite; }
+.stage[data-motion="off"] .dim { opacity: 0.45; }
+@keyframes dimIn {
+  0%, 66% { opacity: 0; }
+  82%, 100% { opacity: 0.45; }
+}
+
+/* ---- intro wipe (fade up from black each cycle) ---- */
+.wipe {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #000;
+  opacity: 0;
+}
+.stage[data-motion="on"] .wipe { animation: wipeIntro var(--cycle) infinite; }
+@keyframes wipeIntro {
+  0% { opacity: 1; }
+  4% { opacity: 1; }
+  6% { opacity: 0; }
+  100% { opacity: 0; }
+}
+
+/* ---- the board ---- */
+.boardWrap {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  opacity: 0;
+  /* above the clip + all fx (the clip makes its own stacking context via
+     transform/will-change, so the board needs an explicit z-index to sit over
+     it); the light grain veil then rides just above the board. */
+  z-index: 4;
+}
+.stage[data-motion="on"] .boardWrap {
+  animation: boardIn var(--cycle) cubic-bezier(0.2, 0.7, 0.2, 1) infinite;
+}
+.stage[data-motion="off"] .boardWrap { opacity: 1; }
+@keyframes boardIn {
+  0%, 70% { opacity: 0; transform: scale(0.92) translateY(8px); }
+  86% { opacity: 1; transform: scale(1) translateY(0); }
+  98% { opacity: 1; transform: scale(1) translateY(0); }
+  100% { opacity: 0; transform: scale(1.02); }
+}
+
+.board {
+  position: relative;
+  width: min(78%, 360px);
+  padding: 22px 24px;
+  text-align: center;
+  color: #eef1ff;
+}
+.bInner {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 7px;
+}
+.bLogo {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 2px;
+  color: var(--glow);
+  filter: drop-shadow(0 0 7px color-mix(in srgb, var(--glow) 70%, transparent));
+}
+.bKicker {
+  font: 600 10px/1 ui-monospace, "SFMono-Regular", monospace;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: var(--glow);
+  opacity: 0.95;
+}
+.bTitle {
+  font: 700 clamp(22px, 5.2vw, 38px)/1 Georgia, "Times New Roman", serif;
+  letter-spacing: 0.04em;
+}
+.bColon {
+  font: 600 clamp(10px, 2.2vw, 14px)/1.2 ui-monospace, "SFMono-Regular", monospace;
+  letter-spacing: 0.38em;
+  text-transform: uppercase;
+  color: var(--glow);
+}
+.bTag {
+  max-width: 32ch;
+  font: 400 11px/1.45 system-ui, sans-serif;
+  opacity: 0.72;
+}
+.bCta {
+  margin-top: 10px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--glow) 60%, transparent);
+  background: color-mix(in srgb, var(--glow) 16%, transparent);
+  color: #fff;
+  font: 600 12px/1 ui-monospace, "SFMono-Regular", monospace;
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 8px var(--glow);
+}
+.bBadge {
+  padding: 2px 6px;
+  border-radius: 4px;
+  background: var(--glow);
+  color: #06070b;
+  font: 700 9px/1 ui-monospace, "SFMono-Regular", monospace;
+  letter-spacing: 0.12em;
+}
+
+/* gothic — the canon "gothic-themed board". Always the dark-glass ad panel with
+   an arched silhouette and a glow halo; the per-draw dimensions below (shape /
+   font / cta / logo) vary the geometry while keeping every board gothic. */
+.boardGothic {
+  background: linear-gradient(180deg, rgba(10, 6, 16, 0.78), rgba(4, 2, 8, 0.82));
+  border: 1px solid color-mix(in srgb, var(--glow) 45%, #2a1836);
+  border-radius: 4px 4px 2px 2px;
+  box-shadow: 0 0 50px -10px var(--glow), inset 0 0 24px rgba(0, 0, 0, 0.6);
+}
+.boardGothic .bTitle {
+  letter-spacing: 0.06em;
+  text-shadow: 0 0 16px color-mix(in srgb, var(--glow) 60%, transparent);
+}
+
+/* ---- per-draw dimension 1: FRAME SHAPE ---- */
+/* arch — a tall rounded-arch window: generous rounded top corners, square foot. */
+.board[data-shape="arch"] {
+  width: min(74%, 330px);
+  padding: 26px 26px 22px;
+  border-radius: 46px 46px 3px 3px;
+}
+/* lancet — narrow, tall, near-pointed ogee top (a cathedral lancet window). */
+.board[data-shape="lancet"] {
+  width: min(62%, 280px);
+  padding: 30px 22px 24px;
+  border-radius: 48% 48% 3px 3px / 32% 32% 2px 2px;
+}
+/* plaque — wide, squat stone tablet: square corners, a second inset keyline. */
+.board[data-shape="plaque"] {
+  width: min(88%, 440px);
+  padding: 20px 30px;
+  border-radius: 2px;
+  outline: 1px solid color-mix(in srgb, var(--glow) 28%, transparent);
+  outline-offset: -7px;
+}
+/* tomb — a classic rounded tombstone/headboard arch. */
+.board[data-shape="tomb"] {
+  width: min(76%, 340px);
+  padding: 26px 26px 22px;
+  border-radius: 50% 50% 5px 5px / 26% 26% 4px 4px;
+}
+
+/* ---- per-draw dimension 2: TITLE FONT ---- */
+/* Self-hosted webfonts (next/font/google, bundled at build — see app/layout.tsx),
+   so every visitor sees the same face, not an OS-dependent fallback. Each stack
+   still ends in a serif fallback for the font-swap window. */
+.board[data-font="serif"] .bTitle {
+  font-family: var(--font-board-serif), Georgia, "Times New Roman", serif;
+  font-weight: 700;
+}
+.board[data-font="fantasy"] .bTitle {
+  font-family: var(--font-board-fantasy), "Luminari", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+}
+.board[data-font="didone"] .bTitle {
+  font-family: var(--font-board-didone), "Didot", "Hoefler Text", Georgia, serif;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+}
+.board[data-font="engraved"] .bTitle {
+  font-family: var(--font-board-engraved), "Copperplate", Georgia, serif;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* ---- per-draw dimension 3: CTA BUTTON SHAPE ---- */
+/* base is .bCta; these only override the silhouette. */
+.board[data-cta="pill"] .bCta {
+  border-radius: 999px;
+}
+.board[data-cta="block"] .bCta {
+  border-radius: 2px;
+}
+.board[data-cta="cut"] .bCta {
+  border-radius: 0;
+  clip-path: polygon(8px 0, 100% 0, 100% calc(100% - 8px), calc(100% - 8px) 100%, 0 100%, 0 8px);
+}
+.board[data-cta="archTop"] .bCta {
+  border-radius: 999px 999px 4px 4px;
+}
+
+/* ---- light theme: day-mode board ---- */
+.board[data-theme="light"] { color: #0a0b12; }
+.boardGothic[data-theme="light"] {
+  background: linear-gradient(180deg, rgba(244, 240, 248, 0.9), rgba(230, 226, 238, 0.9));
+  border-color: color-mix(in srgb, var(--glow) 50%, #c9b8d6);
+}
+.board[data-theme="light"] .bTag { opacity: 0.8; }
+.board[data-theme="light"] .bCta { color: #0a0b12; background: color-mix(in srgb, var(--glow) 24%, transparent); }
+
+.pid { display: none; }
+
+/* ---- hold on the board (end-state), feed kept LIVE behind it ---- */
+/* Pins the cycle-driven reveal to its final frame — board on, feed dimmed, intro
+ * wipe gone — WITHOUT touching the live micro-animations (grain boil, light fx,
+ * static flashes, finish jitter all keep running), so the board is visible at
+ * once without waiting out the ~13s loop, over a still-playing plate. */
+.stage[data-hold="board"] .video { animation: none; }
+.stage[data-hold="board"] .wipe { animation: none; opacity: 0; }
+.stage[data-hold="board"] .dim { animation: none; opacity: 0.45; }
+.stage[data-hold="board"] .boardWrap {
+  animation: none;
+  opacity: 1;
+  transform: none;
+}
+
+/* ---- solo / isolation mode (dev breakdown, /dev/feed-layers) ---- */
+.stage[data-solo] .video { animation: none; }
+.stage[data-solo="board"] .boardWrap {
+  opacity: 1;
+  transform: none;
+  animation: none;
+}
+
+/* ===================== CH1 INLINE REVEAL (feed-reveal.tsx) ===================== */
+/* The one-shot feed→Naiads reveal wired into the reader. CLOSED at rest: a single
+ * display:none wrapper between the two paragraphs, so the prose keeps its normal
+ * 1.42em paragraph gap and nothing hints the plate is there. It only takes layout
+ * while it plays. Height is driven inline (measured 16:9 of the column + the gap
+ * below), so the open/close animates and an above-the-fold collapse can be
+ * scroll-compensated. The gap above the plate is the paragraph's own bottom margin;
+ * the gap below is the frame's margin, baked into the animated height so opening
+ * never pops. overflow:hidden clips the frame + its margin to zero when collapsed. */
+.feed-reveal {
+  display: none;
+  overflow: hidden;
+  opacity: 0;
+}
+.feed-reveal[data-visible="true"] {
+  display: block;
+  opacity: 0;
+  transition: height 520ms cubic-bezier(0.2, 0.7, 0.2, 1), opacity 420ms ease;
+}
+.feed-reveal[data-expanded="true"] {
+  opacity: 1;
+}
+.feed-reveal__frame {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  margin-bottom: 24px;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #05060a;
+  box-shadow: 0 14px 46px -20px rgba(0, 0, 0, 0.6);
+}
+/* never animate the reveal under OS reduce-motion (it also never arms there). */
+@media (prefers-reduced-motion: reduce) {
+  .feed-reveal[data-visible="true"] { transition: none; }
+}
+
+/* ---- hard safety net: never animate under OS reduce-motion, whatever the prop ---- */
+@media (prefers-reduced-motion: reduce) {
+  .stage .video,
+  .stage .fGrain,
+  .stage .fNoise,
+  .stage .fStripes,
+  .stage .shades,
+  .stage .grainOverlay,
+  .stage .grainOverlay::after,
+  .stage .grainVeil,
+  .stage .dim,
+  .stage .wipe,
+  .stage .boardWrap {
+    animation: none !important;
+  }
+  .boardWrap { opacity: 1 !important; }
+  .dim { opacity: 0.45; }
+}

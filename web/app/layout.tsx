@@ -1,5 +1,16 @@
 import type { Metadata, Viewport } from "next";
-import { Literata, Geist, Geist_Mono, Share_Tech_Mono, JetBrains_Mono, Silkscreen } from "next/font/google";
+import {
+  Literata,
+  Geist,
+  Geist_Mono,
+  Share_Tech_Mono,
+  JetBrains_Mono,
+  Silkscreen,
+  Cinzel,
+  Pirata_One,
+  Playfair_Display,
+  Cormorant_SC,
+} from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 import { story } from "@/story.config";
@@ -12,6 +23,15 @@ const term = Share_Tech_Mono({ variable: "--font-term", subsets: ["latin"], weig
 const code = JetBrains_Mono({ variable: "--font-code", subsets: ["latin"], display: "swap" });
 // Pixel face for the interference layer's stamps + margin glyphs.
 const pixel = Silkscreen({ variable: "--font-pixel", subsets: ["latin"], weight: "400", display: "swap" });
+
+// Display faces for the Naiads subscription-board title — one per board "font"
+// dimension (components/scenes/feed). preload:false so they're self-hosted and
+// bundled but only fetched when a board actually renders a glyph (display-only),
+// not render-blocking site-wide.
+const boardSerif = Cinzel({ variable: "--font-board-serif", subsets: ["latin"], weight: "700", display: "swap", preload: false });
+const boardFantasy = Pirata_One({ variable: "--font-board-fantasy", subsets: ["latin"], weight: "400", display: "swap", preload: false });
+const boardDidone = Playfair_Display({ variable: "--font-board-didone", subsets: ["latin"], weight: "800", display: "swap", preload: false });
+const boardEngraved = Cormorant_SC({ variable: "--font-board-engraved", subsets: ["latin"], weight: "600", display: "swap", preload: false });
 
 export const metadata: Metadata = {
   metadataBase: new URL(story.url),
@@ -85,7 +105,7 @@ export default function RootLayout({
       data-palette="neutral"
       data-font="serif"
       data-width="normal"
-      className={`${serif.variable} ${sans.variable} ${mono.variable} ${term.variable} ${code.variable} ${pixel.variable}`}
+      className={`${serif.variable} ${sans.variable} ${mono.variable} ${term.variable} ${code.variable} ${pixel.variable} ${boardSerif.variable} ${boardFantasy.variable} ${boardDidone.variable} ${boardEngraved.variable}`}
     >
       <head>
         <script dangerouslySetInnerHTML={{ __html: BOOT }} />
