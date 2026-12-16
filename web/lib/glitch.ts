@@ -437,19 +437,22 @@ export function makeScatter(
     });
   }
   const cutouts: CutoutSpec[] = [];
-  // Nothing is pinned — not even the Watcher. The opening population is a seeded 1–5
-  // TOTAL (C1); each slot is a weighted spawn (spawnCutout: the Watcher is the headline
-  // eye at WATCHER_WEIGHT×, else a deduped library/semantic sticker), so the Watcher
-  // usually opens the page but isn't guaranteed. One motif family per screen still holds
-  // (pickUnique). The scroll churn then breathes this count within 1–5 (D5), culling and
-  // pasting — the Watcher and plates included — one family at a time.
+  // The loose scatter opens SCARCE (C1 revised): a low-biased 1–4 (rng·rng), usually
+  // 1–2. Each slot is a weighted spawn (spawnCutout: the Watcher is the headline eye at
+  // WATCHER_WEIGHT×, else a deduped library/semantic sticker), so the Watcher usually
+  // opens the page but isn't guaranteed. One motif family per screen still holds
+  // (pickUnique). The scroll churn then breathes this loose count within 1–5, cull-biased
+  // so it keeps thinning back toward 1–2 as the reader scrolls (the Watcher churns too;
+  // FIG. plates do not — they're pinned).
   const taken = new Set<string>();
-  const budget = 1 + Math.floor(rng() * 5); // 1..5 total, nothing reserved
-  // FIG. plates — big captioned exhibits, chapters only. They take budget slots (never
-  // the eye — that belongs to the Watcher) and can drift out as the reader scrolls. At
-  // most two, and only when the roll leaves real room, so one never lands on a bare screen.
+  const CAP = 5; // the author's five-at-most — a hard ceiling on the opening population
+  const stickers = 1 + Math.floor(rng() * rng() * 4); // 1..4, biased low (≈60% land on 1)
+  // FIG. plates — big captioned exhibits, chapters only. DECOUPLED from the sticker count:
+  // they roll on their own gate so thinning the loose scatter never starves them, and once
+  // placed they stay put (the churn pins them). At most two; the opening still self-caps at
+  // CAP total so a plate never crowds the frame.
   let nPlates = 0;
-  if (variant === "reader" && budget >= 3 && rng() < 0.7) nPlates = budget >= 5 && rng() < 0.3 ? 2 : 1;
+  if (variant === "reader" && rng() < 0.42) nPlates = rng() < 0.12 ? 2 : 1;
   for (let i = 0; i < nPlates; i++) {
     const p = pickUnique(rng, sem, progress, new Set([...taken, "eye"])); // a plate is never an eye
     taken.add(catOf(p));
@@ -465,9 +468,9 @@ export function makeScatter(
       cap: `FIG. ${String(i + 1).padStart(2, "0")}${p.key ? ` · ${p.key.toUpperCase()}` : ""}`,
     });
   }
-  // The rest of the opening budget — weighted spawns, so the Watcher (very likely) and
-  // library/semantic stickers fill the remaining slots, one family each.
-  const nRest = budget - nPlates;
+  // The loose scatter — weighted spawns, so the Watcher (very likely) and library/semantic
+  // stickers fill the slots, one family each. Sits on top of the plates, capped at CAP.
+  const nRest = Math.max(1, Math.min(stickers, CAP - nPlates));
   for (let i = 0; i < nRest; i++) {
     const c = spawnCutout(rng, sem, progress, taken);
     taken.add(catOf(c));

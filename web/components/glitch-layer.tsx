@@ -1239,14 +1239,16 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       const elig = cur.cutouts
         .map((c, i) => ({ c, i }))
         .filter(({ c, i }) => {
-          // nothing is pinned — the Watcher and FIG. plates churn like any sticker (a
-          // culled Watcher simply respawns later, weighted, via spawnCutout). A bounce
-          // sticker can still churn (it drops out of the motion map the moment it starts
-          // its exit, via reconcileMotion); an in-flight pinball or a streaking flyer is
-          // left alone until it lands / recycles itself.
+          // FIG. plates are PINNED — once placed they stay put (they're decoupled exhibits,
+          // not loose scatter), so `hero` is never culled or swapped. The Watcher does churn
+          // like any sticker (a culled Watcher simply respawns later, weighted, via
+          // spawnCutout). A bounce sticker can still churn (it drops out of the motion map the
+          // moment it starts its exit, via reconcileMotion); an in-flight pinball or a streaking
+          // flyer is left alone until it lands / recycles itself.
           const mk = motionRef.current.get(i)?.kind;
           return (
             !c.gone &&
+            !c.hero &&
             !c.placed &&
             !c.exiting &&
             !c.born &&
@@ -1256,10 +1258,10 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
             !dodgingRef.current.has(i)
           );
         });
-      // Pick this tick's move so the visible count breathes within [1, 5]. Nothing is
-      // pinned: a cull can thin anything (Watcher and plates included), and an add pastes
-      // a weighted spawn — so the eye comes and goes, just far more often than any other
-      // single motif. Floor one, ceiling five.
+      // Pick this tick's move so the visible count breathes within [1, 5], CULL-BIASED so
+      // the loose scatter keeps thinning back toward 1–2. A cull can thin the loose field
+      // (the Watcher included, respawned later); FIG. plates are pinned and sit outside the
+      // churn. An add pastes a weighted spawn. Floor one, ceiling five.
       const visible = cur.cutouts.filter((c) => !c.gone).length; // everything currently on screen
       const goneSlots = cur.cutouts.map((c, i) => ({ c, i })).filter(({ c }) => c.gone);
       const canAdd = visible < CHURN_MAX;
@@ -1268,8 +1270,8 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (visible <= CHURN_MIN) act = canAdd ? "add" : "none";
       else if (visible >= CHURN_MAX) act = canCull ? "cull" : elig.length ? "swap" : "none";
       else {
-        const r = lrng(); // mid-range: lean on real add/cull so the count actually moves
-        if (r < 0.4 && canAdd) act = "add";
+        const r = lrng(); // mid-range: cull-biased (≈25% add / 55% cull / 20% swap) so the
+        if (r < 0.25 && canAdd) act = "add"; // count drifts down toward a scarce 1–2
         else if (r < 0.8 && canCull) act = "cull";
         else if (elig.length) act = "swap";
         else if (canAdd) act = "add";
