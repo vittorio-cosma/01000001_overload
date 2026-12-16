@@ -21,8 +21,9 @@ type Placement = { specKey: string; anchor: string };
 
 const PLACEMENTS: Record<string, Placement[]> = {
   "01000001-a-monotonous-life": [
-    // the waking-city monorail, just before "New York feels cosier today…"
-    { specKey: "ch01-waking-city", anchor: "New York feels cosier today" },
+    // the waking-city monorail, just after the "[twenty-one point seven four
+    // two metres]" line — i.e. before "The voice of a middle-aged man…"
+    { specKey: "ch01-waking-city", anchor: "The voice of a middle-aged man" },
   ],
 };
 
