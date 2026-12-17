@@ -80,12 +80,12 @@ Moses's mouth opens, his eyes squinting slightly, trying to grasp what his boss 
 
 Jack leans forward. "So — wait." He tries to make sense of the whole situation. "Is that where the copies come from? He started duplicating himself?"
 
-"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the captain too: a move off-limits for any civilian, and even above Jack's clearance in any ordinary situation. But not for the general, and not for the System access he can reach into: as a fragment of the Central Intelligence System, Kudras sits on the same layer where the city's permissions are written, and a door Jack would need a warrant to open is, for him, a thought.
+"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. He doesn't move. He doesn't even blink. He just thinks it.
 
 <lan output="off;"></lan>
 <lan core="ip:jack;" output="off !override;"></lan>
 
-Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
+Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. Out of reflex Jack reaches for his link and leans his captain's override against it, the same override that opens any suspect's feed in the city. Nothing gives. Beside him, Kudras hasn't so much as lifted a hand. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
 
 The director turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — it wasn't without its dangers, but we decided the best course of action was to injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "but the moment we did, something went wrong."
 
