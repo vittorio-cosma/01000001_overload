@@ -122,7 +122,7 @@ Jack feels the floor tilt under him. He says nothing for a moment. Thousands of 
 
 "For the original, biological Michael, what followed was quieter: Coolaid stripped away the last of his incriminating memories, leaving him the emptiest of them all."
 
-"And the white bot that took him today," Jack says slowly, working it out aloud, "that's not just a machine... That's a piece of Michael Ward that got away."
+"And the white bot that took him today," Jack says slowly, working it out aloud, "is that a piece of Michael Ward that got away?"
 
 "Probably." Kudras says, flat.
 
