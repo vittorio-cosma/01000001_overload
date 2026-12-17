@@ -26,9 +26,9 @@ The two men fall silent. Neither says it aloud, but the shape of what's hanging 
 
 Jack holds him with a hard, level gaze, and for a moment both men feel it again: the presence of the System in the space between them. Kudras is a part of the Central Intelligence System: a cog, a machine, but also so much more. A colleague. A friend. A humanised piece of the whole, allowed its own decisions inside very hard and defined limits. A piece of machinery with its own emotions.
 
-<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> request: case_file; subject: "Ward, Michael A."; observer: "Moses, J.G."; </slan>
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> [file: Ward, Michael A.] [observer: Moses, J.G.] </slan>
 
-<sys_auth output="confirm:approved;" style="priority:moderate;"> clearance: GRANTED; subject: ward_m.a.; scope: eyes_only; </sys_auth>
+<sys_auth output="confirm:approved;" style="priority:moderate;"> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>
 
 "What I'm about to tell you is classified," Kudras says.
 
