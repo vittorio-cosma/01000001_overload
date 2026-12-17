@@ -6,7 +6,7 @@
 
 They stand on the roof of the old metropolitan police headquarters, a stark concrete cube dwarfed by a forest of towers. Kudras leans heavily on the fence, forearms on the rail, his posture weighed down by something he can't quite set down. The rooftop is one of his few sanctuaries, the one place both bridges to Brooklyn are visible, though the Manhattan Bridge is little more than a faint silhouette in the haze.
 
-For reasons he has never fully understood, this spot gives him a narrow window of introspection: room to reassess, to sharpen his sense of what is coming. He's just a small fragment of the Central System itself (an AI confined to a single physical body) but sometimes he has feelings he can't quite make sense of. And yet, even for a few minutes, he feels he can set down the relentless weight of the city. 
+For reasons he has never fully understood, this spot gives him a narrow window of introspection: room to reassess, to sharpen his sense of what is coming. He's just a small fragment of the Central System itself (an AI confined to a single physical body) but sometimes he has feelings he can't quite make sense of. And yet, even for a few minutes, he feels this is the place he can set down the relentless weight of the city, and think clearly. 
 
 But not today. Today the city feels even heavier in some sense. Whatever mechanism usually gives him those few minutes of relief is not really here this morning.
 "We're detaining their cores indefinitely," he goes on, quieter now. "across a dozen institutions."
