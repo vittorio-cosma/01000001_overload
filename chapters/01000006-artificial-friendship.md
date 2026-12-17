@@ -140,9 +140,9 @@ Jack steps closer. "Then where's the line, George? How far does it go?"
 
 The director doesn't flinch. "There is no fixed line. It moves — with the times, with the circumstances. Is it right to erase a mind that has drifted so much from its original that it could very well be considered as a new mind?" He presses. "Is it right to release copies of the same person — as dissimilar as they might be — in the real world? What would that cause to the general population? What about publicising this story and having people trying to emulate him? How many more incidents like this one are we prepared to accept? Heck, even encourage it if we were to make this public?"
 
-Jack's outrage grinds against the flat pragmatism laid in front of him, and to his discomfort he finds a part of himself reassured: that's surely what happened, some terrible arithmetic that came out this way. Even so, the reasoning leaves a residue he can't wipe off. A small doubt opens about the System he has sworn to serve.
+Jack's outrage grinds against the flat pragmatism laid in front of him, and to his discomfort he finds a part of himself reassured: that's surely what happened, some terrible arithmetic that came out this way. Even so, the reasoning leaves a residue he can't wipe off. For the first time, he isn't sure the System he swore to serve deserves it.
 
-Kudras watches it taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. Not his backup, Jack."
+Kudras watches the doubt taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. It wasn't his backup, Jack."
 
 "Eh?" Jack blinks.
 
@@ -194,7 +194,7 @@ Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
 She'd felt it on the walk back, watching a workbot cross the intersection ahead of her: smooth, unhesitating, committed to its line before it had taken the first step. The white bot had moved nothing like that. It had paused for just a fraction of a second for no real reason, slowed a half-step for a discoloured patch on the kerb, turned its head a half-beat before the rest of it followed — the small redundant corrections of a nervous system that had been learning the world since childhood in a biological body.
 
-The lift takes twelve seconds. She counts them without meaning to, still running back through it: the adjusted stride, the unnecessary glance, each small correction a bot would never make. When the floor opens out she doesn't stop at her desk, doesn't hang her jacket. She takes the room in a single sweep until she finds Moses.
+She barely notices the lift ride up, still running back through it: the adjusted stride, the unnecessary glance, each small correction a bot would never make. When the floor opens out she doesn't stop at her desk, doesn't hang her jacket. She takes the room in a single sweep until she finds Moses.
 
 The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine running flat out, half its parts worn past repair.
 
