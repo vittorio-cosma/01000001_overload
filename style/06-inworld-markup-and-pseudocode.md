@@ -87,6 +87,11 @@ the attribute value it forces (e.g. `output="fov:scatter !override;"`).
 Attributes take the form `name="group:value;"` and can chain several `group:value`
 pairs inside one set of quotes. The groups below are the full vocabulary.
 
+One group can take **several values at once**, comma-separated with no spaces:
+`core="ip:self,jack;"` addresses the speaker's own core and Jack's in a single command.
+Use this when one action hits several targets at the same moment, rather than repeating
+the tag once per target.
+
 ### `src` — source of the input
 Default source for any input is **thought**; other inputs are chosen automatically
 from context.
@@ -126,7 +131,7 @@ from context.
 | `data` | `all` |
 | `target` | `highlight` |
 | `list` | `3sec`; `3min`; `3mon`; `3yr` (temporal limitations) |
-| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). |
+| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). Several cores at once: `<lan core="ip:self,jack;" output="off !override;">` (ch6, Kudras cuts his own link and Jack's together). |
 
 ### `ads` — advertisement output
 A specific kind of output for advertisement: `blbrd` (billboard); `vover` (voice
@@ -152,7 +157,7 @@ over); `jingle:on|off`.
 | Group | Meaning · values |
 |-------|------------------|
 | `ARAS` | Ascending reticular activating system: `on`; `off`. |
-| `ip`   | `display`; `navto`; `navprox`; `#`. |
+| `ip`   | `display`; `navto`; `navprox`; `#`; `self` (the issuing character's own core); a person's name or ID (`jack`, `01000001`). Comma-list several targets: `ip:self,jack`. |
 | `display` | `coredata`. |
 | `DHA-RPa` | `on`; `off`. DHA = dorsal hypothalamic area; RPa governs blushing, heart rate, heat increase. |
 
