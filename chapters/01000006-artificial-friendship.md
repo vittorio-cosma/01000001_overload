@@ -148,7 +148,7 @@ Moses pushes slowly off the rail, mouth slightly open, chasing the implication. 
 
 Kudras is still for a moment. "In theory — yes. The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
 
-<slan target="IP:CIS;" query="est:prob; est:measure;" src="data:file;" core="ip:jack;" output="fov:fixed;"> resonance threshold — nanodust sync — Ward M.A. cascade </slan>
+<slan target="IP:CIS;" query="est:prob,measure;" src="data:file;" core="ip:jack;" output="fov:fixed;"> resonance threshold — nanodust sync — Ward M.A. cascade </slan>
 
 <sys_log> [resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL </sys_log>
 
