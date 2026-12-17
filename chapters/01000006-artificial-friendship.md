@@ -13,6 +13,14 @@ But not today. Today the city feels even heavier in some sense. Whatever mechani
 Jack's forehead creases. The old man has lost him for a second.
 "We imprisoned them, Captain. And we threw away the key."
 
+"Them?" Jack says. "Who's *them*, George?"
+
+"Ward." Kudras doesn't soften it. "Copies of him. Thousands."
+
+Jack opens his mouth, and nothing useful comes out.
+
+"That's why I brought you up here, and not to my office." Kudras glances at the door to the stairwell. "There's more you need to know about this case, and you're going to hear it from me. Strictly need-to-know, Jack. It doesn't leave this roof. Not to Herrera, not to your team."
+
 He turns and meets Moses's eye.
 "We buried this case, Jack. And then we sealed them into mental worlds, cut off from everything. Trapped. Sharing what's left of reality with forty, maybe fifty thousand other human beings at best — and the rest high-spec AIs like me, or low-level bots. Can you imagine the ethics of caging that many people just to bury what happened?"
 
@@ -100,7 +108,7 @@ Jack gives a quick and small nod.
 
 He raises a finger, then lets it drop. "When we pulled Ward back onto the Mindframe, Coolaid fought to keep the one thing it existed for — him. Two machines, each certain it was saving the same man, tearing at his mind at the same time. I don't have access to the precise files; that part is sealed even to me. But Ward's mind didn't come out of it unscathed."
 
-"That's why we're dealing with a swarm of Wards now," he says. "Not one copy. Thousands. Scattered and caged."
+"That's how one man became a swarm," he says. "Scattered and caged."
 
 Stillness.
 
