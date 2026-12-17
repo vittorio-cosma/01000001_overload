@@ -78,7 +78,7 @@ Moses's mouth opens, his eyes squinting slightly, trying to grasp what his boss 
 
 "Years later, when we finally caught the biological Ward, the Decoy was investigated, charged, arrested. It's still serving time. Will be for a long while yet."
 
-Jack leans forward. "So — wait. Is that where the copies come from? He started duplicating himself?"
+Jack leans forward. "So — wait." He tries to make sense of the whole situation. "Is that where the copies come from? He started duplicating himself?"
 
 "Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the captain too: a move off-limits for any civilian, and even above Jack's clearance in any ordinary situation, but not for the general.
 
