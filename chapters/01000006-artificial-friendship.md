@@ -80,7 +80,7 @@ Moses's mouth opens, his eyes squinting slightly, trying to grasp what his boss 
 
 Jack leans forward. "So — wait." He tries to make sense of the whole situation. "Is that where the copies come from? He started duplicating himself?"
 
-"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the captain too: a move off-limits for any civilian, and even above Jack's clearance in any ordinary situation, but not for the general.
+"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. With a thought he closes all links, and does so for the captain too: a move off-limits for any civilian, and even above Jack's clearance in any ordinary situation. But not for the general, and not for the System access he can reach into: as a fragment of the Central Intelligence System, Kudras sits on the same layer where the city's permissions are written, and a door Jack would need a warrant to open is, for him, a thought.
 
 <lan output="off;"></lan>
 <lan core="ip:jack;" output="off !override;"></lan>
