@@ -142,7 +142,7 @@ The director doesn't flinch. "There is no fixed line. It moves — with the time
 
 Jack's outrage grinds against the flat pragmatism laid in front of him, and to his discomfort he finds a part of himself reassured: that's surely what happened, some terrible arithmetic that came out this way. Even so, the reasoning leaves a residue he can't wipe off. For the first time, he isn't sure the System he swore to serve deserves it.
 
-Kudras watches it taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. Not his backup, Jack."
+Kudras watches it taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. It wasn't his backup, Jack."
 
 "Eh?" Jack blinks.
 
