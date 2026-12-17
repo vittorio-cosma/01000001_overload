@@ -42,7 +42,7 @@ He pulls up a picture. Michael: mild, unremarkable, a little lost even in the st
 
 He pauses. "Fifteen years ago, Ward wasn't just a brilliant systems architect. He was one of the most prolific criminals of his generation."
 
-Jack laughs, once, through his nose, and waits for the rest of the joke. Kudras doesn't give him one. Jack looks back at the picture still hanging in the air between them: the blue eyes, the careful collar, a man who looks like he'd apologise to a door for walking into it.
+Jack looks back at the picture still hanging in the air between them: the blue eyes, the careful collar, a man who looks like he'd apologise to a door for walking into it.
 
 *[Him?]*
 
