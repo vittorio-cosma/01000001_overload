@@ -792,6 +792,46 @@ html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
 @media (max-width:420px){
   .panel .row.pals{grid-template-columns:1fr}
 }
+/* PHONE LANDSCAPE (short viewport, any width): height is the scarce axis, so
+   everything collapses into ONE slim top band — wordmark · load strip · controls —
+   and the bottom dock is dropped (it would eat a quarter of the screen). The band
+   gets an opaque backing so text never shows through the strip, auto-hides on
+   scroll like the portrait chrome (JS mirrors this query), and the notch side is
+   cleared via the safe-area insets. Comes after the ≤640px block so it wins on
+   small landscape phones (e.g. 568×320) that also match max-width:640px. */
+@media (orientation:landscape) and (max-height:500px){
+  header.bar{padding:max(5px,env(safe-area-inset-top)) max(14px,env(safe-area-inset-right)) 5px max(14px,env(safe-area-inset-left));
+    background:var(--bg);border-bottom:1px solid color-mix(in srgb,var(--rule) 60%,transparent)}
+  header.bar .ctl-group{display:flex;gap:6px}
+  button.ctl{min-height:34px;min-width:36px;padding:0 10px;font-size:11px}
+  button.ctl.aa{font-size:15px}
+  nav.dock{display:none}
+  .gauge{top:calc(max(5px,env(safe-area-inset-top)) + 12px);left:50%;right:auto;transform:translateX(-50%)}
+  .gauge .lbl{display:none}
+  html[data-chrome="hidden"] header.bar{transform:translateY(-110%)}
+  html[data-chrome="hidden"] .gauge{transform:translate(-50%,-300%);opacity:0}
+  main.reader{padding-top:calc(48px + 3vh);
+    padding-left:max(var(--gutter),env(safe-area-inset-left));padding-right:max(var(--gutter),env(safe-area-inset-right))}
+  nav.pager{padding-bottom:calc(6vh + env(safe-area-inset-bottom))}
+  .resume{bottom:calc(14px + env(safe-area-inset-bottom))}
+  .panel{top:50px;bottom:auto;left:auto;right:max(8px,env(safe-area-inset-right));width:min(340px,calc(100vw - 16px));max-height:calc(100dvh - 60px)}
+  .sheet .scrim{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}
+  .sheet .card{left:auto;right:max(8px,env(safe-area-inset-right));bottom:auto;top:50px;width:min(360px,calc(100vw - 16px));
+    max-height:calc(100dvh - 60px);border:1px solid var(--rule);border-radius:16px;padding-bottom:12px}
+  .sheet .grab{display:none}
+  .hud .frame{inset:6px max(6px,env(safe-area-inset-right)) 6px max(6px,env(safe-area-inset-left))}
+  .reg{width:12px;height:12px}
+  .reg.tl{top:6px;left:max(6px,env(safe-area-inset-left))}.reg.tr{top:6px;right:max(6px,env(safe-area-inset-right))}
+  .reg.bl{bottom:6px;left:max(6px,env(safe-area-inset-left))}.reg.br{bottom:6px;right:max(6px,env(safe-area-inset-right))}
+  .gl-glyph,.gl-cutout,.gl-tape,.gl-mosh{display:none}
+  .gl-stamp{top:52px;right:16px}
+}
+/* narrow landscape (≤740px wide): drop the reader number + mode word so the
+   wordmark, the centred strip and the buttons never touch */
+@media (orientation:landscape) and (max-height:500px) and (max-width:740px){
+  .wordmark .num{display:none}
+  button.ctl .state{display:none}
+}
 /* TABLET / DESKTOP: Contents is an anchored popover, not a sheet */
 @media (min-width:641px){
   .sheet .scrim{background:transparent;-webkit-backdrop-filter:none;backdrop-filter:none}

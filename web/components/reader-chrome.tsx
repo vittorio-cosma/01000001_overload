@@ -17,7 +17,8 @@ import { useCallback, useEffect, useRef, useState } from "react";
  * scroll under `faraday:pos`, the last chapter under `faraday:last`. The prose
  * is CANON and never touched here.
  *
- * Navigation is device-aware: a bottom DOCK in the thumb zone on phones, the
+ * Navigation is device-aware: a bottom DOCK in the thumb zone on portrait
+ * phones, one slim auto-hiding top band on landscape phones, the
  * top-right cluster + an anchored Contents popover on tablet/desktop. Vertical
  * scroll is the page-turn — there is no horizontal swipe (it stays Back).
  */
@@ -143,7 +144,7 @@ export function ReaderChrome({
   const carrier = useRef<HTMLSpanElement>(null);
 
   const phone = () =>
-    typeof window !== "undefined" && window.matchMedia("(max-width:640px)").matches;
+    typeof window !== "undefined" && window.matchMedia("(max-width:640px), (orientation:landscape) and (max-height:500px)").matches;
   const reduced = () =>
     typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion:reduce)").matches;
   const systemTheme = () =>
@@ -628,7 +629,7 @@ export function ReaderChrome({
       <header className="bar">
         <span className="wordmark">
           <span className="dot" />
-          <span className="sys">MINDFRAME</span>&nbsp;· <span className="num">rdr#01000001</span>
+          <span className="sys">MINDFRAME</span><span className="num">&nbsp;· rdr#01000001</span>
         </span>
         <div className="ctl-group" role="group" aria-label="Reader controls">
           <button
