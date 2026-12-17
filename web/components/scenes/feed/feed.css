@@ -28,6 +28,12 @@
 }
 
 /* ---- the clip ---- */
+/* grade wrapper — carries the clip's CSS filter (kept off the <video> itself;
+   see feed-stage.tsx: iOS WebKit can blank a filtered video layer). */
+.videoGrade {
+  position: absolute;
+  inset: 0;
+}
 .video {
   position: absolute;
   inset: 0;
@@ -35,7 +41,7 @@
   height: 100%;
   object-fit: cover;
   transform: scale(1.06);
-  will-change: filter, transform;
+  will-change: transform;
 }
 .stage[data-motion="on"] .video {
   animation: videoJitter var(--cycle) steps(60) infinite;
