@@ -17,7 +17,7 @@ Jack's forehead creases. The old man has lost him for a second.
 
 "Ward." Kudras doesn't soften it. "Copies of him. Thousands."
 
-Jack opens his mouth, and nothing useful comes out.
+Jack opens his mouth, but nothing useful comes out. "That's…" The sentence stalls in midair, and there's no thought within reach to finish it.
 
 "That's why I brought you up here, and not to my office." Kudras glances at the door to the stairwell. "There's more you need to know about this case, and you're going to hear it from me. Strictly need-to-know, Jack. It doesn't leave this roof. Not to Herrera, not to your team."
 
