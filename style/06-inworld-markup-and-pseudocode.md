@@ -39,6 +39,26 @@ The content between the tags is the human-readable payload (spoken/transmitted t
 or a stage-direction describing what the system does); the **attributes** on the
 opening tag configure *how* it is sourced, queried, and rendered.
 
+### Payload: prose or read-out
+
+A payload takes one of two forms. Never borrow the attribute grammar
+(`group:value;`) for a payload: that notation belongs inside the opening tag only.
+
+| Payload carries | Form | Example |
+|-----------------|------|---------|
+| Words: speech, a message, an ad, an alert, a stage direction | **Plain prose**, as said or shown | `<slan …>On my way.</slan>` |
+| Structured data: a request's parameters, a system's status or verdict | **Read-out fields**: `[field: value]`, space-separated, one line or one per line. A system's verdict follows the fields after an em dash, in capitals: `[field: value] — VERDICT` | `<sys_auth …> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>` |
+
+Read-out conventions:
+- **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`);
+  values keep their natural spelling, so names stay legible (`Ward, Michael A.`, not
+  `ward_m.a.`).
+- **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
+  `DATA INSUFFICIENT`, `NO MODEL`. A field with no value (a null) drops the colon:
+  `[node] — DATA INSUFFICIENT`.
+- Use read-outs for **requests a character's core sends** (the fields are the request's
+  parameters) and for **everything a `<sys_*>` channel emits**.
+
 ### Extended tags (defined from manuscript usage)
 
 These appear in the drafted chapters but not in the `Coding.docx` source; their meaning
@@ -50,7 +70,7 @@ is fixed here from how they behave in the text.
 | `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. | ch2, ch6 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `pkg_id`. | (later) |
-| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload names the granted file and classification tier. No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
+| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `[file: …] [tier: …] — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
 
 The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
 transmission); extend it as `<sys_…>` for other automated channels rather than coining
@@ -64,8 +84,16 @@ the attribute value it forces (e.g. `output="fov:scatter !override;"`).
 
 ## 2 · Attribute grammar
 
-Attributes take the form `name="group:value;"` and can chain several `group:value`
-pairs inside one set of quotes. The groups below are the full vocabulary.
+Attributes take the form `name="group:value;"`. Several values of the same group are
+comma-listed with no spaces (`group:value1,value2;`), and different groups chain inside
+one set of quotes (`group1:value; group2:value;`). A group never repeats within one
+attribute. The groups below are the full vocabulary.
+
+```text
+core="ip:self,jack;"            two targets, one group
+query="est:prob,measure;"       two estimates, one group
+query="data:id; ip:display;"    two different groups
+```
 
 ### `src` — source of the input
 Default source for any input is **thought**; other inputs are chosen automatically
@@ -88,7 +116,7 @@ from context.
 | `data`   | A specific parameter: `date`; `measure`; `temperature`; `id` (identity); `accesslan`; `accessIoT`; `all`; `history`. |
 | `ip`     | `display`; `navto` (navigate to); `navprox` (navigate to proximity server); `#`. |
 | `poll`   | `instant`. |
-| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload names the subject and observer. Response comes back as `<sys_auth>`. |
+| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload is a read-out naming the file's subject and the observer: `[file: …] [observer: …]`. Response comes back as `<sys_auth>`. |
 
 ### `output` — how the result is rendered
 | Group | Values |
@@ -106,7 +134,7 @@ from context.
 | `data` | `all` |
 | `target` | `highlight` |
 | `list` | `3sec`; `3min`; `3mon`; `3yr` (temporal limitations) |
-| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). |
+| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). Several cores at once: `<lan core="ip:self,jack;" output="off !override;">`. |
 
 ### `ads` — advertisement output
 A specific kind of output for advertisement: `blbrd` (billboard); `vover` (voice
@@ -132,7 +160,7 @@ over); `jingle:on|off`.
 | Group | Meaning · values |
 |-------|------------------|
 | `ARAS` | Ascending reticular activating system: `on`; `off`. |
-| `ip`   | `display`; `navto`; `navprox`; `#`. |
+| `ip`   | `display`; `navto`; `navprox`; `#`; `self` (the issuing character's own core); a person's name or ID (`jack`, `01000001`). |
 | `display` | `coredata`. |
 | `DHA-RPa` | `on`; `off`. DHA = dorsal hypothalamic area; RPa governs blushing, heart rate, heat increase. |
 
@@ -199,6 +227,16 @@ own; see the notes below.)
 <alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;"> Crime Forecast Nearby </alert>
 
 <lan output="fov:scatter !override; mode:wigwag;" style="emergency" target="all">
+```
+
+### Manuscript examples (read-out payloads)
+
+The pattern for a classified-file request and its reply (ch6):
+
+```text
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> [file: Ward, Michael A.] [observer: Moses, J.G.] </slan>
+
+<sys_auth output="confirm:approved;" style="priority:moderate;"> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>
 ```
 
 ## 4 · Authoring notes & open items
