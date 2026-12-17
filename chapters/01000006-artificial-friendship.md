@@ -56,6 +56,8 @@ Kudras gestures vaguely at the streets below, where a few hundred bodies move th
 
 He turns back to Moses. "One man. An entire industry. Built on the thing this administration fears most: the unregulated editing of human consciousness."
 
+Jack lets out a low whistle. "So we're hunting a kingpin."
+
 "But that isn't the point." His voice drops. "The drugs, the intrusions, the black-market empire — plenty of others were doing the same. He was among the worst of them, yes. What set him apart was what he did next."
 
 "He found a way to cut himself off from the net."
