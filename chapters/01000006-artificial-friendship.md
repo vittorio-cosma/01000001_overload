@@ -134,7 +134,11 @@ Kudras leans back, his synthetic eyes catching the cold light of the sky. "The S
 
 "Codes." Jack's fists tighten. "You're talking about a man's mind. Cut up and filed like evidence. Do you hear yourself?"
 
-"The Mindframe hears everything," Kudras says, low and even, the line hovering between a joke and something colder. "It hears everyone. And then it has to compromise. That's alignment, Jack, seen from the inside."
+"The Mindframe hears everything," Kudras says, low and even, the line hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
+
+Something leaks across the one link still open between them, too fast for Kudras to hold back:
+
+<sys_log> [consensus: 61.4%] [deviation: within tolerance] — ALIGNED </sys_log>
 
 Jack steps closer. "Then where's the line, George? How far does it go?"
 
