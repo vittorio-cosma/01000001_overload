@@ -184,7 +184,7 @@ The two stand a while longer, watching the restless sky over the city.
 
 "We'd better find the damned thing," Moses says, pushing off toward the stairs.
 
-"You have every officer in the city," Kudras says. "Find it."
+"You have every officer in the city."
 
 ---
 
