@@ -184,11 +184,11 @@ The two stand a while longer, watching the restless sky over the city.
 
 "We'd better find the damned thing," Moses says, pushing off toward the stairs.
 
-"You have every officer in the city," Kudras says. "Find it."
-
----
+"You have every officer in the city."
 
 Moses rides the lift down alone. Twelve seconds that pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap for a moment; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
+
+---
 
 Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
