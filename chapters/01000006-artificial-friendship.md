@@ -130,7 +130,7 @@ All those hours reading the bot's movements, predicting its next step. And all a
 
 He forces a breath. "Making copies of a person's mind," he says, steadier now. "That's not just invasive, George. It's monstrous. Doesn't it break every ethical line the Mindframe was built on?"
 
-Kudras leans back, his synthetic eyes catching the cold light of the sky. "The System isn't built for justice, Jack. It's built for alignment: to reflect what people believe justice is right now, this minute, whatever the majority feels is right. And in this one case, the stakes were higher than the codes we broke to manage it."
+Kudras leans back, his synthetic eyes catching the cold light of the sky. "The System isn't built for justice, Jack. It's built to stay aligned with what people believe justice is — right now, this minute, whatever the majority feels is right. And in this one case, the stakes were higher than the codes we broke to manage it."
 
 "Codes." Jack's fists tighten. "You're talking about a man's mind. Cut up and filed like evidence. Do you hear yourself?"
 
