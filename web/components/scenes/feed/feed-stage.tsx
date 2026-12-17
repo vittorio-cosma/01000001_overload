@@ -25,6 +25,7 @@
 
 import { type CSSProperties, useEffect, useRef, useState } from "react";
 import { describePlate } from "./plate";
+import { posterFor } from "./clips";
 import { FeedFX } from "./feed-fx";
 import { StaticFlash } from "./static-flash";
 import { AdBoard } from "./ad-board";
@@ -58,12 +59,31 @@ export function FeedStage({ seed, theme, motion, pid, solo, hold, cycle }: FeedS
     return () => io.disconnect();
   }, []);
 
-  // play/pause the clip with visibility + motion.
+  // play/pause the clip with visibility + motion. iOS WebKit only lets an
+  // unprompted play() through when the element is muted AT THAT MOMENT, so pin
+  // muted on (property + attribute) right before each attempt; and a play() that
+  // lands before enough data is buffered can be dropped, so retry once data
+  // arrives. A refused play (e.g. iOS Low Power Mode) still shows the poster.
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    if (motion && visible) void v.play().catch(() => {});
-    else v.pause();
+    if (!(motion && visible)) {
+      v.pause();
+      return;
+    }
+    const tryPlay = () => {
+      v.muted = true;
+      v.defaultMuted = true;
+      v.setAttribute("muted", "");
+      void v.play().catch(() => {});
+    };
+    tryPlay();
+    v.addEventListener("loadeddata", tryPlay);
+    v.addEventListener("canplay", tryPlay);
+    return () => {
+      v.removeEventListener("loadeddata", tryPlay);
+      v.removeEventListener("canplay", tryPlay);
+    };
   }, [motion, visible, clip]);
 
   const playing = motion && visible;
@@ -104,16 +124,23 @@ export function FeedStage({ seed, theme, motion, pid, solo, hold, cycle }: FeedS
       aria-hidden
       style={{ "--glow": grade.glow, "--cycle": cycle ?? "13s" } as CSSProperties}
     >
-      <video
-        ref={videoRef}
-        className={styles.video}
-        src={clip}
-        muted
-        loop
-        playsInline
-        preload="metadata"
-        style={{ filter: applyFilter ? grade.filter : "none" }}
-      />
+      {/* the grade filter sits on a wrapper, NOT on the <video>: iOS WebKit can
+          drop a CSS-filtered video layer entirely (frame stays empty while every
+          overlay still draws). The poster gives a frame before the clip has
+          buffered, or if autoplay is refused. */}
+      <div className={styles.videoGrade} style={{ filter: applyFilter ? grade.filter : "none" }}>
+        <video
+          ref={videoRef}
+          className={styles.video}
+          src={clip}
+          poster={posterFor(clip)}
+          muted
+          loop
+          playsInline
+          disablePictureInPicture
+          preload="auto"
+        />
+      </div>
       {showTint && (
         <div className={styles.tint} style={{ backgroundImage: grade.tint, mixBlendMode: grade.blend }} />
       )}
