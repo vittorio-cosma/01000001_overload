@@ -60,9 +60,11 @@ Jack lets out a low whistle. "So we're hunting a kingpin."
 
 "But that isn't the point." His voice drops. "The drugs, the intrusions, the black-market empire — plenty of others were doing the same. He was among the worst of them, yes. What set him apart was what he did next."
 
+Then he blurts it out.
+
 "He found a way to cut himself off from the net."
 
-Kudras turns towards his captain. Jack's face is a few degrees beyond perplexity — the words have landed, but the meaning hasn't yet.
+He stops short and turns to gauge his captain's reaction. Jack's face is a few degrees beyond perplexity — the words have landed, but the meaning hasn't yet.
 
 "He printed a second layer of nanodust," George continues, "injected it into his own blood, and used it to block the original particles — the ones that tie every human to the Mindframe — then rerouted his own mind onto a private server. Off-grid. Completely."
 
