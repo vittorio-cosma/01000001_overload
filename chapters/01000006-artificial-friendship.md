@@ -136,10 +136,6 @@ Kudras leans back, his synthetic eyes catching the cold light of the sky. "The S
 
 "The Mindframe hears everything," Kudras says, low and even, the line hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
 
-Something leaks across the one link still open between them, too fast for Kudras to hold back:
-
-<sys_log> [consensus: 61.4%] [deviation: within tolerance] — ALIGNED </sys_log>
-
 Jack steps closer. "Then where's the line, George? How far does it go?"
 
 The director doesn't flinch. "There is no fixed line. It moves — with the times, with the circumstances. Is it right to erase a mind that has drifted so much from its original that it could very well be considered as a new mind?" He presses. "Is it right to release copies of the same person — as dissimilar as they might be — in the real world? What would that cause to the general population? What about publicising this story and having people trying to emulate him? How many more incidents like this one are we prepared to accept? Heck, even encourage it if we were to make this public?"
