@@ -41,6 +41,13 @@ He pulls up a picture. Michael: mild, unremarkable, a little lost even in the st
 "Michael Ward, yes." Kudras looks tired, dragging the words. "Not as harmless as he looks."
 
 He pauses. "Fifteen years ago, Ward wasn't just a brilliant systems architect. He was one of the most prolific criminals of his generation."
+
+Jack laughs, once, through his nose, and waits for the rest of the joke. Kudras doesn't give him one. Jack looks back at the picture still hanging in the air between them: the blue eyes, the careful collar, a man who looks like he'd apologise to a door for walking into it.
+
+*[Him?]*
+
+"This guy," he says. "You're telling me *this* guy."
+
 "He didn't steal data and run the petty scams we clean up every day, Jack. He worked on the architecture of the mind itself. He was one of the biggest sources of mind-hacking malware in the world."
 
 Kudras gestures vaguely at the streets below, where a few hundred bodies move through the physical city while millions of minds roam the net from the safety of their armchairs. 
