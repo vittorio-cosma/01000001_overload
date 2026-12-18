@@ -62,6 +62,7 @@ export function FeedStage({ seed, theme, motion, pid, solo, hold, cycle }: FeedS
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
+    v.muted = true; // enforce silence on the DOM property — the JSX `muted` attribute alone is unreliable in React
     if (motion && visible) void v.play().catch(() => {});
     else v.pause();
   }, [motion, visible, clip]);
