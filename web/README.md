@@ -30,11 +30,25 @@ which copies the manuscript from `../chapters` into `content/chapters`
 | Semantic layer (per-chapter motif + tape manifests zoned to reading progress) | `lib/semantics.ts`, `components/semantic-art.tsx` |
 | Scene plates (generative per-chapter illustrations: one subject + one place fixed by canon, everything else seeded; dev studio at `/dev/scene-gallery`). Authored into the manifest and **wired inline into the reader** (chapter 1 so far): they **interrupt the prose as full-column blocks between paragraphs**, free to bleed past the measure (some layers spill into the outer margins), Immersive only, Faraday strips them. | `lib/scenes/*`, `components/scenes/*`, manifest `lib/scenes/manifest.ts`, placement `lib/scenes/inline.ts` |
 | Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |
+| Ornate opening capital (title's first letter, always capital, enlarged; face/weight/italic/ink re-rolled per visit) | `lib/initial.ts`, `components/ornate-initial.tsx` |
 | Single fork edit-point (title, author, content path) | `story.config.ts` |
 
 **The manuscript prose is canon and is never mutated at runtime.** The in-world
 tags are transformed on a _copy_ at render time; the source files in
 `../chapters` are only ever read.
+
+**Randomness is seeded, and re-rolled per visit.** Every generated draw — the
+interference collage, the scene plates, the opening capital — is a pure function
+of a seed through `mulberry32` (`lib/scenes/rng.ts`), so the server render and
+the first client paint always agree and there is no hydration mismatch. Fresh
+variety enters in exactly one place: a random seed rolled on the client once per
+pageload — `rollSeed()` for the collage, a `Math.random()` seed in a mount effect
+for the plates and the opening capital — so no two visits dress the page the same
+way. A draw keyed to something fixed (a chapter slug) is therefore stable across
+reloads **by design**; to make it vary per visit, roll a fresh seed on mount, do
+not seed it off a constant. (This is the distinction the opening capital missed
+at first: seeded off the slug it never changed on reload; it now seeds off the
+slug only for the server baseline, then re-rolls on mount.)
 
 ### Faraday Mode
 
