@@ -165,7 +165,7 @@ He pauses for a second. "The original nanodust they were copied from is still in
 
 <sys_log> [resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL </sys_log>
 
-The two lines sit fixed in the air between them, overlaid on the grey sky.
+The two lines sit fixed in the air, overlaid on the grey sky.
 
 He shakes his head.
 Jack looks at the floating diagnostic, then turns to him and says: "Let's focus on that bot for now. Whoever sent it knew it ahead of us and moved before we did. They must know something about the sync."
@@ -181,13 +181,13 @@ Kudras says nothing.
 
 The two stand a while longer, watching the restless sky over the city.
 
-"That bot," Kudras says at last. "It's the key to all of it. Find it, and we'll know what we're dealing with."
+"I don't know about gut feelings, Jack," Kudras says at last. "But I agree, that bot is the key to all of this. Find it, and we'll know what we're dealing with."
 
 "We'd better find the damned thing," Moses says, pushing off toward the stairs.
 
 "You have every officer in the city."
 
-Moses rides the lift down alone. Twelve seconds that pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap for a moment; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
+Moses rides the lift down alone. Twelve seconds pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
 
 ---
 
@@ -197,40 +197,46 @@ She'd felt it on the walk back, watching a workbot cross the intersection ahead 
 
 She barely notices the lift ride up, still running back through it: the adjusted stride, the unnecessary glance, each small correction a bot would never make. When the floor opens out she doesn't stop at her desk, doesn't hang her jacket. She takes the room in a single sweep until she finds Moses.
 
-The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine running flat out, half its parts worn past repair.
+The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine that clicks and turns but barely moves.
 
-"I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
+She slaps both hands on the captain's desk. "I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
 
+The clicking stops; colleagues raise their gaze with a hint of confusion and curiosity.
 Moses looks up. He is the only one in the room who doesn't look confused.
 
-"Meaning what?"
+"Meaning?"
 
-"Meaning the white bot is the man we're looking for." She lets them catch up. "Nobody took control of it. Nobody's piloting it from a basement. The bot *is* him."
+"Meaning the white bot is the individual we're chasing." She stops for a second to let them catch up. "Nobody took control of it. Nobody's piloting it from a basement somewhere. Nobody has programmed it to behave in a certain way. The bot *is* the person we are looking for."
 
-Around the floor, heads lift. A few of her colleagues set down what they were doing. Moses stays where he is.
+Around the floor, heads tilt. A few of her colleagues set down what they were doing. Moses stays where he is.
 
-"Why a bot?" one of the officers says. "If you're going off-grid, an android body gets you the same thing — you can still go dark in a synth form."
+"Why a bot?" one of the officers says. "If you're going off-grid, an android body gets you the same thing."
 
-"Not on Earth," Herrera says. "An android reads as a person. People talk to it, report it, ask it what it's doing here. A bot?" She gestures at the floor below them. "This city runs on bots. Carrying packages, cleaning streets, moving freight. Nobody talks to them, nobody looks at them twice." She opens her hands. "He hid in the one body this whole city treats as furniture. Off-grid, no signal, completely invisible — and we spent all morning looking for someone behind it instead of inside it."
+"Not on Earth," Herrera says. "A synthetic body reads as a person. People talk to it, report it, ask it what it's doing here. A bot?" She gestures at the windows. "This city runs on bots. Carrying packages, cleaning streets, moving freight. Nobody talks to them, nobody looks at them twice." She opens her hands. "He hid in the one body this whole city treats as furniture. Off-grid, no signal, completely invisible — and we spent all morning trying to connect someone else to it. That is it. That's our guy."
 
-Moses holds her eye for longer than the question needs. It isn't that he doubts her. It's that Kudras spent forty minutes on that roof explaining exactly the kind of man who would think to do this, and now Herrera has arrived at the same place from the street up, knowing none of it. He'd been hoping, somewhere in the lift on the way down, that the two things might not connect.
+Moses holds her eye for longer than needed. He doesn't doubt her. Kudras spent forty minutes on that roof disclosing confidential information that points to this exact possibility, and now Herrera has arrived at the same conclusion from the street up, knowing none of it. He'd had a gut feeling. Now he *knows* she's right. And he *knows* who that bot is.
 
-They connect.
+"All right," he says, turning to the room. "We stop chasing the connection, there isn't one to find."
+Hanna is taken aback for a second. She didn't think the captain would be on board so quickly. They generally see eye to eye on the big calls but squabble over everything else. She came in braced for a fight, but wasn't ready to win it on the first word.
 
-*[Ward. Or one of them.]*
+He raises his voice and opens the wider channel.
 
-"All right," he says, turning to the room. "We stop chasing the connection, because there isn't one to find. The bot itself is the evidence. It's custom — every panel, every joint, built for this. Somebody machined those parts. Somebody sold them."
+<alert target="chat:NYPDall;"> Turn all your attention to the bot itself. This is the main piece of evidence we have. It's custom — every panel, every joint, is probably built for a custom job. Don't expect to find serial numbers or an off-the-shelf product. But somebody machined those parts. Somebody sold them. Pull the visual backup and identify every component on that frame. I want to know which factories made them, which resellers moved them, and who bought them in the last ten years. Start at the edge of the blackout radius and work outward. Someone somewhere saw that thing being built. </alert>
 
-He raises his voice for the wider channel. "Pull the visual backup and identify every component on that frame. I want to know which factories make them, which resellers moved them, and who bought them in the last ten years. Start at the edge of the blackout radius and work outward. Someone saw that thing being built."
+Herrera's shock is still there. The captain has jumped ahead of her again, already three moves down a board she thought she was the first to read. She has called him insufferable more times than she can count. She has never once told him he's usually right.
 
-Herrera is already at her cubicle, gathering the sharpest people she can find. Within the hour they are standing inside a virtual room, the footage of the abduction turning slowly in the air between them: the immaculate white bot frozen mid-stride, its brand-new composite panels, its blued frame, its anodised joints catching the light.
+A swarm of CIS subagents have started isolating every component of the bot visible in the feed they have, way before the actual police agents have finished metabolising the new information. Hanna walks to her cubicle and starts contacting the sharpest colleagues she can find. Within a few minutes they are standing inside a virtual room, the footage of the abduction turning slowly in the air between them: the immaculate white bot frozen mid-stride, its brand-new composite panels, its blued frame, its anodised joints catching the light.
 
-"There," one of the analysts says, halting the image on the neck. "That actuator. They stopped making this model ten years ago."
+On the turning footage, a background process settles on the neck and rings one joint in light.
+
+<sys_log output="target:highlight;"> [component: neck actuator] — FLAGGED </sys_log>
+
+One of the analysts leans in. "That actuator. They stopped making this model ten years ago."
 
 Herrera studies it. "So he stocked the parts a decade in advance." She tilts her head. "Or he built the whole thing a decade ago, and it's been walking around under our noses ever since."
 
-Neither reading is any comfort. Both say the same thing: whoever they are hunting has been ready for this, and patient about it, for longer than the case has existed.
+Neither reading is any comfort. Whoever they are hunting has been ready for this, and patient about it, for longer than the case has existed. For longer, at least, than they know.
 
-"He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run." She pulls her weathered jacket off the back of the chair. "He's out there in the real world, hiding in the last place any of us would think to look. And he's counting on exactly that."
+"He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run." She pulls her weathered jacket off the back of the chair. "He's out there in the real world, hiding in the last place any of us would think to look."
 
 She heads for the door, already pulling at the next thread.
