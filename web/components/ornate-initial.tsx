@@ -6,7 +6,9 @@ import { ornateInitial } from "@/lib/initial";
 /**
  * The chapter title's ORNATE opening capital. The letter is fixed (always the
  * title's first character, forced to a capital); only its dressing — size,
- * face, weight, italic, ink — varies, and it re-rolls on every visit.
+ * face, weight, italic, ornamental letterform, set and a faint palette-tinted
+ * flourish — varies, and it re-rolls on every visit. Colour is always the
+ * reader's palette accent (only its shade re-rolls); see lib/initial.ts.
  *
  * Randomness follows the house rule (lib/scenes/rng.ts, floating-plate.tsx):
  * the draw is pure, and fresh variety enters in exactly one place — a random
@@ -23,8 +25,9 @@ export function OrnateInitial({ char, seedKey }: { char: string; seedKey: string
     setVariant(Math.floor(Math.random() * 0x100000000));
   }, []);
 
+  const { style, flourish } = ornateInitial(variant ?? seedKey);
   return (
-    <span className="tinitial" style={ornateInitial(variant ?? seedKey)}>
+    <span className="tinitial" data-fl={flourish} style={style}>
       {char.toUpperCase()}
     </span>
   );
