@@ -56,11 +56,11 @@ A payload takes one of two forms. Never borrow the attribute grammar
 | Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `[field: value]` by default — space-separated, one line or one per line, a verdict following after an em dash in capitals (`[field: value] — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
 
 Read-out conventions:
-- **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`);
+- **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`, `component`);
   values keep their natural spelling, so names stay legible (`Ward, Michael A.`, not
   `ward_m.a.`).
 - **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
-  `DATA INSUFFICIENT`, `NO MODEL`. A field with no value (a null) drops the colon:
+  `DATA INSUFFICIENT`, `NO MODEL`, `FLAGGED`. A field with no value (a null) drops the colon:
   `[node] — DATA INSUFFICIENT`.
 - Prefer read-outs for **requests a character's core sends** (the fields are the request's
   parameters) and for **everything a `<sys_*>` channel emits** — but a readable prose line
@@ -75,7 +75,7 @@ is fixed here from how they behave in the text.
 | Tag | Channel — what it carries | Seen in |
 |-----|---------------------------|---------|
 | `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina) |
-| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. | ch2, ch6 |
+| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. A single element it picks out can be flagged and highlighted — `output="target:highlight;"` with a `[component: …] — FLAGGED` read-out. | ch2, ch6 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `pkg_id`. | (later) |
 | `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `[file: …] [tier: …] — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
@@ -245,6 +245,14 @@ The pattern for a classified-file request and its reply (ch6):
 <slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> [file: Ward, Michael A.] [observer: Moses, J.G.] </slan>
 
 <sys_auth output="confirm:approved;" style="priority:moderate;"> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>
+```
+
+The pattern for an automated process flagging a single component on analysis footage
+(ch6) — a CIS **subagent** highlights the picked-out element and returns a read-out; a
+human then explains its significance:
+
+```text
+<sys_log output="target:highlight;"> [component: neck actuator] — FLAGGED </sys_log>
 ```
 
 ## 4 · Authoring notes & open items

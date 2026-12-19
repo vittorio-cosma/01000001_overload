@@ -194,6 +194,13 @@ back end is managed by the company that made it.
 AI agents used in botnets or for a single purpose. The AIs handling single tasks
 inside the Mindframe are bots.
 
+### Subagents
+*Also: CIS subagents.*
+Task-scoped AI agents (a kind of **Bot**) that the **CIS** spins up to work a case in
+parallel — isolating and identifying every component of a suspect object from the
+available feed, for instance — running far ahead of the human officers they serve. The
+*subagent* / field *agent* echo is deliberate.
+
 ### Personal Bots
 *Also: Goodbots, Whitebots.*
 Apps in your Extended Brain may link to an external server (e.g. weather) or be built
