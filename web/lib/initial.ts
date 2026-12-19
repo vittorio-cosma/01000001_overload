@@ -1,12 +1,19 @@
 import type { CSSProperties } from "react";
 
 /**
- * The chapter's ORNATE opening capital — an illuminated first letter of the
- * title. Seeded deterministically from the slug so every chapter keeps its own
- * distinctive capital (stable across visits, SSR-safe — no hydration flicker),
- * and any future chapter gets one for free. Randomises size, display face,
- * weight, italic and ink; the ink set is curated to read on BOTH light and
- * dark. Structural layout (line-box, kerning) lives in globals.css `.tinitial`.
+ * The chapter title's ORNATE opening capital. The LETTER is fixed — always the
+ * title's first character, forced to a capital — and never changes. What varies
+ * is the DRESSING: size (always larger than the running title), display face,
+ * weight, italic and ink.
+ *
+ * Randomness convention (web/README.md · lib/scenes/rng.ts): the draw here is a
+ * pure function of its seed, so a given seed always dresses the capital the same
+ * way. Fresh per-visit variety is NOT baked in here — it is injected on the
+ * client by components/ornate-initial.tsx, which seeds the server + first paint
+ * from the slug (deterministic, so no hydration mismatch) and then re-rolls with
+ * a random seed on mount. The capital is therefore dressed anew on every reload,
+ * yet stays reproducible for a given seed and safe to render on the server.
+ * Structural layout (line-box, kerning) lives in globals.css `.tinitial`.
  */
 
 // Ornate display faces already bundled in app/layout.tsx (preload:false) — plus
@@ -43,7 +50,7 @@ function mulberry32(seed: number): () => number {
   };
 }
 
-/** Stable 32-bit string hash (FNV-1a) — the per-chapter seed. */
+/** Stable 32-bit string hash (FNV-1a). */
 function hash(str: string): number {
   let h = 0x811c9dc5;
   for (let i = 0; i < str.length; i++) {
@@ -53,10 +60,16 @@ function hash(str: string): number {
   return h >>> 0;
 }
 
-export function ornateInitial(seedKey: string): CSSProperties {
-  const rng = mulberry32(hash(seedKey));
+/**
+ * Dress the opening capital from a seed. A string seed is hashed (the stable
+ * per-chapter baseline used on the server); a number seed is used as-is (a
+ * per-visit re-roll from the client). The letter itself is not decided here —
+ * only how it is set.
+ */
+export function ornateInitial(seed: string | number): CSSProperties {
+  const rng = mulberry32(typeof seed === "number" ? seed >>> 0 : hash(seed));
   const pick = <T,>(xs: readonly T[]): T => xs[Math.floor(rng() * xs.length)];
-  const size = 1.6 + rng() * 1.2; // 1.6–2.8× the title — "how much bigger" varies
+  const size = 1.6 + rng() * 1.2; // 1.6–2.8× — always larger than the title
   return {
     fontSize: `${size.toFixed(2)}em`,
     fontFamily: `${pick(FACES)}, var(--serif), serif`,
