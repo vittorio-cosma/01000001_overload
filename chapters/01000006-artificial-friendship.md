@@ -168,15 +168,14 @@ He pauses for a second. "The original nanodust they were copied from is still in
 The two lines sit fixed in the air between them, overlaid on the grey sky.
 
 He shakes his head.
-
-Jack looks at the floating diagnostic, than turns to him and says: "What about that bot? Whoever sent it knew about the sync, or at least suspected it. Either way, they knew ahead of us and moved before we did."
+Jack looks at the floating diagnostic, then turns to him and says: "Let's focus on that bot for now. Whoever sent it knew it ahead of us and moved before we did. They must know something about the sync."
 
 "It's possible," Kudras says. "But there might be a simpler explanation." Jack looks back at him, waiting. "They just needed to keep tabs on him — set up monitoring, watch for any distress in his body or mind, and if anything went wrong, come to the rescue. They wouldn't need to know what was happening. Only that he needed help."
 
-Jack stares at him. *[How many more?]* "How many copies did we actually get, George? All of them?"
+Jack stares at him. *[How many more?]* "How many copies are still out there, George? Did we really get all of them?"
 "The ones we could account for," Kudras says. "The cascade was chaotic. We logged everything created during the reintegration, but what he may have hidden away before we reached him — that we can't know."
 
-"It looks at least one got out." Jack keeps his voice level. "A copy with the full skill set of a criminal hacker, running on a network the System cannot touch — and fifteen years to plan every move."
+"My gut tells me at least one got out." Jack keeps his voice level. "A copy with the full skill set of a criminal hacker, running on a network the System cannot touch — and fifteen years to plan every move."
 
 Kudras says nothing.
 
