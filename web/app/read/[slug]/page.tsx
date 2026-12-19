@@ -6,6 +6,7 @@ import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
 import { GlitchLayer } from "@/components/glitch-layer";
+import { ornateInitial } from "@/lib/initial";
 import { inlinePlatesFor } from "@/lib/scenes/inline";
 import { floatingPlatesFor } from "@/lib/scenes/floating";
 import { feedRevealsFor } from "@/lib/scenes/reveals";
@@ -78,7 +79,9 @@ export default async function ChapterPage({
           Chapter {chapter.order}
           {chapter.code ? ` · ${chapter.code}` : ""}
         </p>
-        <h1 data-glitch-text={chapter.title}>{chapter.title}</h1>
+        <h1 data-glitch-text={chapter.title}>
+          <span className="tinitial" style={ornateInitial(slug)}>{chapter.title.charAt(0)}</span>{chapter.title.slice(1)}
+        </h1>
         <div className="hr" />
         <article className="prose">
           <Manuscript

@@ -290,6 +290,13 @@ export function ReaderChrome({
     return () => window.removeEventListener("scroll", onScroll);
   }, [slug, chapters, panelOpen, sheetOpen, setChrome]);
 
+  // The boot "register" decodes to THIS chapter's title initial. The 8-bit
+  // ASCII of the letter genuinely decodes to it: ch1 "A Monotonous Life" →
+  // 01000001 → A (the book's monogram, unchanged); ch2 "Meteorite Strike" →
+  // 01001101 → M; and so on for every current and future chapter.
+  const bootInitial = (chapters.find((c) => c.slug === slug)?.title ?? "").trim().charAt(0).toUpperCase() || "A";
+  const bootBits = bootInitial.charCodeAt(0).toString(2).padStart(8, "0");
+
   // Decode boot — the opening animation. Every Immersive visitor gets it once
   // per session, in whatever palette/theme (the overlay uses semantic tokens so
   // it reads in light + dark). Skipped in Faraday and under reduced-motion.
@@ -313,7 +320,7 @@ export function ReaderChrome({
     // tune-in: a breath of static before the decode locks (styles in globals)
     boot.classList.add("tune");
     const tuneT = setTimeout(() => boot.classList.remove("tune"), 520);
-    const TARGET = "01000001";
+    const TARGET = bootBits;
     let frames = 0;
     const end = () => boot.setAttribute("hidden", "");
     const iv = setInterval(() => {
@@ -334,7 +341,7 @@ export function ReaderChrome({
       clearTimeout(failsafe);
       clearTimeout(tuneT);
     };
-  }, []);
+  }, [bootBits]);
 
   // AR annotation — charged words "ping" ONE AT A TIME. Each pops a readable
   // chip the first time it scrolls into view, holds, then fades; the next
@@ -618,9 +625,9 @@ export function ReaderChrome({
   return (
     <>
       <div className="boot" id="boot" role="status" aria-label="Decoding register" hidden ref={bootRef}>
-        <div className="bits" ref={bitsRef}>01000001</div>
-        <div className="glyph" ref={glyphRef}>A</div>
-        <div className="cap">decoding register · 01000001 → A</div>
+        <div className="bits" ref={bitsRef}>{bootBits}</div>
+        <div className="glyph" ref={glyphRef}>{bootInitial}</div>
+        <div className="cap">decoding register · {bootBits} → {bootInitial}</div>
       </div>
 
       <div className="progress" ref={progressRef} aria-hidden />
