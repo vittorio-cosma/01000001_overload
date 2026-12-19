@@ -6,9 +6,11 @@ import { rehypeAnnotate } from "@/lib/annotations";
 import { InlinePlate } from "@/components/scenes/inline-plate";
 import { FloatingPlate } from "@/components/scenes/floating/floating-plate";
 import { FeedReveal } from "@/components/scenes/feed/feed-reveal";
+import { MeteoriteStrike } from "@/components/scenes/strike/meteorite-strike";
 import type { InlinePlacement } from "@/lib/scenes/inline";
 import type { FloatingPlacement } from "@/lib/scenes/floating";
 import type { FeedRevealPlacement } from "@/lib/scenes/reveals";
+import type { StrikePlacement } from "@/lib/scenes/strikes";
 
 /**
  * In-world markup renderer.
@@ -107,6 +109,7 @@ function makeParagraph(
   plates: InlinePlacement[],
   floats: FloatingPlacement[],
   reveals: FeedRevealPlacement[],
+  strikes: StrikePlacement[],
   slug: string,
 ) {
   function Paragraph({ children, ...props }: ComponentPropsWithoutRef<"p"> & { node?: unknown }) {
@@ -117,13 +120,15 @@ function makeParagraph(
     const hit = plates.find((pl) => lead.startsWith(pl.anchor));
     const floatHit = floats.find((fl) => lead.startsWith(fl.anchor));
     const revealHit = reveals.find((rv) => lead.startsWith(rv.anchor));
+    const strikeHit = strikes.find((st) => lead.startsWith(st.anchor));
     return (
       <>
         {hit && <InlinePlate spec={hit.spec} slug={slug} />}
         {floatHit && <FloatingPlate slug={slug} anchorKey={floatHit.anchorKey} />}
-        {/* last before the <p>, so the reveal's next sibling is this paragraph —
-            its scroll reference for the open trigger. */}
+        {/* last before the <p>, so the reveal's / strike's next sibling is this
+            paragraph — its scroll reference for the one-shot trigger. */}
         {revealHit && <FeedReveal slug={slug} revealKey={revealHit.revealKey} />}
+        {strikeHit && <MeteoriteStrike slug={slug} strikeKey={strikeHit.strikeKey} />}
         <p {...rest}>{children}</p>
       </>
     );
@@ -168,6 +173,7 @@ export function Manuscript({
   plates,
   floats,
   reveals,
+  strikes,
   slug,
 }: {
   source: string;
@@ -178,18 +184,21 @@ export function Manuscript({
   floats?: FloatingPlacement[];
   /** one-shot feed reveals, each opening once before its anchored paragraph */
   reveals?: FeedRevealPlacement[];
+  /** one-shot meteorite strikes, each firing once as its anchored paragraph scrolls in */
+  strikes?: StrikePlacement[];
   slug?: string;
 }) {
   // AR annotation is additive decoration applied to the parsed tree (never the
   // source). rehype-raw must run first so the in-world tags exist as elements
   // the annotator can recognise and skip. Off by default (e.g. the epigraph).
   const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
-  const hasPlates = (plates?.length ?? 0) + (floats?.length ?? 0) + (reveals?.length ?? 0) > 0;
+  const hasPlates =
+    (plates?.length ?? 0) + (floats?.length ?? 0) + (reveals?.length ?? 0) + (strikes?.length ?? 0) > 0;
   const components =
     hasPlates && slug
       ? ({
           ...COMPONENTS,
-          p: makeParagraph(plates ?? [], floats ?? [], reveals ?? [], slug),
+          p: makeParagraph(plates ?? [], floats ?? [], reveals ?? [], strikes ?? [], slug),
         } as unknown as Components)
       : COMPONENTS;
   return (

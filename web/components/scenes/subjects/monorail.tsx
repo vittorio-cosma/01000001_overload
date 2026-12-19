@@ -167,6 +167,7 @@ function pylon(kind: string, px: number, near: string): React.ReactNode {
 export const monorail = defineSubject({
   key: "monorail",
   label: "Monorail",
+  spanning: true, // the beam + train run past the text column: the reader plate draws it page-wide
   traits: {
     style: ["clean", "pod", "retro", "freight"],
     carShape: ["round", "square", "futuristic"],

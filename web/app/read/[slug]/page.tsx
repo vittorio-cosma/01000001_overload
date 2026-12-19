@@ -11,6 +11,7 @@ import { OrnateInitial } from "@/components/ornate-initial";
 import { inlinePlatesFor } from "@/lib/scenes/inline";
 import { floatingPlatesFor } from "@/lib/scenes/floating";
 import { feedRevealsFor } from "@/lib/scenes/reveals";
+import { strikesFor } from "@/lib/scenes/strikes";
 
 export function generateStaticParams() {
   return getChapterSlugs().map((slug) => ({ slug }));
@@ -91,6 +92,7 @@ export default async function ChapterPage({
             plates={inlinePlatesFor(slug)}
             floats={floatingPlatesFor(slug)}
             reveals={feedRevealsFor(slug)}
+            strikes={strikesFor(slug)}
             slug={slug}
           />
         </article>
