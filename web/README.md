@@ -30,7 +30,7 @@ which copies the manuscript from `../chapters` into `content/chapters`
 | Semantic layer (per-chapter motif + tape manifests zoned to reading progress) | `lib/semantics.ts`, `components/semantic-art.tsx` |
 | Scene plates (generative per-chapter illustrations: one subject + one place fixed by canon, everything else seeded; dev studio at `/dev/scene-gallery`). Authored into the manifest and **wired inline into the reader** (chapter 1 so far): they **interrupt the prose as full-column blocks between paragraphs**, free to bleed past the measure (some layers spill into the outer margins), Immersive only, Faraday strips them. | `lib/scenes/*`, `components/scenes/*`, manifest `lib/scenes/manifest.ts`, placement `lib/scenes/inline.ts` |
 | Reader page / cover | `app/read/[slug]/page.tsx`, `app/page.tsx` |
-| Ornate opening capital — the **chapter title's first letter only**, always capital, enlarged; face/weight/size/italic/ink re-rolled per visit in Immersive, rendered **plain** (normal title face, uncoloured) in Faraday. The body prose has **no** drop cap — every chapter page opens the same way. | `lib/initial.ts`, `components/ornate-initial.tsx`, `app/globals.css` (`.tinitial`) |
+| Ornate opening capital — the **chapter title's first letter only**, always capital, enlarged; in Immersive its size / face / weight / italic / set (kern + optical baseline) and a faint palette-tinted flourish re-roll per visit, while its **colour is always the reader's palette `--accent`** — only the *shade* re-rolls (mixed toward the ink), so the cap is always on-palette (phosphor green, sepia orange, …) yet never flat across visits. Rendered **plain** (normal title face, uncoloured, no flourish) in Faraday. The body prose has **no** drop cap — every chapter page opens the same way. | `lib/initial.ts`, `components/ornate-initial.tsx`, `app/globals.css` (`.tinitial`) |
 | Single fork edit-point (title, author, content path) | `story.config.ts` |
 
 **The manuscript prose is canon and is never mutated at runtime.** The in-world
@@ -61,7 +61,10 @@ collage — glitch bursts, drifting halftone stickers, torn broadcast tape.
 Faraday strips all of it.) Faraday carries **zero colour and zero flourish**, so
 even the chapter title's ornate opening capital is rendered plain there — its
 first letter reads exactly like the rest of the title (normal face, no colour,
-no enlargement); only Immersive dresses and re-rolls it.
+no enlargement, no ornament or flourish). Only Immersive dresses and re-rolls
+it, and even there its **colour is bound to the reader's palette** (`--accent`,
+shade-varied), never an off-palette ink — so the one coloured glyph on the page
+always belongs to the palette the reader chose.
 
 ## Fork it
 

@@ -259,14 +259,26 @@ main.reader{max-width:var(--measure);margin:0 auto;padding:calc(48px + 5vh) var(
 .kicker::before{content:"⌈ ";color:var(--accent);opacity:.7}
 .kicker::after{content:" ⌉";color:var(--accent);opacity:.7}
 main.reader h1{font-family:var(--ff,var(--serif));font-weight:400;font-size:clamp(28px,7vw,44px);line-height:1.1;text-align:center;margin:.42em 0 .25em;letter-spacing:-.015em}
-/* Ornate opening capital — size/face/weight/italic/ink are rolled per visit
-   inline (lib/initial.ts, components/ornate-initial.tsx); here we just keep the
-   enlarged letter in a tight line-box so it sits cleanly in the centred title. */
+/* Ornate opening capital — size/face/weight/italic/set are rolled per visit
+   inline (lib/initial.ts, components/ornate-initial.tsx); its COLOUR is the
+   live palette --accent (only the shade re-rolls), so the cap always follows
+   the reader's chosen palette. Here we keep the enlarged letter in a tight
+   line-box so it sits cleanly in the centred title (inline styles supply the
+   per-visit kern + optical baseline). */
 main.reader h1 .tinitial{display:inline-block;line-height:.68;vertical-align:-.08em;margin-right:.015em}
+/* Faint palette-tinted flourish behind the cap — Immersive only (Faraday never
+   matches these selectors). Painted from palette tokens so it tracks the chosen
+   palette; z-index:-1 inside an isolated context tucks it behind the glyph and
+   it never reaches the prose. data-fl is rolled per visit alongside the cap. */
+html[data-mode="immersive"] main.reader h1 .tinitial{position:relative;isolation:isolate}
+html[data-mode="immersive"] main.reader h1 .tinitial[data-fl="wash"]::before{content:"";position:absolute;z-index:-1;inset:-.08em -.06em -.02em;border-radius:.12em;background:radial-gradient(ellipse at 50% 58%,var(--accent-wash),transparent 72%);pointer-events:none}
+html[data-mode="immersive"] main.reader h1 .tinitial[data-fl="rule"]::after{content:"";position:absolute;z-index:-1;left:8%;right:8%;bottom:-.02em;height:2px;background:linear-gradient(90deg,transparent,var(--accent-line),transparent);pointer-events:none}
 /* Faraday (Kindle-calm: zero colour, zero flourish) — the title's opening
    capital reads exactly like the rest of the title: no ornate face, size,
-   weight, italic or colour. !important overrides the per-visit inline dressing. */
-html[data-mode="faraday"] main.reader h1 .tinitial{display:inline;font:inherit!important;color:inherit!important;vertical-align:baseline;margin:0}
+   weight, italic, set or colour, and no flourish (the paint rules above are
+   Immersive-scoped). !important beats the per-visit inline dressing; the `font`
+   shorthand does NOT reset vertical-align / margin, so those are cleared too. */
+html[data-mode="faraday"] main.reader h1 .tinitial{display:inline;font:inherit!important;color:inherit!important;vertical-align:baseline!important;margin:0!important}
 .hr{width:46px;height:1px;background:var(--accent-line);margin:2.2rem auto 2.6rem;position:relative}
 .hr::before,.hr::after{content:"";position:absolute;top:-2px;width:1px;height:5px;background:var(--accent-line)}
 .hr::before{left:0}.hr::after{right:0}
