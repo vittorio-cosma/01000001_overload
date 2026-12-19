@@ -521,6 +521,379 @@ const SEM_LIST: Family[] = [
       );
     },
   },
+  {
+    name: "brainfarm",
+    designs: 3, // one black Kubrick-cube hangar, the eight-cube square from orbit, or a sealed cube door
+    draw: (r, pid) => {
+      const kind = Math.floor(r() * 3);
+      if (kind === 1) {
+        // eight hangars in a perfect square, the hub at the centre — flat from orbit
+        const xs = [40, 60, 80];
+        const ys = [16, 36, 56];
+        const cubes = [];
+        let i = 0;
+        for (let gy = 0; gy < 3; gy++)
+          for (let gx = 0; gx < 3; gx++) {
+            if (gx === 1 && gy === 1) continue; // the centre is the hub, not a hangar
+            cubes.push(<rect key={i++} x={xs[gx] - 6} y={ys[gy] - 6} width="12" height="12" fill={INK} />);
+          }
+        return (
+          <>
+            <Sq pid={pid} />
+            <path d="M60 36 H40 M60 36 H80 M60 36 V16 M60 36 V56" stroke={INK} strokeWidth="1.4" opacity="0.5" />
+            {cubes}
+            <circle cx="60" cy="36" r="4.5" fill={INK} />
+          </>
+        );
+      }
+      if (kind === 2) {
+        // a sealed cube: thick metal door and a small wired inspection window
+        return (
+          <>
+            <Sq pid={pid} />
+            <rect x="34" y="12" width="52" height="48" fill={INK} />
+            <rect x="52" y="20" width="16" height="22" fill={PAPER} />
+            <rect x="55" y="23" width="10" height="16" fill={INK} />
+            <path d="M57 26 H63 M57 30 H63 M57 34 H63 M59 23 V39 M62 23 V39" stroke={PAPER} strokeWidth="1" />
+            <circle cx="60" cy="52" r="2.2" fill={PAPER} />
+          </>
+        );
+      }
+      // a single black cube hangar, precast beams breaking the photovoltaic coating
+      return (
+        <>
+          <Sq pid={pid} />
+          <path d="M34 54 V22 L60 10 L86 22 V54 Z" fill={INK} />
+          <path d="M34 22 L60 34 L86 22 M60 34 V58" stroke={PAPER} strokeWidth="1.6" fill="none" opacity="0.8" />
+          <g stroke={PAPER} strokeWidth="2" opacity="0.9">
+            <path d="M42 28 V52 M50 25 V55 M70 25 V55 M78 28 V52" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "core",
+    designs: 3, // a single CBU module, a rack of cores, or a shattered one
+    draw: (r, pid) => {
+      const kind = Math.floor(r() * 3);
+      if (kind === 1) {
+        // a rack of core modules, sunk one level below
+        const rows = [20, 32, 44];
+        return (
+          <>
+            <Sq pid={pid} />
+            <rect x="36" y="12" width="48" height="48" rx="3" fill="none" stroke={INK} strokeWidth="3" />
+            {rows.map((y) => (
+              <g key={y}>
+                <rect x="40" y={y} width="40" height="8" fill={INK} />
+                <circle cx="44" cy={y + 4} r="1.6" fill={PAPER} />
+              </g>
+            ))}
+          </>
+        );
+      }
+      if (kind === 2) {
+        // a shattered core — cracked right through
+        return (
+          <>
+            <Disc pid={pid} />
+            <rect x="40" y="20" width="40" height="32" rx="4" fill={INK} />
+            <path d="M52 20 L48 36 L58 40 L50 52" stroke={PAPER} strokeWidth="2.4" fill="none" strokeLinejoin="round" />
+            <path d="M70 20 L74 34 L66 38 L72 52" stroke={PAPER} strokeWidth="2" fill="none" strokeLinejoin="round" />
+          </>
+        );
+      }
+      // a single CBU module — a brain glyph on a canister with contact pins
+      return (
+        <>
+          <Disc pid={pid} />
+          <rect x="40" y="18" width="40" height="34" rx="6" fill={INK} />
+          <path d="M50 34 Q50 26 58 26 Q60 22 64 25 Q70 24 70 31 Q74 33 71 38 Q72 44 64 44 Q58 48 52 44 Q47 42 50 34 Z" fill={PAPER} />
+          <path d="M60 27 V45 M54 33 Q58 35 60 33 M66 37 Q62 39 60 37" stroke={INK} strokeWidth="1.2" fill="none" />
+          <g stroke={INK} strokeWidth="2">
+            <path d="M46 52 V58 M54 52 V58 M62 52 V58 M70 52 V58" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "antenna",
+    designs: 2, // the hub monolith crowned by a mast, or a lone mast pulsing rings
+    draw: (r, pid) => {
+      const hub = r() < 0.5;
+      if (hub) {
+        return (
+          <>
+            <Sq pid={pid} />
+            <rect x="40" y="40" width="40" height="20" fill={INK} />
+            <polygon points="57 40 63 40 61 14 59 14" fill={INK} />
+            <circle cx="60" cy="12" r="3" fill={INK} />
+            <g stroke={INK} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.85">
+              <path d="M52 16 A11 11 0 0 1 52 8 M68 16 A11 11 0 0 0 68 8" />
+            </g>
+            <rect x="46" y="47" width="6" height="6" fill={PAPER} />
+            <rect x="68" y="47" width="6" height="6" fill={PAPER} />
+          </>
+        );
+      }
+      // a lone mast, slow rings pulsing off its tip
+      return (
+        <>
+          <Disc pid={pid} />
+          <polygon points="57 62 63 62 61 20 59 20" fill={INK} />
+          <path d="M53 62 L60 50 L67 62" stroke={INK} strokeWidth="2.5" fill="none" />
+          <circle cx="60" cy="17" r="3.5" fill={INK} />
+          <g stroke={INK} fill="none">
+            <circle cx="60" cy="17" r="9" strokeWidth="2.4" opacity="0.8" />
+            <circle cx="60" cy="17" r="16" strokeWidth="1.8" opacity="0.5" />
+            <circle cx="60" cy="17" r="23" strokeWidth="1.3" opacity="0.3" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "bot",
+    designs: 2, // a wheeled maintenance drone, or one with a raised inspection arm
+    draw: (r, pid) => {
+      const arm = r() < 0.5;
+      const flip = r() < 0.5;
+      return (
+        <>
+          <Sq pid={pid} />
+          <g transform={flip ? "translate(120 0) scale(-1 1)" : undefined}>
+            <rect x="38" y="34" width="38" height="18" rx="3" fill={INK} />
+            <rect x="52" y="22" width="4" height="12" fill={INK} />
+            <rect x="44" y="14" width="22" height="12" rx="3" fill={INK} />
+            <circle cx="61" cy="20" r="3.4" fill={PAPER} />
+            <circle cx="61" cy="20" r="1.4" fill={INK} />
+            {arm && (
+              <path d="M74 38 L88 28 L86 20" stroke={INK} strokeWidth="3" fill="none" strokeLinecap="round" strokeLinejoin="round" />
+            )}
+            <g fill={INK}>
+              <circle cx="46" cy="54" r="4.5" />
+              <circle cx="60" cy="54" r="4.5" />
+              <circle cx="74" cy="54" r="4.5" />
+            </g>
+            <g fill={PAPER}>
+              <circle cx="46" cy="54" r="1.6" />
+              <circle cx="60" cy="54" r="1.6" />
+              <circle cx="74" cy="54" r="1.6" />
+            </g>
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "workbot",
+    designs: 2, // the whole industrial frame, or its bus-blank head close up
+    draw: (r, pid) => {
+      const head = r() < 0.5;
+      if (head) {
+        // the stark white rectangle head: two narrow black eye-lines over a cabled neck
+        return (
+          <>
+            <Sq pid={pid} />
+            <rect x="34" y="14" width="52" height="34" rx="7" fill={PAPER} stroke={INK} strokeWidth="3" />
+            <rect x="42" y="30" width="16" height="3.4" fill={INK} />
+            <rect x="62" y="30" width="16" height="3.4" fill={INK} />
+            <g stroke={INK} strokeWidth="3">
+              <path d="M44 48 V58 M52 48 V58 M60 48 V58 M68 48 V58 M76 48 V58" />
+            </g>
+          </>
+        );
+      }
+      // the whole frame — white shell head and chest over black joints
+      return (
+        <>
+          <Sq pid={pid} />
+          <rect x="48" y="8" width="24" height="16" rx="4" fill={PAPER} stroke={INK} strokeWidth="2.5" />
+          <rect x="53" y="15" width="6" height="2" fill={INK} />
+          <rect x="61" y="15" width="6" height="2" fill={INK} />
+          <rect x="57" y="24" width="6" height="5" fill={INK} />
+          <path d="M40 30 H80 L76 52 H44 Z" fill={PAPER} stroke={INK} strokeWidth="2.5" strokeLinejoin="round" />
+          <g stroke={INK} strokeWidth="4" strokeLinecap="round">
+            <path d="M42 34 L32 46 M78 34 L88 46" />
+          </g>
+          <g fill={INK}>
+            <rect x="50" y="52" width="8" height="12" rx="2" />
+            <rect x="62" y="52" width="8" height="12" rx="2" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "bin",
+    designs: 2, // a lidded metal bin, or an open one spilling rubbish
+    draw: (r, pid) => {
+      const open = r() < 0.5;
+      if (open) {
+        return (
+          <>
+            <Sq pid={pid} />
+            <path d="M42 24 L46 62 H74 L78 24 Z" fill={INK} />
+            <g stroke={PAPER} strokeWidth="2" opacity="0.8">
+              <path d="M50 28 V58 M60 28 V60 M70 28 V58" />
+            </g>
+            <g fill={INK}>
+              <circle cx="46" cy="18" r="4" />
+              <rect x="66" y="12" width="9" height="9" transform="rotate(20 70 16)" />
+              <path d="M54 16 L60 10 L66 16 Z" />
+            </g>
+          </>
+        );
+      }
+      return (
+        <>
+          <Sq pid={pid} />
+          <rect x="40" y="18" width="40" height="6" rx="2" fill={INK} />
+          <rect x="56" y="12" width="8" height="6" rx="2" fill={INK} />
+          <path d="M44 24 L48 62 H72 L76 24 Z" fill={INK} />
+          <g stroke={PAPER} strokeWidth="2" opacity="0.85">
+            <path d="M52 30 V56 M60 30 V58 M68 30 V56" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "boxing",
+    designs: 2, // a pair of gloves, or a single raised glove
+    draw: (r, pid) => {
+      const pair = r() < 0.5;
+      if (pair) {
+        return (
+          <>
+            <Loz pid={pid} />
+            <g fill={INK}>
+              <path d="M30 44 Q20 44 20 32 Q20 20 34 20 Q48 20 48 32 L48 50 Q48 56 40 56 L34 56 Q30 56 30 50 Z" />
+              <path d="M48 28 Q42 28 42 34 Q42 40 48 40" />
+              <path d="M90 44 Q100 44 100 32 Q100 20 86 20 Q72 20 72 32 L72 50 Q72 56 80 56 L86 56 Q90 56 90 50 Z" />
+              <path d="M72 28 Q78 28 78 34 Q78 40 72 40" />
+            </g>
+            <g fill={PAPER}>
+              <rect x="26" y="49" width="20" height="5" />
+              <rect x="74" y="49" width="20" height="5" />
+            </g>
+          </>
+        );
+      }
+      return (
+        <>
+          <Disc pid={pid} />
+          <path d="M48 52 Q34 52 34 36 Q34 18 54 18 Q74 18 74 34 L74 54 Q74 62 62 62 L54 62 Q48 62 48 54 Z" fill={INK} />
+          <path d="M74 30 Q66 30 66 38 Q66 46 74 46" fill={INK} />
+          <rect x="44" y="55" width="26" height="6" fill={PAPER} />
+          <path d="M54 24 Q62 26 62 34" stroke={PAPER} strokeWidth="2" fill="none" />
+        </>
+      );
+    },
+  },
+  {
+    name: "bell",
+    designs: 2, // a ringing hand bell, or a snowbound bell tower
+    draw: (r, pid) => {
+      const tower = r() < 0.5;
+      if (tower) {
+        return (
+          <>
+            <Sq pid={pid} />
+            <path d="M48 60 V26 L60 10 L72 26 V60 Z" fill={INK} />
+            <path d="M54 26 Q60 20 66 26 L66 38 Q60 34 54 38 Z" fill={PAPER} />
+            <circle cx="60" cy="31" r="3" fill={INK} />
+            <rect x="44" y="60" width="32" height="3" fill={INK} />
+          </>
+        );
+      }
+      // a hand bell, swung, with a clapper and a couple of sound ticks
+      const swing = r() < 0.5 ? -12 : 12;
+      return (
+        <>
+          <Disc pid={pid} />
+          <g transform={`rotate(${swing} 60 16)`}>
+            <path d="M48 50 Q48 24 60 20 Q72 24 72 50 Z" fill={INK} />
+            <rect x="44" y="50" width="32" height="5" rx="2" fill={INK} />
+            <circle cx="60" cy="58" r="3.5" fill={INK} />
+            <circle cx="60" cy="16" r="3" fill={INK} />
+          </g>
+          <g stroke={INK} strokeWidth="2" fill="none" strokeLinecap="round" opacity="0.8">
+            <path d="M82 34 Q88 32 88 26 M84 44 Q93 43 94 35" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "van",
+    designs: 2, // a kerbside van, or one with its rear doors flung open
+    draw: (r, pid) => {
+      const open = r() < 0.5;
+      const flip = r() < 0.5;
+      return (
+        <>
+          <Loz pid={pid} />
+          <g transform={flip ? "translate(120 0) scale(-1 1)" : undefined}>
+            <path d="M24 50 V30 Q24 24 32 24 L64 24 L76 34 L92 36 Q98 37 98 44 L98 50 Z" fill={INK} />
+            <path d="M34 28 H48 V34 H34 Z M54 28 L63 28 L71 35 L54 35 Z" fill={PAPER} />
+            {open ? (
+              <>
+                <path d="M24 28 L12 22 L12 50 L24 50 Z" fill={INK} />
+                <rect x="26" y="30" width="10" height="18" fill={PAPER} opacity="0.5" />
+              </>
+            ) : (
+              <rect x="26" y="30" width="3" height="18" fill={PAPER} opacity="0.6" />
+            )}
+            <g fill={PAPER}>
+              <circle cx="40" cy="50" r="7" />
+              <circle cx="84" cy="50" r="7" />
+            </g>
+            <g fill={INK}>
+              <circle cx="40" cy="50" r="3.4" />
+              <circle cx="84" cy="50" r="3.4" />
+            </g>
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "hotdog",
+    designs: 2, // the street cart under its awning, or a single dog in a bun
+    draw: (r, pid) => {
+      const dog = r() < 0.5;
+      if (dog) {
+        return (
+          <>
+            <Loz pid={pid} />
+            <path d="M24 40 Q24 32 36 32 L84 32 Q96 32 96 40 Q96 48 84 48 L36 48 Q24 48 24 40 Z" fill={INK} />
+            <rect x="34" y="34" width="52" height="5" rx="2.5" fill={PAPER} />
+            <path d="M36 36 Q42 33 48 36 Q54 33 60 36 Q66 33 72 36 Q78 33 84 36" stroke={INK} strokeWidth="1.6" fill="none" />
+          </>
+        );
+      }
+      // a hot-dog cart with a striped awning and a wheel
+      return (
+        <>
+          <Sq pid={pid} />
+          <path d="M30 30 H90 L84 46 H36 Z" fill={INK} />
+          <path d="M30 30 L36 18 H84 L90 30 Z" fill={INK} />
+          <g fill={PAPER}>
+            <path d="M38 30 L42 20 H50 L46 30 Z" />
+            <path d="M54 30 L58 20 H66 L62 30 Z" />
+            <path d="M70 30 L74 20 H82 L78 30 Z" />
+          </g>
+          <rect x="44" y="46" width="32" height="10" fill={INK} />
+          <rect x="58" y="12" width="3" height="8" fill={INK} />
+          <circle cx="52" cy="60" r="5" fill={INK} />
+          <circle cx="52" cy="60" r="2" fill={PAPER} />
+        </>
+      );
+    },
+  },
 ];
 
 export const SEM_FAMILIES: readonly Family[] = SEM_LIST;

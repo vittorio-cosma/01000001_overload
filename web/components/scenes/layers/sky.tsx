@@ -117,13 +117,33 @@ export function renderSky(p: SkyProps, motion: boolean): React.ReactNode {
           <circle cx={f1(sunX + 55 + rng() * 40)} cy={f1(sunY - 30 - rng() * 30)} r={11} fill={mc} opacity={0.85} />
         </g>
       );
-    else {
-      // ringed-planet
+    else if (celestial === "ringed-planet") {
       const a = -10 - rng() * 25;
       body = (
         <g transform={`translate(${f1(sunX)} ${f1(sunY)}) rotate(${f1(a)})`}>
           <circle r={34} fill={mix(palette.far, palette.glow, 0.35)} />
           <ellipse rx={64} ry={13} fill="none" stroke={lc} strokeWidth={4} opacity={0.8} />
+        </g>
+      );
+    } else {
+      // earth — the blue marble hanging in a lunar sky: ocean disc, a couple of
+      // landmasses, a bright sunlit limb and a shadow terminator on one side.
+      const er = 36;
+      const landId = `${pid}eland`;
+      const spin = f1(-18 + rng() * 36);
+      body = (
+        <g transform={`translate(${f1(sunX)} ${f1(sunY)})`}>
+          <circle r={er + 7} fill={palette.day} opacity={0.14} />
+          <clipPath id={landId}>
+            <circle r={er} />
+          </clipPath>
+          <circle r={er} fill={palette.day} />
+          <g clipPath={`url(#${landId})`} transform={`rotate(${spin})`}>
+            <path d="M-26 -14 Q-10 -22 2 -10 Q8 2 -6 8 Q-20 6 -24 -2 Z" fill={mix(palette.far, palette.mid, 0.5)} opacity={0.85} />
+            <path d="M10 6 Q22 2 26 14 Q20 24 8 20 Q4 12 10 6 Z" fill={mix(palette.far, palette.mid, 0.5)} opacity={0.85} />
+          </g>
+          <circle r={er} fill={palette.bg} opacity={0.42} mask={`url(#${moonId})`} />
+          <circle r={er} fill="none" stroke={lc} strokeWidth={2} opacity={0.55} />
         </g>
       );
     }

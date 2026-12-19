@@ -36,4 +36,36 @@ export const SCENE_PLATES: Record<string, SceneSpec[]> = {
       accents: [{ kind: "readout", anchor: "pylon", text: "21.742M" }], // the rail's height, tagged at the pylon that holds it up (static, off-centre), not the moving train
     },
   ],
+  "01000002-meteorite-strike": [
+    {
+      key: "ch02-fermi-brainfarm",
+      // the impact zone the Council turns to watch: the Fermi complex on the plains
+      grounding:
+        "The Fermi brainfarm on the grey lunar plains: eight black cubic hangars in a near-perfect square around a central hub, its antenna pulsing slow red light, against the dark lunar sky.",
+      zones: [[0.26, 0.37]],
+      // canon locks the exposed precast beams that break the black coating; hangar
+      // form, hub shape and antenna type stay free.
+      subject: { kind: "brainfarm", traits: { beams: "exposed" } },
+      // an isolated complex: no neighbouring hangars on the far plain.
+      setting: { kind: "lunar", exclude: ["far-hangars"] },
+      // "the dark lunar sky" with Earth hanging; no air, so clear and hard-lit.
+      sky: { time: "night", weather: "clear", celestial: "earth" },
+      life: false, // "Nothing alive moves here."
+      accents: [{ kind: "readout", anchor: "antennaTip", text: "FERMI" }],
+    },
+    {
+      key: "ch02-snowbound-abduction",
+      // the clear, icy-blue calm at the end of his run, the black van pulling up
+      grounding:
+        "The clear, icy-blue end of Michael's run: cold sunlight on the glass-and-steel towers, the black van pulled up at the kerb.",
+      zones: [[0.9, 0.97]],
+      subject: { kind: "van" }, // the black van; its form left free
+      // the city, its ads projected not hoarded (no rooftop billboard), kept quiet.
+      setting: { kind: "city", exclude: ["billboard"], traits: { ads: "sparse" } },
+      // "a clear, icy blue" sky and cold daylight — the snow is underfoot, not falling.
+      sky: { time: "midday", weather: "clear", celestial: "sun" },
+      life: false,
+      accents: [{ kind: "readout", anchor: "roof", text: "EBISU" }],
+    },
+  ],
 };
