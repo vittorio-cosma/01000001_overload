@@ -134,7 +134,7 @@ Kudras leans back, his synthetic eyes catching the cold light of the sky. "The S
 
 "Codes." Jack's fists tighten. "You're talking about a man's mind. Cut up and filed like evidence. Do you hear yourself?"
 
-"The Mindframe hears everything," Kudras says, low and even, the line hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
+"The Mindframe hears everything," Kudras says, low and even, hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
 
 Jack steps closer. "Then where's the line, George? How far does it go?"
 
@@ -144,17 +144,22 @@ Jack's outrage grinds against the flat pragmatism laid in front of him, and to h
 
 Kudras watches the doubt taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. It wasn't his backup, Jack."
 
-"Eh?" Jack blinks.
+Jack blinks, staring back with an inquisitive gaze.
 
-"His cores. The ones we caged. Gone, in the same few hours he was taken. We are not sure exactly what is happening, but the footage we have of him today... that man is in pain."
+"His cores. The ones we caged, gone." George blurts in a dry but grave voice.
 
 Moses pushes slowly off the rail, mouth slightly open, chasing the implication. "George — that's… that's not good."
 
 "No."
 
-"George." Moses turns to face him. "They all came from the same individual, the same base brain patterns. If their backups lose connection, and all redundancies are wiped out at the same time — could there be a link back to him? Are their neural arrays close enough to create some kind of resonance?"
+"George." Moses turns to face him. "The footage we have of him today... that man is in pain."
 
-Kudras is still for a moment. "In theory — yes. The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
+The two men stand side to side in silence for a moment, contemplating the possibile causes of what happened.
+
+"If their backups lose connection, and all redundancies are wiped out at the same time" Jack starts reasoning, "could there be a link back to him? Are their neural arrays close enough to create some kind of resonance?"
+
+Kudras is still for a moment. "We are not sure exactly what is happening. They all came from the same individual, the same base brain patterns. So, in theory — yes." 
+He pauses for a second "The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
 
 <slan target="IP:CIS;" query="est:prob,measure;" src="data:file;" core="ip:jack;" output="fov:fixed;"> resonance threshold — nanodust sync — Ward M.A. cascade </slan>
 
