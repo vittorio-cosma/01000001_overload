@@ -49,7 +49,6 @@ export const SCENE_PLATES: Record<string, SceneSpec[]> = {
       // "a clear, icy blue" sky and cold daylight — the snow is underfoot, not falling.
       sky: { time: "midday", weather: "clear", celestial: "sun" },
       life: false,
-      accents: [{ kind: "readout", anchor: "roof", text: "EBISU" }],
     },
   ],
 };
