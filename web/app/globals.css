@@ -259,6 +259,10 @@ main.reader{max-width:var(--measure);margin:0 auto;padding:calc(48px + 5vh) var(
 .kicker::before{content:"⌈ ";color:var(--accent);opacity:.7}
 .kicker::after{content:" ⌉";color:var(--accent);opacity:.7}
 main.reader h1{font-family:var(--ff,var(--serif));font-weight:400;font-size:clamp(28px,7vw,44px);line-height:1.1;text-align:center;margin:.42em 0 .25em;letter-spacing:-.015em}
+/* Ornate opening capital — size/face/weight/italic/ink are seeded per chapter
+   inline (lib/initial.ts); here we just keep the enlarged letter in a tight
+   line-box so it sits cleanly in the centred title. */
+main.reader h1 .tinitial{display:inline-block;line-height:.68;vertical-align:-.08em;margin-right:.015em}
 .hr{width:46px;height:1px;background:var(--accent-line);margin:2.2rem auto 2.6rem;position:relative}
 .hr::before,.hr::after{content:"";position:absolute;top:-2px;width:1px;height:5px;background:var(--accent-line)}
 .hr::before{left:0}.hr::after{right:0}
