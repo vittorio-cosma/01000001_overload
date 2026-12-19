@@ -41,13 +41,19 @@ opening tag configure *how* it is sourced, queried, and rendered.
 
 ### Payload: prose or read-out
 
+**Clarity over cipher.** A payload exists to let the reader *feel* the tech, not to
+decode it. The pseudo-code is never cryptic or obscure for its own sake: where a strict
+read-out would land as a wall of codes, render the payload instead as a short readable
+line — a message or a log — that tells the reader what is happening. Legibility wins over
+formality.
+
 A payload takes one of two forms. Never borrow the attribute grammar
 (`group:value;`) for a payload: that notation belongs inside the opening tag only.
 
 | Payload carries | Form | Example |
 |-----------------|------|---------|
 | Words: speech, a message, an ad, an alert, a stage direction | **Plain prose**, as said or shown | `<slan …>On my way.</slan>` |
-| Structured data: a request's parameters, a system's status or verdict | **Read-out fields**: `[field: value]`, space-separated, one line or one per line. A system's verdict follows the fields after an em dash, in capitals: `[field: value] — VERDICT` | `<sys_auth …> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>` |
+| Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `[field: value]` by default — space-separated, one line or one per line, a verdict following after an em dash in capitals (`[field: value] — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
 
 Read-out conventions:
 - **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`);
@@ -56,8 +62,10 @@ Read-out conventions:
 - **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
   `DATA INSUFFICIENT`, `NO MODEL`. A field with no value (a null) drops the colon:
   `[node] — DATA INSUFFICIENT`.
-- Use read-outs for **requests a character's core sends** (the fields are the request's
-  parameters) and for **everything a `<sys_*>` channel emits**.
+- Prefer read-outs for **requests a character's core sends** (the fields are the request's
+  parameters) and for **everything a `<sys_*>` channel emits** — but a readable prose line
+  is allowed in a request payload when terse fields would obscure more than they convey
+  (see *Clarity over cipher* above).
 
 ### Extended tags (defined from manuscript usage)
 

@@ -175,7 +175,7 @@ cannot match, held caged in separate **Mental Worlds**. A consequence of the Min
 identity by **one continuous link** (see **Mindframe**), never by comparing snapshots.
 
 ### Subnet
-*Also: Darknet, Darkernet.*
+*Also: Darknet, Darkernet, Darkweb.*
 The unregulated underside of the net. **❓ needs definition.**
 
 ### Internet Navigation

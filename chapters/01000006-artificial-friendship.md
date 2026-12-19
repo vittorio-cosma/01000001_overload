@@ -25,7 +25,7 @@ Jack opens his mouth, but nothing useful comes out.
 "That's why I brought you up here, and not to my office." Kudras glances at the door to the stairwell. "There's more you need to know about this case, and you're going to hear it from me. Strictly need-to-know, Jack. It doesn't leave this roof. Not to Herrera, not to your team."
 
 He turns and meets Moses's eye.
-"We buried this case, Jack. And then we sealed them into mental worlds, cut off from everything. Trapped. Sharing what's left of reality with forty, maybe fifty thousand other human beings at best — and the rest high-spec AIs like me, or low-level bots. Can you imagine the ethics of caging that many people just to bury what happened?"
+"We buried this case, Jack. And then we sealed them into Mental Worlds, cut off from everything. Trapped. Sharing what's left of reality with forty, maybe fifty thousand other human beings at best — and the rest high-spec AIs like me, or low-level bots. Can you imagine the ethics of caging that many people just to bury what happened?"
 
 "Fuck," the captain mutters, shaking his head. "You wouldn't even be able to file for a cold trip to the edge of the system out of a place like that. They'd label you an irredeemable lunatic and refuse you the right to die."
 
@@ -114,7 +114,7 @@ Stillness.
 
 When the CIS forced him back onto the Mindframe, severing the private architecture he had hidden behind for years, the two systems fought over his brain in the minutes it took the nanodust to settle: Coolaid scrubbing the evidence from his neurons, backing each state up before erasing it; the Mindframe reading each altered state as a new person and dutifully preserving it. By the time the connection settled, thousands of Michaels had spilled across the Brainfarms, each snapshot a fraction different from the last: a gradient of half-emptied men, the earliest still carrying what Michael had done, the last of them scoured almost clean.
 
-It was a catastrophe of the System's own making and none of its intending. "Before we knew it, the Brainfarms were logging new minds: first hundreds, then thousands. The Mindframe could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were separate minds now, each one legally alive. So it did the only thing it could: it kept them, sealing every copy into a separate virtual world, isolated from one another and from everything outside - each of them thinking they were the true and only Michael Ward."
+It was a catastrophe of the System's own making and none of its intending. "Before we knew it, the Brainfarms were logging new minds: first hundreds, then thousands. The Mindframe could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were separate minds now, each one legally alive. So it did the only thing it could: it kept them, sealing every copy into a separate Mental World, isolated from one another and from everything outside, each of them thinking they were the true and only Michael Ward."
 
 He says nothing for a moment. Thousands of men, each sealed in his own world, each believing himself to be the only one. *[How many years? How many lives?]*
 
