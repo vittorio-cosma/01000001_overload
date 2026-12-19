@@ -259,18 +259,20 @@ main.reader{max-width:var(--measure);margin:0 auto;padding:calc(48px + 5vh) var(
 .kicker::before{content:"⌈ ";color:var(--accent);opacity:.7}
 .kicker::after{content:" ⌉";color:var(--accent);opacity:.7}
 main.reader h1{font-family:var(--ff,var(--serif));font-weight:400;font-size:clamp(28px,7vw,44px);line-height:1.1;text-align:center;margin:.42em 0 .25em;letter-spacing:-.015em}
-/* Ornate opening capital — size/face/weight/italic/ink are seeded per chapter
-   inline (lib/initial.ts); here we just keep the enlarged letter in a tight
-   line-box so it sits cleanly in the centred title. */
+/* Ornate opening capital — size/face/weight/italic/ink are rolled per visit
+   inline (lib/initial.ts, components/ornate-initial.tsx); here we just keep the
+   enlarged letter in a tight line-box so it sits cleanly in the centred title. */
 main.reader h1 .tinitial{display:inline-block;line-height:.68;vertical-align:-.08em;margin-right:.015em}
+/* Faraday (Kindle-calm: zero colour, zero flourish) — the title's opening
+   capital reads exactly like the rest of the title: no ornate face, size,
+   weight, italic or colour. !important overrides the per-visit inline dressing. */
+html[data-mode="faraday"] main.reader h1 .tinitial{display:inline;font:inherit!important;color:inherit!important;vertical-align:baseline;margin:0}
 .hr{width:46px;height:1px;background:var(--accent-line);margin:2.2rem auto 2.6rem;position:relative}
 .hr::before,.hr::after{content:"";position:absolute;top:-2px;width:1px;height:5px;background:var(--accent-line)}
 .hr::before{left:0}.hr::after{right:0}
 
 .prose{hanging-punctuation:first last}
 .prose p{font-size:var(--fs);line-height:var(--lh);margin:0 0 1.42em;text-wrap:pretty}
-.prose > p:first-child::first-letter{font-size:3.5em;line-height:.72;float:left;padding:.06em .14em 0 0;color:var(--accent);font-family:var(--serif);font-weight:600}
-html[data-mode="faraday"] .prose > p:first-child::first-letter{color:var(--ink)}
 .prose em.th{font-style:italic;color:var(--soft)}
 .prose del.struck{color:var(--soft);opacity:.55;text-decoration-color:var(--soft)}
 .prose blockquote{border-left:2px solid var(--accent-line);margin:1.6em 0;padding-left:1.1em;color:var(--soft);font-style:italic}
