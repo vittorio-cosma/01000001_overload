@@ -60,7 +60,9 @@ export function planFor({ kind, meta, text, slug, nth }: PcInput): PcPlan {
   const m = meta.toLowerCase();
   const rng = mulberry32(hashSeed(slug, "pc", kind, nth));
 
-  const severed = /output\s*=\s*"[^"]*\boff\b/.test(m);
+  // a BARE "off" value severs the channel (output="off;" / output="off !override;").
+  // Must not match group values like snooze:off / vover:off / tactile:off.
+  const severed = /output\s*=\s*"\s*off\b/.test(m);
   const forced = /!\s*ov+erride/.test(m); // tolerate the draft spelling "!ovverride"
   const flush = /\bquery\s*=/.test(m); // a request is being sent
   const scatter = /fov\s*:\s*scatter/.test(m);
@@ -82,7 +84,7 @@ export function planFor({ kind, meta, text, slug, nth }: PcInput): PcPlan {
     caret: kind === "sys" && fx !== "sever",
     flush: flush && fx !== "sever",
     scatter: scatter && fx !== "sever",
-    stutter: stutter && fx !== "sever",
+    stutter: stutter && kind === "sys" && fx !== "sever", // null read-outs are a sys emission
     heat,
     forced,
     ambient: fx !== "sever", // a cut channel does not idle-glow
