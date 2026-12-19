@@ -6,6 +6,7 @@ import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
 import { ReaderChrome } from "@/components/reader-chrome";
 import { GlitchLayer } from "@/components/glitch-layer";
+import { PseudocodeMotion } from "@/components/pseudocode-motion";
 import { OrnateInitial } from "@/components/ornate-initial";
 import { inlinePlatesFor } from "@/lib/scenes/inline";
 import { floatingPlatesFor } from "@/lib/scenes/floating";
@@ -93,6 +94,7 @@ export default async function ChapterPage({
             slug={slug}
           />
         </article>
+        <PseudocodeMotion slug={slug} />
       </main>
 
       <nav className="pager" aria-label="Chapters">

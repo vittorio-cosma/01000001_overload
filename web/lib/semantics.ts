@@ -12,6 +12,12 @@
  * New chapters get an entry via the semantic-elements skill.
  */
 
+// Per-chapter pseudocode-motion override (semantic-elements skill §9). Type-only
+// re-export so a chapter's entry below can reach it from this module; the runtime
+// engine lives in lib/pseudocode-motion.ts and keeps this file DOM-free.
+export type { PseudoOverride } from "@/lib/pseudocode-motion";
+import type { PseudoOverride } from "@/lib/pseudocode-motion";
+
 export type Zone = [number, number]; // chapter-progress fractions 0..1
 
 export type SemanticMotif = {
@@ -27,6 +33,7 @@ export type ChapterSemantics = {
   motifs: SemanticMotif[];
   tapes: TapeLine[];
   glyphs?: string[]; // optional extra glyph characters for this chapter
+  pseudo?: PseudoOverride[]; // optional pseudocode-motion overrides (skill §9)
 };
 
 export const SEMANTICS: Record<string, ChapterSemantics> = {

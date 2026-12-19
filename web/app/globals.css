@@ -332,6 +332,123 @@ aside.iw p{margin:0 0 .7em;font-size:inherit;line-height:1.6}
 aside.iw p:last-child{margin-bottom:0}
 
 /* ============================================================
+   PSEUDOCODE MOTION — the .iw tags animate as the reader reaches
+   them (Immersive only; Faraday + reduced-motion keep them flat).
+   Driven by the data-pc-* flags components/pseudocode-motion.tsx stamps
+   off each tag's data-kind (channel) and data-meta (what it does).
+   ============================================================ */
+
+/* heat tint: an emergency/warning/forced construct glows its alarm colour */
+html[data-mode="immersive"] .iw[data-pc-heat="warning"]{--pc-accent:var(--amber)}
+html[data-mode="immersive"] .iw[data-pc-heat="emergency"]{--pc-accent:var(--alert)}
+html[data-mode="immersive"] .iw[data-pc-forced]{--pc-accent:var(--alert)}
+
+/* pre-reveal hidden state — only while armed and not yet played */
+html[data-mode="immersive"] .iw[data-pc-armed]{opacity:0}
+html[data-mode="immersive"] .iw[data-pc-armed][data-pc-fx="type"]{opacity:1;clip-path:inset(0 100% 0 0)}
+html[data-mode="immersive"] .iw[data-pc-armed][data-pc-fx="sever"]{opacity:1}
+
+/* faint idle glow riding after entry (inherits --pc-accent for hot tags) */
+@keyframes pcGlow{0%,100%{text-shadow:none}
+  50%{text-shadow:0 0 7px color-mix(in srgb,var(--pc-accent,var(--accent)) 22%,transparent)}}
+
+/* TYPE — a clip wipe across already-laid-out text (strm, short blocks) */
+@keyframes pcType{from{clip-path:inset(0 100% 0 0)}to{clip-path:inset(0 0 0 0)}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="type"]{
+  animation:pcType calc(var(--pc-chars,24) * 42ms) steps(24,end) both,
+            pcGlow 5s ease-in-out calc(var(--pc-chars,24) * 42ms) infinite}
+
+/* DECODE — a signal resolving: blur + flicker settle (net, lan, slan, cbu, feed) */
+@keyframes pcDecode{
+  0%{opacity:0;filter:blur(3px);letter-spacing:.08em}
+  30%{opacity:.5}42%{opacity:.18}
+  64%{opacity:.9;filter:blur(.5px);letter-spacing:.02em}
+  100%{opacity:1;filter:blur(0);letter-spacing:normal}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="decode"]{
+  animation:pcDecode .55s ease-out both, pcGlow 5s ease-in-out .55s infinite}
+
+/* SWEEP — sys telemetry: content resolves while a scanline passes down the block */
+@keyframes pcScan{from{background-position:0 -60%;opacity:0}
+  12%{opacity:1}88%{opacity:1}to{background-position:0 160%;opacity:0}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="sweep"]{
+  position:relative;
+  animation:pcDecode .5s ease-out both, pcGlow 5s ease-in-out .5s infinite}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="sweep"]::before{
+  content:"";position:absolute;inset:0;pointer-events:none;z-index:1;
+  background:linear-gradient(to bottom,transparent 44%,
+    color-mix(in srgb,var(--pc-accent,var(--accent)) 60%,transparent) 50%,transparent 56%);
+  background-size:100% 220%;background-repeat:no-repeat;
+  animation:pcScan .5s ease-out both}
+
+/* PULSE — alert: a one-shot flash on entry, handing to the existing alertpulse idle */
+@keyframes pcFlash{
+  0%{opacity:0;transform:scale(.96);box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 0%,transparent)}
+  35%{opacity:1;transform:scale(1.04);
+    box-shadow:0 0 0 5px color-mix(in srgb,var(--alert) 30%,transparent),0 0 22px color-mix(in srgb,var(--alert) 40%,transparent)}
+  100%{opacity:1;transform:none;box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 0%,transparent)}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="pulse"]{
+  animation:pcFlash .5s ease-out both, alertpulse 2.2s ease-in-out .5s infinite}
+
+/* SEVER — output off: the channel glitches and cuts to a dimmed, grey state */
+@keyframes pcSever{
+  0%{opacity:1;transform:translateX(0)}
+  22%{transform:translateX(-3px);filter:saturate(1.6)}
+  38%{transform:translateX(4px)}
+  54%{transform:translateX(-2px);opacity:.8}
+  74%{transform:translateX(1px);opacity:.55;filter:grayscale(.8)}
+  100%{transform:none;opacity:.45;filter:grayscale(1)}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-fx="sever"]{
+  animation:pcSever .66s steps(8,end) both}
+
+/* --- ATTRIBUTE BENDS (override the base entry; must follow the base rules) --- */
+
+/* FLUSH — a request leaving: a pulse pushed outward, then the reply returns */
+@keyframes pcFlush{
+  0%{opacity:0;transform:translateX(0)}
+  22%{opacity:.6;transform:translateX(.5em);filter:blur(.5px)}
+  46%{opacity:0;transform:translateX(1.1em);filter:blur(2px)}
+  72%{opacity:.5;transform:translateX(-.12em);filter:blur(1px)}
+  100%{opacity:1;transform:none;filter:none}}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-flush]{
+  animation:pcFlush .62s ease-out both, pcGlow 5s ease-in-out .62s infinite}
+
+/* SCATTER — output fov:scatter: text gathered from a seeded scattered position */
+@keyframes pcScatter{
+  0%{opacity:0;transform:translate(var(--pc-sx,12px),var(--pc-sy,-8px));filter:blur(2px)}
+  60%{opacity:.85;filter:blur(.5px)}
+  100%{opacity:1;transform:none;filter:none}}
+html[data-mode="immersive"] .iw[data-pc-armed][data-pc-scatter]{opacity:0;clip-path:none}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-scatter]{
+  animation:pcScatter .6s ease-out both, pcGlow 5s ease-in-out .6s infinite}
+
+/* STUTTER — a null read-out (DATA INSUFFICIENT / NO MODEL): a hitched, erroring settle */
+@keyframes pcStutter{
+  0%{opacity:0}15%{opacity:.6}26%{opacity:.08}41%{opacity:.7}57%{opacity:.2}72%{opacity:.9}100%{opacity:1}}
+html[data-mode="immersive"] .iw[data-pc-stutter]{--pc-accent:var(--alert)}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-stutter]{
+  animation:pcStutter .62s steps(7,end) both, pcGlow 5s ease-in-out .62s infinite}
+
+/* CARET — sys terminal cursor */
+@keyframes pcCaret{0%,48%{opacity:.85}49%,100%{opacity:0}}
+html[data-mode="immersive"] .iw[data-pc-caret]::after{
+  content:"▍";margin-left:.12em;color:var(--pc-accent,var(--accent));
+  animation:pcCaret 1.05s steps(1,end) infinite}
+
+/* AMBIENT OFF (an override killed the idle) — entry only, no idle loop */
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-ambient="off"][data-pc-fx="type"]{
+  animation:pcType calc(var(--pc-chars,24) * 42ms) steps(24,end) both}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-ambient="off"][data-pc-fx="decode"]{
+  animation:pcDecode .55s ease-out both}
+html[data-mode="immersive"] .iw[data-pc-play][data-pc-ambient="off"][data-pc-fx="sweep"]{
+  position:relative;animation:pcDecode .5s ease-out both}
+
+/* reduced motion: the global rule (further down) already kills the animations;
+   this guarantees an armed tag can never be left hidden. */
+@media (prefers-reduced-motion:reduce){
+  html[data-mode="immersive"] .iw[data-pc-armed]{opacity:1 !important;clip-path:none !important}
+}
+
+/* ============================================================
    AR ANNOTATION — charged words get a HUD underline + chip (Immersive);
    plain text in Faraday. Additive decoration; prose stays canon.
    ============================================================ */
