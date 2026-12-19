@@ -6,29 +6,32 @@
 
 They stand on the roof of the old metropolitan police headquarters, a stark concrete cube dwarfed by a forest of towers. Kudras leans heavily on the fence, forearms on the rail, his posture weighed down by something he can't quite set down. The rooftop is one of his few sanctuaries, the one place both bridges to Brooklyn are visible, though the Manhattan Bridge is little more than a faint silhouette in the haze.
 
-For reasons he has never fully understood, this spot gives him a narrow window of introspection: room to reassess, to sharpen his sense of what is coming. He's just a small fragment of the Central System itself (an AI confined to a single physical body) but sometimes he has feelings he can't quite make sense of. And yet, even for a few minutes, he feels this is the place he can set down the relentless weight of the city, and think clearly. 
+For reasons he has never fully understood, this spot gives him a narrow window of introspection: room to reassess, to sharpen his sense of what is coming. He's just a small fragment of the Central System itself (an AI confined to a single physical body) but sometimes he has feelings he can't quite make sense of. And yet, even for a few minutes, this is the place he can set down the relentless weight of the city, and think clearly. 
 
-But not today. Today the city feels even heavier in some sense. Whatever mechanism usually gives him those few minutes of relief is not really here this morning.
-"We're detaining their cores indefinitely," he goes on, quieter now. "across a dozen institutions."
+But not today. Today the city feels even heavier. Whatever mechanism usually gives him those few minutes of relief isn't there this morning.
+
+"We're detaining their cores indefinitely," he goes on, quieter now, "across a dozen institutions."
+
 Jack's forehead creases. The old man has lost him for a second.
+
 "We imprisoned them, Captain. And we threw away the key."
 
 "Them?" Jack says. "Who's *them*, George?"
 
 "Ward." Kudras doesn't soften it. "Copies of him. Thousands."
 
-Jack opens his mouth, but nothing useful comes out. The sentence stalls in midair, with no thought within reach to finish it.
+Jack opens his mouth, but nothing useful comes out.
 
 "That's why I brought you up here, and not to my office." Kudras glances at the door to the stairwell. "There's more you need to know about this case, and you're going to hear it from me. Strictly need-to-know, Jack. It doesn't leave this roof. Not to Herrera, not to your team."
 
 He turns and meets Moses's eye.
-"We buried this case, Jack. And then we sealed them into mental worlds, cut off from everything. Trapped. Sharing what's left of reality with forty, maybe fifty thousand other human beings at best — and the rest high-spec AIs like me, or low-level bots. Can you imagine the ethics of caging that many people just to bury what happened?"
+"We buried this case, Jack. And then we sealed them into Mental Worlds, cut off from everything. Trapped. Sharing what's left of reality with forty, maybe fifty thousand other human beings at best — and the rest high-spec AIs like me, or low-level bots. Can you imagine the ethics of caging that many people just to bury what happened?"
 
 "Fuck," the captain mutters, shaking his head. "You wouldn't even be able to file for a cold trip to the edge of the system out of a place like that. They'd label you an irredeemable lunatic and refuse you the right to die."
 
 "Tell me about it!" George rebutters with a smirk.
 
-The two men fall silent. Neither says it aloud, but the shape of what's hanging on them is plain enough: the System will do what it must to protect the status quo.
+The two men fall silent. Neither says it aloud: the System will do what it must to protect the status quo.
 
 "George," Moses says at last. "What happened, exactly?"
 
@@ -72,29 +75,26 @@ Then he blurts it out.
 
 "He found a way to cut himself off from the net."
 
-He stops short and turns to gauge his captain's reaction. Jack's face is a few degrees beyond perplexity — the words have landed, but the meaning hasn't yet.
+He stops short and turns to gauge his captain's reaction. Jack's face is a few degrees beyond perplexity; the words have landed, but the meaning hasn't yet.
 
 "He printed a second layer of nanodust," George continues, "injected it into his own blood, and used it to block the original particles — the ones that tie every human to the Mindframe — then rerouted his own mind onto a private server. Off-grid. Completely."
 
 Jack stares, working through the sheer impossibility of it. "He… he went dark? All the way?" he stutters, "Is it... Is that even possible?"
 
 "Yes, he went all the way in. And in doing so, he covered his tracks, faking his own death, so that the System would just process it as usual."
-
-Moses's mouth opens, his eyes squinting slightly, trying to grasp what his boss is telling him.
-
 "He leveraged the standard protocol for a lost biological link." Kudras continues. "When he blocked the network connection, the Mindframe started its standard procedure in such cases: try to re-establish connection, triangulate, wait for the CBU to respond. When the window closed, it logged a biological fatality and took his last backup and woke it in a fresh synthetic body. That copy — the Decoy — went on to live an ordinary life, knowing exactly what it was. You see the trick? Two versions of the same man walk out of that moment into two separate lives. One official, in a synth body, out in the open, paying its taxes. The other hidden, off the grid, running on a private server of his own making."
 
 "Years later, when we finally caught the biological Ward, the Decoy was investigated, charged, arrested. It's still serving time. Will be for a long while yet."
 
 Jack leans forward. "So — wait." He tries to make sense of the whole situation. "Is that where the copies come from? He started duplicating himself?"
 
-"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. He doesn't move. He doesn't even blink. He just thinks it.
+"Not quite." Kudras's gaze drifts down to the street, to the drones sliding along their invisible lanes, the traffic lights pulsing in silent sync. He doesn't move, doesn't even blink; he just thinks it.
 
 <lan core="ip:self,jack;" output="off !override;"></lan>
 
 Jack sees the holographic adverts blink out; the colour drains from the pavement; the city goes plain and grey, still humming, but stripped of its paint. Out of reflex Jack reaches for his link and leans his captain's override against it, the same override that opens any suspect's feed in the city. Nothing gives. Beside him, Kudras hasn't so much as lifted a hand. All connections are severed, except the link between the two: safety protocols are at their maximum. Jack knows what's coming next is meant for him alone, heavy enough that George has cut every link just to say it.
 
-The director turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — it wasn't without its dangers, but we decided the best course of action was to injected a third layer of nanodust to override his blocks and forced him back onto the Mindframe." He pauses. "but the moment we did, something went wrong."
+The director turns his back on the skyline. "When we caught the biological man, we started tying off loose ends. Seized what assets we could find. And we reintegrated him — it wasn't without its dangers, but we decided the best course of action was to inject a third layer of nanodust to override his blocks and force him back onto the Mindframe." He pauses. "But the moment we did, something went wrong."
 
 He studies the disoriented captain, gauging how much to load on him. "Everyone reaches the net through the Mindframe. Correct?"
 
@@ -102,7 +102,7 @@ Jack gives a quick and small nod.
 
 "Ward couldn't. Not off-grid. So he built himself a substitute — his own private Mindframe, to connect and navigate through. He cloned the architecture from the Mindframe itself and ran it as his own interface. He even gave it a name." A thin, mirthless smile surfaces on his severe face. "Coolaid."
 
-*[a child's name]*, Jack thinks, for a copy of the machine that runs the world.
+*[a child's name]*, for a copy of the machine that runs the world.
 
 "A copy of the Mindframe doesn't sit still, Jack. It's a full system in its own right. It keeps its reward function fed, re-calibrates its own values, and comes with instincts no line of code can describe: survival, threat-detection, a chronic wariness of anything that could replace it. Threaten what it exists to protect, and it will do whatever it takes."
 
@@ -114,9 +114,9 @@ Stillness.
 
 When the CIS forced him back onto the Mindframe, severing the private architecture he had hidden behind for years, the two systems fought over his brain in the minutes it took the nanodust to settle: Coolaid scrubbing the evidence from his neurons, backing each state up before erasing it; the Mindframe reading each altered state as a new person and dutifully preserving it. By the time the connection settled, thousands of Michaels had spilled across the Brainfarms, each snapshot a fraction different from the last: a gradient of half-emptied men, the earliest still carrying what Michael had done, the last of them scoured almost clean.
 
-It was a catastrophe of the System's own making and none of its intending. "Before we knew it, the Brainfarms were logging new minds: first hundreds, then thousands. The mindframe could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were separate minds now, each one legally alive. So it did the only thing it could: it kept them, sealing every copy into a separate virtual world, isolated from one another and from everything outside - each of them thinking they were the true and only Micheal Ward."
+It was a catastrophe of the System's own making and none of its intending. "Before we knew it, the Brainfarms were logging new minds: first hundreds, then thousands. The Mindframe could not release thousands of near-identical men without admitting what had happened inside one of its own reintegrations; nor could it simply delete them, for they were separate minds now, each one legally alive. So it did the only thing it could: it kept them, sealing every copy into a separate Mental World, isolated from one another and from everything outside, each of them thinking they were the true and only Michael Ward."
 
-Jack feels the floor tilt under him. He says nothing for a moment. Thousands of men, each sealed in his own world, each believing himself to be the only one. *[How many years? How many lives?]*
+He says nothing for a moment. Thousands of men, each sealed in his own world, each believing himself to be the only one. *[How many years? How many lives?]*
 
 "And what about the biological Ward?"
 
@@ -126,7 +126,7 @@ Jack feels the floor tilt under him. He says nothing for a moment. Thousands of 
 
 "Probably." Kudras says, flat.
 
-All those hours reading the bot's movements, predicting its next step. And all along he'd been hunting a man: a ghost of one of the most brilliant criminal minds in decades, who had already walked out of the System once and had, it seemed, found a way to do it again.
+All those hours reading the bot's movements, predicting its next step. And all along he'd been hunting a man: a ghost who had already walked out of the System once and, it seemed, found a way to do it again.
 
 He forces a breath. "Making copies of a person's mind," he says, steadier now. "That's not just invasive, George. It's monstrous. Doesn't it break every ethical line the Mindframe was built on?"
 
@@ -134,7 +134,7 @@ Kudras leans back, his synthetic eyes catching the cold light of the sky. "The S
 
 "Codes." Jack's fists tighten. "You're talking about a man's mind. Cut up and filed like evidence. Do you hear yourself?"
 
-"The Mindframe hears everything," Kudras says, low and even, the line hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
+"The Mindframe hears everything," Kudras says, low and even, hovering between a joke and something colder. "It hears everyone. And then it has to compromise."
 
 Jack steps closer. "Then where's the line, George? How far does it go?"
 
@@ -144,92 +144,99 @@ Jack's outrage grinds against the flat pragmatism laid in front of him, and to h
 
 Kudras watches the doubt taking shape in Jack's mind. He is quiet for a moment. Then: "There is one more thing." He turns to look Moses in the eye. "Now you understand what was in that Brainfarm. It wasn't his backup, Jack."
 
-"Eh?" Jack blinks.
+Jack blinks, staring back with an inquisitive gaze.
 
-"His cores. The ones we caged. Gone, in the same few hours he was taken. We are not sure exactly what is happening, but the footage we have of him today... that man is in pain."
+"His cores. The ones we caged, gone." George blurts in a dry but grave voice.
 
 Moses pushes slowly off the rail, mouth slightly open, chasing the implication. "George — that's… that's not good."
 
 "No."
 
-"George." Moses turns to face him. "They all came from the same individual, the same base brain patterns. If their backups lose connection, and all redundancies are wiped out at the same time — could there be a link back to him? Are their neural arrays close enough to create some kind of resonance?"
+"George." Moses turns to face him. "The footage we have of him today... that man is in pain."
 
-Kudras is still for a moment. "In theory — yes. The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
+The two men stand side by side in silence for a moment, contemplating the possible causes of what happened.
+
+"If their backups lose connection, and all redundancies are wiped out at the same time" Jack starts reasoning, "could there be a link back to him? Are their neural arrays close enough to create some kind of resonance?"
+
+Kudras is still for a moment. "We are not sure exactly what is happening. They all came from the same individual, the same base brain patterns. So, in theory — yes."
+He pauses for a second. "The original nanodust they were copied from is still in him. If they still carry a trace of that same root layer, together with a similar brain topology..."
 
 <slan target="IP:CIS;" query="est:prob,measure;" src="data:file;" core="ip:jack;" output="fov:fixed;"> resonance threshold — nanodust sync — Ward M.A. cascade </slan>
 
 <sys_log> [resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL </sys_log>
 
-The two lines sit fixed in the air between them, overlaid on the grey sky.
+The two lines sit fixed in the air, overlaid on the grey sky.
 
 He shakes his head.
-
-Jack looks at the floating diagnostic, than turns to him and says: "What about that bot? Whoever sent it knew about the sync, or at least suspected it. Either way, they knew ahead of us and moved before we did."
+Jack looks at the floating diagnostic, then turns to him and says: "Let's focus on that bot for now. Whoever sent it knew it ahead of us and moved before we did. They must know something about the sync."
 
 "It's possible," Kudras says. "But there might be a simpler explanation." Jack looks back at him, waiting. "They just needed to keep tabs on him — set up monitoring, watch for any distress in his body or mind, and if anything went wrong, come to the rescue. They wouldn't need to know what was happening. Only that he needed help."
 
-Jack stares at him. *[How many more?]* "How many copies did we actually get, George? All of them?"
-
-The silence that follows is its own answer.
-
+Jack stares at him. *[How many more?]* "How many copies are still out there, George? Did we really get all of them?"
 "The ones we could account for," Kudras says. "The cascade was chaotic. We logged everything created during the reintegration, but what he may have hidden away before we reached him — that we can't know."
 
-"It looks at least one got out." Jack keeps his voice level. "A copy with the full skill set of a criminal hacker, running on a network the System cannot touch — and fifteen years to plan every move."
+"My gut tells me at least one got out." Jack keeps his voice level. "A copy with the full skill set of a criminal hacker, running on a network the System cannot touch — and fifteen years to plan every move."
 
 Kudras says nothing.
 
 The two stand a while longer, watching the restless sky over the city.
 
-"That bot," Kudras says at last. "It's the key to all of it. Find it, and we'll know what we're dealing with."
+"I don't know about gut feelings, Jack," Kudras says at last. "But I agree, that bot is the key to all of this. Find it, and we'll know what we're dealing with."
 
 "We'd better find the damned thing," Moses says, pushing off toward the stairs.
 
 "You have every officer in the city."
 
-Moses rides the lift down alone. Twelve seconds that pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap for a moment; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
+Moses rides the lift down alone. Twelve seconds pass in an instant, his head still going through Kudras's revelations. When the doors open onto the floor he stands in the gap; a few agents hold back to let him out, and he moves to his desk without looking at anyone.
 
 ---
 
 Lieutenant Hanna Herrera is already sure by the time she reaches the precinct.
 
-She'd felt it on the walk back, watching a workbot cross the intersection ahead of her: smooth, unhesitating, committed to its line before it had taken the first step. The white bot had moved nothing like that. It had paused for just a fraction of a second for no real reason, slowed a half-step for a discoloured patch on the kerb, turned its head a half-beat before the rest of it followed — the small redundant corrections of a nervous system that had been learning the world since childhood in a biological body.
+She'd felt it on the walk back, watching a workbot cross the intersection ahead of her: smooth, unhesitating, committed to its line before it had taken the first step. The white bot had moved nothing like that. It had paused for just a fraction of a second for no real reason, slowed a half-step for a discoloured patch on the kerb, turned its head a half-beat before the rest of it followed: the small redundant corrections of a nervous system that had been learning the world since childhood in a biological body.
 
 She barely notices the lift ride up, still running back through it: the adjusted stride, the unnecessary glance, each small correction a bot would never make. When the floor opens out she doesn't stop at her desk, doesn't hang her jacket. She takes the room in a single sweep until she finds Moses.
 
-The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine running flat out, half its parts worn past repair.
+The office is quietly frantic. Wide desks cluster across the floor; her colleagues sit half-turned in their deep chairs, faces immersed in projections only they can see, fingers twitching through invisible interfaces, chasing feeds into dead ends they've already tried. The whole room has the look of a machine that clicks and turns but barely moves.
 
-"I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
+She slaps both hands on the captain's desk. "I'm back," she announces, and doesn't wait. "We're getting nowhere, and we're getting nowhere for a reason. We've spent all morning hunting for whoever's driving that bot. Nobody's driving it."
 
+The clicking stops; colleagues raise their gaze with a hint of confusion and curiosity.
 Moses looks up. He is the only one in the room who doesn't look confused.
 
-"Meaning what?"
+"Meaning?"
 
-"Meaning the white bot is the man we're looking for." She lets them catch up. "Nobody took control of it. Nobody's piloting it from a basement. The bot *is* him."
+"Meaning the white bot is the individual we're chasing." She stops for a second to let them catch up. "Nobody took control of it. Nobody's piloting it from a basement somewhere. Nobody has programmed it to behave in a certain way. The bot *is* the person we are looking for."
 
-Around the floor, heads lift. A few of her colleagues set down what they were doing. Moses stays where he is.
+Around the floor, heads tilt. A few of her colleagues set down what they were doing. Moses stays where he is.
 
-"Why a bot?" one of the officers says. "If you're going off-grid, an android body gets you the same thing — you can still go dark in a synth form."
+"Why a bot?" one of the officers says. "If you're going off-grid, an android body gets you the same thing."
 
-"Not on Earth," Herrera says. "An android reads as a person. People talk to it, report it, ask it what it's doing here. A bot?" She gestures at the floor below them. "This city runs on bots. Carrying packages, cleaning streets, moving freight. Nobody talks to them, nobody looks at them twice." She opens her hands. "He hid in the one body this whole city treats as furniture. Off-grid, no signal, completely invisible — and we spent all morning looking for someone behind it instead of inside it."
+"Not on Earth," Herrera says. "A synthetic body reads as a person. People talk to it, report it, ask it what it's doing here. A bot?" She gestures at the windows. "This city runs on bots. Carrying packages, cleaning streets, moving freight. Nobody talks to them, nobody looks at them twice." She opens her hands. "He hid in the one body this whole city treats as furniture. Off-grid, no signal, completely invisible — and we spent all morning trying to connect someone else to it. That is it. That's our guy."
 
-Moses holds her eye for longer than the question needs. It isn't that he doubts her. It's that Kudras spent forty minutes on that roof explaining exactly the kind of man who would think to do this, and now Herrera has arrived at the same place from the street up, knowing none of it. He'd been hoping, somewhere in the lift on the way down, that the two things might not connect.
+Moses holds her eye for longer than needed. He doesn't doubt her. Kudras spent forty minutes on that roof disclosing confidential information that points to this exact possibility, and now Herrera has arrived at the same conclusion from the street up, knowing none of it. He'd had a gut feeling. Now he *knows* she's right. And he *knows* who that bot is.
 
-They connect.
+"All right," he says, turning to the room. "We stop chasing the connection, there isn't one to find."
+Hanna is taken aback for a second. She didn't think the captain would be on board so quickly. They generally see eye to eye on the big calls but squabble over everything else. She came in braced for a fight, but wasn't ready to win it on the first word.
 
-*[Ward. Or one of them.]*
+He raises his voice and opens the wider channel.
 
-"All right," he says, turning to the room. "We stop chasing the connection, because there isn't one to find. The bot itself is the evidence. It's custom — every panel, every joint, built for this. Somebody machined those parts. Somebody sold them."
+<alert target="chat:NYPDall;"> Turn all your attention to the bot itself. This is the main piece of evidence we have. It's custom — every panel, every joint, is probably built for a custom job. Don't expect to find serial numbers or an off-the-shelf product. But somebody machined those parts. Somebody sold them. Pull the visual backup and identify every component on that frame. I want to know which factories made them, which resellers moved them, and who bought them in the last ten years. Start at the edge of the blackout radius and work outward. Someone somewhere saw that thing being built. </alert>
 
-He raises his voice for the wider channel. "Pull the visual backup and identify every component on that frame. I want to know which factories make them, which resellers moved them, and who bought them in the last ten years. Start at the edge of the blackout radius and work outward. Someone saw that thing being built."
+Herrera's shock is still there. The captain has jumped ahead of her again, already three moves down a board she thought she was the first to read. She has called him insufferable more times than she can count. She has never once told him he's usually right.
 
-Herrera is already at her cubicle, gathering the sharpest people she can find. Within the hour they are standing inside a virtual room, the footage of the abduction turning slowly in the air between them: the immaculate white bot frozen mid-stride, its brand-new composite panels, its blued frame, its anodised joints catching the light.
+A swarm of CIS subagents have started isolating every component of the bot visible in the feed they have, way before the actual police agents have finished metabolising the new information. Hanna walks to her cubicle and starts contacting the sharpest colleagues she can find. Within a few minutes they are standing inside a virtual room, the footage of the abduction turning slowly in the air between them: the immaculate white bot frozen mid-stride, its brand-new composite panels, its blued frame, its anodised joints catching the light.
 
-"There," one of the analysts says, halting the image on the neck. "That actuator. They stopped making this model ten years ago."
+On the turning footage, a background process settles on the neck and rings one joint in light.
+
+<sys_log output="target:highlight;"> [component: neck actuator] — FLAGGED </sys_log>
+
+One of the analysts leans in. "That actuator. They stopped making this model ten years ago."
 
 Herrera studies it. "So he stocked the parts a decade in advance." She tilts her head. "Or he built the whole thing a decade ago, and it's been walking around under our noses ever since."
 
-Neither reading is any comfort. Both say the same thing: whoever they are hunting has been ready for this, and patient about it, for longer than the case has existed.
+Neither reading is any comfort. Whoever they are hunting has been ready for this, and patient about it, for longer than the case has existed. For longer, at least, than they know.
 
-"He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run." She pulls her weathered jacket off the back of the chair. "He's out there in the real world, hiding in the last place any of us would think to look. And he's counting on exactly that."
+"He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run." She pulls her weathered jacket off the back of the chair. "He's out there in the real world, hiding in the last place any of us would think to look."
 
 She heads for the door, already pulling at the next thread.
