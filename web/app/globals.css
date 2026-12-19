@@ -303,6 +303,52 @@ html[data-mode="faraday"] .scene-plate{display:none}
 html[data-mode="faraday"] .float-plate{display:none}
 @media (prefers-reduced-motion:reduce){.float-plate{display:none}}
 
+/* METEORITE STRIKE — a one-shot, scroll-triggered swarm that crashes onto the
+   prose at "Then, a tremor." (component in components/scenes/strike). The overlay
+   is portalled to <body> so it clears the reader's stacking context: over the
+   prose (z 5) and world layer (z 11), under the chrome (z 40). Fixed + pointer-
+   none, so it never touches flow or the pointer; the tremor is transform-only, so
+   the line shakes without moving layout or scroll. Hard motion smears in the cool
+   accent (no atmosphere → no flame); the red is the "EXTERNAL IMPACT" alert. The
+   component never arms in Faraday / reduce-motion; these rules just belt-and-brace
+   the overlay and shake off in those states. */
+.mstrike-anchor{display:none}
+.mstrike-overlay{position:fixed;inset:0;z-index:16;pointer-events:none;overflow:hidden}
+.mstrike-overlay svg{display:block;width:100%;height:100%}
+.mstrike-ink{fill:var(--accent)}
+.mstrike-core{fill:var(--alert)}
+.mstrike-hot{fill:var(--amber)}
+.mstrike-ring{fill:none;stroke:var(--alert);stroke-width:2}
+html[data-mode="faraday"] .mstrike-overlay{display:none}
+.prose p.mstrike-hit{animation:mstrike-tremor 1.5s cubic-bezier(.33,0,.2,1) both;will-change:transform;backface-visibility:hidden}
+.prose.mstrike-quake{animation:mstrike-quake 1.5s ease-out both;will-change:transform}
+@media (prefers-reduced-motion:reduce){
+  .mstrike-overlay{display:none}
+  .prose p.mstrike-hit,.prose.mstrike-quake{animation:none}
+}
+@keyframes mstrike-tremor{
+  0%{transform:translate(0,0) rotate(0deg)}
+  7%{transform:translate(-1px,1px) rotate(-.15deg)}
+  15%{transform:translate(2px,-1px) rotate(.28deg)}
+  24%{transform:translate(-3px,2px) rotate(-.4deg)}
+  33%{transform:translate(4px,-2px) rotate(.55deg)}
+  42%{transform:translate(-5px,3px) rotate(-.62deg)}
+  52%{transform:translate(4px,-2px) rotate(.5deg)}
+  62%{transform:translate(-3px,2px) rotate(-.38deg)}
+  72%{transform:translate(2px,-1px) rotate(.26deg)}
+  82%{transform:translate(-1px,1px) rotate(-.15deg)}
+  91%{transform:translate(1px,0) rotate(.07deg)}
+  100%{transform:translate(0,0) rotate(0deg)}
+}
+@keyframes mstrike-quake{
+  0%{transform:translate(0,0)}
+  28%{transform:translate(1px,-1px)}
+  44%{transform:translate(-2px,1px)}
+  60%{transform:translate(1px,1px)}
+  78%{transform:translate(-1px,0)}
+  100%{transform:translate(0,0)}
+}
+
 /* ============================================================
    IN-WORLD MARKUP — quiet in Faraday, charged in Immersive.
    ============================================================ */

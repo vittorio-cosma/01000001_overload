@@ -25,6 +25,11 @@ const PLACEMENTS: Record<string, Placement[]> = {
     // two metres]" line — i.e. before "The voice of a middle-aged man…"
     { specKey: "ch01-waking-city", anchor: "The voice of a middle-aged man" },
   ],
+  "01000002-meteorite-strike": [
+    // the black van at the icy-blue kerb, before the beggar's approach is cut
+    // short by it ("He calmly moves forward…" → the van screeches to a halt).
+    { specKey: "ch02-snowbound-abduction", anchor: "He calmly moves forward" },
+  ],
 };
 
 /** The plates to render inline for a chapter, each paired with its spec. */

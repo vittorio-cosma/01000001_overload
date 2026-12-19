@@ -117,6 +117,11 @@ export type Subject = {
   band: Band; // where the subject may sit in the 800x500 frame
   anchors: (resolved: TraitValues) => Record<string, Anchor>; // where accents attach
   render: (p: SubjectRenderProps) => ReactElement;
+  /** true = the subject runs past the text column (the monorail's beam + train),
+   *  so the inline reader plate draws it in a page-wide band over a column-wide
+   *  scene. Omit (false) for a column-contained subject the reader draws as one
+   *  full-plate pass at column width. */
+  spanning?: boolean;
 };
 
 /* ------------------------------------------------------- setting contract */
@@ -266,6 +271,7 @@ export function defineSubject<T extends TraitAxes>(s: {
     frameW?: number;
     frameVW?: number;
   }) => ReactElement;
+  spanning?: boolean; // see Subject.spanning
 }): Subject {
   return s as unknown as Subject;
 }
