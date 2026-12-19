@@ -28,7 +28,7 @@ export type Lockable<T> = T | T[] | undefined;
 
 export type Time = "dawn" | "midday" | "golden-hour" | "dusk" | "night";
 export type Weather = "clear" | "cloudy" | "overcast" | "rain" | "snow";
-export type Celestial = "sun" | "moon" | "twin-moons" | "ringed-planet";
+export type Celestial = "sun" | "moon" | "twin-moons" | "ringed-planet" | "earth";
 
 /* -------------------------------------------------------------- life pool */
 

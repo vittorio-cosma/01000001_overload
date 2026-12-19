@@ -24,7 +24,10 @@ import type {
   Weather,
 } from "./types";
 import { monorail } from "@/components/scenes/subjects/monorail";
+import { brainfarm } from "@/components/scenes/subjects/brainfarm";
+import { van } from "@/components/scenes/subjects/van";
 import { city } from "@/components/scenes/settings/city";
+import { lunar } from "@/components/scenes/settings/lunar";
 
 /* -------------------------------------------------------------- sky pools */
 
@@ -34,7 +37,7 @@ export const WEATHERS: readonly Weather[] = ["clear", "cloudy", "overcast", "rai
 /** Free draws lean toward clear skies; the spec can still lock any of them. */
 export const WEATHER_WEIGHTS: readonly number[] = [5, 3, 2, 1.2, 1];
 
-export const CELESTIALS: readonly Celestial[] = ["sun", "moon", "twin-moons", "ringed-planet"];
+export const CELESTIALS: readonly Celestial[] = ["sun", "moon", "twin-moons", "ringed-planet", "earth"];
 
 /** Where the celestial body may sit, per time of day: [yMin, yMax]. */
 export const SUN_BAND: Record<Time, readonly [number, number]> = {
@@ -69,6 +72,8 @@ export const FRAMES: readonly FrameKind[] = ["none", "viewfinder", "letterbox"];
 
 export const SUBJECTS: Record<string, Subject> = {
   monorail,
+  brainfarm,
+  van,
 };
 
 /* --------------------------------------------------------------- settings */
@@ -88,6 +93,7 @@ function stub(key: string, label: string): Setting {
 
 export const SETTINGS: Record<string, Setting> = {
   city,
+  lunar,
   // TODO: port from the prototype when a chapter needs them (see design/prototypes).
   nature: stub("nature", "Nature"),
   fantasy: stub("fantasy", "Fantasy"),

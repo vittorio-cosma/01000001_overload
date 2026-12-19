@@ -61,4 +61,35 @@ export const SEMANTICS: Record<string, ChapterSemantics> = {
     ],
     glyphs: ["Ŧ", "01110100"],
   },
+  "01000002-meteorite-strike": {
+    motifs: [
+      // kind indices into SEM_FAMILIES: asteroids 13, faraday 11, brainfarm 15,
+      // core 16, antenna 17, bot 18, workbot 19, bin 20, boxing 21, bell 22,
+      // van 23, hotdog 24.
+      { key: "asteroids", kind: 13, zones: [[0, 0.14], [0.4, 0.52]], weight: 1.6 }, // the dozen objects flying towards the Moon; the swarm
+      { key: "brainfarm", kind: 15, zones: [[0.1, 0.34], [0.4, 0.52]], weight: 2 }, // the black Kubrick-cube warehouses, eight in a square
+      { key: "core", kind: 16, zones: [[0.13, 0.22], [0.33, 0.45]], weight: 2 }, // CBUs, 6,084 per cube, the pavilion of his copies, shattered cores
+      { key: "faraday", kind: 11, zones: [[0.15, 0.24], [0.62, 0.78]], weight: 1.3 }, // the cube's wired-glass window; Michael's server room and cage
+      { key: "antenna", kind: 17, zones: [[0.18, 0.27], [0.46, 0.53]], weight: 1 }, // the hub's tall antenna, pulsing slow red light
+      { key: "bot", kind: 18, zones: [[0.3, 0.52]], weight: 1 }, // the maintenance bots in the aisles as the swarm hits
+      { key: "bell", kind: 22, zones: [[0.61, 0.72], [0.85, 0.9]], weight: 1 }, // the bell tower in snow; bells in his head; the ring bell
+      { key: "hotdog", kind: 24, zones: [[0.78, 0.9]], weight: 1 }, // the hotdog stand in the alley behind the office
+      { key: "bin", kind: 20, zones: [[0.79, 0.92]], weight: 2 }, // the metal bin he plunges his head into
+      { key: "boxing", kind: 21, zones: [[0.84, 0.92]], weight: 1.4 }, // the red gloves, the boxing-ring hallucination
+      { key: "van", kind: 23, zones: [[0.92, 1]], weight: 1.6 }, // the black van that takes him
+      { key: "workbot", kind: 19, zones: [[0.92, 1]], weight: 3 }, // the two-metre white industrial abductor
+    ],
+    tapes: [
+      { text: "PLEASE STAND BY", zones: [[0, 0.5]] },
+      { text: "NO MINDS LOST", zones: [[0.04, 0.16]] },
+      { text: "EXTERNAL IMPACT", zones: [[0.42, 0.52]] },
+      { text: "GROUND SHOCK 8.2 g", zones: [[0.42, 0.5]] },
+      { text: "SIGNAL LOST", zones: [[0.44, 0.53]] },
+      { text: "0.004% DATA LOSS", zones: [[0.5, 0.56]] },
+      { text: "NEW RECORD +200 BITS", zones: [[0.49, 0.58]] },
+      { text: "FARADAY ACTIVE", zones: [[0.64, 0.78]] },
+      { text: "EBISU SHINE", zones: [[0.93, 1]] },
+    ],
+    glyphs: ["01001101", "01101001"], // bytes from his binary recitation ("Mi…")
+  },
 };
