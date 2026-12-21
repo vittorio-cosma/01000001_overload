@@ -1,0 +1,8 @@
+# Bot plate frames — c41n3 et al. (8 bots × 6 variants).
+# The MASTER art is the full-res *.png (~378 MB total); it stays here on disk as
+# source but must never be committed — it would bloat git history permanently.
+# The SERVED set is the optimised *.webp (full resolution, alpha preserved, ~19 MB):
+#   held/reveal frames  -> cwebp -q 80 -alpha_q 90 -m 6
+#   *_over glitch frames -> cwebp -q 58 -alpha_q 80 -m 6  (deliberately degraded)
+# Re-encode from the PNG masters if a frame ever needs regenerating.
+*.png
