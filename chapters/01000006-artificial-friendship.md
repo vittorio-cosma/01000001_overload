@@ -237,6 +237,8 @@ Herrera studies it. "So he stocked the parts a decade in advance." She tilts her
 
 Neither reading is any comfort. Whoever they are hunting has been ready for this, and patient about it, for longer than the case has existed. For longer, at least, than they know.
 
-"He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run." She pulls her weathered jacket off the back of the chair. "He's out there in the real world, hiding in the last place any of us would think to look."
+She rounds on the analyst who spotted it. "I want the exact model and the batch it came from. Which factory produced it, and when. Every unit of that line that ever shipped, and where each one ended up. Somebody hoarded it, or somebody sold it on, and either way there's a name at the end of it."
 
-She heads for the door, already pulling at the next thread.
+The analyst's hands are already moving through the footage. "He's still in the city," she says quietly, more to herself than to the room. "He hasn't run. He's far too careful to run."
+
+She pulls her weathered jacket off the back of the chair, heading for the door, thinking out loud. "He's out there. Out there…"
