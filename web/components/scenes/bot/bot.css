@@ -1,0 +1,317 @@
+/*
+ * BOT PLATES — stage + layer styles.
+ *
+ * A chalk-white paper card carrying the c41n3 portrait: stacked still frames
+ * (hard cuts driven by the JS clock), a brush canvas, then the seeded film/
+ * paper garnish. The card is a physical object with its own light — plate-local
+ * colours never rebind per theme; only the card's edge treatment and shadow
+ * adapt to the page behind it (bound to the reader palette's --rule / --ink).
+ *
+ * Gating: every continuous animation (grain boil, breathing, paper crinkle,
+ * leak bloom, dust drift) runs ONLY under [data-motion="on"][data-play="on"] —
+ * pre-play the plate is a genuinely motionless photograph, and under
+ * reduce-motion nothing animates at all (settled static). [data-live="off"]
+ * pauses the running animations while the plate is scrolled out of view.
+ *
+ * Faraday shows NOTHING: display:none, no reserved box, the prose flows as if
+ * the plate does not exist (standing author rule — see web/README.md §Faraday).
+ *
+ * NOTE: this css is emitted GLOBAL (see feed-styles.ts on the Tailwind loader),
+ * so every class is bot- prefixed and must stay unique app-wide.
+ */
+
+/* ---- presence: the reveal figure + its fixed 3:4 box ---- */
+
+.bot-reveal {
+  display: block;
+  margin: 2.6em auto;
+  pointer-events: none;
+}
+/* Sized by the text column alone: the enclosing prose width, with a 520px cap
+ * and a little inset at narrow measures. Deliberately NOT clamped to viewport
+ * height — a short window never shrinks it; the column width is enough. */
+.bot-box {
+  position: relative;
+  width: min(100% - 16px, 520px);
+  aspect-ratio: 3 / 4;
+  margin-inline: auto;
+}
+
+html[data-mode="faraday"] .bot-reveal {
+  display: none;
+}
+
+/* ---- the stage: chalk card ---- */
+
+.botstage {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  border-radius: 2px;
+  background: color-mix(in srgb, #fff 92%, var(--rule, #9a958c));
+  box-shadow:
+    0 1px 2px color-mix(in srgb, var(--ink, #000) 20%, transparent),
+    0 10px 28px color-mix(in srgb, var(--ink, #000) 14%, transparent);
+  isolation: isolate;
+}
+/* in light the card needs torn-edge shading + a small offset shadow to stay
+ * legible as an object against a bright page. */
+.botstage[data-theme="light"] {
+  box-shadow:
+    3px 4px 0 color-mix(in srgb, var(--rule, #888) 45%, transparent),
+    0 1px 3px color-mix(in srgb, var(--ink, #000) 24%, transparent);
+}
+.botstage[data-theme="light"]::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  box-shadow: inset 0 0 16px color-mix(in srgb, var(--rule, #888) 38%, transparent);
+  z-index: 10;
+}
+
+/* ---- frames + brush canvas (inside breathing + jolt groups) ---- */
+
+.bot-breathe {
+  position: absolute;
+  inset: 3%;
+}
+.botstage[data-motion="on"][data-play="on"] .bot-breathe {
+  animation: botBreathe 12s ease-in-out infinite alternate;
+  will-change: transform;
+}
+.bot-jolt {
+  position: absolute;
+  inset: 0;
+}
+.bot-frame {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  opacity: 0;
+  user-select: none;
+}
+.bot-frame[data-on="true"] {
+  opacity: 1;
+}
+.bot-brush {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+/* handheld breathing: slow transform wander + ~1–2% scale oscillation */
+@keyframes botBreathe {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  35% {
+    transform: translate3d(0.3%, -0.25%, 0) scale(1.012);
+  }
+  70% {
+    transform: translate3d(-0.25%, 0.2%, 0) scale(1.005);
+  }
+  100% {
+    transform: translate3d(0.12%, 0.3%, 0) scale(1.016);
+  }
+}
+
+/* ---- seed-dependent extras: exist only after the client seed draw ----
+ * They mount at opacity 0 and fade in over ~120ms at seedReady, then sit
+ * static until play. The transition is motion-gated so reduce-motion gets an
+ * instant appearance, never a fade. */
+.bot-seed {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+.botstage[data-motion="on"] .bot-seed {
+  transition: opacity 0.12s linear;
+}
+.botstage[data-seedready="true"] .bot-seed {
+  opacity: 1;
+}
+
+/* ---- paper-cutout frame (SVG; fibre filter is STATIC, crinkle is CSS) ---- */
+
+.bot-paper {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  overflow: visible;
+  filter: drop-shadow(0 1px 2px rgba(40, 34, 24, 0.3));
+}
+.bot-paper-g {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+/* frame-by-frame crinkle on twos: four held poses snapped every ~150ms */
+.botstage[data-motion="on"][data-play="on"] .bot-paper-g {
+  animation: botCrinkle 0.6s infinite;
+  animation-timing-function: step-end;
+}
+@keyframes botCrinkle {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(0.22%, -0.18%) rotate(0.2deg);
+  }
+  50% {
+    transform: translate(-0.16%, 0.14%) rotate(-0.16deg);
+  }
+  75% {
+    transform: translate(0.1%, 0.2%) rotate(0.1deg);
+  }
+  100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+}
+
+/* ---- light leaks: warm blooms from the right edge (author's palette) ---- */
+
+.bot-leak {
+  position: absolute;
+  right: 0;
+  transform: translateY(-50%);
+  opacity: var(--lk-op, 0.3);
+  mix-blend-mode: multiply;
+}
+.botstage[data-motion="on"][data-play="on"] .bot-leak {
+  animation: botLeakBloom var(--lk-dur, 9s) ease-in-out infinite alternate;
+}
+@keyframes botLeakBloom {
+  from {
+    opacity: calc(var(--lk-op, 0.3) * 0.55);
+  }
+  to {
+    opacity: var(--lk-op, 0.3);
+  }
+}
+
+/* ---- sprocket perforations: punched strip along one border edge ---- */
+
+.bot-sprockets {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  width: 8%;
+  background: #17150f;
+  opacity: 0.88;
+}
+.bot-sprockets[data-edge="left"] {
+  left: 0;
+}
+.bot-sprockets[data-edge="right"] {
+  right: 0;
+}
+.bot-sprockets::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(ellipse 44% 22% at 50% 50%, #efeadd 90%, transparent 100%);
+  background-size: 100% 11.1%;
+  background-repeat: repeat-y;
+}
+
+/* ---- paper tooth (static) + 35mm grain (boils during play) ---- */
+
+.bot-tooth {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.12;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='t'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23t)'/%3E%3C/svg%3E");
+  background-size: 130px 130px;
+}
+.bot-grain {
+  position: absolute;
+  inset: -40%;
+  pointer-events: none;
+  opacity: var(--bot-grain-op, 0.22);
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23g)'/%3E%3C/svg%3E");
+  background-size: 190px 190px;
+}
+.botstage[data-motion="on"][data-play="on"] .bot-grain {
+  animation: botGrainBoil 0.7s steps(5) infinite;
+}
+@keyframes botGrainBoil {
+  0% {
+    transform: translate(0, 0);
+  }
+  20% {
+    transform: translate(-5%, 3%);
+  }
+  40% {
+    transform: translate(4%, -3%);
+  }
+  60% {
+    transform: translate(-3%, -4%);
+  }
+  80% {
+    transform: translate(3%, 3%);
+  }
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+/* ---- dust specks: sparse, slow drift ---- */
+
+.bot-speck {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(55, 50, 42, 0.5);
+  opacity: 0;
+}
+.botstage[data-motion="on"][data-play="on"] .bot-speck {
+  animation: botDust var(--dk-dur, 12s) linear var(--dk-delay, 0s) infinite;
+}
+@keyframes botDust {
+  0% {
+    transform: translate(0, 0);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.65;
+  }
+  85% {
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate(-9px, 14px);
+    opacity: 0;
+  }
+}
+
+/* ---- transient overlays ---- */
+
+/* exposure-flash overlay — opacity is driven by the JS clock, a single time
+ * source with the frame cuts; never a parallel CSS animation. */
+.bot-flash {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: #fff3dd;
+  opacity: 0;
+}
+.bot-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(120% 120% at 50% 42%, transparent 62%, rgba(30, 26, 18, 0.16) 100%);
+}
+
+/* scrolled out of view: freeze the running garnish where it stands */
+.botstage[data-live="off"] * {
+  animation-play-state: paused;
+}

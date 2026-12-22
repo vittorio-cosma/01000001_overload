@@ -1,0 +1,9 @@
+# Bot plate frames — c41n3 et al. (8 bots × 6 variants).
+# The SERVED set is the optimised *.webp (full resolution, alpha preserved, ~19 MB):
+#   held/reveal frames  -> cwebp -q 80 -alpha_q 90 -m 6
+#   *_over glitch frames -> cwebp -q 58 -alpha_q 80 -m 6  (deliberately degraded)
+# The full-res PNG masters (~378 MB) were removed from the working copy 2026-12-21
+# (moved to ~/.Trash/bots-png-masters). If a frame ever needs regenerating, recover
+# them from there or re-export from the image generator, then run cwebp as above.
+# PNGs stay ignored so masters can never be committed — they would bloat git history.
+*.png
