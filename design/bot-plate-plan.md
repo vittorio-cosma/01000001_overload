@@ -1,8 +1,9 @@
 # Bot plate — c41n3 abduction portrait (chapter 2)
 
 *Plan drafted 2026-12-21 on branch `feat/web-bot-plate-frames` (frames already committed: `7df13b7`).
-Status: gate round 1 answered 2026-12-22 — all seven decisions resolved by the author;
-changes applied below; delta re-review (Design + Eng, cross-model) recorded in §8.
+Status: gate CLOSED 2026-12-22 — round 1 resolved all seven decisions, round 2 resolved
+d7 (Faraday: hidden, by standing rule); delta re-review (Design + Eng, cross-model)
+recorded in §8. Zero open decisions; ready for `/implement`.
 Producer model: claude-fable-5.*
 
 ## 1. What this is
@@ -255,20 +256,17 @@ non-interactive (no focusable elements, no tab stop).
   handheld breathing, no paper crinkle, no light-leak bloom, no dust drift. A genuinely
   static image, statically present (d6 removed the open transition, so there is nothing
   left to instant-open).
-- **Faraday (new fork d7, created by d6):** before d6 the plate "never armed" and was
-  simply absent — valid for a sprung effect (feed precedent: Faraday blocks the signal).
-  d6 makes the plate a statically present illustration — page content, not an effect.
-  Recommended: Faraday shows the **plain static portrait** — `original` frame on the
-  plain card, no film garnish, no brushes, never plays — matching the
-  Faraday-renders-plain precedent of the title capital (#39). Alternative: hide entirely
-  (old feed behaviour). Either is a small branch; it binds at wiring time (d2), so the
-  choice does not block the v1 build — the dev page's Faraday toggle exercises whichever
-  is chosen. Design-voice evidence for the recommendation (globals.css): Faraday's
-  existing split is **overlays/effects hide** (`.scene-plate`, `.float-plate`,
-  `.mstrike-overlay` → `display:none`) while **inline typographic ornament plains**
-  (the title capital `.tinitial` and alert in-world markup render in their simplest
-  legible form). d6 moved the plate from the first category into the second — it now
-  occupies flow between paragraphs like the capital does.
+- **Faraday (resolved, gate d7 — author ruling):** the plate renders **nothing** in
+  Faraday — `display:none`, no static fallback, no placeholder, no reserved box; the
+  prose flows as if the plate does not exist. This is not a per-feature choice: Faraday
+  is the Kindle-like reading mode with **zero distractions, always** — every
+  illustration and effect is hidden there, whatever its presence model. The
+  plain-static-portrait option this plan floated misread the title capital's
+  renders-plain behaviour (#39) as a category; the capital only plains because it *is*
+  the prose (the title's first letter cannot be removed). An illustration is not prose,
+  so it goes. The invariant is now stated explicitly in `web/README.md` (§Faraday Mode)
+  and `design/website-plan.md` so no future plan re-opens it. The dev page's Faraday
+  toggle verifies the plate disappears entirely.
 
 ### 3.5 Failure modes
 
@@ -278,7 +276,7 @@ non-interactive (no focusable elements, no tab stop).
 | Sequence frames decode | **any one of the six** 404s / decode-errors / hangs | sequence never plays; `console.warn` with pid + src | a still illustration — the static portrait stays |
 | Slow network | decode unfinished when plate enters view | level check (§3.3): plays only when decode is resolved *and* the plate is at the play level at that moment; never starts off-screen | sequence starts a moment later, on scroll-back, or never (static portrait) |
 | Reduce-motion already on at first paint | not a failure — the common case | renders directly in the settled static state; no decode-gated play attempt | a finished still illustration |
-| Faraday already on at first paint | — | per d7 (plain static portrait recommended, or hidden) | a plain portrait, or nothing |
+| Faraday already on at first paint | not a failure — the zero-distraction mode | plate renders nothing (`display:none`, no reserved box); no arm, no decode, no play attempt | nothing — prose reads normally |
 | Tab hidden mid-sequence | rAF paused | clock pauses; resumes on return | sequence continues where it stopped |
 | Theme flip mid-sequence | — | MutationObserver re-renders backdrop/frame styles | plate restyles live |
 | Anchor text edited in prose *(wiring, deferred d2)* | prefix no longer matches | plate silently absent + dev-mode warn (§3.6) | nothing |
@@ -290,7 +288,7 @@ The author decides placement after reviewing the finished illustration on the de
 ("first let's do the illustration, then we decide where to put them"). Everything below
 is the ready-to-go spec for that moment — kept current so wiring is a ~10-minute task —
 and none of it is built in v1. Decided at the same time: the bot pick (fixed Robot2 vs a
-per-visit seeded pick across 1–8, both canon-valid per §1) and the Faraday fork (d7).
+per-visit seeded pick across 1–8, both canon-valid per §1).
 Layout is already decided (gate d6): the plate sits **after its paragraph, centred in
 the text column**. Wiring-step detail from the delta review: at the narrow measure
 setting (`--measure: 32rem` = 512 px) the 520 px plate fills the column edge-to-edge —
@@ -354,7 +352,8 @@ No test harness exists in `web/` (no vitest; scripts are dev/build/lint only), s
    zero layout shift (pre-play nothing animates; extras fade in once at `seedReady`);
    play starts only at the play level and post-decode; one-shot (scroll away and back
    after settle — no replay); scroll-out pause/resume mid-sequence; reduce-motion →
-   settled static; Faraday toggle per d7; decode-block test (devtools: block **one**
+   settled static; Faraday toggle → plate disappears entirely (no box, prose reflows);
+   decode-block test (devtools: block **one**
    sequence frame → plate stays a static portrait, exactly one warn — one frame
    suffices because the gate is all-six; block the `original` frame → plate block
    hides). Plus the three edge passes the delta review added:
@@ -395,7 +394,7 @@ ranges; frame paths resolve) stay documented here for whenever the repo adopts o
   settle).
 - Sound.
 
-## 6. Decisions — gate round 1 resolved by the author (2026-12-22); one new fork
+## 6. Decisions — all resolved by the author (rounds 1–2, 2026-12-22)
 
 1. **uc1 — resolved (canon):** all Robot 1–8 sets are c41n3 — variations of how it *can*
    look, not necessarily how it looks; each reader can imagine it as they want.
@@ -411,12 +410,14 @@ ranges; frame paths resolve) stay documented here for whenever the repo adopts o
    sequence plays one-shot when scrolled into view. Replaces the from-nothing reveal
    and the 4 px-edge alternative. Specified in §3.3.
 
-Open at the re-presented gate:
+8. **d7 — resolved (author ruling, round 2):** Faraday shows **nothing** — it is the
+   Kindle-like zero-distraction reading mode, and that is absolute for every
+   illustration and effect. The plan's plain-static-portrait recommendation is
+   rejected; the plate is `display:none` in Faraday, no box reserved. The invariant is
+   a standing rule, not a per-feature decision — written into `web/README.md` and
+   `design/website-plan.md` so it is never gated again. Spec in §3.4.
 
-8. **d7 — Faraday under the static-presence model** (fork created by d6). Recommended:
-   plain static portrait, never plays (Faraday-renders-plain precedent, #39).
-   Alternative: hidden entirely (old feed behaviour). Binds at wiring time (d2); does
-   not block the v1 build.
+The gate is closed: zero open decisions.
 
 ---
 
@@ -457,6 +458,7 @@ Open at the re-presented gate:
 | 31 | Eng+Design-delta | Seed-dependent extras mount at opacity 0 behind a `seedReady` flag, fade in ~120 ms; spec states only the `original` img is immediate | Mechanical | 1, 5 | Both voices flagged the post-hydration pop-in (bare card → dressed card snap on slow devices); the fade is one state flag; the alternative (server-render extras on a deterministic seed, reroll at mount) would visibly jump the torn-edge shape | Accept the snap; deterministic-seed SSR + reroll |
 | 32 | Design-delta | All continuous layers (crinkle, breathing, grain boil, leak bloom, dust) are play-gated as well as motion-gated — pre-play nothing animates | Mechanical | 5, 1 | Sonnet: a crinkling border contradicts the authored pre-play identity ("a motionless photograph on the page"); §2.2's crinkle spec and §3.3's stillness claim conflicted | Crinkle/breathing running pre-play |
 | 33 | Eng-delta | §3.5 gains initial-state gate rows (reduce-motion/Faraday on at first paint) + "any one of the six" decode rule; §4.3 gains three edge passes (in-view-at-load, scroll-past-during-decode, gates-on-at-first-paint) | Mechanical | 1 | Opus delta: the common case (gate already on) is a distinct codepath from the mid-flip under the static-first model; the harness as drafted never exercised the at-load race | Table/harness as drafted |
+| 34 | Gate r2 | d7: Faraday shows **nothing** — author ruling, rejecting the plain-static-portrait recommendation. Faraday is the Kindle-like zero-distraction mode; hiding is absolute for every illustration/effect; the title capital plains only because it *is* prose. Invariant written into `web/README.md` + `design/website-plan.md`; d7 no longer binds at wiring. No re-review needed: the hidden branch is the simpler, already-specced alternative | User decision (standing rule) | 3 | "Faraday Mode ALWAYS shows nothing. It's our kindle-like reading mode with zero distractions… Double down on the documentation to make sure next time you pick this up yourself" | Plain static portrait in Faraday |
 
 ## 8. Review record
 
@@ -642,11 +644,11 @@ chapter — negligible; no unbounded structures (brushes ≤ 18, timeline ≤ 12
 **Implementation tasks (post-gate: T4 deferred with d2, T8 dropped with d5):**
 - [ ] **T1 (P1, CC: ~25min)** — plate.ts — types + seeded draws + timeline + merged flash invariant + brush generation + frameSrc. Verify: dev-page labels match draws across rerolls.
 - [ ] **T2 (P1, CC: ~35min)** — bot-stage.tsx + bot.css — layer stack, rAF clock, canvas brushes (source-atop clip), sizing, a11y, still-list under reduce-motion. Verify: solo rerolls both themes.
-- [ ] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — static presence (full composition at t = 0) + IO arm + preload/decode gate + play-on-view + Faraday/reduce-motion + theme observer + scroll-out pause + `original` onerror hide. Verify: §4.3 scroll harness.
+- [ ] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — static presence (full composition at t = 0) + IO arm + preload/decode gate + play-on-view + Faraday (renders nothing, d7) / reduce-motion (settled static) + theme observer + scroll-out pause + `original` onerror hide. Verify: §4.3 scroll harness.
 - [ ] **T5 (P1, CC: ~25min)** — /dev/bot-trial — draws × themes, seed/bot URL pinning, motion + brush toggles, labels, **scroll-harness section**. Verify: §4.2–4.3.
 - [ ] **T6 (P1, human: ~20min)** — full verification pass of §4 incl. phone check.
 - [ ] **T7 (P2, conditional)** — 1200 px single-bot set if T6's phone check fails.
-- [ ] **T4 (deferred, gate d2 — runs when placement is decided)** — bot-reveals.ts + manuscript.tsx third branch (anchor pasted with U+2019) + d7 Faraday binding + paragraph-maker regression sweep (ch1 feed, ch2 van, ch2 strike, ch2 bot).
+- [ ] **T4 (deferred, gate d2 — runs when placement is decided)** — bot-reveals.ts + manuscript.tsx third branch (anchor pasted with U+2019) + paragraph-maker regression sweep (ch1 feed, ch2 van, ch2 strike, ch2 bot).
 
 **Native findings:** [INFORMATIONAL] (8/10) FrameKey↔disk hand-sync accepted with
 tripwire (above). [INFORMATIONAL] (7/10) plate.ts projected ~300 lines — split brush
@@ -722,3 +724,24 @@ taste forks beyond d7 (already at the gate); no criticals. Audit rows 29–33.
 
 **Gate state after round 1:** uc1, uc2, d2–d6 resolved; **d7 is the only open
 decision**; p1 pending re-presentation.
+
+### Phase 4 — Gate round 2 (author, 2026-12-22) — CLOSED
+
+**Author's answer (d7):** "Faraday Mode ALWAYS shows nothing. It's our kindle-like
+reading mode with zero distractions." The plan's plain-static-portrait recommendation
+is rejected — it misread the title capital's renders-plain behaviour as a category when
+the capital only plains because it is the prose itself. The author also directed the
+documentation be hardened so the invariant is never re-gated.
+
+**Changes applied:** §3.4 d7 resolved (plate renders nothing in Faraday — no box, no
+arm, no decode); §3.5 Faraday row; §3.6 d7 removed from wiring-time decisions; §4.3
+Faraday toggle expectation; §6 item 8 resolved; audit row 34; T3/T4 task lines.
+**Documentation doubled down** (same commit): the absolute Faraday rule written into
+`web/README.md` §Faraday Mode and `design/website-plan.md`, with the title-capital
+carve-out explained as prose-not-ornament; standing memory saved so future plans apply
+it without asking. No re-review: the hidden branch is the simpler, already-specced
+alternative (removes a variant, adds nothing).
+
+**Gate state after round 2: CLOSED — zero open decisions.** Phase 4 complete. The plan
+is hardened and final; next step is `/implement` (T1–T3, T5, T6; T7 conditional; T4
+waits on placement).

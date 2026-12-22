@@ -66,6 +66,16 @@ it, and even there its **colour is bound to the reader's palette** (`--accent`,
 shade-varied), never an off-palette ink — so the one coloured glyph on the page
 always belongs to the palette the reader chose.
 
+**The rule is absolute: Faraday shows nothing but the prose** (author ruling,
+standing). Every illustration, plate, collage, overlay and effect — present or
+future, sprung or statically placed — renders *nothing* in Faraday: no static
+fallback, no "plain version", no placeholder, no reserved space. The text flows
+as if the feature does not exist. This is not a per-feature judgement call; a
+new visual feature inherits it by default and it is never re-opened at a design
+or review gate. The opening capital above is not an exception — it renders
+plain rather than disappearing only because it *is* the prose (the title's
+first letter cannot be removed). Anything that is not the text itself goes.
+
 ## Fork it
 
 Replace `../chapters` with your own Markdown, edit `story.config.ts`, deploy.
