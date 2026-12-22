@@ -11,26 +11,31 @@
  * no crossfades), back to front: chalk card → frames → brush canvas → paper
  * frame → light leaks → sprockets → tooth/grain → dust → flash → vignette.
  *
- * The clock is a clamped wall-clock delta accumulator — acc += min(ts-lastTs,
- * 100) — driving timeline cuts, flash windows, the film-gate stutter and the
- * brush draw-on from ONE time source. The clamp makes hidden-tab resume safe:
- * the first frame back advances plate-time ≤ 100ms, so the sequence continues
- * where it paused and flash onsets can never bunch into one resumed frame.
+ * The sequence LOOPS: the clock is a clamped wall-clock delta accumulator —
+ * acc += min(ts-lastTs, 100) — and plate-time is acc mod loopMs, so cuts,
+ * flash windows, the film-gate stutter and the brush gestures all read one
+ * wrapping time source. The clamp makes hidden-tab resume safe: the first
+ * frame back advances plate-time ≤ 100ms, so the cycle continues where it
+ * paused and flash onsets can never bunch into one resumed frame. Each cycle
+ * ends on the original — also where it begins — so the wrap is seamless.
  *
  * One IntersectionObserver, threshold [0.2, 0.55], NEVER disconnected: 0.2
  * drives the pause/resume gate (data-live), 0.55 is the play-onset level. Play
  * starts at the first moment framesReady (decode resolved, owned by the
  * reveal) AND the ratio is at the play level AT THAT MOMENT — a level check,
- * not a latched first entry — and is latched by a ref so it never replays.
+ * not a latched first entry — latched by a ref; thereafter it loops until
+ * unmount, pausing (not restarting) when scrolled below the live level.
  *
  * Brush clipping reuses the already-decoded original frame on a mask canvas.
  * The composite op is destination-in — source-atop with the operands swapped:
  * the same silhouette clip, but it leaves only the strokes, so the canvas
- * never repaints the original robot over a reveal frame.
+ * never repaints the original robot over a reveal frame. Strokes are transient
+ * painting GESTURES: each draws on fast, holds, then fades to nothing and
+ * re-fires next cycle — the act of painting, not deposited paint.
  *
- * ~2s after settle the non-final frames unmount, dropping the decode-memory
- * peak to a single frame. motion=false (reduce-motion) or settled renders the
- * settled state directly: final variant, completed brushes, nothing animating.
+ * All six frames stay mounted (the loop uses every one). motion=false
+ * (reduce-motion) or settled renders the resting state directly: the original
+ * portrait, no brush gesture, nothing animating.
  */
 
 import { type CSSProperties, useEffect, useMemo, useRef, useState } from "react";
@@ -65,9 +70,9 @@ export type BotStageProps = {
 };
 
 const PLAY_LEVEL = 0.55; // in view enough that the reader is looking at it
-const LIVE_LEVEL = 0.2; //  pause/resume gate for the settled living layers
+const LIVE_LEVEL = 0.2; //  pause/resume gate for the living layers
 const MAX_DELTA = 100; //   hidden-tab resume clamp, ms
-const PRUNE_AFTER = 2000;
+const REST_FRAME: FrameKey = "original"; // the resting / reduce-motion portrait
 
 export function BotStage({
   seed,
@@ -88,10 +93,9 @@ export function BotStage({
 
   const settledStatic = !motion || !!settled;
 
-  const [frame, setFrame] = useState<FrameKey>(settledStatic ? spec.finalFrame : "original");
+  const [frame, setFrame] = useState<FrameKey>(settledStatic ? REST_FRAME : "original");
   const [playing, setPlaying] = useState(settledStatic);
   const [live, setLive] = useState(false);
-  const [pruned, setPruned] = useState(settledStatic);
 
   const stageRef = useRef<HTMLDivElement>(null);
   const joltRef = useRef<HTMLDivElement>(null);
@@ -108,9 +112,7 @@ export function BotStage({
   const accRef = useRef(0);
   const lastTsRef = useRef<number | null>(null);
   const rafRef = useRef<number | null>(null);
-  const tlIdxRef = useRef(0);
-  const settleFiredRef = useRef(false);
-  const pruneTimerRef = useRef<number | null>(null);
+  const curFrameRef = useRef<FrameKey>(settledStatic ? REST_FRAME : "original");
   const maskRef = useRef<HTMLCanvasElement | null>(null);
   const maskImgRef = useRef<HTMLImageElement | null>(null);
   const scratchRef = useRef<HTMLCanvasElement | null>(null);
@@ -118,27 +120,47 @@ export function BotStage({
 
   /* ------------------------------------------------------------ canvas */
 
-  const paint = (acc: number) => {
+  const paint = (time: number) => {
     const cv = canvasRef.current;
     const ctx = cv?.getContext("2d");
     if (!cv || !ctx || !cv.width || !cv.height) return;
-    const { brushes } = specRef.current;
     const w = cv.width;
     const h = cv.height;
     ctx.clearRect(0, 0, w, h);
-    const clipped = brushes.filter((b) => b.clipped);
-    if (clipped.length && maskRef.current && scratchRef.current) {
-      const sctx = scratchRef.current.getContext("2d");
+    // settled / reduce-motion / pre-play (time = Infinity): a clean resting
+    // plate, no painting gesture.
+    if (!Number.isFinite(time)) return;
+    const { brushes, loopMs } = specRef.current;
+    const phase = loopMs > 0 ? time % loopMs : time;
+    // clipped strokes → scratch, mask to the silhouette, then blit
+    const scratch = scratchRef.current;
+    if (maskRef.current && scratch) {
+      const sctx = scratch.getContext("2d");
       if (sctx) {
         sctx.clearRect(0, 0, w, h);
-        for (const b of clipped) drawStroke(sctx, b, progress(b, acc), w, h);
-        sctx.globalCompositeOperation = "destination-in";
-        sctx.drawImage(maskRef.current, 0, 0);
-        sctx.globalCompositeOperation = "source-over";
-        ctx.drawImage(scratchRef.current, 0, 0);
+        let any = false;
+        for (const b of brushes) {
+          if (!b.clipped) continue;
+          const st = strokeState(b, phase, loopMs);
+          if (!st) continue;
+          any = true;
+          drawStroke(sctx, b, st.len, st.alpha, w, h);
+        }
+        if (any) {
+          sctx.globalCompositeOperation = "destination-in";
+          sctx.drawImage(maskRef.current, 0, 0);
+          sctx.globalCompositeOperation = "source-over";
+          ctx.drawImage(scratch, 0, 0);
+        }
       }
     }
-    for (const b of brushes) if (!b.clipped) drawStroke(ctx, b, progress(b, acc), w, h);
+    // free strokes cross the form's edge — drawn straight to the main canvas
+    for (const b of brushes) {
+      if (b.clipped) continue;
+      const st = strokeState(b, phase, loopMs);
+      if (!st) continue;
+      drawStroke(ctx, b, st.len, st.alpha, w, h);
+    }
   };
   const paintRef = useRef(paint);
 
@@ -181,53 +203,41 @@ export function BotStage({
 
   const tick = (acc: number) => {
     const s = specRef.current;
-    // frame cuts
-    const tl = s.timeline;
-    let i = tlIdxRef.current;
-    let next: FrameKey | null = null;
-    while (i < tl.length && tl[i].at <= acc) {
-      next = tl[i].frame;
-      i++;
+    const loopMs = s.loopMs;
+    const phase = loopMs > 0 ? acc % loopMs : acc;
+    // frame cut: the active frame is the last timeline event with at <= phase
+    let next: FrameKey = s.timeline.length ? s.timeline[0].frame : "original";
+    for (const e of s.timeline) {
+      if (e.at <= phase) next = e.frame;
+      else break;
     }
-    if (next !== null) {
-      tlIdxRef.current = i;
+    if (next !== curFrameRef.current) {
+      curFrameRef.current = next;
       setFrame(next);
     }
     // exposure flashes — clock-driven overlay opacity, one time source
     if (flashRef.current) {
       let op = 0;
       for (const f of s.flashes) {
-        if (acc >= f.at && acc <= f.at + f.ms) {
-          const p = (acc - f.at) / f.ms;
+        if (phase >= f.at && phase <= f.at + f.ms) {
+          const p = (phase - f.at) / f.ms;
           op = Math.max(op, f.peak * (p < 0.3 ? p / 0.3 : 1 - (p - 0.3) / 0.7));
         }
       }
       flashRef.current.style.opacity = op ? op.toFixed(3) : "0";
     }
-    // film-gate stutter: a damped vertical jolt at settle, exposing the edge
+    // film-gate stutter: a damped vertical jolt as it settles on the main reveal
     if (joltRef.current) {
       const g = s.film.gate;
       let t = "";
-      if (g && acc >= g.at && acc <= g.at + g.ms) {
-        const p = (acc - g.at) / g.ms;
+      if (g && phase >= g.at && phase <= g.at + g.ms) {
+        const p = (phase - g.at) / g.ms;
         t = `translateY(${(Math.sin(p * Math.PI * 3) * (1 - p) * 4).toFixed(2)}%)`;
       }
       if (joltRef.current.style.transform !== t) joltRef.current.style.transform = t;
     }
-    // brush draw-on — repaint only while a stroke window is active
-    if (s.brushes.some((b) => acc >= b.startAt && acc <= b.startAt + b.drawMs + 120))
-      paintRef.current(acc);
-    // settle
-    if (!settleFiredRef.current && acc >= s.settleAt) {
-      settleFiredRef.current = true;
-      pruneTimerRef.current = window.setTimeout(() => setPruned(true), PRUNE_AFTER);
-    }
-    // everything transient is over ≤1s after settle (brushes) — stop the clock
-    if (acc >= s.settleAt + 1700 && rafRef.current !== null) {
-      paintRef.current(Infinity);
-      cancelAnimationFrame(rafRef.current);
-      rafRef.current = null;
-    }
+    // transient brush gestures — repaint every frame against the wrapping clock
+    paintRef.current(acc);
   };
   const tickRef = useRef(tick);
 
@@ -236,7 +246,7 @@ export function BotStage({
     ensureMaskRef.current();
     accRef.current = 0;
     lastTsRef.current = null;
-    tlIdxRef.current = 0;
+    curFrameRef.current = "original";
     const step = (ts: number) => {
       rafRef.current = requestAnimationFrame(step);
       if (!liveRef.current) {
@@ -314,8 +324,8 @@ export function BotStage({
     if (framesReady) maybePlayRef.current();
   }, [framesReady]);
 
-  // reduce-motion on (at first paint or mid-sequence) / dev jump-to-settle →
-  // settled state directly: final frame, completed brushes, frames pruned.
+  // reduce-motion on (at first paint or mid-sequence) / dev jump-to-rest →
+  // resting state directly: the original portrait, no gesture, nothing animating.
   useEffect(() => {
     if (!settledStatic) return;
     playedRef.current = true;
@@ -325,11 +335,13 @@ export function BotStage({
     }
     if (flashRef.current) flashRef.current.style.opacity = "0";
     if (joltRef.current) joltRef.current.style.transform = "";
-    setFrame(specRef.current.finalFrame);
-    setPlaying(true);
-    setPruned(true);
-    ensureMaskRef.current();
-    paintRef.current(Infinity);
+    curFrameRef.current = REST_FRAME;
+    const showRest = () => {
+      setFrame(REST_FRAME);
+      setPlaying(true);
+    };
+    showRest();
+    paintRef.current(Infinity); // clean resting plate — clears any brush gesture
   }, [settledStatic, seed, bot]);
 
   // size the canvases to the box (device pixels), rebuild the mask, repaint at
@@ -349,7 +361,10 @@ export function BotStage({
       sc.height = h;
       scratchRef.current = sc;
       buildMask();
-      paintRef.current(gatesRef.current.settledStatic ? Infinity : accRef.current);
+      // live loop → current phase; settled or not-yet-played → clean plate
+      paintRef.current(
+        playedRef.current && !gatesRef.current.settledStatic ? accRef.current : Infinity,
+      );
     };
     size();
     if (!("ResizeObserver" in window)) return;
@@ -358,11 +373,10 @@ export function BotStage({
     return () => ro.disconnect();
   }, []);
 
-  // unmount: cancel the clock + prune timer
+  // unmount: cancel the clock
   useEffect(
     () => () => {
       if (rafRef.current !== null) cancelAnimationFrame(rafRef.current);
-      if (pruneTimerRef.current !== null) clearTimeout(pruneTimerRef.current);
     },
     [],
   );
@@ -370,10 +384,10 @@ export function BotStage({
   /* ------------------------------------------------------------ render */
 
   // pre-arm only the original is mounted (the static portrait — fetching the
-  // other five is the reveal's arm step); post-decode all six; post-prune (or
-  // settled static) just the final frame.
-  const keys: readonly FrameKey[] = pruned
-    ? [spec.finalFrame]
+  // other five is the reveal's arm step); once decoded all six stay mounted
+  // (the loop uses every frame); the resting state shows just the original.
+  const keys: readonly FrameKey[] = settledStatic
+    ? [REST_FRAME]
     : framesReady
       ? FRAME_KEYS
       : ["original"];
@@ -504,19 +518,34 @@ export function BotStage({
 
 /* --------------------------------------------------------------- strokes */
 
-const progress = (b: BrushStroke, acc: number) =>
-  Math.min(1, Math.max(0, (acc - b.startAt) / b.drawMs));
+/** per-stroke state at the current looped phase: the draw-on fraction (length)
+ *  and the opacity of the gesture, or null when the stroke isn't active this
+ *  cycle. The life of a gesture is draw on → hold → fade to nothing. */
+const strokeState = (
+  b: BrushStroke,
+  phase: number,
+  loopMs: number,
+): { len: number; alpha: number } | null => {
+  const life = b.drawMs + b.holdMs + b.fadeMs;
+  let local = loopMs > 0 ? (phase - b.startAt) % loopMs : phase - b.startAt;
+  if (local < 0) local += loopMs > 0 ? loopMs : 0;
+  if (local < 0 || local >= life) return null;
+  if (local < b.drawMs) return { len: local / b.drawMs, alpha: 1 };
+  if (local < b.drawMs + b.holdMs) return { len: 1, alpha: 1 };
+  return { len: 1, alpha: Math.max(0, 1 - (local - b.drawMs - b.holdMs) / b.fadeMs) };
+};
 
-/** progressive polyline draw-on; two overlapping passes offset ~1px for the
- *  impasto feel (plan §2.2 pinned geometry). */
+/** progressive polyline draw-on at opacity `alpha`; two overlapping passes
+ *  offset ~1px for the impasto feel (plan §2.2 pinned geometry). */
 function drawStroke(
   ctx: CanvasRenderingContext2D,
   b: BrushStroke,
   t: number,
+  alpha: number,
   w: number,
   h: number,
 ) {
-  if (t <= 0 || b.pts.length < 2) return;
+  if (t <= 0 || alpha <= 0 || b.pts.length < 2) return;
   const upTo = Math.max(2, Math.round(b.pts.length * t));
   const lw = Math.max(1, b.width * w);
   const off = Math.max(1, w * 0.0022);
@@ -527,8 +556,8 @@ function drawStroke(
   ctx.lineCap = "round";
   ctx.lineJoin = "round";
   ctx.strokeStyle = b.color;
-  for (const [dx, dy, alpha, scale] of passes) {
-    ctx.globalAlpha = alpha;
+  for (const [dx, dy, a, scale] of passes) {
+    ctx.globalAlpha = a * alpha;
     ctx.lineWidth = lw * scale;
     ctx.beginPath();
     ctx.moveTo(b.pts[0][0] * w + dx, b.pts[0][1] * h + dy);

@@ -27,12 +27,12 @@
   margin: 2.6em auto;
   pointer-events: none;
 }
-/* 520px cap, inset breathing room at narrow measures, 70vh guard for short
- * viewports (height drives width down through the 3:4 ratio — this also keeps
- * the whole plate visible at once, so the play-level ratio is reachable). */
+/* Sized by the text column alone: the enclosing prose width, with a 520px cap
+ * and a little inset at narrow measures. Deliberately NOT clamped to viewport
+ * height — a short window never shrinks it; the column width is enough. */
 .bot-box {
   position: relative;
-  width: min(100% - 16px, 520px, calc(70vh * 0.75));
+  width: min(100% - 16px, 520px);
   aspect-ratio: 3 / 4;
   margin-inline: auto;
 }

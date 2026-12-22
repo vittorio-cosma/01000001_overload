@@ -12,6 +12,8 @@ import { inlinePlatesFor } from "@/lib/scenes/inline";
 import { floatingPlatesFor } from "@/lib/scenes/floating";
 import { feedRevealsFor } from "@/lib/scenes/reveals";
 import { strikesFor } from "@/lib/scenes/strikes";
+import { botPlateFor } from "@/lib/scenes/bots";
+import { BotReveal } from "@/components/scenes/bot/bot-reveal";
 
 export function generateStaticParams() {
   return getChapterSlugs().map((slug) => ({ slug }));
@@ -58,6 +60,7 @@ export default async function ChapterPage({
   if (!loaded) notFound();
 
   const { chapter, body, prev, next } = loaded;
+  const botPlate = botPlateFor(slug);
   // Plain, serialisable nav data for the client chrome (Contents sheet + dock).
   const chapters = getChapters().map((c) => ({
     slug: c.slug,
@@ -95,6 +98,9 @@ export default async function ChapterPage({
             strikes={strikesFor(slug)}
             slug={slug}
           />
+          {botPlate && (
+            <BotReveal slug={slug} revealKey={botPlate.revealKey} bot={botPlate.bot} />
+          )}
         </article>
         <PseudocodeMotion slug={slug} />
       </main>

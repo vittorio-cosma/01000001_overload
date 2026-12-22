@@ -100,16 +100,18 @@ export default function BotTrialPage() {
     >
       <h1 style={{ fontSize: 22, margin: "0 0 6px" }}>Bot plate — random draws</h1>
       <p style={{ margin: "0 0 16px", color: "#555", maxWidth: 780, fontSize: 14, lineHeight: 1.55 }}>
-        The ch2 abduction portrait: <strong>c41n3</strong> as a one-shot sequence of six still
+        The ch2 abduction portrait: <strong>c41n3</strong> as a looping sequence of six still
         frames — original, an illumination flicker with exposure flashes, over-glitch bridges
-        into the three reveal variants in a seeded order, settling on the last — on a chalk-white
-        paper card dressed with seeded film garnish (torn paper frame + tape, 35mm grain, light
-        leaks, sprockets, dust, a film-gate stutter) and the always-on cubist brushstrokes that
-        draw on across the whole sequence. Every draw below is labelled with exactly what the
-        seed drew. Cells play when scrolled into view (play level 0.55) with frames predecoded.
-        Toggle <strong>motion off</strong> for the reduce-motion fallback (settled static,
-        nothing animates); <strong>jump to settle</strong> shows every cell&apos;s end state;{" "}
-        <strong>brushes off</strong> is the dev kill-switch for the signature layer. Pin a draw
+        into the three reveal variants in a seeded order, a settle on the main reveal, then a
+        hold on the original, one more glitch to an alternative, and a settle back on the original
+        before it repeats — on a chalk-white paper card dressed with seeded film garnish (torn
+        paper frame + tape, 35mm grain, light leaks, sprockets, dust, a film-gate stutter) and
+        transient cubist brush gestures that paint on fast and lift away. Every draw below is
+        labelled with exactly what the seed drew. Cells play when scrolled into view (play level
+        0.55) with frames predecoded. Toggle <strong>motion off</strong> for the reduce-motion
+        fallback (static original portrait, nothing animates); <strong>jump to rest</strong> shows
+        that resting state; <strong>brushes off</strong> is the dev kill-switch for the signature
+        layer. Pin a draw
         with its <em>pin</em> link to reproduce it (<code>?seed=&amp;bot=</code> — same pinned
         seed on refresh must render the identical composition). The{" "}
         <a href="#plate">scroll harness</a> below exercises the real presence machine.
@@ -126,7 +128,7 @@ export default function BotTrialPage() {
         </label>
         <label style={{ fontSize: 13, userSelect: "none" }}>
           <input type="checkbox" checked={settled} onChange={(e) => setSettled(e.target.checked)} />{" "}
-          jump to settle
+          jump to rest
         </label>
         <label style={{ fontSize: 13, userSelect: "none" }}>
           bot{" "}
@@ -206,7 +208,7 @@ export default function BotTrialPage() {
               </span>
               <span style={{ color: "#bbb" }}>·</span>
               <span>
-                settles <code style={{ color: "#555" }}>{(spec.settleAt / 1000).toFixed(1)}s</code>
+                loop <code style={{ color: "#555" }}>{(spec.loopMs / 1000).toFixed(1)}s</code>
               </span>
               <span style={{ color: "#bbb" }}>·</span>
               <a href={`?seed=${seed}&bot=${bot}`} style={{ color: "#777" }}>
@@ -277,8 +279,8 @@ export default function BotTrialPage() {
           One <code>BotReveal</code> sits below ~2 viewports of filler. Checks (plan §4.3): the
           box is present from first paint and nothing below it ever shifts; the sequence starts
           only once the plate is well in view (level 0.55) <em>and</em> decode has resolved;
-          scrolled out mid-sequence it pauses, back in it resumes; after settle, scrolling away
-          and back never replays it; with OS reduce-motion on it renders the settled static
+          scrolled out it pauses where it stands and resumes on return (it loops — it never
+          restarts from the top); with OS reduce-motion on it renders the static original
           portrait and nothing animates; Faraday removes it entirely — no box, the filler
           reflows. Deep-link <a href="#plate">#plate</a> for the in-view-at-load pass; throttle
           the network to catch scroll-past-during-decode; block one sequence frame in devtools →

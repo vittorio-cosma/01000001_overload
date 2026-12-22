@@ -1,11 +1,14 @@
 /**
  * BOT PLATES — the per-seed draw, in one place.
  *
- * The ch2 c41n3 portrait: a one-shot sequence of six still frames (original →
- * illumination flicker → over-glitch reveals → settle on a seeded variant) plus
- * procedural film/paper layers and cubist brushstrokes. Everything random is a
- * pure function of (seed, bot) — the stage renders exactly what this describes,
- * and the dev trial captions label exactly what the stage renders.
+ * The ch2 c41n3 portrait: a LOOPING sequence of six still frames (original →
+ * illumination flicker → over-glitch reveals → settle on the main reveal →
+ * hold on the original → glitch to one alternative → brief over-glitch →
+ * settle back on the original → repeat) plus procedural film/paper layers and
+ * cubist brushstrokes
+ * that paint on fast and lift away (a gesture, not deposited paint). Everything
+ * random is a pure function of (seed, bot) — the stage renders exactly what
+ * this describes, and the dev trial captions label exactly what it renders.
  *
  * Canon: all eight Robot sets are c41n3 — variations of how it can look, not a
  * fixed appearance. The engine is bot-agnostic; the wired pick is presentation.
@@ -49,15 +52,18 @@ export type FilmSpec = {
 };
 
 export type BrushStroke = {
-  /** sampled polyline, normalised 0..1 in plate space */
+  /** a short straight or curved (near-circular) polyline, 0..1 in plate space */
   pts: [number, number][];
   /** stroke width as a fraction of plate width (1.5–6%) */
   width: number;
   color: string;
   /** ~75% clip to the robot silhouette; the rest cross the form's edge */
   clipped: boolean;
+  /** a transient painting gesture within each loop: draw on → hold → fade away */
   startAt: number;
   drawMs: number;
+  holdMs: number;
+  fadeMs: number;
 };
 
 export type BotPlateSpec = {
@@ -70,8 +76,9 @@ export type BotPlateSpec = {
   film: FilmSpec;
   brushes: BrushStroke[];
   accent: string; // the one muted accent this draw leans on
-  settleAt: number; // ms — when B8 lands
-  finalFrame: RevealKey;
+  settleAt: number; // ms — when the sequence first settles on the main reveal
+  loopMs: number; //   ms — full cycle length; the clock wraps here and repeats
+  finalFrame: RevealKey; // the reveal the cascade settles on (order[2])
 };
 
 export const FRAME_KEYS: readonly FrameKey[] = [
@@ -105,6 +112,8 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
 
   // seeded permutation of the three reveal variants — every visit a new order.
   const order = shuffle(ord, ["1", "2", "3"] as RevealKey[]) as [RevealKey, RevealKey, RevealKey];
+  // the one alternative shown in the loop's second act (any of the three).
+  const detour = pick(ord, ["1", "2", "3"] as RevealKey[]);
 
   // beat durations (§2.1 of the plan), drawn up front so the timeline can be
   // rebuilt without the flicker if the merged flash pass drops it.
@@ -118,9 +127,16 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
   const b5 = between(tl, 900, 1600); //  reveal A
   const b6 = between(tl, 100, 200); //   over-glitch bridge
   const b7 = between(tl, 180, 350); //   reveal B — very briefly, per the brief
+  // second act + loop tail: settle on the main reveal, hold the original, glitch
+  // to one alternative for longer, settle back on the original, then repeat.
+  const b8 = between(tl, 900, 1500); //  settle on the main reveal, held a beat
+  const b9 = between(tl, 100, 220); //   a brief blink of original before the next glitch
+  const b10 = between(tl, 100, 220); //  glitch again
+  const b11 = between(tl, 2200, 3200); // the alternative — held a good while
+  const b12 = between(tl, 1600, 2400); // settle on the original again (loop seam)
 
   const build = (withFlicker: boolean) => {
-    const segs: { frame: FrameKey; ms: number }[] = [
+    const segs: { frame: FrameKey; ms: number; settle?: boolean }[] = [
       { frame: "original", ms: b1 },
       { frame: "illumination", ms: b2 },
       { frame: "original", ms: b3 },
@@ -132,16 +148,24 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
       { frame: order[0], ms: b5 },
       { frame: "over", ms: b6 },
       { frame: order[1], ms: b7 },
+      { frame: order[2], ms: b8, settle: true }, // the dramatic settle on the main reveal
+      { frame: "original", ms: b9 }, //            hold on the main one
+      { frame: "over", ms: b10 }, //               glitch again
+      { frame: detour, ms: b11 }, //               one of the three alternatives, longer
+      { frame: "over", ms: b11 / 3 }, //           over-glitch, exactly a third of the variant above
+      { frame: "original", ms: b12 }, //           settle on the main one again (seam)
     );
     const timeline: TimelineEvent[] = [];
     let t = 0;
+    let settleAt = 0;
     for (const s of segs) {
       timeline.push({ at: Math.round(t), frame: s.frame });
+      if (s.settle) settleAt = Math.round(t);
       t += s.ms;
     }
-    const settleAt = Math.round(t);
-    timeline.push({ at: settleAt, frame: order[2] });
-    return { timeline, settleAt, flickerAt: Math.round(b1 + b2 + b3) };
+    // the final original seg holds until loopMs, then the clock wraps to t = 0
+    // (also original) — a seamless return to the top of the cycle.
+    return { timeline, settleAt, loopMs: Math.round(t), flickerAt: Math.round(b1 + b2 + b3) };
   };
 
   // exposure flashes: 1–3 analogue blips around the B2/B3 light swap.
@@ -158,7 +182,7 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
 
   // film extras need settleAt for the gate stutter; take the with-flicker build
   // first, re-build below if the merged pass drops the flicker.
-  let { timeline, settleAt, flickerAt } = build(wantFlicker);
+  let { timeline, settleAt, loopMs, flickerAt } = build(wantFlicker);
 
   const fm = mulberry32(subSeed(seed, "bot-film"));
   const grainOpacity = f1(between(fm, 0.16, 0.3));
@@ -212,6 +236,7 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
     const rebuilt = build(flicker);
     timeline = rebuilt.timeline;
     settleAt = rebuilt.settleAt;
+    loopMs = rebuilt.loopMs;
     flickerAt = rebuilt.flickerAt;
     if (gate) gate = { at: Math.round(settleAt + gateDelay), ms: gateMs };
   }
@@ -230,10 +255,13 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
     };
   }
 
-  // cubist brushstrokes — the plate's signature, always on (uc2).
+  // cubist brushstrokes — the plate's signature, always on (uc2). The gestures
+  // fire on the timeline's transition onsets (every cut away from original: the
+  // illumination blips, the over-glitch bridges, the reveals, the detour).
+  const transitions = timeline.filter((e) => e.frame !== "original").map((e) => e.at);
   const br = mulberry32(subSeed(seed, "bot-brush"));
   const accent = pick(br, BRUSH_ACCENTS);
-  const brushes = makeBrushes(br, accent, settleAt);
+  const brushes = makeBrushes(br, accent, transitions);
 
   return {
     bot,
@@ -246,6 +274,7 @@ export function describeBotPlate(seed: number, bot: number): BotPlateSpec {
     brushes,
     accent,
     settleAt,
+    loopMs,
     finalFrame: order[2],
   };
 }
@@ -309,73 +338,62 @@ function tapeTabs(rng: Rng): TapeTab[] {
   }));
 }
 
-/** Catmull-Rom sample through gently wandering control points. */
-function sampleCurve(ctrl: [number, number][], per = 7): [number, number][] {
-  const out: [number, number][] = [];
-  for (let i = 0; i < ctrl.length - 1; i++) {
-    const p0 = ctrl[Math.max(0, i - 1)];
-    const p1 = ctrl[i];
-    const p2 = ctrl[i + 1];
-    const p3 = ctrl[Math.min(ctrl.length - 1, i + 2)];
-    for (let j = 0; j < per; j++) {
-      const t = j / per;
-      const t2 = t * t;
-      const t3 = t2 * t;
-      out.push([
-        0.5 *
-          (2 * p1[0] +
-            (-p0[0] + p2[0]) * t +
-            (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 +
-            (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3),
-        0.5 *
-          (2 * p1[1] +
-            (-p0[1] + p2[1]) * t +
-            (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 +
-            (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3),
-      ]);
-    }
-  }
-  out.push(ctrl[ctrl.length - 1]);
-  return out;
-}
-
-/** 8–18 directional strokes, early blocking-in feel: 3–5 control points, length
- *  15–45% of plate width, width 1.5–6%, diagonal-biased angles, ~75% clipped to
- *  the silhouette. They accumulate across the whole sequence and complete no
- *  later than 1 s after settle. */
-function makeBrushes(rng: Rng, accent: string, settleAt: number): BrushStroke[] {
+/** 8–18 strokes, half straight and half curved (seeded 50/50). A straight one
+ *  is a short line swept from a start point along an angle, with a faint
+ *  perpendicular wobble; a curved one is an arc swept about a centre, radius a
+ *  fraction of plate width, up to nearly a full turn. ~75% clipped to the
+ *  silhouette. Each is a transient gesture — it paints on fast, holds a beat,
+ *  then lifts away, and re-fires every loop. The gestures are NOT spread across
+ *  the cycle: each fires ON a transition onset (a glitch/reveal cut), with a
+ *  little jitter, so they land where the image is already transforming. */
+function makeBrushes(rng: Rng, accent: string, transitions: number[]): BrushStroke[] {
+  const clamp = (v: number) => Math.min(0.99, Math.max(0.01, v));
   const count = int(rng, 8, 18);
   const strokes: BrushStroke[] = [];
   for (let i = 0; i < count; i++) {
     const clipped = chance(rng, 0.75);
-    const len = between(rng, 0.15, 0.45);
-    const k = int(rng, 3, 5);
-    // diagonal-biased: 20–70° off horizontal, either slope.
-    const dir =
-      ((chance(rng, 0.5) ? 1 : -1) * between(rng, 20, 70) * Math.PI) / 180 +
-      (chance(rng, 0.5) ? Math.PI : 0);
-    const sx = clipped ? between(rng, 0.22, 0.78) : between(rng, 0.06, 0.94);
-    const sy = clipped ? between(rng, 0.16, 0.84) : between(rng, 0.06, 0.94);
-    const ctrl: [number, number][] = [[sx, sy]];
-    let a = dir;
-    for (let j = 1; j < k; j++) {
-      a += between(rng, -0.26, 0.26); // gentle wander, stays directional
-      const step = len / (k - 1);
-      const [px, py] = ctrl[j - 1];
-      ctrl.push([px + Math.cos(a) * step, py + (Math.sin(a) * step * 4) / 3]); // 3:4 space
+    const pts: [number, number][] = [];
+    if (chance(rng, 0.5)) {
+      // straight: a short line from a start point, faint off-axis wobble.
+      const len = between(rng, 0.08, 0.3);
+      const ang = between(rng, 0, Math.PI * 2);
+      const dx = Math.cos(ang);
+      const dy = Math.sin(ang);
+      const sx = clipped ? between(rng, 0.25, 0.75) : between(rng, 0.1, 0.9);
+      const sy = clipped ? between(rng, 0.22, 0.78) : between(rng, 0.1, 0.9);
+      const N = 8;
+      for (let j = 0; j < N; j++) {
+        const t = j / (N - 1);
+        const w = between(rng, -0.012, 0.012); // perpendicular jitter
+        pts.push([clamp(sx + dx * len * t - dy * w), clamp(sy + dy * len * t + dx * w)]);
+      }
+    } else {
+      // curved: an arc swept about a centre, up to nearly a full circle.
+      const r = between(rng, 0.05, 0.17); // arc radius, fraction of plate width
+      const cx = clipped ? between(rng, 0.3, 0.7) : between(rng, 0.16, 0.84);
+      const cy = clipped ? between(rng, 0.26, 0.74) : between(rng, 0.14, 0.86);
+      const a0 = between(rng, 0, Math.PI * 2);
+      const sweep = (chance(rng, 0.5) ? 1 : -1) * between(rng, Math.PI * 0.9, Math.PI * 1.9);
+      const N = 20;
+      for (let j = 0; j < N; j++) {
+        const a = a0 + sweep * (j / (N - 1));
+        const rr = r * (1 + between(rng, -0.08, 0.08)); // faint wobble off-circle
+        pts.push([clamp(cx + Math.cos(a) * rr), clamp(cy + (Math.sin(a) * rr * 4) / 3)]); // 3:4
+      }
     }
-    const startAt = between(rng, 250, settleAt + 500);
-    const drawMs = between(rng, 350, 900);
+    // fire on a transition onset (jittered a touch early → it's painting as the
+    // cut lands); fall back to t = 0 if the timeline somehow has no transition.
+    const anchor = transitions.length ? pick(rng, transitions) : 0;
+    const startAt = Math.max(0, Math.round(anchor + between(rng, -80, 60)));
     strokes.push({
-      pts: sampleCurve(ctrl).map(([x, y]) => [
-        Math.min(0.99, Math.max(0.01, x)),
-        Math.min(0.99, Math.max(0.01, y)),
-      ]),
+      pts,
       width: f1(between(rng, 1.5, 6)) / 100,
       color: chance(rng, 0.2) ? accent : pick(rng, BRUSH_BASE),
       clipped,
-      startAt: Math.round(Math.min(startAt, settleAt + 1000 - drawMs)),
-      drawMs: Math.round(drawMs),
+      startAt,
+      drawMs: Math.round(between(rng, 120, 320)),
+      holdMs: Math.round(between(rng, 80, 240)),
+      fadeMs: Math.round(between(rng, 180, 420)),
     });
   }
   return strokes;
