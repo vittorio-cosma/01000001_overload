@@ -642,10 +642,10 @@ chapter — negligible; no unbounded structures (brushes ≤ 18, timeline ≤ 12
 (single feature, dependency-chained: plate.ts → stage → reveal → wiring → dev page).
 
 **Implementation tasks (post-gate: T4 deferred with d2, T8 dropped with d5):**
-- [ ] **T1 (P1, CC: ~25min)** — plate.ts — types + seeded draws + timeline + merged flash invariant + brush generation + frameSrc. Verify: dev-page labels match draws across rerolls.
-- [ ] **T2 (P1, CC: ~35min)** — bot-stage.tsx + bot.css — layer stack, rAF clock, canvas brushes (source-atop clip), sizing, a11y, still-list under reduce-motion. Verify: solo rerolls both themes.
-- [ ] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — static presence (full composition at t = 0) + IO arm + preload/decode gate + play-on-view + Faraday (renders nothing, d7) / reduce-motion (settled static) + theme observer + scroll-out pause + `original` onerror hide. Verify: §4.3 scroll harness.
-- [ ] **T5 (P1, CC: ~25min)** — /dev/bot-trial — draws × themes, seed/bot URL pinning, motion + brush toggles, labels, **scroll-harness section**. Verify: §4.2–4.3.
+- [x] **T1 (P1, CC: ~25min)** — plate.ts — types + seeded draws + timeline + merged flash invariant + brush generation + frameSrc. Verify: dev-page labels match draws across rerolls.
+- [x] **T2 (P1, CC: ~35min)** — bot-stage.tsx + bot.css — layer stack, rAF clock, canvas brushes (source-atop clip), sizing, a11y, still-list under reduce-motion. Verify: solo rerolls both themes.
+- [x] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — static presence (full composition at t = 0) + IO arm + preload/decode gate + play-on-view + Faraday (renders nothing, d7) / reduce-motion (settled static) + theme observer + scroll-out pause + `original` onerror hide. Verify: §4.3 scroll harness.
+- [x] **T5 (P1, CC: ~25min)** — /dev/bot-trial — draws × themes, seed/bot URL pinning, motion + brush toggles, labels, **scroll-harness section**. Verify: §4.2–4.3.
 - [ ] **T6 (P1, human: ~20min)** — full verification pass of §4 incl. phone check.
 - [ ] **T7 (P2, conditional)** — 1200 px single-bot set if T6's phone check fails.
 - [ ] **T4 (deferred, gate d2 — runs when placement is decided)** — bot-reveals.ts + manuscript.tsx third branch (anchor pasted with U+2019) + paragraph-maker regression sweep (ch1 feed, ch2 van, ch2 strike, ch2 bot).
