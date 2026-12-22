@@ -1,15 +1,22 @@
 # Bot plate — c41n3 abduction portrait (chapter 2)
 
 *Plan drafted 2026-12-21 on branch `feat/web-bot-plate-frames` (frames already committed: `7df13b7`).
-Status: under `/autoplan` review. Producer model: claude-fable-5.*
+Status: gate round 1 answered 2026-12-22 — all seven decisions resolved by the author;
+changes applied below; delta re-review (Design + Eng, cross-model) recorded in §8.
+Producer model: claude-fable-5.*
 
 ## 1. What this is
 
 A second image-backed illustration medium for the reader site, sibling to the feed plate:
 a one-shot, seed-randomised portrait of the white Workbot **c41n3** that plays as chapter 2's
 abduction freezes time. The engine is bot-agnostic (8 bots × 6 variants already in
-`web/public/bots/`); chapter 2 pins **Robot2** (working assumption: Robot2 is c41n3 — the
-author's brief names `Robot2_*` throughout; confirm at the gate).
+`web/public/bots/`).
+
+**Canon (author, gate 2026-12-22):** all eight Robot sets are c41n3 — different
+variations of it: how it *can* look, not necessarily how it looks. Each reader can
+imagine it as they want; no single set is "the" c41n3. The build uses **Robot2** as the
+working set; whether the wired plate pins one bot or seeds the pick per visit across
+1–8 (both canon-valid) is decided together with placement (deferred — §3.6).
 
 The plate dramatises `chapters/01000002-meteorite-strike.md:251` — "His thoughts spiral
 toward the bot's internals … time distorts." It is **not** a video; it is a composed
@@ -88,19 +95,22 @@ web/components/scenes/bot/
                   BrushStroke) + describeBotPlate(seed, bot) — pure, seeded —
                   + frame paths, timeline, flashes, extras draws, brush generation
   bot-stage.tsx   compositor: stacked <img> frames + layers + rAF clock + brush canvas
-  bot-reveal.tsx  one-shot scroll reveal: arm → preload/decode → open → play → settle
+  bot-reveal.tsx  static-presence + one-shot play machine: static portrait → arm →
+                  decode → play → settle (§3.3)
   bot.css         all layer styles (own file; nothing added to feed.css)
-web/lib/scenes/
-  bot-reveals.ts  placements per chapter slug (mirrors reveals.ts shape)
 web/app/dev/
-  bot-trial/page.tsx  dev gallery
-web/components/manuscript.tsx  (edit) third reveal branch in the paragraph maker
+  bot-trial/page.tsx  dev gallery + scroll harness
 ```
 
-7 touched files (6 new + 1 edit; types live in `plate.ts` — they'd serve only two
-consumers, so a separate types module would be a shallow file). No new dependencies; no
-GSAP; no next/image; no canvas library — same CSS + React state + canvas-with-rAF stack
-as the feed plate.
+Deferred with placement (gate d2): `web/lib/scenes/bot-reveals.ts` and the
+`manuscript.tsx` third branch — fully specified in §3.6, built when the author decides
+where the plate goes.
+
+**5 touched files, all new — zero edits to shared code** (the one shared-codepath edit,
+`manuscript.tsx`, moved into the deferred wiring step). Types live in `plate.ts` —
+they'd serve only two consumers, so a separate types module would be a shallow file. No
+new dependencies; no GSAP; no next/image; no canvas library — same CSS + React state +
+canvas-with-rAF stack as the feed plate.
 
 ### 3.1 Seeding
 
@@ -154,9 +164,9 @@ export const frameSrc = (bot: number, f: FrameKey) => `/bots/Robot${bot}_${f}.we
   from where it paused and flash onsets can never bunch into one resumed frame — the
   draw-time merged invariant (§2.1) holds at render time too. Flashes are clock-driven
   overlay opacity — a single time source, never parallel CSS animations that could
-  drift from the frame cuts. The clock starts when the open transition completes
-  (~480 ms ease-out) — B1's hold begins on a fully revealed plate, so the reader's
-  first sight is the still `original` portrait, not a half-open cut.
+  drift from the frame cuts. The clock starts when play begins (§3.3): the pre-play
+  static portrait *is* the `original` frame, so B1's hold reads as a continuation of
+  the stillness the reader scrolled up to — the first thing that ever moves is B2's cut.
 - **Sizing:** portrait box `width: min(100%, 520px)` centred, with a `max-height: 70vh`
   guard for short viewports (height drives width down via the 3:4 ratio). Frames are
   exactly 3:4 (1752×2336); `object-fit: contain` as belt-and-braces against any future
@@ -165,9 +175,15 @@ export const frameSrc = (bot: number, f: FrameKey) => `/bots/Robot${bot}_${f}.we
   pause while the plate is outside the viewport and resume on re-entry — identical
   visuals while read, no perpetual animation running behind paragraphs the reader has
   moved on to. **Observer budget: two IOs total, on the proven feed split** — the reveal
-  owns arm + open with one observer (negative-rootMargin pattern, feed-reveal.tsx
-  precedent); the stage owns the `data-live` on-screen gate with its own single observer
-  (feed-stage.tsx precedent, threshold ~0.2). No third observer.
+  owns arming (approach, negative-rootMargin pattern, feed-reveal.tsx precedent); the
+  stage owns one `data-live` observer with a **threshold array `[0.2, 0.55]`** doing
+  double duty from a single callback: ratio ≥ 0.2 drives the pause/resume gate
+  (feed-stage precedent), ratio ≥ 0.55 is the **play-onset level** (§3.3) — high enough
+  that the sequence starts when the reader is looking at the portrait, not while they
+  are still reading the paragraph above it. **The observer is never disconnected;
+  play-start is latched by a ref, not by IO teardown** (the repo's one-shot IOs
+  disconnect on fire, its pause/resume IO never does — this observer is the second kind
+  with a latch, and that exact shape is load-bearing). No third observer.
 - **Brush layer:** one `<canvas>` over the frames. Robot `original` frame drawn once into
   an offscreen canvas; clipped strokes painted with `globalCompositeOperation =
   "source-atop"` (reuses the already-decoded image — no second fetch, no CSS-mask
@@ -178,52 +194,108 @@ export const frameSrc = (bot: number, f: FrameKey) => `/bots/Robot${bot}_${f}.we
   The paper frame's `feTurbulence` fibre filter is **static** (computed once, never
   animated — SVG filter animation is a known Safari cost); the crinkle-on-twos jitter
   comes from a `steps(2)` transform animation on the frame group instead.
-- Continuous layers (grain boil, breathing, leak bloom, paper crinkle) are CSS keyframes
-  gated by `data-motion`, exactly like feed.
+- Continuous layers (grain boil, breathing, leak bloom, paper crinkle, dust drift) are
+  CSS keyframes gated by `data-motion`, exactly like feed — **and by the play state**:
+  pre-play *nothing* animates (the static portrait is genuinely the "motionless
+  photograph" §3.3 claims — a crinkling border or breathing transform would contradict
+  it); they start with play and continue through the living settle.
 
-### 3.3 Reveal (scroll one-shot)
+### 3.3 Presence + play (static-first, per gate d6)
 
-The lifecycle, gates and theme machinery copy `feed-reveal.tsx`: collapsed (no layout)
-→ **arm** → **open** (height/opacity transition) → play → settle → done (never
-re-triggers), with arm + open handled by the reveal's single IntersectionObserver.
+The plate is **statically present in the page** — a centred figure in the text column,
+rendered after its paragraph — not a from-nothing reveal. Its fixed 3:4 box (§3.2
+sizing) is reserved from first paint, so the prose below it never shifts (the feed-style
+height-transition open is gone entirely; d6 deletes a layout shift the old design
+carried by construction). What shows before play is the **full composition at t = 0**:
+the `original` frame on its chalk card with the seeded paper frame, static tooth/grain,
+sprockets if drawn — a motionless photograph on the page. Brushes are absent pre-play;
+their draw-on is part of the sequence.
+
+Lifecycle: `static → arming (preload + decode() all six frames; approach IO, generous
+rootMargin) → ready → playing (clock, one-shot) → settled (living) → pruned (+2 s)`.
+**Play trigger (pinned): a level check, not a latched first-entry** — play starts at
+the first moment when decode has resolved **and** the plate is in view at the play
+level (`data-live` ratio ≥ 0.55, §3.2) *at that moment*. If decode resolves while the
+plate is off-screen or below the level, nothing happens; the sequence starts when the
+plate next crosses the level. Once played, the ref-latch guarantees it never replays.
+(A latched "first entry AND decode, whichever later" would start the one-shot playing
+off-screen when decode resolves after the reader scrolled past — the reader would
+return to a half-finished sequence they never saw begin.)
+
+Decode is gated on **all six frames: any one failing or hanging** leaves the plate as a
+permanent static portrait with one `console.warn` (pid + src) — the illustration
+survives, only the sequence is lost. Honest first-paint contract: only the `original`
+`<img>` on its card is immediate (server-renderable — the bot number is config, not
+seed, so there is no hydration mismatch). The seed-dependent extras (paper frame, tape,
+sprockets) exist only after the client seed draw; to avoid a visible snap on slow
+devices they mount at `opacity: 0` behind a `seedReady` flag and fade in over ~120 ms,
+then sit static until play. If the `original` image itself fails (`onerror`), the whole
+plate block hides (no empty chalk card) with one warn.
+
 **Net-new mechanisms (no repo precedent — these are what verification gates on):** the
-preload + `decode()` gate on all six frames before open, the stacked-`<img>` opacity
+preload + `decode()` gate on all six frames before play, the stacked-`<img>` opacity
 switching for hard cuts, and the canvas `source-atop` silhouette clip. `decode()`
 resolving guarantees the bitmap is ready, so the first opacity flip to a frame cannot
 flash-of-missing; the jank-free claim for the full six-layer stack is verified on the
-dev page per cut (§4.2), Safari included. Theme observed live via the `data-theme` MutationObserver
-pattern. `pid` attribute for debugging, matching feed.
+dev page per cut (§4.2), Safari included. Theme observed live via the `data-theme`
+MutationObserver pattern. `pid` attribute for debugging, matching feed.
 
 Accessibility: the plate block is `aria-hidden="true"` with `alt=""` on every frame —
 it is presentational; the prose immediately around it already describes c41n3 fully, so
 a screen reader hears the author's description once, not a duplicate. The plate is
 non-interactive (no focusable elements, no tab stop).
 
-### 3.4 Gates (motion / Faraday) — recommended behaviour
+### 3.4 Gates (motion / Faraday)
 
-- **Faraday:** plate never arms, prose unaffected (feed + floating precedent; in-world,
-  Faraday blocks the signal).
-- **prefers-reduced-motion:** plate opens directly in the **settled state** — final
-  variant, completed brushes, paper frame, static grain; no sequence, no flashes, no
-  crinkle. The illustration survives; only the flourish is gated (house rule from the
-  HUD work). This diverges from feed (which hides entirely) — flagged as a gate decision.
+- **prefers-reduced-motion (resolved, gate d3):** the plate renders directly in the
+  **settled state** — final variant, completed brushes, paper frame, static grain; no
+  sequence, no flashes, no crinkle. The illustration survives; only the flourish is
+  gated (house rule from the HUD work).
   **Pinned still-list:** under reduce-motion *nothing* animates — no grain boil, no
-  handheld breathing, no paper crinkle, no light-leak bloom, no dust drift, and the
-  reveal opens instantly (no height/opacity transition). The settled portrait is a
-  genuinely static image.
+  handheld breathing, no paper crinkle, no light-leak bloom, no dust drift. A genuinely
+  static image, statically present (d6 removed the open transition, so there is nothing
+  left to instant-open).
+- **Faraday (new fork d7, created by d6):** before d6 the plate "never armed" and was
+  simply absent — valid for a sprung effect (feed precedent: Faraday blocks the signal).
+  d6 makes the plate a statically present illustration — page content, not an effect.
+  Recommended: Faraday shows the **plain static portrait** — `original` frame on the
+  plain card, no film garnish, no brushes, never plays — matching the
+  Faraday-renders-plain precedent of the title capital (#39). Alternative: hide entirely
+  (old feed behaviour). Either is a small branch; it binds at wiring time (d2), so the
+  choice does not block the v1 build — the dev page's Faraday toggle exercises whichever
+  is chosen. Design-voice evidence for the recommendation (globals.css): Faraday's
+  existing split is **overlays/effects hide** (`.scene-plate`, `.float-plate`,
+  `.mstrike-overlay` → `display:none`) while **inline typographic ornament plains**
+  (the title capital `.tinitial` and alert in-world markup render in their simplest
+  legible form). d6 moved the plate from the first category into the second — it now
+  occupies flow between paragraphs like the capital does.
 
 ### 3.5 Failure modes
 
 | Codepath | Failure | Handling | User sees |
 |----------|---------|----------|-----------|
-| Frame fetch/decode | 404 / decode error / timeout | reveal never opens; `console.warn` with pid + src | nothing — prose reads normally |
-| Slow network | decode unfinished at threshold | stays collapsed; opens when ready if still near | plate appears a moment later, or not at all |
+| Static `original` img | 404 / `onerror` | whole plate block hides; `console.warn` with pid + src | nothing — prose reads normally |
+| Sequence frames decode | **any one of the six** 404s / decode-errors / hangs | sequence never plays; `console.warn` with pid + src | a still illustration — the static portrait stays |
+| Slow network | decode unfinished when plate enters view | level check (§3.3): plays only when decode is resolved *and* the plate is at the play level at that moment; never starts off-screen | sequence starts a moment later, on scroll-back, or never (static portrait) |
+| Reduce-motion already on at first paint | not a failure — the common case | renders directly in the settled static state; no decode-gated play attempt | a finished still illustration |
+| Faraday already on at first paint | — | per d7 (plain static portrait recommended, or hidden) | a plain portrait, or nothing |
 | Tab hidden mid-sequence | rAF paused | clock pauses; resumes on return | sequence continues where it stopped |
 | Theme flip mid-sequence | — | MutationObserver re-renders backdrop/frame styles | plate restyles live |
-| Anchor text edited in prose | prefix no longer matches | plate silently absent (existing reveal behaviour) | nothing |
+| Anchor text edited in prose *(wiring, deferred d2)* | prefix no longer matches | plate silently absent + dev-mode warn (§3.6) | nothing |
 | Reduce-motion flips on mid-sequence | media-query listener | jump to settled state | sequence ends early, cleanly |
 
-### 3.6 Chapter 2 wiring
+### 3.6 Chapter 2 wiring — **deferred (gate d2)**
+
+The author decides placement after reviewing the finished illustration on the dev page
+("first let's do the illustration, then we decide where to put them"). Everything below
+is the ready-to-go spec for that moment — kept current so wiring is a ~10-minute task —
+and none of it is built in v1. Decided at the same time: the bot pick (fixed Robot2 vs a
+per-visit seeded pick across 1–8, both canon-valid per §1) and the Faraday fork (d7).
+Layout is already decided (gate d6): the plate sits **after its paragraph, centred in
+the text column**. Wiring-step detail from the delta review: at the narrow measure
+setting (`--measure: 32rem` = 512 px) the 520 px plate fills the column edge-to-edge —
+use `width: min(100% - 16px, 520px)` (or equivalent inset) so the plate keeps the
+breathing room that makes it read as a framed object.
 
 `web/lib/scenes/bot-reveals.ts`:
 
@@ -245,7 +317,7 @@ anchor from the chapter file, never retype it** (the repo's one existing anchor 
 ASCII, so nothing exercises a curly glyph today). In dev mode, warn to console when a
 configured bot placement matches no paragraph — the "silently absent" failure row
 becomes observable the moment an anchor drifts. Alternative: before line 247 ("Towering over him") — portrait first,
-description after. Gate decision. Note the chapter already carries the SVG van plate at
+description after. Decided with placement. Note the chapter already carries the SVG van plate at
 "He calmly moves forward" (line 241) and the tremor strike — three systems, no overlap.
 
 `manuscript.tsx`: add `botRevealsFor(slug)` + a third hit branch in the paragraph maker,
@@ -262,6 +334,12 @@ can be reproduced and shared, plus a brushes on/off toggle (dev-only kill-switch
 most complex layer — the spec's `brushes` array is simply emptied, nothing else changes).
 This page is the primary verification harness.
 
+Because chapter wiring is deferred (d2), the dev page is v1's **only** consumer, so it
+must exercise the presence/play machine, not just the stage: a **scroll-harness**
+section — one plate embedded below ~2 viewports of filler text — verifies static
+presence from first paint, arm → decode → play-on-view, the one-shot, the scroll-out
+pause/resume, and the gate behaviours (reduce-motion, Faraday toggle).
+
 ## 4. Verification plan
 
 No test harness exists in `web/` (no vitest; scripts are dev/build/lint only), so:
@@ -272,59 +350,73 @@ No test harness exists in `web/` (no vitest; scripts are dev/build/lint only), s
    Safari** (no flash-of-missing-frame on any of the 7 cuts — the decode gate is
    net-new, this is its acceptance test); **silhouette-spill check** on the clipped
    brush strokes across all three reveal variants.
-3. Chapter 2 read-through: plate triggers at the anchor, prose unaffected before/after,
-   Faraday hides it, reduce-motion shows the settled portrait.
-3b. **Regression sweep of the paragraph maker** (the one shared codepath this plan
-   edits): ch1 Naiads feed reveal still fires at "Today he"; ch2's existing SVG van
-   plate still renders at "He calmly moves forward"; the tremor strike still fires at
-   "Then, a tremor".
+3. Scroll-harness pass on the dev page (§3.7): static presence from first paint with
+   zero layout shift (pre-play nothing animates; extras fade in once at `seedReady`);
+   play starts only at the play level and post-decode; one-shot (scroll away and back
+   after settle — no replay); scroll-out pause/resume mid-sequence; reduce-motion →
+   settled static; Faraday toggle per d7; decode-block test (devtools: block **one**
+   sequence frame → plate stays a static portrait, exactly one warn — one frame
+   suffices because the gate is all-six; block the `original` frame → plate block
+   hides). Plus the three edge passes the delta review added:
+   3a. **Plate in view at page load** (harness variant with the plate at the top, or a
+       deep link): arms, decodes, plays once — no double-fire, no missed latch.
+   3b. **Scroll past during decode** (throttled network: enter view while arming, scroll
+       past before decode resolves): must NOT start playing off-screen; plays on
+       scroll-back, or stays static.
+   3c. **Gates on at first paint** (OS reduce-motion already set / Faraday already on
+       before load, not toggled mid-view): settled-static first paint, zero animation,
+       no play attempt.
 4. Determinism spot-check on the dev page: same seed (no reroll, refresh with pinned
    seed param) → identical composition.
 
-Optional (gate decision): add vitest + ~6 pure-function tests over `describeBotPlate`
-(determinism; monotonic timeline; permutation covers {1,2,3} exactly once; flash-window
-invariant; durations within brief's ranges; frame paths resolve against `public/bots/`).
-This would be the repo's first test infrastructure.
+The paragraph-maker regression sweep (ch1 Naiads feed at "Today he", ch2 van plate at
+"He calmly moves forward", ch2 strike at "Then, a tremor") **moves to the deferred
+wiring step** — v1 touches no shared code, so there is nothing to regress until
+`manuscript.tsx` is edited.
+
+Resolved (gate d5): dev-page-only verification; no vitest. The six pure-function
+invariants a future harness would cover (determinism; monotonic timeline; permutation
+covers {1,2,3} exactly once; flash-window invariant; durations within the brief's
+ranges; frame paths resolve) stay documented here for whenever the repo adopts one.
 
 ## 5. NOT in scope
 
+- **Chapter wiring + placement** (gate d2: the author decides after reviewing the
+  finished illustration; spec kept ready in §3.6; task T4 deferred, not dropped).
+- **vitest** (gate d5: dev-page verification; the invariants are documented in §4 for a
+  future harness).
 - Pre-emptive downscaled frame sets for all eight bots (the conditional single-bot
   remediation in §3.2 covers the measured risk).
 - next/image / Vercel image optimiser adoption (first use would be a new subsystem).
-- Wiring bots 1, 3–8 into any chapter (engine supports them; placement is authorial).
+- Wiring bots 1, 3–8 into any chapter (engine supports them; placement is authorial —
+  and per §1 canon, any of them is a valid c41n3).
 - Any change to feed plate code, SVG scene plates, strikes, or the manuscript prose.
-- Looping/re-running the sequence after settle (one-shot + living settle recommended;
-  loop variant is a gate decision).
+- Looping/re-running the sequence after settle (resolved, gate d4: one-shot + living
+  settle).
 - Sound.
 
-## 6. Open decisions (resolved at the /autoplan gate)
+## 6. Decisions — gate round 1 resolved by the author (2026-12-22); one new fork
 
-1. **uc1** — Robot2 = c41n3 confirmation (load-bearing for the chapter's creative
-   contract; a different number is a one-line config change but must be known).
-2. **uc2** — Brushes in v1 vs deferred to a follow-up. The CEO second voice notes the
-   brush layer is the plan's most complex element (offscreen canvas, compositing,
-   draw-on scheduling) and could be phased out of v1 to de-risk. The *design* second
-   voice pulls the other way: without brushes the plate reads as a stock vintage-portrait
-   preset — brushes are the load-bearing visual identity. Your brief asks for brushes on
-   top; dropping a requested capability is never auto-decided.
-   Recommended: keep in v1 (dev kill-toggle exists as the fast-disable).
-3. **d2** — Anchor paragraph: "Michael's gaze locks" (recommended) vs "Towering over
-   him". Density note: the SVG van plate already sits at "He calmly moves forward"
-   (ten lines earlier) — two plates land in the same action scene either way; the
-   recommended anchor gives the larger gap.
-4. **d3** — Reduce-motion: settled static portrait (recommended) vs feed-style full hide.
-5. **d4** — One-shot + living settle (recommended) vs ambient long-period loop
-   ("to loop back" in the brief reads as the video-prompt's loop language; a reader
-   plate that keeps cycling competes with the prose below it).
-6. **d5** — Vitest adoption now vs dev-page-only verification (recommended: dev page
-   only, matching repo precedent). Second voice leans *add* — six pure-function tests
-   over `describeBotPlate` are cheap and would cover the brush/timeline invariants.
-7. **d6** — Pre-open presence. Recommended: the collapsed plate is pure nothing until it
-   opens (feed precedent — the plate is a sprung memory; a stub would telegraph it).
-   Alternative (design second voice): a minimal chalk card edge (~4 px) at the anchor so
-   a mid-prose portrait doesn't erupt from nothing. Slow-network corollary comes free
-   with the recommendation: not-yet-decoded simply means the plate appears later or not
-   at all, never a placeholder box.
+1. **uc1 — resolved (canon):** all Robot 1–8 sets are c41n3 — variations of how it *can*
+   look, not necessarily how it looks; each reader can imagine it as they want.
+   Recorded in §1; the wired bot pick rides with the deferred placement decision.
+2. **uc2 — resolved:** brushes ship in v1.
+3. **d2 — resolved (deferral):** illustration first; placement decided after the author
+   reviews it. Wiring (bot-reveals.ts + manuscript.tsx) deferred — §3.6, task T4.
+4. **d3 — resolved (recommendation):** reduce-motion shows the settled static portrait.
+5. **d4 — resolved (recommendation):** one-shot + living settle; no ambient loop.
+6. **d5 — resolved (recommendation):** dev-page-only verification; no vitest.
+7. **d6 — resolved (author's own option):** the plate is statically present — after its
+   paragraph, centred in the text column — showing the full composition at t = 0; the
+   sequence plays one-shot when scrolled into view. Replaces the from-nothing reveal
+   and the 4 px-edge alternative. Specified in §3.3.
+
+Open at the re-presented gate:
+
+8. **d7 — Faraday under the static-presence model** (fork created by d6). Recommended:
+   plain static portrait, never plays (Faraday-renders-plain precedent, #39).
+   Alternative: hidden entirely (old feed behaviour). Binds at wiring time (d2); does
+   not block the v1 build.
 
 ---
 
@@ -353,6 +445,18 @@ This would be the repo's first test infrastructure.
 | 19 | Eng | Decode gate, img stack, canvas clip relabelled net-new (not feed-reveal copies); §4.2 gates on per-cut Safari first paint + silhouette spill | Mechanical | 5, 1 | Outside voice verified: zero `decode()`/img-stack precedent in web/; verification must target the novel mechanisms, not only memory | Keep "copied" framing; memory-only phone check |
 | 20 | Eng | Two IntersectionObservers total on the proven feed split (reveal: arm+open; stage: data-live) | Mechanical | 3 | Outside voice: feed-reveal + feed-stage already demonstrate the 2-IO arrangement; a third observer adds machinery for nothing | Three observers |
 | 21 | Eng | Anchor pasted from the chapter file, never retyped; dev-mode warn when a bot placement matches no paragraph | Mechanical | 1, 5 | Outside voice byte-verified U+2019; no curly-anchor precedent exists; the warn makes the "silently absent" row observable in dev | Silent absence only |
+| 22 | Gate | uc1: all Robot 1–8 sets are c41n3 — variations of how it can look; readers imagine it freely. Canon recorded in §1; wired bot pick (fixed vs seeded) rides with placement | User decision (canon) | — | Author's gate answer, 2026-12-22 | "Robot2 = c41n3" as the single identity |
+| 23 | Gate | uc2: brushes ship in v1 | User decision | — | Author confirmed the brief's absolute | Deferral |
+| 24 | Gate | d2: wiring + placement deferred until the author reviews the illustration; T4 out of v1; scope 7 → 5 files, zero shared-code edits; regression sweep moves to the wiring step | User decision (deferral) | 3 | "First let's do the illustration, then we decide where to put them" | Wire now at either anchor |
+| 25 | Gate | d3/d4/d5 per recommendation: reduce-motion settled static; one-shot living settle; dev-page-only verification (T8 dropped) | User decision | — | Author took all three recommendations | Full hide; ambient loop; vitest now |
+| 26 | Gate | d6: static in-column presence (author's own option) — full composition at t = 0 after its paragraph, centred; sequence plays one-shot in view post-decode; replaces from-nothing reveal | User decision | — | "Keep instead static, after paragraph in the text column (centered)" | From-nothing open; 4 px card-edge hint |
+| 27 | Eng-delta | d6 degradations folded in: decode failure now leaves a static portrait (was: nothing); fixed reserved box removes the open transition's layout shift; `original` onerror hides the block (no empty card) | Mechanical | 1, 3 | Static presence makes the illustration the floor, not the ceiling; failure table §3.5 updated | Keep "collapsed on failure" semantics |
+| 28 | Design-delta | Faraday behaviour forked by d6 → new gate item d7 (recommend plain static portrait per #39 precedent) | Taste → gate | — | d6 turns the plate from sprung effect into page content; whether Faraday strips it or plains it is authorial | Auto-deciding it |
+| 29 | Eng-delta | Play trigger pinned as a level check (decode resolved AND ratio ≥ play level *at that moment*); latched-first-entry language deleted | Mechanical | 5, 1 | Opus delta: "whichever is later" + a latched entry would start the one-shot playing off-screen when decode resolves after a scroll-past — contradicting §3.5 and the one-shot's own rationale | Latched first-entry trigger |
+| 30 | Eng+Design-delta | Stage observer: one IO, threshold array `[0.2, 0.55]`; 0.2 = pause/resume, 0.55 = play onset; never disconnected, play latched by ref | Mechanical | 5, 3 | Sonnet: 0.2 fires while the reader is still a paragraph above (portrait ~693 px tall → ~139 px visible); Opus: the repo's one-shot IOs disconnect, its pause/resume IO never does — the fused observer's shape must be written down. A threshold array keeps the 2-IO budget | Single 0.2 threshold; third observer; IO disconnect as the latch |
+| 31 | Eng+Design-delta | Seed-dependent extras mount at opacity 0 behind a `seedReady` flag, fade in ~120 ms; spec states only the `original` img is immediate | Mechanical | 1, 5 | Both voices flagged the post-hydration pop-in (bare card → dressed card snap on slow devices); the fade is one state flag; the alternative (server-render extras on a deterministic seed, reroll at mount) would visibly jump the torn-edge shape | Accept the snap; deterministic-seed SSR + reroll |
+| 32 | Design-delta | All continuous layers (crinkle, breathing, grain boil, leak bloom, dust) are play-gated as well as motion-gated — pre-play nothing animates | Mechanical | 5, 1 | Sonnet: a crinkling border contradicts the authored pre-play identity ("a motionless photograph on the page"); §2.2's crinkle spec and §3.3's stillness claim conflicted | Crinkle/breathing running pre-play |
+| 33 | Eng-delta | §3.5 gains initial-state gate rows (reduce-motion/Faraday on at first paint) + "any one of the six" decode rule; §4.3 gains three edge passes (in-view-at-load, scroll-past-during-decode, gates-on-at-first-paint) | Mechanical | 1 | Opus delta: the common case (gate already on) is a distinct codepath from the mid-flip under the static-first model; the harness as drafted never exercised the at-load race | Table/harness as drafted |
 
 ## 8. Review record
 
@@ -535,15 +639,14 @@ chapter — negligible; no unbounded structures (brushes ≤ 18, timeline ≤ 12
 **Worktree parallelization:** Sequential implementation, no parallelization opportunity
 (single feature, dependency-chained: plate.ts → stage → reveal → wiring → dev page).
 
-**Implementation tasks:**
+**Implementation tasks (post-gate: T4 deferred with d2, T8 dropped with d5):**
 - [ ] **T1 (P1, CC: ~25min)** — plate.ts — types + seeded draws + timeline + merged flash invariant + brush generation + frameSrc. Verify: dev-page labels match draws across rerolls.
 - [ ] **T2 (P1, CC: ~35min)** — bot-stage.tsx + bot.css — layer stack, rAF clock, canvas brushes (source-atop clip), sizing, a11y, still-list under reduce-motion. Verify: solo rerolls both themes.
-- [ ] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — IO arm + preload/decode gate + open transition + Faraday/reduce-motion + theme observer + scroll-out pause. Verify: §4.3.
-- [ ] **T4 (P1, CC: ~10min)** — bot-reveals.ts + manuscript.tsx third branch (anchor with U+2019). Verify: §4.3b regression sweep.
-- [ ] **T5 (P1, CC: ~20min)** — /dev/bot-trial — draws × themes, seed/bot URL pinning, motion + brush toggles, labels. Verify: §4.2.
+- [ ] **T3 (P1, CC: ~20min)** — bot-reveal.tsx — static presence (full composition at t = 0) + IO arm + preload/decode gate + play-on-view + Faraday/reduce-motion + theme observer + scroll-out pause + `original` onerror hide. Verify: §4.3 scroll harness.
+- [ ] **T5 (P1, CC: ~25min)** — /dev/bot-trial — draws × themes, seed/bot URL pinning, motion + brush toggles, labels, **scroll-harness section**. Verify: §4.2–4.3.
 - [ ] **T6 (P1, human: ~20min)** — full verification pass of §4 incl. phone check.
 - [ ] **T7 (P2, conditional)** — 1200 px single-bot set if T6's phone check fails.
-- [ ] **T8 (P3, only if gate d5 = add)** — vitest + 6 pure-function tests.
+- [ ] **T4 (deferred, gate d2 — runs when placement is decided)** — bot-reveals.ts + manuscript.tsx third branch (anchor pasted with U+2019) + d7 Faraday binding + paragraph-maker regression sweep (ch1 feed, ch2 van, ch2 strike, ch2 bot).
 
 **Native findings:** [INFORMATIONAL] (8/10) FrameKey↔disk hand-sync accepted with
 tripwire (above). [INFORMATIONAL] (7/10) plate.ts projected ~300 lines — split brush
@@ -575,3 +678,47 @@ degrades to "no plate, prose unaffected".
 **Phase 3 complete.** Outside voice: completed, 4 findings, all accepted. Native: scope
 reduced (7 files), design-twice recorded, coverage diagram + tasks written. Consensus:
 4/4 sections confirmed after fixes. Proceeding to the final gate.
+
+### Phase 4 — Gate round 1 (author, 2026-12-22) + delta re-review
+
+**Author's answers:** uc1 — all Robot 1–8 are c41n3, variations of how it can look;
+readers imagine it freely (canon → §1 + memory). uc2 — brushes in v1. d2 — illustration
+first, placement decided after (wiring deferred). d3/d4/d5 — per recommendation. d6 —
+author's own option: static presence, after its paragraph, centred in the text column.
+p1 — "make these changes first" (option b: apply, re-run affected phases, re-present).
+
+**Changes applied:** §1 canon; §3 scope 7 → 5 files (zero shared-code edits; T4
+deferred, T8 dropped); §3.3 rewritten static-first; §3.4 d3 resolved + d7 fork; §3.5/§4
+reshaped; §3.7 scroll harness; audit rows 22–28.
+
+**Delta re-review (changed areas only; cross-model per Vstack):**
+
+*Design voice (claude-sonnet-4-6): VERDICT: FINDINGS* — 3 WARNING, 8 INFO. It confirmed
+static-first is structurally better for this beat than the sprung reveal (the prose
+holds a freeze; a portrait already present lets the eye drop and return, instead of the
+layout yanking open mid-read), and supplied the CSS evidence that settles d7's
+recommendation (Faraday hides overlays but plains inline ornament; d6 made the plate
+inline ornament). Warnings accepted: extras pop-in → `seedReady` fade (audit 31);
+crinkle/breathing pre-play → play-gating (audit 32); 0.2 play threshold fires a
+paragraph early → 0.55 play level (audit 30). INFO: narrow-measure inset → §3.6 wiring
+note; density note re-confirmed deferred with d2.
+
+*Eng outside voice (claude-opus-4-8): VERDICT: FINDINGS* — 6 INFORMATIONAL, all
+evidence-quoted. Accepted: the trigger-policy contradiction (latched first-entry vs
+§3.5's "if still in view") resolved to a level check — flagged as the delta's single
+most likely implementation bug (audit 29); the double-duty observer's load-bearing
+shape written down (ref latch, never disconnected — audit 30); extras pop-in honest
+spec line (audit 31, converges with the design voice); §3.5 initial-state rows +
+all-six decode rule and §4.3's three missing edge passes (audit 33). It verified the
+SSR claim is sound in the app router but is a third pattern relative to
+ornate-initial/inline-plate (hence the pop-in line), and **confirmed the reveal/stage
+split survives the scope cut** on interface depth: the dev gallery mounts the stage
+headless (12 cells must not each drag IO/decode machinery), and the deferred wiring
+mounts the reveal — a second real consumer landing later. No action.
+
+**Consensus (delta):** both voices independently hit the extras pop-in and the
+play-trigger seam — convergent, both resolved mechanically. No disagreements; no new
+taste forks beyond d7 (already at the gate); no criticals. Audit rows 29–33.
+
+**Gate state after round 1:** uc1, uc2, d2–d6 resolved; **d7 is the only open
+decision**; p1 pending re-presentation.
