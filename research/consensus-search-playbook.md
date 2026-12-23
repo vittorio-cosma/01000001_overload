@@ -132,13 +132,10 @@ is "political and human, not a defect in alignment".
 
 Grounds **contested optimisation** — two optimising agents competing to shape one outcome;
 the **memory-alteration taboo as a commitment/coordination** structure (only one instance
-of a mind may run at a time); the theme that **a majority-tuned System needs recalibration
-from the collective** (the Mindframe tracks the majority, so as the collective shifts it
-follows); and how **populations of near-identical agents coordinate** without a centre.
+of a mind may run at a time); and how **populations of near-identical agents coordinate** without a centre.
 
 **Consensus-meter (yes/no):**
 - Can information cascades produce rapid, large shifts in public opinion?
-  *(grounds the theme: the collective changes its mind and the Mindframe mirrors it)*
 - Do social conventions exhibit tipping points once a committed minority reaches a threshold?
 - Does repeated interaction sustain cooperation among self-interested agents?
 - Can populations of near-identical agents coordinate without central control?
@@ -194,8 +191,7 @@ copy** (it has become a person).
 
 The **Mindframe** itself: it **taps humanity's live collective thought-stream and
 extrapolates the majority's values** — "the best realistic case for AI alignment". It has
-**no independent will**; it mirrors the crowd, so change in the world comes through the
-crowd, not against the machine. The quiet argument: a System genuinely tuned to the
+**no independent will**; it mirrors the crowd. The quiet argument: a System genuinely tuned to the
 majority **still** fails the minority (the bridge to Axis 3).
 
 **Consensus-meter (yes/no):**

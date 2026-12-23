@@ -21,8 +21,6 @@ nanofabrication and synthetic bodies.
   the end of Papers below)*
 - [x] **Bidirectional BMI state of the art** — how close is real read+write to the grant? *(answered — see Papers)*
 - [x] **Whole-brain emulation feasibility** — where the scientific consensus actually sits. *(answered — see Papers)*
-- [x] **Conductivity-altering beverage** — any real/plausible substance behind a
-  lateral-thinking trigger. *(answered — ethanol; see Papers)*
 
 ## Papers
 
@@ -81,16 +79,6 @@ nanofabrication and synthetic bodies.
 - **Why it matters here:** the canonical scholarly case that uploading is an engineering problem, not magic — the intellectual licence for the book's copy/restore.
 - **Divergence from canon:** Sandberg treats it as distant and resource-huge; the book has it routine and fast.
 - Also (the sceptic): [Everything and More: The Prospects of Whole Brain Emulation](https://doi.org/10.5840/jphil2022119830) — Mandelbaum · *The Journal of Philosophy* · 2022 ✅ — argues WBE is no more compelling than other speculative routes to immortality. Cite it whenever a character doubts a copy is really *you*; the one grant is exactly what Mandelbaum doubts.
-
-### [Effect of Ethanol on Brain Electrical Tissue Conductivity in Social Drinkers](https://doi.org/10.1002/jmri.29548)
-
-**Cao, Ball, Summerell et al. · Journal of Magnetic Resonance Imaging · 2024** — status: verified ✅
-
-- **Grounds:** a lateral-thinking trigger — a drink that changes neural conductivity. *(answers "conductivity-altering beverage")*
-- **Finding (one line):** ethanol measurably reduces the brain's electrical tissue conductivity, in a person- and region-dependent way.
-- **Why it matters here:** a real, imaged mechanism for "a drink that alters how the brain conducts" — the premise is grounded; the specific beverage is an authorial choice, and the evidence points at **alcohol**, not cola.
-- **Divergence from canon:** the measured effect is small and diagnostic, not a cognition-switch; the book uses it as a narrative trigger.
-- Also: [Effects of water on cortical excitability in humans](https://doi.org/10.1046/j.0953-816x.2001.01886.x) — Müller, Birbaumer & Preissl · *European Journal of Neuroscience* · 2002 ✅ — even plain water measurably shifts cortical excitability, so an everyday beverage nudging brain state is defensible.
 
 ### Grounding note — connectome data volume ("how big is a mind?")
 

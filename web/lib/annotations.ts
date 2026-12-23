@@ -36,7 +36,6 @@ export const ANNOTATIONS: AnnotationTerm[] = [
   { match: "Naiads?", kind: "", chip: "ip · Naiads™ feed" },
   { match: "insurance", kind: "self", chip: "intent · ad trigger" },
   { match: "Mindframe", kind: "", chip: "sys · collective mind" },
-  { match: "Coolaid", kind: "self", chip: "net · node 1001" },
   { match: "alert", kind: "warn", chip: "priority · override" },
 ];
 

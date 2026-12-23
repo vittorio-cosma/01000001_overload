@@ -16,6 +16,10 @@ const root = process.cwd();
 const SRC = path.resolve(root, "../chapters");
 const DEST = path.resolve(root, "content/chapters");
 
+// Private planning notes that may sit beside the chapters on the author's
+// machine. Never copy them into the app.
+const SKIP = new Set(["beat-sheet.md"]);
+
 if (!fs.existsSync(SRC)) {
   console.error(`[sync-content] source not found: ${SRC}`);
   process.exit(1);
@@ -26,7 +30,7 @@ fs.mkdirSync(DEST, { recursive: true });
 
 const files = fs
   .readdirSync(SRC, { withFileTypes: true })
-  .filter((d) => d.isFile() && d.name.endsWith(".md"))
+  .filter((d) => d.isFile() && d.name.endsWith(".md") && !SKIP.has(d.name))
   .map((d) => d.name);
 
 for (const name of files) {

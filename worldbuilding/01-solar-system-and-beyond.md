@@ -2,7 +2,7 @@
 
 > Governed by [`../canon/01-whats-out.md`](../canon/01-whats-out.md): humanity is **confined to the
 > solar system**. There is no interstellar travel and no FTL; there are **no other inhabited
-> star systems**. The old Vega / Altair material is cut.
+> star systems**.
 
 ## Humanity's Reach
 

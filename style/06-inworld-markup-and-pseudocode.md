@@ -6,7 +6,6 @@ transmits, receives, or perceives through the net, their body, and the world's
 augmented layer. Its job is consistency: **the same pseudocode always means the same
 thing**, so a given eventuality is always written the same way across every chapter.
 
-Source of truth: transcribed from the author's `old files/01000001 Coding.docx`.
 When a chapter needs a construct not listed here, **add it to this file first**, then
 use it — don't coin a one-off in the prose.
 
@@ -69,7 +68,7 @@ Read-out conventions:
 
 ### Extended tags (defined from manuscript usage)
 
-These appear in the drafted chapters but not in the `Coding.docx` source; their meaning
+These appear in the drafted chapters; their meaning
 is fixed here from how they behave in the text.
 
 | Tag | Channel — what it carries | Seen in |
@@ -180,7 +179,7 @@ over); `jingle:on|off`.
 
 ## 3 · Worked examples (from source)
 
-The reference corpus — reproduced verbatim from `01000001 Coding.docx`. Use these as
+The reference corpus. Use these as
 the model for how attributes combine. (Curly quotes and draft typos are the source's
 own; see the notes below.)
 
@@ -263,7 +262,7 @@ human then explains its significance:
 - **Manuscript tags now folded into the canon (§1).** `<sys_log>`, `<sys_chat>`,
   `<stream>` (= `<strm>`) and `<download>` are defined above from their manuscript
   usage. Two irregular constructs remain to **normalise, not adopt**:
-  - **`<code?>`** (seen in a later draft chapter) is an **authoring placeholder**,
+  - **`<code?>`** is an **authoring placeholder**,
     not an in-world tag — it marks where the poll-construction markup belongs, right
     before the `<slan query="poll:instant;">` that follows. Replace it with the real
     markup or delete it.

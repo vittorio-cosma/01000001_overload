@@ -7,8 +7,7 @@
 
 The **Mindframe** itself: it **continuously taps humanity's collective thought-stream and
 extrapolates the values that drive the majority's morality** — "the best realistic case for
-AI alignment". It has **no independent will**; it mirrors the crowd, so change in the world
-comes *through the crowd*, not against the machine. The book's quiet thesis — a System
+AI alignment". It has **no independent will**; it mirrors the crowd. The book's quiet thesis — a System
 genuinely aligned to the majority **still fails the minority** — is the bridge to
 [political science](03-political-science.md).
 

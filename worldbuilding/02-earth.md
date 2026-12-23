@@ -18,8 +18,6 @@ New York is also home to two of the novel's most important institutional locatio
 
 Caine's New York headquarters is situated in the **West Village**, near the Hudson waterfront.
 
-> **Note on spelling:** The geography notes spell this character "Caine". Other manuscript files use "Caine" or "C41N3". This file preserves the geography-notes spelling; treat all three as the same character.
-
 > ❓ Open (author): The exact building or address within the West Village has not been specified. Add when confirmed.
 
 ---

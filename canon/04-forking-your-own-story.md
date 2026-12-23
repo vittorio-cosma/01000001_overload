@@ -46,10 +46,10 @@ If you want the detail behind any of that, it's in [`../web/README.md`](../web/R
 
 The engine and the world are two different things under two different licences, and that split is the whole point, so don't blur them:
 
-- **The engine** ([`../web/`](../web/README.md)) is **MIT.** Run it for your own story, rewrite as much of it as you like, and build a commercial product on top of it if that's where you're headed. It's yours.
+- **The engine** ([`../web/`](../web/README.md)) is **MIT.** Run it for your own story, rewrite as much of it as you like, and build a commercial product on top of it if that's where you're headed. It's yours. The artwork and video in `web/public/bots/` and `web/public/feed/` are the exception: neither licence covers them.
 - **The world** (its canon, its lexicon, and the novel's actual prose) is **CC BY-NC 4.0.** Write your *Overload* story and share it freely as long as you credit the source, but don't sell a product built on the author's world or words. The full terms are in the [`LICENSE`](../LICENSE).
 
-Fan fiction, translations, and your own stories set in this universe are all welcome under those terms, and welcome in earnest rather than grudgingly (the [`.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md) explains how to send one in).
+Fan fiction, translations, and your own stories set in this universe are all welcome under those terms, and welcome in earnest rather than grudgingly (the [`.github/CONTRIBUTING.md`](../.github/CONTRIBUTING.md) explains the terms).
 
 ## Or build a world of your own
 

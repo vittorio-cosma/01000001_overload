@@ -23,11 +23,7 @@ deliberate signal — not an inconsistency to "fix".
 
 ### Michael / Mike
 
-The protagonist is **Michael** through the opening stretch of the book; a later turn in
-his story shifts the narration to **Mike**. The two names mark two states of the same man
-— keep each consistent with the moment on the page, and let dialogue follow whoever is
-speaking (a colleague who only knew the earlier man keeps saying *Michael*). Don't smooth
-the two into one.
+The protagonist is **Michael** in the narration. Let dialogue follow whoever is speaking.
 
 ### Caine / C41N3
 

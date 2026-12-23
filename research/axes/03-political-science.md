@@ -15,8 +15,7 @@ right to its own rules.
 ## Open questions this axis should answer
 
 - [x] Empirical support for "majority rule systematically disadvantages minorities." *(answered — see Papers)*
-- [x] Governance designs that protect minorities (federal / consociational / pluralist) —
-  the real-world kin of allowing a **second system beside the Mindframe.** *(answered — see Papers)*
+- [x] Governance designs that protect minorities (federal / consociational / pluralist). *(answered — see Papers)*
 - [x] Do people reliably misstate their true preferences? — grounds the in-world AI line
   "closest thing to a democracy, but people don't know what they want".
 
@@ -36,11 +35,11 @@ right to its own rules.
 
 **O'Leary · Swiss Political Science Review · 2019** — status: verified ✅
 
-- **Grounds:** the real-world kin of allowing a **second system beside the Mindframe**. *(answers "governance designs that protect minorities")*
+- **Grounds:** the **off-world self-determination** tension. *(answers "governance designs that protect minorities")*
 - **Finding (one line):** consociational design — parity, proportionality, segmental autonomy, minority veto — remains a workable way to protect minorities in divided societies.
 - **Why it matters here:** names the institutional vocabulary for off-world self-determination: autonomy and veto, not assimilation into one rule-set.
-- **Divergence from canon:** consociation shares power *within* one polity; the book's resolution is parallel *systems/worlds* — a step further toward pluralism.
-- Also (the critique): [New "Others" in Post-Conflict Consociations: A Continuum of Exclusion?](https://doi.org/10.1080/13537113.2021.1876345) — Mikhael · *Nationalism and Ethnic Politics* · 2021 ✅ — power-sharing can itself exclude those outside the recognised groups — a caution that any "second system" can draw new lines.
+- **Divergence from canon:** consociation shares power *within* one polity.
+- Also (the critique): [New "Others" in Post-Conflict Consociations: A Continuum of Exclusion?](https://doi.org/10.1080/13537113.2021.1876345) — Mikhael · *Nationalism and Ethnic Politics* · 2021 ✅ — power-sharing can itself exclude those outside the recognised groups.
 
 ### [Political Stigma and Preference Falsification: Theory and Observational Evidence](https://doi.org/10.1086/729966)
 

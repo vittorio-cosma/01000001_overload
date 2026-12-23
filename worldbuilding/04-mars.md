@@ -37,5 +37,3 @@ The northernmost of the three Tharsis Montes shield volcanoes. Specific narrativ
 **Arsia** is the principal city of Mars, built **inside the caldera atop Arsia Mons**. The crater's walls provide natural shelter and a relatively stable microenvironment for synthetic habitation.
 
 **Mina's studio** is located here. Mina is a character based on Mars, in Arsia.
-
-> ❓ Open (author): Mina's full name and role in the story are not detailed in the geography notes. Expand when confirmed.
