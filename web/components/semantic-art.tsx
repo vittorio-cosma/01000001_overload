@@ -894,6 +894,106 @@ const SEM_LIST: Family[] = [
       );
     },
   },
+  {
+    name: "typewriter",
+    designs: 2, // the whole machine, or its round keys close up
+    draw: (r, pid) => {
+      const keys = r() < 0.5;
+      if (keys)
+        return (
+          <>
+            <Loz pid={pid} />
+            <g fill={INK}>
+              {[0, 1, 2, 3].map((i) => (
+                <circle key={`a${i}`} cx={f1(36 + i * 16)} cy="28" r="6.4" />
+              ))}
+              {[0, 1, 2].map((i) => (
+                <circle key={`b${i}`} cx={f1(44 + i * 16)} cy="44" r="6.4" />
+              ))}
+            </g>
+            <g fill="none" stroke={PAPER} strokeWidth="1.4">
+              {[0, 1, 2, 3].map((i) => (
+                <circle key={`c${i}`} cx={f1(36 + i * 16)} cy="28" r="4" />
+              ))}
+              {[0, 1, 2].map((i) => (
+                <circle key={`d${i}`} cx={f1(44 + i * 16)} cy="44" r="4" />
+              ))}
+            </g>
+          </>
+        );
+      return (
+        <>
+          <Sq pid={pid} />
+          <rect x="48" y="8" width="24" height="16" fill={PAPER} stroke={INK} strokeWidth="2" />
+          <path d="M52 13 H68 M52 17 H64" stroke={INK} strokeWidth="1.6" />
+          <rect x="37" y="22" width="46" height="7" rx="3.5" fill={INK} />
+          <path d="M42 31 H78 L85 58 Q85 61 82 61 H38 Q35 61 35 58 Z" fill={INK} />
+          <g fill={PAPER}>
+            {[0, 1, 2, 3, 4].map((i) => (
+              <circle key={`e${i}`} cx={f1(47 + i * 6.5)} cy="40" r="2" />
+            ))}
+            {[0, 1, 2, 3, 4].map((i) => (
+              <circle key={`g${i}`} cx={f1(45 + i * 7.5)} cy="47" r="2.1" />
+            ))}
+            <rect x="48" y="53" width="24" height="3" rx="1.5" />
+          </g>
+        </>
+      );
+    },
+  },
+  {
+    name: "shoe",
+    designs: 2, // one shoe, standing or thrown
+    draw: (r, pid) => {
+      const thrown = r() < 0.5;
+      return (
+        <>
+          <Loz pid={pid} />
+          <g transform={thrown ? "translate(2 -3) rotate(-20 60 36)" : undefined}>
+            <path d="M36 22 Q44 27 52 21 L64 33 Q70 37 80 38 Q88 40 88 47 H35 Q33 34 36 22 Z" fill={INK} />
+            <rect x="34" y="49" width="55" height="4.5" rx="2" fill={INK} />
+            <path d="M54 29 L60 24 M59 33 L65 28 M64 37 L70 32" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+            <path d="M52 31 L57 27 M57 35 L62 31" stroke={PAPER} strokeWidth="1.8" strokeLinecap="round" />
+          </g>
+          {thrown && (
+            <path d="M24 38 H31 M22 45 H32 M27 52 H35" stroke={INK} strokeWidth="2.2" strokeLinecap="round" />
+          )}
+        </>
+      );
+    },
+  },
+  {
+    name: "cuffs",
+    designs: 2, // open handcuffs, the left or the right one sprung
+    draw: (r, pid) => {
+      const flip = r() < 0.5;
+      return (
+        <>
+          <Sq pid={pid} />
+          <g transform={flip ? "translate(120 0) scale(-1 1)" : undefined}>
+            <g fill="none" stroke={INK} strokeLinecap="round">
+              <circle cx="46" cy="47" r="9.5" strokeWidth="4.5" />
+              <path d="M66 31 A10 10 0 0 0 82 35" strokeWidth="4.5" />
+              <path d="M82 35 Q91 23 80 13" strokeWidth="4" />
+              <path d="M80 17 L76 18 M83 21 L79 23 M84 26 L80 27" strokeWidth="1.8" />
+            </g>
+            <g fill={INK}>
+              <rect x="46" y="32" width="13" height="10" rx="2" transform="rotate(-45 52.5 37)" />
+              <rect x="60" y="21" width="13" height="10" rx="2" transform="rotate(-60 66.5 26)" />
+              <circle cx="82" cy="35" r="3.4" />
+            </g>
+            <g fill="none" stroke={INK} strokeWidth="2.2">
+              <ellipse cx="52" cy="29" rx="4.2" ry="2.8" transform="rotate(-70 52 29)" />
+              <ellipse cx="54" cy="22" rx="4.2" ry="2.8" transform="rotate(-50 54 22)" />
+              <ellipse cx="60" cy="19" rx="4.2" ry="2.8" transform="rotate(10 60 19)" />
+            </g>
+            <circle cx="53" cy="37" r="1.5" fill={PAPER} />
+            <circle cx="67" cy="26" r="1.5" fill={PAPER} />
+          </g>
+        </>
+      );
+    },
+  },
 ];
 
 export const SEM_FAMILIES: readonly Family[] = SEM_LIST;
