@@ -172,7 +172,7 @@ He pauses for a second. "The original nanodust they were copied from is still in
 
 <sys_log>
 
-resonance:threshold — DATA INSUFFICIENT / sync:scale — NO MODEL
+resonance threshold — DATA INSUFFICIENT / sync scale — NO MODEL
 
 </sys_log>
 

@@ -380,12 +380,18 @@ span.iw[data-kind="alert"]{display:inline-block;font-family:var(--term);font-siz
   color:var(--alert);border:1px solid color-mix(in srgb,var(--alert) 55%,var(--rule));border-radius:4px;
   padding:.18em .7em;margin:.1em 0;background:color-mix(in srgb,var(--alert) 9%,transparent)}
 span.iw[data-kind="alert"]::before{content:"▲\00a0";font-size:.82em;opacity:.9}
+/* an alert of whole paragraphs (the ch. 1 news flash): the mark opens the first line */
+html[data-mode="immersive"] span.iw[data-kind="alert"]:has(> p)::before{content:none}
+html[data-mode="immersive"] span.iw[data-kind="alert"] > p:first-child::before{content:"▲\00a0";font-size:.82em;opacity:.9}
+span.iw[data-kind="alert"] > p{font-size:inherit}
+html[data-mode="immersive"] span.iw[data-kind="alert"] > p:last-child{margin-bottom:.3em}
 html[data-mode="immersive"] span.iw[data-kind="alert"]{animation:alertpulse 2.2s ease-in-out infinite}
 @keyframes alertpulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 22%,transparent)}
   50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--alert) 0%,transparent),0 0 14px color-mix(in srgb,var(--alert) 26%,transparent)}}
 html[data-mode="faraday"] span.iw[data-kind="alert"]{display:inline;border:0;background:none;padding:0;color:var(--soft);
   font-family:inherit;font-size:inherit;letter-spacing:normal;animation:none}
 html[data-mode="faraday"] span.iw[data-kind="alert"]::before{content:none}
+html[data-mode="faraday"] span.iw[data-kind="alert"] span.iw{color:inherit;font-style:inherit}
 
 /* FARADAY NOTATION — with colour, font and motion gone, plain typography says what
    a passage is (reader's key: style/02, "Reading notation"). Words that travel a

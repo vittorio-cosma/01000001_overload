@@ -72,7 +72,7 @@ const ROWS: Row[] = [
   {
     label: "sys_log · null read-out",
     note: "stutter (red) — DATA INSUFFICIENT / NO MODEL",
-    src: `<sys_log>resonance:threshold — DATA INSUFFICIENT / sync:scale — NO MODEL</sys_log>`,
+    src: `<sys_log>resonance threshold — DATA INSUFFICIENT / sync scale — NO MODEL</sys_log>`,
   },
   {
     label: "sys_auth · clearance granted",

@@ -57,7 +57,8 @@ A payload takes one of two forms. Never borrow the attribute grammar
 Read-out conventions:
 - **No square brackets.** The tag already marks a read-out; brackets are only ever a
   character's thought.
-- **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`, `component`);
+- **Field names** are short and lower-case (`file`, `observer`, `tier`, `node`, `component`);
+  a named unit or place used as a field keeps its own spelling (`NW-01`, `Control hub`);
   values keep their natural spelling, so names stay legible (`Ward, Michael A.`, not
   `ward_m.a.`).
 - **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
@@ -193,12 +194,12 @@ own; see the notes below.)
 
 <net query="trivia;" output="fov:fixed;">chicken, animal to food</net>
 
-<net ads="vover:insura49;" output="jingle:off; vover:on;">It's just few thoughts away</net>
+<net ads="vover:insura49;" output="jingle:off; vover:on;">It’s just a few thoughts away</net>
 <net ads="blbrd:bandwidth_dec98;">fastest bandwidth and unlimited storage for you and your family<br /> grade A temporary dummy and welding included</net>
 
 <net query="data:date;" output="jingle:off; vover:on;">the subscription ended its locked period today</net>
 
-<alert output="fov:fixed; snooze:off;" style="priority:emergency;">GET OFF NOW!</alert>
+<alert output="fov:fixed; snooze:off;" style="priority:moderate;">GET OFF NOW!</alert>
 
 <alert output="fov:fixed; snooze:on;" gps="tracking:property;" style="priority:emergency;">BAG LOST!</alert>
 
