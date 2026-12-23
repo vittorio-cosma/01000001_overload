@@ -383,7 +383,7 @@ span.iw[data-kind="alert"]::before{content:"▲\00a0";font-size:.82em;opacity:.9
 /* an alert of whole paragraphs (the ch. 1 news flash): the mark opens the first line */
 html[data-mode="immersive"] span.iw[data-kind="alert"]:has(> p)::before{content:none}
 html[data-mode="immersive"] span.iw[data-kind="alert"] > p:first-child::before{content:"▲\00a0";font-size:.82em;opacity:.9}
-span.iw[data-kind="alert"] > p{font-size:inherit}
+html[data-mode="immersive"] span.iw[data-kind="alert"] > p{font-size:inherit}
 html[data-mode="immersive"] span.iw[data-kind="alert"] > p:last-child{margin-bottom:.3em}
 html[data-mode="immersive"] span.iw[data-kind="alert"]{animation:alertpulse 2.2s ease-in-out infinite}
 @keyframes alertpulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 22%,transparent)}

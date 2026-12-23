@@ -188,7 +188,7 @@ the model for how attributes combine. (Curly quotes and draft typos are the sour
 own; see the notes below.)
 
 ```text
-<alert src="news:live;" output="fov:fixed;"></alert>
+<alert src="news:live !important;" output="fov:fixed;"></alert>
 
 <cbu src="object:fov;" query="est:measure;" output="vover; fov:float;">Twenty-one point seven four two meters</cbu>
 
