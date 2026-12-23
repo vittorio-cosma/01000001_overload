@@ -102,7 +102,7 @@ In the nerve-racking silence of the cold meeting room, Lieutenant Hanna Herrera 
 
 <alert style="priority:emergency;" target="chat:NYPDall;">EMERGENCY</alert>
 
-<alert>We may be facing an unprecedented hostile act with no known criminal precedent.</alert>
+<alert>WE MAY BE FACING AN UNPRECEDENTED HOSTILE ACT WITH NO KNOWN CRIMINAL PRECEDENT.</alert>
 
 A ripple moves through the room. Chairs shift. Backs straighten. Every agent feels it at once. The director doesn’t trigger a city-wide emergency without cause. Not like this. He must have received something new. Something decisive.
 
@@ -112,15 +112,15 @@ Across New York, every police officer halts at the unexpected words of Director 
 
 Director Kudras takes a steady breath, preparing to lay out the facts and make his team see the peril ahead:
 
-<alert>The attack was executed with a level of precision and preparation that left almost no traces behind. No known criminal pattern accounts for this degree of coordination, timing, and procedural awareness. The operation displays a depth of familiarity with our systems that should not be possible under any established model.</alert>
+<alert>THE ATTACK WAS EXECUTED WITH A LEVEL OF PRECISION AND PREPARATION THAT LEFT ALMOST NO TRACES BEHIND. NO KNOWN CRIMINAL PATTERN ACCOUNTS FOR THIS DEGREE OF COORDINATION, TIMING, AND PROCEDURAL AWARENESS. THE OPERATION DISPLAYS A DEPTH OF FAMILIARITY WITH OUR SYSTEMS THAT SHOULD NOT BE POSSIBLE UNDER ANY ESTABLISHED MODEL.</alert>
 
 Another pause, longer this time.
 
-<alert>This was not an impulsive act, nor the product of desperation or error. It was deliberate, patient, and controlled. Whether carried out by a single actor or more, it demonstrates an ability to anticipate our responses and operate without triggering normal failure points.</alert>
+<alert>THIS WAS NOT AN IMPULSIVE ACT, NOR THE PRODUCT OF DESPERATION OR ERROR. IT WAS DELIBERATE, PATIENT, AND CONTROLLED. WHETHER CARRIED OUT BY A SINGLE ACTOR OR MORE, IT DEMONSTRATES AN ABILITY TO ANTICIPATE OUR RESPONSES AND OPERATE WITHOUT TRIGGERING NORMAL FAILURE POINTS.</alert>
 
 And then, flat and unmistakable:
 
-<alert>This is not an isolated incident. It represents a capability we do not currently understand. Effective immediately, all units are to drop current assignments and report to the situation room. We are entering uncharted territory.</alert>
+<alert>THIS IS NOT AN ISOLATED INCIDENT. IT REPRESENTS A CAPABILITY WE DO NOT CURRENTLY UNDERSTAND. EFFECTIVE IMMEDIATELY, ALL UNITS ARE TO DROP CURRENT ASSIGNMENTS AND REPORT TO THE SITUATION ROOM. WE ARE ENTERING UNCHARTED TERRITORY.</alert>
 
 He pauses, long enough for the silence to turn uncomfortable, longer than any announcement protocol would normally allow. But the pause is deliberate. Across the city, officers freeze mid-motion, attention locked, minds catching up with the implications as they are prompted to accept an invite and routed into the same virtual space where the initial task force had been meeting.
 
@@ -162,27 +162,27 @@ Jack looks down at the floor, replaying the exchange from moments earlier. What 
 
 The incident from earlier that morning had left everyone unsettled: an impact on the Moon caused by a stream of debris that none of the monitoring systems had flagged in advance. At the time, it was treated as an anomaly (improbable, but isolated). Now, with new information on the table, that assumption no longer holds. The event on the Fermi Planes no longer reads as an accident. It looks connected. And that connection makes the situation far more serious than anyone had first assumed.
 
-<alert>This case now takes precedence over all departmental activities.</alert> Kudras announces, his tone firm and resolute. The directive streams across the organisation, reaching every officer, including those not linked to the conference hall.
+<alert>THIS CASE NOW TAKES PRECEDENCE OVER ALL DEPARTMENTAL ACTIVITIES.</alert> Kudras announces, his tone firm and resolute. The directive streams across the organisation, reaching every officer, including those not linked to the conference hall.
 
-<alert>Captain Moses, you’re in charge.</alert> As he speaks, the face of a visibly startled Captain Moses appears in the shared feed, exposed to all NYPD personnel.
+<alert>CAPTAIN MOSES, YOU’RE IN CHARGE.</alert> As he speaks, the face of a visibly startled Captain Moses appears in the shared feed, exposed to all NYPD personnel.
 
-<alert>Your top priority is to locate Mr Ward and identify those responsible. Keep me informed of any developments as they arise.</alert>
+<alert>YOUR TOP PRIORITY IS TO LOCATE MR WARD AND IDENTIFY THOSE RESPONSIBLE. KEEP ME INFORMED OF ANY DEVELOPMENTS AS THEY ARISE.</alert>
 
 With those final words, Kudras terminates the high-priority connection and turns to Captain Moses.
 
 "Sir," Jack nods towards the director, then rises to address every member of New York’s police force listening remotely.
 
-<alert>Listen up,</alert> he says, firm and deliberate. <alert>This is an all-hands situation. No visual feeds. No tracking systems. No usable leads. They’ve covered their tracks, so we’re going back to basics. Stay sharp. Be ready.</alert>
+<alert>LISTEN UP,</alert> he says, firm and deliberate. <alert>THIS IS AN ALL-HANDS SITUATION. NO VISUAL FEEDS. NO TRACKING SYSTEMS. NO USABLE LEADS. THEY’VE COVERED THEIR TRACKS, SO WE’RE GOING BACK TO BASICS. STAY SHARP. BE READY.</alert>
 
 He pauses, letting the silence do its work, then continues.
 
-<alert>Turn over every rock. If you’ve got any idea, any lead, any theory, don’t keep it to yourself. Feed it into the Ops chat. We need every ounce of brainpower, every intuition, no matter how crazy or absurd it might seem. *[We’re already in a crazy and absurd situation…]*</alert> His stray thought streams unintentionally to the entire force.
+<alert>TURN OVER EVERY ROCK. IF YOU’VE GOT ANY IDEA, ANY LEAD, ANY THEORY, DON’T KEEP IT TO YOURSELF. FEED IT INTO THE OPS CHAT. WE NEED EVERY OUNCE OF BRAINPOWER, EVERY INTUITION, NO MATTER HOW CRAZY OR ABSURD IT MIGHT SEEM. *[We’re already in a crazy and absurd situation…]*</alert> His stray thought streams unintentionally to the entire force.
 
 Only then does he realise the direct cognitive stream is still open: the same channel the director had been using moments earlier. For Jack, with his biological brain, maintaining control over a direct-thought channel is orders of magnitude more complex than it is for a synth like the Lieutenant General.
 
 Regret hits immediately. The mistake lingers for a fraction of a second, visible in the pause that follows. He shakes it off, regains his composure, and continues, determination back in his voice.
 
-<alert>Get to work now,</alert> he commands sharply. <alert>Status reports: continuous. Operations: 24/7.</alert>
+<alert>GET TO WORK NOW,</alert> he commands sharply. <alert>STATUS REPORTS: CONTINUOUS. OPERATIONS: 24/7.</alert>
 
 As the final directive goes out, the conference hall begins to thin. Silhouettes fade away, ranks dissolving as officers disconnect and return to their local positions. Within seconds, the seats are empty. The stage contracts, the lights flatten, and the virtual space collapses back into the smaller room, leaving only the core team behind.
 
@@ -330,7 +330,7 @@ She turns sharply and begins walking back toward the station. A faint unease set
 
 *[they always do]* she thinks grimly, recalling the many times she has faced this same frustrating intuition.
 
-<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">Crime Forecast Nearby</alert>
+<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">CRIME FORECAST NEARBY</alert>
 
 A notification appears in the corner of her field of view, its sharp contrast jolting her out of her reverie. The system has flagged a nearby location where a crime is likely to occur, assigning her as the closest agent to respond. Her steps quicken instinctively as she prepares for what comes next.
 

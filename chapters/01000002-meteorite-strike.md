@@ -90,15 +90,15 @@ The first meteorite had struck the northwest hangar. The shock had hit with enou
 
 <sys_log>
 
-[NW-01: signal lost]
+NW-01: signal lost
 
-[NW-02: structure compromised]
+NW-02: structure compromised
 
-[NW-03: signal lost]
+NW-03: signal lost
 
-[NW-04: signal lost]
+NW-04: signal lost
 
-[NW-05: partial obstruction detected]
+NW-05: partial obstruction detected
 
 …
 
@@ -112,7 +112,7 @@ In Warehouse Two, another unit transmits its final diagnostics. Structural integ
 
 <sys_chat>
 
-[NW-02 unit: transf—]
+NW-02 unit: transf—
 
 </sys_chat>
 
@@ -122,11 +122,11 @@ The supervisory unit in the central hub receives the packet header, but nothing 
 
 <sys_log>
 
-[Control hub: link degradation 92%]
+Control hub: link degradation 92%
 
-[Nodes 01–03: offline]
+Nodes 01–03: offline
 
-[Attempting mirror sync…]
+Attempting mirror sync…
 
 </sys_log>
 

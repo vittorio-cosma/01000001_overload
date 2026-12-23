@@ -24,7 +24,7 @@ Even the colours of the tattoo on her shaved head, usually steady and vibrant to
 
 She is a counsellor, and her role demands a disciplined mind, one she must steady to guide others through their own storms.
 
-<alert><lan room="enter:knocknock;">A notification goes off in her head: her patient is requesting to join the room.</lan></alert>
+<alert><lan room="enter:knocknock;">A NOTIFICATION GOES OFF IN HER HEAD: HER PATIENT IS REQUESTING TO JOIN THE ROOM.</lan></alert>
 
 Mina exhales slowly, emptying her lungs before standing and selecting the layout for the session. The space around her shifts at once, reforming into a sleek, minimalist lab. She unfolds her legs and lowers one foot to the floor: solid now, where moments ago there had been only void. For an instant, she seems to hover before the system finishes rendering the room. Then she moves to the desk and sends a permission request through her IP link.
 

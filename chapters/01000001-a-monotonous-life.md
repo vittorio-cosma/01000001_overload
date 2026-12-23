@@ -332,8 +332,8 @@ The others, though, veterans of this particular show, spot it immediately. They�
 
 <alert src="news:live !important;" output="fov:fixed;">
 
-**BREAKING NEWS:** "A small group of asteroids is on a collision course with the far side of the Moon. It remains unclear why the monitoring system failed to alert authorities sooner, and there now appears to be insufficient time to intercept the objects. The swarm is expected to impact near the Fermi Planes within moments — a sparsely populated area known for its shipyards, which are likely to suffer substantial damage, estimated in the billions of Terras (Ŧ).
+**BREAKING NEWS:** "A SMALL GROUP OF ASTEROIDS IS ON A COLLISION COURSE WITH THE FAR SIDE OF THE MOON. IT REMAINS UNCLEAR WHY THE MONITORING SYSTEM FAILED TO ALERT AUTHORITIES SOONER, AND THERE NOW APPEARS TO BE INSUFFICIENT TIME TO INTERCEPT THE OBJECTS. THE SWARM IS EXPECTED TO IMPACT NEAR THE FERMI PLANES WITHIN MOMENTS — A SPARSELY POPULATED AREA KNOWN FOR ITS SHIPYARDS, WHICH ARE LIKELY TO SUFFER SUBSTANTIAL DAMAGE, ESTIMATED IN THE BILLIONS OF TERRAS (Ŧ).
 
-There is concern within the medical community, as one of the Moon’s largest brainfarms lies in the swarm’s path. However, no casualties are expected: the Ministry of Infrastructure confirms that all backups are active and fully operational…"
+THERE IS CONCERN WITHIN THE MEDICAL COMMUNITY, AS ONE OF THE MOON’S LARGEST BRAINFARMS LIES IN THE SWARM’S PATH. HOWEVER, NO CASUALTIES ARE EXPECTED: THE MINISTRY OF INFRASTRUCTURE CONFIRMS THAT ALL BACKUPS ARE ACTIVE AND FULLY OPERATIONAL…"
 
 </alert>

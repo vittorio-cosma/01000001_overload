@@ -82,7 +82,7 @@ Serial numbers flicker into view, floating near every door and access point in t
 
 With deliberate concentration, he pushes his intent outward, relying on the silent communication of thought alone. One serial number reacts, blinking crimson amidst the visual clutter, a beacon across the square. It glows steadily:
 
-[svewR-d43kew!%sK43ftyRfsd4_9821e]
+<lan output="target:highlight;">svewR-d43kew!%sK43ftyRfsd4_9821e</lan>
 
 It’s the signal he was looking for. His target is within reach.
 

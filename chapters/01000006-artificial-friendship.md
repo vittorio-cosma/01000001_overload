@@ -38,9 +38,13 @@ The two men fall silent. Neither says it aloud: the System will do what it must 
 
 Jack holds him with a hard, level gaze, and for a moment both men feel it again: the presence of the System in the space between them. Kudras is a part of the Central Intelligence System: a cog, a machine, but also so much more. A colleague. A friend. A humanised piece of the whole, allowed its own decisions inside very hard and defined limits. A piece of machinery with its own emotions.
 
-<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">[file: Ward, Michael A.] [observer: Moses, J.G.]</slan>
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">file: Ward, Michael A. / observer: Moses, J.G.</slan>
 
-<sys_auth output="confirm:approved;" style="priority:moderate;">[file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED</sys_auth>
+<sys_auth output="confirm:approved;" style="priority:moderate;">
+
+file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED
+
+</sys_auth>
 
 "What I’m about to tell you is classified," Kudras says.
 
@@ -168,7 +172,7 @@ He pauses for a second. "The original nanodust they were copied from is still in
 
 <sys_log>
 
-[resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL
+resonance:threshold — DATA INSUFFICIENT / sync:scale — NO MODEL
 
 </sys_log>
 
@@ -232,7 +236,7 @@ Hanna is taken aback for a second. She didn’t think the captain would be on bo
 
 He raises his voice and opens the wider channel.
 
-<alert target="chat:NYPDall;">Turn all your attention to the bot itself. This is the main piece of evidence we have. It’s custom — every panel, every joint, is probably built for a custom job. Don’t expect to find serial numbers or an off-the-shelf product. But somebody machined those parts. Somebody sold them. Pull the visual backup and identify every component on that frame. I want to know which factories made them, which resellers moved them, and who bought them in the last ten years. Start at the edge of the blackout radius and work outward. Someone somewhere saw that thing being built.</alert>
+<alert target="chat:NYPDall;">TURN ALL YOUR ATTENTION TO THE BOT ITSELF. THIS IS THE MAIN PIECE OF EVIDENCE WE HAVE. IT’S CUSTOM — EVERY PANEL, EVERY JOINT, IS PROBABLY BUILT FOR A CUSTOM JOB. DON’T EXPECT TO FIND SERIAL NUMBERS OR AN OFF-THE-SHELF PRODUCT. BUT SOMEBODY MACHINED THOSE PARTS. SOMEBODY SOLD THEM. PULL THE VISUAL BACKUP AND IDENTIFY EVERY COMPONENT ON THAT FRAME. I WANT TO KNOW WHICH FACTORIES MADE THEM, WHICH RESELLERS MOVED THEM, AND WHO BOUGHT THEM IN THE LAST TEN YEARS. START AT THE EDGE OF THE BLACKOUT RADIUS AND WORK OUTWARD. SOMEONE SOMEWHERE SAW THAT THING BEING BUILT.</alert>
 
 Herrera’s shock is still there. The captain has jumped ahead of her again, already three moves down a board she thought she was the first to read. She has called him insufferable more times than she can count. She has never once told him he’s usually right.
 
@@ -242,7 +246,7 @@ On the turning footage, a background process settles on the neck and rings one j
 
 <sys_log output="target:highlight;">
 
-[component: neck actuator] — FLAGGED
+component: neck actuator — FLAGGED
 
 </sys_log>
 
