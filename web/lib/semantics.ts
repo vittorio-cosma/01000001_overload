@@ -99,4 +99,18 @@ export const SEMANTICS: Record<string, ChapterSemantics> = {
     ],
     glyphs: ["01001101", "01101001"], // bytes from his binary recitation ("Mi…")
   },
+  "01000007-the-split": {
+    motifs: [
+      { key: "armchair", kind: 9, zones: [[0, 0.4]], weight: 1.2 }, // the chair that is the wrong colour
+      { key: "typewriter", kind: 25, zones: [[0, 0.25]], weight: 1.6 }, // on the desk in the grey room
+      { key: "shoe", kind: 26, zones: [[0.6, 0.9]], weight: 1.6 }, // one shoe on, the other thrown
+      { key: "cuffs", kind: 27, zones: [[0.7, 0.95]], weight: 1.6 }, // he was out of them again
+    ],
+    tapes: [
+      { text: "UPLOAD COMPLETE", zones: [[0, 0.2]] },
+      { text: "RENTED HARDWARE", zones: [[0.15, 0.52]] },
+      { text: "ONE SHOE MISSING", zones: [[0.63, 0.88]] },
+      { text: "39.5°C", zones: [[0.85, 1]] },
+    ],
+  },
 };

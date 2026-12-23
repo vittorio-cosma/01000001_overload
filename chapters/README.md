@@ -18,6 +18,7 @@ directly, so the prose here is exactly what goes online.
 | 4 | [01000004-new-and-old.md](01000004-new-and-old.md) | New And Old | ✅ Canonical |
 | 5 | [01000005-the-central-intelligence-system.md](01000005-the-central-intelligence-system.md) | The Central Intelligence System | ✅ Canonical |
 | 6 | [01000006-artificial-friendship.md](01000006-artificial-friendship.md) | Artificial Friendship | ✍️ In progress |
+| 7 | [01000007-the-split.md](01000007-the-split.md) | The Split | ✍️ Published in part |
 
 Canonical prose (ch. 1–5) runs to roughly 38,000 words.
 

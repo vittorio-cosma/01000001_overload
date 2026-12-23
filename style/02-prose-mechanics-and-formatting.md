@@ -30,6 +30,8 @@ Guidelines:
 - **Every thought is italic, brackets included, in every chapter.** The asterisks go
   outside the brackets.
 - Keep bracketed thoughts short and in the character's voice.
+- The brackets already mark a thought, so skip "she thinks" when it's obvious whose it is.
+  When it isn't, make the owner clear with a short tag or the sentence beside it.
 - A thought's own punctuation goes inside the brackets (`*[what?]*`). Punctuation that
   belongs to the sentence around it goes outside (`*[I know her]*.`).
 - A word stressed inside a thought is marked again, and turns upright on the page:

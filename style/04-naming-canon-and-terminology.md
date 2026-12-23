@@ -75,6 +75,9 @@ rank-name (keep "master" only in its ordinary English sense, e.g. "master of her
   Crater). Humanity is confined to our solar system; there are no other star systems, so no
   interstellar distances or destinations.
 - Ages can be large — keep them consistent with each character's description.
+- Temperatures are always Celsius. In dialogue and narration, write them in words with no
+  symbol ("thirty-nine and a half degrees"); say "Celsius" only if the number could be
+  misread. In system read-outs and tags, use figures and the symbol, no space: `39.5°C`.
 
 ## Language flavour
 
