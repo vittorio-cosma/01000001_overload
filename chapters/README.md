@@ -25,12 +25,18 @@ Canonical prose (ch. 1–5) runs to roughly 38,000 words.
 
 The prose preserves a few deliberate markup choices as plain Markdown:
 
-- `*italics*` — internal thoughts (often bracketed, e.g. `*[so… is it dead?]*`) and
-  emphasis.
-- `**bold**` — the author's emphasis.
+- `*[italics in brackets]*`: a character's private thought, e.g. `*[so… is it dead?]*`.
+- `[plain brackets]`: a machine read-out, e.g. `[NW-01: signal lost]`.
+- `*italics*` without brackets: emphasis.
+- `**bold**`: the author's emphasis, or words typed on paper.
 - `<slan …>` / similar angle-bracket tags — **intentional in-world markup** the author
   typed as literal text (AR/HUD overlays), not stray HTML. These are preserved and rendered
   specially by the reader.
+
+The full rules, and the key to how each one looks to a reader, are in
+[`../style/02-prose-mechanics-and-formatting.md`](../style/02-prose-mechanics-and-formatting.md);
+the tags, and the font and motion each one gets on the site, are in
+[`../style/06-inworld-markup-and-pseudocode.md`](../style/06-inworld-markup-and-pseudocode.md).
 
 For the world these chapters are set in, see [`../canon/`](../canon/README.md); for the
 people in them, the spoiler-free [`../characters/`](../characters/README.md).
