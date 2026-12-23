@@ -127,7 +127,7 @@ a{color:inherit}
    ============================================================ */
 .boot{position:fixed;inset:0;z-index:95;background:var(--bg);
   display:none;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;font-family:var(--code)}
-.boot[data-boot="on"]{display:flex}
+html[data-mode="immersive"] .boot[data-boot="on"]{display:flex}
 @media (prefers-reduced-motion:no-preference) and (scripting:enabled){
   html[data-mode="immersive"] .boot[data-boot="pre"]{display:flex;animation:bootgiveup 0s linear 5s forwards}
 }

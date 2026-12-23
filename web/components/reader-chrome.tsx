@@ -49,6 +49,7 @@ const DEFAULTS: Settings = {
 const KEY = "faraday";
 const POS = "faraday:pos";
 const LAST = "faraday:last";
+const BOOT_END = "overload:bootend";
 
 const PALETTES = [
   { v: "neutral", label: "Neutral", a: "#1f6f8f", b: "#b23a2e" },
@@ -306,9 +307,14 @@ export function ReaderChrome({
     const boot = bootRef.current;
     if (!boot) return;
     const end = () => {
+      if (boot.dataset.boot === "off") return;
       boot.dataset.boot = "off";
+      boot.dispatchEvent(new Event(BOOT_END));
     };
-    if (document.documentElement.dataset.mode !== "immersive" || reduced()) {
+    // On a very slow load the CSS cover has already given up and the reader is
+    // reading: never cover the page a second time.
+    const gaveUp = boot.dataset.boot === "pre" && getComputedStyle(boot).visibility === "hidden";
+    if (document.documentElement.dataset.mode !== "immersive" || reduced() || gaveUp) {
       end();
       return;
     }
@@ -432,12 +438,15 @@ export function ReaderChrome({
       // ratio between scroll steps).
       { rootMargin: "-10% 0px -15% 0px" },
     );
-    anns.forEach((a) => {
-      io.observe(a);
-      a.addEventListener("click", replay);
-    });
+    anns.forEach((a) => a.addEventListener("click", replay));
+    // Wait for the boot overlay to lift, or the first chip plays out behind it.
+    const boot = bootRef.current;
+    const watch = () => anns.forEach((a) => io.observe(a));
+    if (boot?.dataset.boot === "on") boot.addEventListener(BOOT_END, watch, { once: true });
+    else watch();
 
     return () => {
+      boot?.removeEventListener(BOOT_END, watch);
       io.disconnect();
       clearTimers();
       anns.forEach((a) => a.removeEventListener("click", replay));
