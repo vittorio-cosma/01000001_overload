@@ -16,19 +16,19 @@ Not `color`, `favorite`, `realize`, `center`, `defense`, `gray`, `toward`.
 - Keep speech tags simple (`says`, `asks`, `murmurs`); let the words and action carry
   the emotion rather than adverb-laden tags.
 
-## Internal thoughts & machine read-outs: [square brackets]
+## Internal thoughts: [square brackets]
 
-A signature device. Square brackets mark two things, and the **italics** tell them
-apart:
+A signature device. Square brackets mark one thing only: a character's private,
+verbatim **thought**. Write it in italics, `*[like this]*`: *[wow, that's desperate]* ·
+*[locked]* · *[a portal?]*
 
-| Write | It is | Example |
-|---|---|---|
-| `*[italic in brackets]*` | A character's private, verbatim **thought** | *[wow, that's desperate]* · *[locked]* · *[a portal?]* |
-| `[plain in brackets]` | A **machine read-out**: a status, a file field, a code or address shown as data | [NW-01: signal lost] · [tier: eyes-only] · [svewR-d43kew!%sK43ftyRfsd4_9821e] |
+**Nothing else takes square brackets.** A status line, a file field, a code or a serial
+number belongs inside its pseudocode tag, and the tag already says what it is:
+`<sys_log>`, `<sys_chat>`, `<sys_auth>`, `<slan>`, `<lan>`.
 
 Guidelines:
 - **Every thought is italic, brackets included, in every chapter.** The asterisks go
-  outside the brackets. A read-out is never italic.
+  outside the brackets.
 - Keep bracketed thoughts short and in the character's voice.
 - A thought's own punctuation goes inside the brackets (`*[what?]*`). Punctuation that
   belongs to the sentence around it goes outside (`*[I know her]*.`).
@@ -48,11 +48,10 @@ adds the effects listed in
 | On the page in Faraday | Means | Written in the chapter as |
 |---|---|---|
 | *[italic in brackets]* | A private thought | `*[…]*` |
-| [plain in brackets] | A machine read-out | `[…]` |
-| ‹ *italic between single angle marks* › | Words travelling over a network: a message, a search, an ad, a label in view | `<net>` `<lan>` `<slan>` `<cbu>`, or a bare feed line `<are you seeing this?>` |
-| SMALL CAPITALS | An alert or public announcement | `<alert>` |
+| ‹ *italic between single angle marks* › | Words travelling over a network: a message, a search, an ad, a label or serial number in view | `<net>` `<lan>` `<slan>` `<cbu>`, or a bare feed line `<are you seeing this?>` |
+| ALL CAPITALS | An alert or public announcement | `<alert>`, with the capitals typed |
 | Indented, with a side rule, *italic* | A stream of thought from one mind to another | `<strm>` |
-| Indented, with a side rule, upright | A machine log or machine-to-machine message | `<sys_log>` `<sys_chat>` |
+| Indented, with a side rule, upright | A machine speaking: a log, a machine-to-machine message, a clearance | `<sys_log>` `<sys_chat>` `<sys_auth>` |
 | *Italic*, no brackets | Emphasis | `*…*` |
 | **Bold** | The author's emphasis, or words typed or printed on paper (the typewriter in ch4) | `**…**` |
 
@@ -64,8 +63,10 @@ not a message: a network tag wrapped around whole paragraphs (the ch5 briefing a
 patrol-light scenes), and a tag that describes an action (`malware="…"`, or a body
 command such as `<cbu core="…">`).
 
-The site adds the ‹ › marks and the small capitals itself. **Never type them in a
-chapter.** If a new element cannot be recognised from this table without its effects,
+The site adds the ‹ › marks itself: **never type them in a chapter.** The capitals of an
+alert are the opposite: **always type them**, the whole payload, however long. Two things
+keep their own case inside an alert: a unit (`8.2 g`) and a private thought that slips
+out (`*[…]*`). If a new element cannot be recognised from this table without its effects,
 give it a row here before using it.
 
 ## In-world markup / overlays
@@ -84,13 +85,13 @@ attribute grammar (`src`, `query`, `output`, `core`, `target`, `style`, `gps`, `
 canonical registry. **Always use the same pseudocode for the same eventuality**: check
 that file before coining anything new, and add genuinely new constructs there first.
 Note the split: *[italic brackets]* are private thought; **`<tags>`** are transmitted or
-system-generated, and may carry [plain bracket] read-outs inside them.
+system-generated, and never contain square brackets unless a thought slips out inside one.
 
 How to lay a tag out:
 - Quote every attribute and close every tag. An unclosed tag restyles the rest of the
   chapter.
 - An inline tag hugs its payload: `<alert>GET OFF NOW!</alert>`, no spaces just inside.
-- `<strm>`, `<sys_log>`, `<sys_chat>`, and any tag around more than one paragraph: put
+- `<strm>`, `<sys_log>`, `<sys_chat>`, `<sys_auth>`, and any tag around more than one paragraph: put
   the opening and closing tags on lines of their own, with a blank line either side.
 - A tag that only triggers something is written empty: `<lan output="off;"></lan>`.
 

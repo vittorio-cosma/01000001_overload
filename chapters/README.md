@@ -26,7 +26,8 @@ Canonical prose (ch. 1–5) runs to roughly 38,000 words.
 The prose preserves a few deliberate markup choices as plain Markdown:
 
 - `*[italics in brackets]*`: a character's private thought, e.g. `*[so… is it dead?]*`.
-- `[plain brackets]`: a machine read-out, e.g. `[NW-01: signal lost]`.
+  Square brackets are used for nothing else.
+- `<alert>` payloads are typed in ALL CAPITALS.
 - `*italics*` without brackets: emphasis.
 - `**bold**`: the author's emphasis, or words typed on paper.
 - `<slan …>` / similar angle-bracket tags — **intentional in-world markup** the author

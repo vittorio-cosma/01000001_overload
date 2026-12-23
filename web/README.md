@@ -79,8 +79,8 @@ first letter cannot be removed). Anything that is not the text itself goes.
 
 **Faraday's notation is typography, not an effect.** With fonts, colour and motion gone,
 the text still has to say what each passage is: *[italic brackets]* for a thought,
-[plain brackets] for a machine read-out, ‹ › around words travelling a network, small
-capitals for an alert, an indented side rule for a thought stream or a log. All of it is
+‹ › around words travelling a network, full capitals for an alert (typed in the chapter,
+not added by CSS), an indented side rule for a thought stream or a log. All of it is
 set in the reader's own font. The key is in
 [`../style/02`](../style/02-prose-mechanics-and-formatting.md#reading-notation-what-the-reader-sees-in-faraday).
 

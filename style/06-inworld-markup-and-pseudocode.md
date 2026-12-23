@@ -31,7 +31,7 @@ Each tag names the **channel / layer** the content travels on:
 | `<lan>`   | The general, always-on connection to the **wider net and the world** — the everyday link a core rides to reach everything around it. Severing it cuts the mind off from the world. |
 | `<slan>`  | A private, **secured direct connection** between two parties (a *secure* LAN) — the isolated link opened to reach one person alone. |
 | `<net>`   | Queries and visits to other servers on the **net**. |
-| `<alert>` | Intrusive alarms and public communications. |
+| `<alert>` | Intrusive alarms and public communications. The payload is typed in ALL CAPITALS. |
 | `<strm>`  | A direct **stream of thought** — one mind streaming raw consciousness/memory into another (transmitted, not private). Long-form spelling `<stream>` also appears. |
 
 The content between the tags is the human-readable payload (spoken/transmitted text,
@@ -52,16 +52,17 @@ A payload takes one of two forms. Never borrow the attribute grammar
 | Payload carries | Form | Example |
 |-----------------|------|---------|
 | Words: speech, a message, an ad, an alert, a stage direction | **Plain prose**, as said or shown | `<slan …>On my way.</slan>` |
-| Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `[field: value]` by default — space-separated, one line or one per line, a verdict following after an em dash in capitals (`[field: value] — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …>[file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED</sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
+| Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `field: value` by default, with no brackets — separated by ` / ` on one line, or one per line, a verdict following after an em dash in capitals (`field: value — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …>file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED</sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
 
 Read-out conventions:
-- Read-out fields are **plain, never italic**. Italic brackets are a character's thought.
+- **No square brackets.** The tag already marks a read-out; brackets are only ever a
+  character's thought.
 - **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`, `component`);
   values keep their natural spelling, so names stay legible (`Ward, Michael A.`, not
   `ward_m.a.`).
 - **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
   `DATA INSUFFICIENT`, `NO MODEL`, `FLAGGED`. A field with no value (a null) drops the colon:
-  `[node] — DATA INSUFFICIENT`.
+  `node — DATA INSUFFICIENT`.
 - Prefer read-outs for **requests a character's core sends** (the fields are the request's
   parameters) and for **everything a `<sys_*>` channel emits** — but a readable prose line
   is allowed in a request payload when terse fields would obscure more than they convey
@@ -75,10 +76,10 @@ is fixed here from how they behave in the text.
 | Tag | Channel — what it carries | Seen in |
 |-----|---------------------------|---------|
 | `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina) |
-| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. A single element it picks out can be flagged and highlighted — `output="target:highlight;"` with a `[component: …] — FLAGGED` read-out. | ch2, ch6 |
+| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `node: status` read-outs. A null result (data gap) is rendered as `node — DATA INSUFFICIENT` or `node — NO MODEL` — the system's own silence made visible. A single element it picks out can be flagged and highlighted — `output="target:highlight;"` with a `component: … — FLAGGED` read-out. | ch2, ch6 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `pkg_id`. | (later) |
-| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `[file: …] [tier: …] — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
+| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `file: … / tier: … — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
 
 The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
 transmission); extend it as `<sys_…>` for other automated channels rather than coining
@@ -124,7 +125,7 @@ from context.
 | `data`   | A specific parameter: `date`; `measure`; `temperature`; `id` (identity); `accesslan`; `accessIoT`; `all`; `history`. |
 | `ip`     | `display`; `navto` (navigate to); `navprox` (navigate to proximity server); `#`. |
 | `poll`   | `instant`. |
-| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload is a read-out naming the file's subject and the observer: `[file: …] [observer: …]`. Response comes back as `<sys_auth>`. |
+| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload is a read-out naming the file's subject and the observer: `file: … / observer: …`. Response comes back as `<sys_auth>`. |
 
 ### `output` — how the result is rendered
 | Group | Values |
@@ -223,9 +224,9 @@ own; see the notes below.)
 
 <alert><lan room="enter:knocknock;"></lan></alert>
 
-<alert style="priority:emergency;" target="chat:NYPDall;">All units respond</alert>
+<alert style="priority:emergency;" target="chat:NYPDall;">ALL UNITS RESPOND</alert>
 
-<alert style="priority:moderate;" target="chat:name;">Meeting moved to the east dock — join if you're nearby.</alert>
+<alert style="priority:moderate;" target="chat:name;">MEETING MOVED TO THE EAST DOCK — JOIN IF YOU'RE NEARBY.</alert>
 
 <slan target="slan:all;" output="vover:on;">On my way.</slan>
 
@@ -233,7 +234,7 @@ own; see the notes below.)
 
 <slan target="slan:all;" query="poll:instant;" output="fov:fixed; align:center;">ANYONE SEEN THIS MODEL?</slan>
 
-<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">Crime Forecast Nearby</alert>
+<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">CRIME FORECAST NEARBY</alert>
 
 <lan output="fov:scatter !override; mode:wigwag;" style="priority:emergency;" target="all;">
 ```
@@ -243,9 +244,13 @@ own; see the notes below.)
 The pattern for a classified-file request and its reply (ch6):
 
 ```text
-<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">[file: Ward, Michael A.] [observer: Moses, J.G.]</slan>
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">file: Ward, Michael A. / observer: Moses, J.G.</slan>
 
-<sys_auth output="confirm:approved;" style="priority:moderate;">[file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED</sys_auth>
+<sys_auth output="confirm:approved;" style="priority:moderate;">
+
+file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED
+
+</sys_auth>
 ```
 
 The pattern for an automated process flagging a single component on analysis footage
@@ -255,7 +260,7 @@ human then explains its significance:
 ```text
 <sys_log output="target:highlight;">
 
-[component: neck actuator] — FLAGGED
+component: neck actuator — FLAGGED
 
 </sys_log>
 ```
@@ -289,10 +294,9 @@ keeps a faint glow. With reduced motion switched on, the final text shows at onc
 | `*[thought]*` | Italic in the reading font | None |
 | `<net>` `<lan>` `<slan>` `<cbu>` | Soft-coloured italic | **Decode**: blurred and flickering, then sharp |
 | Bare feed line `<are you seeing this?>` | As above, between accent-coloured ‹ › | **Decode** |
-| `<alert>` | Red Share Tech Mono capitals in a bordered box, `▲` in front | **Pulse**: one flash, then a slow pulse |
+| `<alert>` | Red Share Tech Mono (capitals typed in the chapter) in a bordered box, `▲` in front | **Pulse**: one flash, then a slow pulse |
 | `<strm>` | Side rule, soft italic | **Type-on** up to 90 characters; longer streams decode |
-| `<sys_log>` `<sys_chat>` | Side rule, small upright Share Tech Mono | **Sweep**: a scan line passes down, then a terminal caret |
-| `<sys_auth>` | Inline, in the reading font | **Sweep** |
+| `<sys_log>` `<sys_chat>` `<sys_auth>` | Side rule, small upright Share Tech Mono | **Sweep**: a scan line passes down, then a terminal caret |
 | Any empty network tag | Nothing (hidden) | None |
 
 What a tag **does** then bends its motion:
