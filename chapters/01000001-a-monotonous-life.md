@@ -2,7 +2,7 @@
 
 New York feels cosier this morning. Perhaps it’s the seven o’clock sunlight, a pale yellow blade cutting long shadows along the concrete façades of the towers. Or perhaps it’s only that Michael isn’t used to being awake this early.
 
-He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. To one side another door hangs loose from its hinges, and he instinctively lunges towards it. Beyond that doorway, on the floor of another small and airless room, lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the anime girl opens her eyes and raises a hand to shield her face from a few slivers of light that filter through.
+He sits on one of his favourite trains, eyes open but his mind elsewhere. Around him spreads a pitch-black ceiling above a small, enclosed room. At the edge of his vision a monstrous silhouette stands in a doorway, a dark figure blurred and half-formed. To one side another door hangs loose from its hinges, and he instinctively lunges towards it. Beyond that doorway, on the floor of another small and airless room, lies a delicate figure: a sleepy Naiad with dark curls tucked behind pointed ears. As he nears, the girl opens her eyes and raises a hand to shield her face from a few slivers of light that filter through.
 
 "Hello, adventurer," she murmurs.
 
