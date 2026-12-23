@@ -300,6 +300,50 @@ html[data-mode="faraday"] main.reader h1 .tinitial{display:inline;font:inherit!i
 html[data-mode="faraday"] .prose blockquote{border-left-color:var(--rule)}
 .prose h2,.prose h3{font-weight:500;letter-spacing:-.01em;margin:2em 0 .6em}
 
+/* UNFINISHED NOTE — closes a chapter published before it is finished
+   (components/unfinished-note.tsx). Faraday: the bold words, centred, nothing
+   else. Immersive: the words and three giant dots share one distortion — a slow
+   breath broken by a jolt, with the channels tearing apart as it hits. Two
+   tears per cycle at most, so it never strobes. */
+.prose .unfinished{margin:3.4em 0 1em;text-align:center}
+.prose .unfinished p{margin:0;text-wrap:balance}
+.prose .unfinished strong{display:block;width:fit-content;margin:0 auto;font-weight:700}
+.uf-dots{display:none}
+html[data-mode="immersive"] .uf-dots{display:flex;justify-content:center;gap:clamp(18px,6vw,44px);margin:clamp(30px,8vw,56px) 0 0}
+.uf-dots i{display:block;width:clamp(54px,17vw,116px);aspect-ratio:1;border-radius:50%;background:var(--accent)}
+html[data-mode="immersive"] .uf-fx{position:relative;isolation:isolate;animation:ufJolt 4.6s linear infinite}
+html[data-mode="immersive"] .uf-fx::before,html[data-mode="immersive"] .uf-fx::after{
+  content:"";position:absolute;inset:0;pointer-events:none;opacity:0;border-radius:inherit}
+html[data-mode="immersive"] .uf-fx[data-uf]::before,html[data-mode="immersive"] .uf-fx[data-uf]::after{content:attr(data-uf) / ""}
+html[data-mode="immersive"] .uf-fx::before{color:var(--gl-r);animation:ufTearA 4.6s steps(1) infinite}
+html[data-mode="immersive"] .uf-fx::after{color:var(--gl-c);animation:ufTearB 4.6s steps(1) infinite}
+html[data-mode="immersive"] .uf-dots i::before,html[data-mode="immersive"] .uf-dots i::after{background:currentColor}
+html[data-mode="immersive"] .uf-dots i:nth-child(1),html[data-mode="immersive"] .uf-dots i:nth-child(1)::before,html[data-mode="immersive"] .uf-dots i:nth-child(1)::after{animation-delay:.18s}
+html[data-mode="immersive"] .uf-dots i:nth-child(2),html[data-mode="immersive"] .uf-dots i:nth-child(2)::before,html[data-mode="immersive"] .uf-dots i:nth-child(2)::after{animation-delay:.36s}
+html[data-mode="immersive"] .uf-dots i:nth-child(3),html[data-mode="immersive"] .uf-dots i:nth-child(3)::before,html[data-mode="immersive"] .uf-dots i:nth-child(3)::after{animation-delay:.54s}
+@keyframes ufJolt{
+  0%,52%,66%,88%,100%{transform:none}
+  26%{transform:scale(1.035)}
+  54%{transform:translateX(-5px) skewX(-9deg) scale(1.08,.9)}
+  57%{transform:translateX(6px) skewX(7deg) scale(.93,1.1)}
+  61%{transform:translateX(-2px) skewX(-3deg) scale(1.03,.98)}
+  90%{transform:translateX(4px) skewX(6deg) scale(1.05,.95)}
+  93%{transform:translateX(-3px) skewX(-4deg)}}
+@keyframes ufTearA{
+  0%,66%,95%,100%{opacity:0;transform:none}
+  53%{opacity:.85;clip-path:inset(8% -10% 60% -10%);transform:translateX(-9px)}
+  57%{opacity:.85;clip-path:inset(52% -10% 18% -10%);transform:translateX(-14px)}
+  61%{opacity:.85;clip-path:inset(28% -10% 44% -10%);transform:translateX(-5px)}
+  89%{opacity:.8;clip-path:inset(64% -10% 6% -10%);transform:translateX(-8px)}}
+@keyframes ufTearB{
+  0%,66%,95%,100%{opacity:0;transform:none}
+  53%{opacity:.85;clip-path:inset(58% -10% 10% -10%);transform:translateX(9px)}
+  57%{opacity:.85;clip-path:inset(14% -10% 56% -10%);transform:translateX(14px)}
+  61%{opacity:.85;clip-path:inset(44% -10% 26% -10%);transform:translateX(5px)}
+  89%{opacity:.8;clip-path:inset(10% -10% 62% -10%);transform:translateX(8px)}}
+@media (prefers-reduced-motion:reduce){
+  html[data-mode="immersive"] .uf-fx,html[data-mode="immersive"] .uf-fx::before,html[data-mode="immersive"] .uf-fx::after{animation:none!important}}
+
 /* SCENE PLATE — an inline illustration between paragraphs (components/scenes).
    The scene sits in the text column (a window onto the world); the monorail
    band breaks out to the full page so the beam + train run past the column and
