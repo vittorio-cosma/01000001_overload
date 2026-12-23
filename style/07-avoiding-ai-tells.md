@@ -28,7 +28,7 @@ human mark (Woolf, Dickinson, Nabokov and King all lean on it), but the machine
 massively over-uses it, and readers now pattern-match the frequency.
 
 **Origin note for this book.** The heavy em-dash density in the early chapters is
-**not** an authorial voice choice: those chapters were **rewritten with AI**, which
+**not** an authorial voice choice: those chapters were written by hand, then **fully reprocessed with AI**, which
 is where the dashes came from. They are an artifact to remove, not a feature to
 preserve, and the early-chapter density (~8–15 per 1,000 words) is **not** a target
 to aim at. This **reverses** the earlier line that the em dash is "a core part of the

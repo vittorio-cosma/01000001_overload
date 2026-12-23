@@ -58,4 +58,6 @@ For more on who the Jumpers are and what drives them, see [`../dictionary/glossa
 
 ## Planet IX
 
-**Planet IX** is mentioned as existing beyond the known outer system.
+**Planet IX** is mentioned as existing beyond the known outer system. No further explanation is given here — its significance is reserved for a possible future book.
+
+> ❓ Open (author): Flag for future development. Do not expand in the current novel.

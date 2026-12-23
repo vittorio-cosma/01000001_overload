@@ -35,7 +35,8 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] Invented terms match `../dictionary/glossary.md`; any new coinage added there.
 - [ ] Character names/spellings match `../characters` (canonical: **Caine** real /
       **C41N3** virtual — both with a **C**).
-- [ ] **Name-as-signal respected:** the protagonist is **Michael** in the narration; the hacker is **Caine** in the flesh and
+- [ ] **Name-as-signal respected:** the protagonist is **Michael** early in the book and
+      **Mike** after a later turn in his story; the hacker is **Caine** in the flesh and
       **C41N3** in the virtual. See
       [`04-naming-canon-and-terminology.md`](04-naming-canon-and-terminology.md).
 - [ ] Chapter code + title formatted `0100000X: Title Case`.
@@ -43,11 +44,12 @@ Run this against **every chapter**, especially when bringing the later chapters
       dictionary files — log any change back to those files.
 - [ ] Events stay consistent with the settled chapters 1–5.
 
-## The alignment task (later chapters)
+## The alignment task (chapters 6–12 specifically)
 - [ ] Passages that lapse into bullet-point **outline/plot-mechanics** are rewritten as
       prose in the house voice.
 - [ ] Anything incongruent with chapters 1–5 (tone, tech, character behaviour) is
       reconciled or flagged in the author's continuity notes.
+- [ ] The `01000011` gap is resolved (missing vs mis-numbered).
 
 ## Before marking a chapter "done"
 - [ ] Re-read once for **rhythm** (read the openings and closings aloud).

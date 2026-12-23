@@ -7,12 +7,15 @@
 
 **Contested optimisation** — what happens when two optimising agents compete to shape one
 outcome. The **memory-alteration taboo** as a commitment/coordination rule (only one
-instance of a mind may run at a time). And how **populations of near-identical agents coordinate**
+instance of a mind may run at a time). The theme that a **majority-tuned System needs
+recalibration from the collective** — the Mindframe tracks the majority's values, so as the
+collective shifts, it follows. And how **populations of near-identical agents coordinate**
 without a centre.
 
 ## Open questions this axis should answer
 
-- [x] What committed-minority size tips a social convention? *(answered — ~25%; see Papers)*
+- [x] What committed-minority size tips a social convention? — the plausibility anchor for
+  the collective changing its mind. *(answered — ~25%; see Papers)*
 - [x] When two optimising agents contest one resource, what stable outcomes exist? *(answered; see Papers)*
 - [x] How do populations of near-identical agents coordinate without a centre? *(answered; see Papers)*
 
@@ -22,9 +25,10 @@ without a centre.
 
 **Centola, Becker, Brackbill & Baronchelli · Science · 2018** — status: verified ✅
 
-- **Grounds:** how social conventions shift. *(answers "what committed-minority size tips a convention")*
+- **Grounds:** the **recalibration theme** — a committed minority can shift the collective, and the Mindframe, tracking the majority, follows. *(answers "what committed-minority size tips a convention")*
 - **Finding (one line):** in controlled experiments a committed minority of roughly **25%** can abruptly overturn an established social convention — a real, measured tipping point.
-- **Divergence from canon:** the threshold shifts with network structure and incentives.
+- **Why it matters here:** a number behind the recalibration theme — a collective shift of this size is quantitatively plausible, not hand-waved.
+- **Divergence from canon:** the threshold shifts with network structure and incentives; the book compresses it into a single decisive moment.
 - Also: [Social consensus through the influence of committed minorities](https://doi.org/10.1103/physreve.84.011130) — Xie et al. · *Physical Review E* · 2011 ✅ — the original model: a committed fraction as small as ~10% can rapidly convert a whole population.
 
 ### [Learning to Strategically Acquire Resources in Competition](https://doi.org/10.48550/arxiv.2606.06882)

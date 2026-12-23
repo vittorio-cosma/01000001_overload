@@ -98,7 +98,7 @@ Plot is character under pressure; the engine is desire.
 - **Arc types** — **positive** (the lie is overcome), **negative** (the lie wins),
   **flat** (the character is already whole and changes the world instead). An ensemble of
   copies is a natural gallery of *different arcs off one substrate*.
-- **Motivation must be legible and specific.** "Revenge on the System" is legible
+- **Motivation must be legible and specific.** "Revenge on the System" (Caine) is legible
   because it's rooted in a concrete, personal loss. Abstract motives don't grip; wounded
   ones do.
 

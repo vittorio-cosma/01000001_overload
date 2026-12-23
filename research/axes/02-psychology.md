@@ -55,7 +55,7 @@ beside deep autobiographical amnesia**.
 - **Grounds:** the claim that two copies from one starting point **drift into different people**. *(answers "how fast do identical selves diverge")*
 - **Finding (one line):** a meta-analysis of twin studies — identical twins measurably grow *apart* over time, divergence driven increasingly by non-shared experience.
 - **Why it matters here:** establishes that identical starting points reliably diverge and that the engine is *different experience* — exactly what splits one copy from another.
-- **Divergence from canon:** real divergence unfolds over years; the book compresses it to minutes (how hard we push it is the authorial dial).
+- **Divergence from canon:** real divergence unfolds over years; the book compresses it to minutes because the copies are plunged into radically different situations at once (how hard we push it is the authorial dial).
 - Also: [Kids becoming less alike: developmental increases in personality variance](https://doi.org/10.1037/pspp0000194) — Mõttus, Briley & Zheng · *Journal of Personality and Social Psychology* · 2019 ✅ — genetically identical individuals become measurably less alike as experience accrues.
 
 ### [A calendar savant with episodic memory impairments](https://doi.org/10.1080/13554790903405701)

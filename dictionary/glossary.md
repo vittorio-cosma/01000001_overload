@@ -440,7 +440,7 @@ People who send their consciousness as a message across the solar system, travel
 data at the speed of light (minutes across the inner system, longer to the outer
 reaches — never instant, never beyond the Sun's family). Some make serial jumps a
 lifestyle, vanishing from loved ones' lives, sometimes choosing Cold Death to
-"jump to the future" and see what awaits.
+"jump to the future" and see what awaits. *(Author flag: "find a better name".)*
 
 ### Alien Life
 No alien life exists in this world.
