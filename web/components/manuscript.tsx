@@ -53,14 +53,17 @@ const TAG_KINDS: Record<string, string> = {
 // Which kinds render as block (<aside>) vs inline (<span>).
 const BLOCK = new Set(["strm", "syslog", "syschat"]);
 
-type IWProps = { children?: ReactNode };
+type IWProps = { children?: ReactNode; "data-meta"?: string };
 
 function makeTag(name: string, kind: string) {
   const as = BLOCK.has(name) ? "aside" : "span";
-  function InWorld({ children }: IWProps) {
+  // data-meta must reach the DOM: pseudocode-motion.tsx reads what the tag DOES
+  // from it (sever, query, scatter, priority), and Faraday's notation CSS keys
+  // off it to tell a message from a described action.
+  function InWorld({ children, "data-meta": meta }: IWProps) {
     const Tag = as;
     return (
-      <Tag className="iw" data-kind={kind}>
+      <Tag className="iw" data-kind={kind} data-meta={meta}>
         {children}
       </Tag>
     );

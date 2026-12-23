@@ -286,6 +286,8 @@ html[data-mode="faraday"] main.reader h1 .tinitial{display:inline;font:inherit!i
 .prose{hanging-punctuation:first last}
 .prose p{font-size:var(--fs);line-height:var(--lh);margin:0 0 1.42em;text-wrap:pretty}
 .prose em.th{font-style:italic;color:var(--soft)}
+/* emphasis inside an italic thought turns upright: *[i need *her*]* */
+.prose em em{font-style:normal}
 .prose del.struck{color:var(--soft);opacity:.55;text-decoration-color:var(--soft)}
 .prose blockquote{border-left:2px solid var(--accent-line);margin:1.6em 0;padding-left:1.1em;color:var(--soft);font-style:italic}
 html[data-mode="faraday"] .prose blockquote{border-left-color:var(--rule)}
@@ -369,7 +371,7 @@ html[data-mode="faraday"] .mstrike-overlay{display:none}
 span.iw[data-kind="net"],span.iw[data-kind="lan"],span.iw[data-kind="slan"],span.iw[data-kind="cbu"],span.iw[data-kind="feed"]{color:var(--soft);font-style:italic}
 span.iw[data-kind="feed"]::before{content:"\2039\00a0";font-style:normal;color:var(--accent)}
 span.iw[data-kind="feed"]::after{content:"\00a0\203a";font-style:normal;color:var(--accent)}
-span.iw[data-kind="lan"]:empty,span.iw[data-kind="slan"]:empty{display:none}
+span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"]):empty{display:none}
 
 /* alerts — the red story-beats. Immersive: a boxed, pulsing chip; Faraday: quiet small-caps. */
 span.iw[data-kind="alert"]{display:inline-block;font-family:var(--term);font-size:calc(var(--fs) * .9);letter-spacing:.08em;text-transform:uppercase;
@@ -380,12 +382,26 @@ html[data-mode="immersive"] span.iw[data-kind="alert"]{animation:alertpulse 2.2s
 @keyframes alertpulse{0%,100%{box-shadow:0 0 0 0 color-mix(in srgb,var(--alert) 22%,transparent)}
   50%{box-shadow:0 0 0 4px color-mix(in srgb,var(--alert) 0%,transparent),0 0 14px color-mix(in srgb,var(--alert) 26%,transparent)}}
 html[data-mode="faraday"] span.iw[data-kind="alert"]{border:0;background:none;padding:0;color:var(--soft);
-  font-variant:small-caps;letter-spacing:.14em;text-transform:none;animation:none}
+  font-family:inherit;font-size:inherit;font-variant:small-caps;letter-spacing:.05em;text-transform:none;animation:none}
 html[data-mode="faraday"] span.iw[data-kind="alert"]::before{content:none}
+
+/* FARADAY NOTATION — with colour, font and motion gone, plain typography says what
+   a passage is (reader's key: style/02, "Reading notation"). Words that travel a
+   network take the same ‹ › marks as feed-speech. A tag that wraps whole
+   paragraphs, or whose payload describes an action (malware=, a body command),
+   is narration: no marks, ordinary upright prose. */
+html[data-mode="faraday"] span.iw[data-kind="feed"]::before,html[data-mode="faraday"] span.iw[data-kind="feed"]::after{color:inherit}
+html[data-mode="faraday"] span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"])::before{content:"\2039\00a0";font-style:normal}
+html[data-mode="faraday"] span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"])::after{content:"\00a0\203a";font-style:normal}
+html[data-mode="faraday"] span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"]):is(:has(p),[data-meta*="malware="],[data-kind="cbu"][data-meta*="core="]){color:inherit;font-style:inherit}
+html[data-mode="faraday"] span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"]):is(:has(p),[data-meta*="malware="],[data-kind="cbu"][data-meta*="core="])::before,
+html[data-mode="faraday"] span.iw:is([data-kind="net"],[data-kind="lan"],[data-kind="slan"],[data-kind="cbu"]):is(:has(p),[data-meta*="malware="],[data-kind="cbu"][data-meta*="core="])::after,
+html[data-mode="faraday"] span.iw[data-kind="alert"] span.iw::before,html[data-mode="faraday"] span.iw[data-kind="alert"] span.iw::after{content:none}
 
 aside.iw{display:block;margin:1.8rem 0;padding-left:1rem;border-left:2px solid var(--accent-line);color:var(--soft);font-style:italic;font-size:calc(var(--fs) * .95)}
 html[data-mode="faraday"] aside.iw{border-left-color:var(--rule)}
 aside.iw[data-kind="sys"]{font-family:var(--term);font-style:normal;letter-spacing:.02em;font-size:calc(var(--fs) * .82)}
+html[data-mode="faraday"] aside.iw[data-kind="sys"]{font-family:inherit;letter-spacing:normal;font-size:calc(var(--fs) * .95)}
 aside.iw p{margin:0 0 .7em;font-size:inherit;line-height:1.6}
 aside.iw p:last-child{margin-bottom:0}
 
