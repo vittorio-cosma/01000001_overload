@@ -1,15 +1,15 @@
 "use client";
 
 import Link from "next/link";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
 /**
  * Reader chrome (client) for both modes.
  *
  *  · FARADAY   — the calm reader: top bar + Aa panel + navigation only.
  *  · IMMERSIVE — layers the telemetry HUD, AR annotation (see manuscript.tsx),
- *                and — under the phosphor palette on dark — a once-per-session
- *                binary-decode boot + scanlines.
+ *                a binary-decode boot on every chapter load, and — under the
+ *                phosphor palette on dark — scanlines.
  *
  * Three orthogonal axes live on <html>: data-theme × data-mode × data-palette,
  * plus data-font / data-width and the --fs / --lh vars. Everything persists in
@@ -49,7 +49,6 @@ const DEFAULTS: Settings = {
 const KEY = "faraday";
 const POS = "faraday:pos";
 const LAST = "faraday:last";
-const BOOTED = "overload:booted";
 
 const PALETTES = [
   { v: "neutral", label: "Neutral", a: "#1f6f8f", b: "#b23a2e" },
@@ -297,51 +296,53 @@ export function ReaderChrome({
   const bootInitial = (chapters.find((c) => c.slug === slug)?.title ?? "").trim().charAt(0).toUpperCase() || "A";
   const bootBits = bootInitial.charCodeAt(0).toString(2).padStart(8, "0");
 
-  // Decode boot — the opening animation. Every Immersive visitor gets it once
-  // per session, in whatever palette/theme (the overlay uses semantic tokens so
-  // it reads in light + dark). Skipped in Faraday and under reduced-motion.
-  useEffect(() => {
+  // Decode boot — the opening animation. Plays on EVERY chapter load (from the
+  // cover, between chapters, or straight to the URL), in whatever palette/theme.
+  // Skipped in Faraday and under reduced-motion. The overlay is rendered in the
+  // "pre" state, which CSS already shows, so the chapter never flashes before
+  // the decode; a layout effect takes over from there. Keyed on the slug because
+  // two chapters can share an initial.
+  useLayoutEffect(() => {
     const boot = bootRef.current;
     if (!boot) return;
-    const H = document.documentElement;
-    const eligible = H.dataset.mode === "immersive" && !reduced();
-    let sessionBooted = false;
-    try {
-      sessionBooted = sessionStorage.getItem(BOOTED) === "1";
-    } catch {}
-    if (!eligible || sessionBooted) {
-      boot.setAttribute("hidden", "");
+    const end = () => {
+      boot.dataset.boot = "off";
+    };
+    if (document.documentElement.dataset.mode !== "immersive" || reduced()) {
+      end();
       return;
     }
-    try {
-      sessionStorage.setItem(BOOTED, "1");
-    } catch {}
-    boot.removeAttribute("hidden");
+    const bits = bitsRef.current;
+    const glyph = glyphRef.current;
+    const draw = (frame: number) => {
+      let str = "";
+      for (let i = 0; i < 8; i++) str += frame > i * 2 ? bootBits[i] : Math.random() < 0.5 ? "0" : "1";
+      if (bits) bits.textContent = str;
+    };
+    let frames = 0;
+    let endT: ReturnType<typeof setTimeout> | undefined;
+    glyph?.classList.remove("on");
+    draw(0);
+    boot.dataset.boot = "on";
     // tune-in: a breath of static before the decode locks (styles in globals)
     boot.classList.add("tune");
     const tuneT = setTimeout(() => boot.classList.remove("tune"), 520);
-    const TARGET = bootBits;
-    let frames = 0;
-    const end = () => boot.setAttribute("hidden", "");
     const iv = setInterval(() => {
-      frames++;
-      let str = "";
-      for (let i = 0; i < 8; i++) str += frames > i * 2 ? TARGET[i] : Math.random() < 0.5 ? "0" : "1";
-      if (bitsRef.current) bitsRef.current.textContent = str;
+      draw(++frames);
       if (frames >= 18) {
         clearInterval(iv);
-        if (bitsRef.current) bitsRef.current.textContent = TARGET;
-        glyphRef.current?.classList.add("on");
-        setTimeout(end, 760);
+        glyph?.classList.add("on");
+        endT = setTimeout(end, 760);
       }
     }, 70);
     const failsafe = setTimeout(end, 3200);
     return () => {
       clearInterval(iv);
+      clearTimeout(endT);
       clearTimeout(failsafe);
       clearTimeout(tuneT);
     };
-  }, [bootBits]);
+  }, [slug, bootBits]);
 
   // AR annotation — charged words "ping" ONE AT A TIME. Each pops a readable
   // chip the first time it scrolls into view, holds, then fades; the next
@@ -624,7 +625,7 @@ export function ReaderChrome({
 
   return (
     <>
-      <div className="boot" id="boot" role="status" aria-label="Decoding register" hidden ref={bootRef}>
+      <div className="boot" id="boot" role="status" aria-label="Decoding register" data-boot="pre" ref={bootRef}>
         <div className="bits" ref={bitsRef}>{bootBits}</div>
         <div className="glyph" ref={glyphRef}>{bootInitial}</div>
         <div className="cap">decoding register · {bootBits} → {bootInitial}</div>

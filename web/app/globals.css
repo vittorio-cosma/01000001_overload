@@ -12,8 +12,8 @@
 
    FARADAY is the calm reader: nothing layered on it — no HUD, no boot, no
    scanlines, no annotation. A clean Kindle/paperback page.
-   IMMERSIVE adds the telemetry HUD + AR annotation, and — under phosphor —
-   the binary-decode boot, scanlines and blinking cursor.
+   IMMERSIVE adds the telemetry HUD + AR annotation, the binary-decode boot on
+   every chapter load, and — under phosphor — scanlines and blinking cursor.
 
    The manuscript PROSE IS CANON — never mutated at runtime. The in-world tags
    and the AR annotation are engine-side decoration applied at render only.
@@ -121,11 +121,18 @@ a{color:inherit}
   box-shadow:0 0 8px var(--accent-wash);opacity:.9;z-index:30;transition:width .12s linear}
 
 /* ============================================================
-   BOOT — binary-decode entrance (Immersive + PHOSPHOR + dark only).
+   BOOT — binary-decode entrance, on every chapter load (Immersive, any palette).
+   data-boot: "pre" as rendered (covers the page until the script takes over;
+   gives up by itself if it never does), then "on", then "off".
    ============================================================ */
 .boot{position:fixed;inset:0;z-index:95;background:var(--bg);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;font-family:var(--code)}
-.boot[hidden]{display:none}
+  display:none;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;font-family:var(--code)}
+.boot[data-boot="on"]{display:flex}
+@media (prefers-reduced-motion:no-preference) and (scripting:enabled){
+  html[data-mode="immersive"] .boot[data-boot="pre"]{display:flex;animation:bootgiveup 0s linear 5s forwards}
+}
+.boot[data-boot="pre"] > *{visibility:hidden}
+@keyframes bootgiveup{to{visibility:hidden}}
 .boot .bits{font-size:clamp(22px,9vw,46px);font-weight:700;letter-spacing:.14em;color:var(--accent)}
 html[data-theme="dark"] .boot .bits{text-shadow:0 0 14px color-mix(in srgb,var(--accent) 60%,transparent)}
 .boot .glyph{font-size:clamp(64px,28vw,168px);font-weight:700;line-height:1;color:var(--ink);opacity:0;transform:scale(.96)}
