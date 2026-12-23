@@ -29,7 +29,7 @@ no matter who is writing in it.
 
 The rest of the public bible fills these out:
 
-- [`../worldbuilding/`](../worldbuilding/README.md) — the places (the solar system, Earth, Moon, Mars, the frontier), with maps.
+- [`../worldbuilding/`](../worldbuilding/README.md) — the places (the solar system, Earth, Moon, Mars, the frontier).
 - [`../dictionary/glossary.md`](../dictionary/glossary.md) — the full canonical lexicon (every term in one place).
 - [`../style/`](../style/README.md) — the house voice: how prose in this world must read.
 - [`../craft/`](../craft/README.md) — the writing-craft manual the book is built with.

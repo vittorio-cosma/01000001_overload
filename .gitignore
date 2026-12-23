@@ -17,8 +17,7 @@ Icon?
 # ── Private — not for the public repository ─────────────────────────────────
 # The author's control plane and internal working docs are intentionally kept
 # out of the public repo. The public "rules of the game" live in /canon, and the
-# spoiler-free cast in /characters. (Already-committed copies are untracked via
-# `git rm --cached`; history is cleaned separately before the repo goes public.)
+# spoiler-free cast in /characters.
 
 # Control plane / design law / backlog
 /story-charter.md
@@ -35,10 +34,15 @@ Icon?
 # Chapter plan and superseded drafts — spoilers (published prose is /chapters/0100000*.md)
 /chapters/beat-sheet.md
 /chapters/old-drafts/
+/old files/
+
+# Third-party map screenshots — reference only, not ours to license
+/worldbuilding/maps/
 
 # Local Claude Code tooling (skills, worktrees, settings)
 /.claude/
 
 # Agent tooling for the reader engine
 /web/AGENTS.md
+/opencode.json
 .gstack/

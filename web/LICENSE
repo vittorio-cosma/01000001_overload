@@ -32,5 +32,8 @@ Markdown in `../chapters/` and the story bible elsewhere in the repository —
 is licensed separately under Creative Commons Attribution-NonCommercial 4.0
 International (CC BY-NC 4.0). See the repository root for that license.
 
+It also does NOT cover the artwork and video in `public/bots/` and
+`public/feed/`, which are not licensed for reuse.
+
 In short: you may fork this engine and build your own reader under MIT; the
 author's story remains CC BY-NC 4.0 and is not yours to use commercially.

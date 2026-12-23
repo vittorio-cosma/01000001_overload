@@ -14,11 +14,6 @@ Reference maps:
 
 The **Tharsis Plateau** is the dominant volcanic and topographic feature of Mars, and the centre of Martian settlement. It hosts the tallest volcanoes in the solar system.
 
-**Reference map — Tharsis region:**
-
-![Topographic map of the Tharsis region; a blue X marks Arsia Mons](maps/mars-arsia-tharsis.png)
-*Topographic map of the Tharsis region. The blue X marks Arsia Mons.*
-
 ### Olympus Mons
 
 The tallest volcano and the tallest known mountain in the solar system. Specific narrative role not yet specified.

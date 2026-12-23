@@ -22,6 +22,7 @@ export function OrnateInitial({ char, seedKey }: { char: string; seedKey: string
   // the single sanctioned place per-visit variety enters.
   const [variant, setVariant] = useState<number | null>(null);
   useEffect(() => {
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setVariant(Math.floor(Math.random() * 0x100000000));
   }, []);
 

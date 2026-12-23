@@ -4,7 +4,7 @@
 // We copy the top-level Markdown into web/content/chapters (gitignored) so the
 // reader reads from a statically-scoped folder inside the app. This keeps the
 // engine/content split clean, keeps the deploy bundle small, and avoids tracing
-// the whole repo (private drafts in old files/, ideas/, characters/ never ship).
+// the whole repo (only the published chapters ship).
 //
 // old-drafts/ and other subfolders are intentionally NOT copied — only canon.
 import fs from "node:fs";

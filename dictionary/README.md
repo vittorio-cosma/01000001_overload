@@ -3,8 +3,7 @@
 The worldbuilding lexicon for *01000001 Overload*. Full definitions, grouped
 by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup.
 
-Terms marked **❓** in the glossary still need a definition; reference lists to
-be filled in are under *§8 Reference lists*.
+Terms marked **❓** in the glossary still need a definition.
 
 
 ### A

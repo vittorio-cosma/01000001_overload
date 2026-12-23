@@ -56,4 +56,4 @@ right to its own rules.
 
 - Canon: [`03 World & Society`](../../canon/03-world-and-society.md) (the tyranny of the
   majority; the Mindframe; what the world is about).
-- Characters: Mina Sarkar, Colonel Ferguson (minority perspectives).
+- Characters: Mina Sarkar (minority perspective).

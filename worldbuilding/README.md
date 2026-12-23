@@ -15,17 +15,3 @@ Broader society, technology, and lore live in `../canon` and `../dictionary`. Wh
 | [03-moon.md](03-moon.md) | Fermi Planes (Brainfarm), the far side, the near side, cities Plato and Shackleton Crater |
 | [04-mars.md](04-mars.md) | Mars overview, the Tharsis Mountains, and the city of Arsia atop Arsia Mons |
 | [05-outer-system-and-frontier.md](05-outer-system-and-frontier.md) | Caine's outer bases (Ceres, Kuiper Belt, Titan), Venus, the Oort Cloud, and the frontier Jumpers |
-
----
-
-## Maps
-
-All images in `maps/` are real-world reference screenshots (Google Earth aerial views and topographic captures) used to anchor fictional locations to recognisable geography. They are **not** in-universe maps.
-
-| File | Subject |
-|------|---------|
-| `maps/kain-ny-hq-west-village-1.png` | West Village & Hudson waterfront — Caine's NY HQ (aerial) |
-| `maps/kain-ny-hq-west-village-2.png` | West Village & Hudson waterfront — Caine's NY HQ (street-level context) |
-| `maps/cis-hq-1-police-plaza-1.png` | 1 Police Plaza — CIS headquarters (aerial) |
-| `maps/cis-hq-1-police-plaza-2.png` | 1 Police Plaza — CIS headquarters (street-level context) |
-| `maps/mars-arsia-tharsis.png` | Topographic map of the Tharsis region; a blue X marks Arsia Mons |

@@ -20,7 +20,7 @@ with the rulebook in [`canon/`](canon/README.md).
 | [`canon/`](canon/README.md) | **The rules of the game** — the world's design constitution: the one premise, what's deliberately left out, the technology's limits, the society. | [The Rulebook](canon/README.md) |
 | [`characters/`](characters/README.md) | A **spoiler-free** guide to the cast — who they are and how they think. | [the cast](characters/README.md) |
 | [`dictionary/`](dictionary/README.md) | The worldbuilding glossary + A–Z index. | [glossary](dictionary/glossary.md) |
-| [`worldbuilding/`](worldbuilding/README.md) | Places — solar system, Earth, Moon, Mars, the frontier — with maps. | [index](worldbuilding/README.md) |
+| [`worldbuilding/`](worldbuilding/README.md) | Places — solar system, Earth, Moon, Mars, the frontier. | [index](worldbuilding/README.md) |
 | [`style/`](style/README.md) | House writing rules: voice, mechanics, worldbuilding, naming, a redraft checklist. | [index](style/README.md) |
 | [`craft/`](craft/README.md) | The **craft manual** — best-practice guides for writing, worldbuilding, literary-SF technique, and a multi-pass **editing** method (rooted in cited authorities). | [index](craft/README.md) |
 | [`research/`](research/README.md) | **Scientific grounding** — the real, citable papers behind the speculative tech, across eight research axes, with a consensus.ai search playbook. | [index](research/README.md) |
@@ -53,7 +53,8 @@ engine, see [`canon/04-forking-your-own-story.md`](canon/04-forking-your-own-sto
 under [**Creative Commons Attribution–NonCommercial 4.0 International (CC BY-NC 4.0)**](LICENSE).
 You may read, share, and build on the work — with attribution, for **non-commercial**
 purposes. The reader **engine** in [`web/`](web/LICENSE) is **MIT** — fork it freely; the
-author's story is not yours to use commercially.
+author's story is not yours to use commercially. The artwork and video in
+`web/public/bots/` and `web/public/feed/` are covered by neither licence.
 
 This is a single-author creative work, so the repository itself stays closed to changes:
 pull requests from anyone other than the author are closed automatically and Issues are

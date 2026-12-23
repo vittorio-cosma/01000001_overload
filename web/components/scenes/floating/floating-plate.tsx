@@ -75,6 +75,7 @@ export function FloatingPlate({
     const readTheme = () =>
       setTheme(document.documentElement.dataset.theme === "light" ? "light" : "dark");
 
+    // eslint-disable-next-line react-hooks/set-state-in-effect
     setMounted(true);
     setVariant(Math.floor(Math.random() * 1e9));
     readMode();

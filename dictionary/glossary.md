@@ -462,18 +462,3 @@ their mind and senses, for introspection and meditation. Likely designed to limi
 external stimuli (like a Faraday cage). For the constantly connected, the disconnection
 can be jarring and unsettling — the sudden silence overwhelming — so the Elders recommend an
 app called **Realitycheck** to stay grounded. (Doctor Wen is the doctor at the Temple.)
-
----
-
-## 8 · Reference lists (to be filled in)
-
-Author placeholders kept as open items — each is a list to be developed:
-
-- [ ] List of unauthorised Mods
-- [ ] List of malware
-- [ ] List of drugs
-- [ ] List of weapons
-- [ ] List of ways to immobilise someone
-- [ ] List of spaceships
-- [ ] List of hacking techniques
-- [ ] NPC — definition needed

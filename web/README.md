@@ -85,5 +85,6 @@ No engine code needs to change.
 
 Dual-licensed. The **code in this `web/` directory is MIT** (see
 [`LICENSE`](LICENSE)). The **story content** (`../chapters` and the story bible)
-is **CC BY-NC 4.0** — see the repository root. Fork the engine freely; the
+is **CC BY-NC 4.0** — see the repository root. The artwork and video in
+`public/bots/` and `public/feed/` are covered by neither licence; replace them in a fork. Fork the engine freely; the
 author's story is not yours to use commercially.
