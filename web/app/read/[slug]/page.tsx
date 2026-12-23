@@ -1,9 +1,10 @@
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import type { Metadata } from "next";
-import { excerpt, getChapter, getChapters, getChapterSlugs } from "@/lib/chapters";
+import { excerpt, getChapter, getChapters, getChapterSlugs, UNFINISHED_NOTE } from "@/lib/chapters";
 import { story } from "@/story.config";
 import { Manuscript } from "@/components/manuscript";
+import { UnfinishedNote } from "@/components/unfinished-note";
 import { ReaderChrome } from "@/components/reader-chrome";
 import { GlitchLayer } from "@/components/glitch-layer";
 import { PseudocodeMotion } from "@/components/pseudocode-motion";
@@ -59,7 +60,7 @@ export default async function ChapterPage({
   const loaded = getChapter(slug);
   if (!loaded) notFound();
 
-  const { chapter, body, prev, next } = loaded;
+  const { chapter, body, unfinished, prev, next } = loaded;
   const botPlate = botPlateFor(slug);
   // Plain, serialisable nav data for the client chrome (Contents sheet + dock).
   const chapters = getChapters().map((c) => ({
@@ -98,6 +99,7 @@ export default async function ChapterPage({
             strikes={strikesFor(slug)}
             slug={slug}
           />
+          {unfinished && <UnfinishedNote lines={UNFINISHED_NOTE} />}
           {botPlate && (
             <BotReveal slug={slug} revealKey={botPlate.revealKey} bot={botPlate.bot} />
           )}

@@ -39,6 +39,19 @@ function parseHeading(raw: string): { code: string | null; title: string } {
   return { code: null, title: h1 };
 }
 
+/**
+ * The note that closes a chapter published before it is finished. It is written
+ * in the file as two bold paragraphs, and only counts at the very end.
+ */
+export const UNFINISHED_NOTE = ["This chapter is still being written", "..."] as const;
+const UNFINISHED_TAIL = UNFINISHED_NOTE.map((line) => `**${line}**`).join("\n\n");
+
+function splitUnfinished(raw: string): { text: string; unfinished: boolean } {
+  const trimmed = raw.replace(/\r\n/g, "\n").trimEnd();
+  if (!trimmed.endsWith(`\n\n${UNFINISHED_TAIL}`)) return { text: raw, unfinished: false };
+  return { text: trimmed.slice(0, -UNFINISHED_TAIL.length).trimEnd() + "\n", unfinished: true };
+}
+
 function countWords(raw: string): number {
   return raw.split(/\s+/).filter(Boolean).length;
 }
@@ -56,7 +69,7 @@ export function getChapters(): Chapter[] {
   return listChapterFiles().map((file, i) => {
     const raw = fs.readFileSync(path.join(CONTENT_DIR, file), "utf8");
     const { code, title } = parseHeading(raw);
-    const wordCount = countWords(raw);
+    const wordCount = countWords(splitUnfinished(raw).text);
     return {
       slug: file.replace(/\.md$/, ""),
       file,
@@ -77,6 +90,8 @@ export type LoadedChapter = {
   chapter: Chapter;
   /** Raw Markdown body with the leading H1 removed. */
   body: string;
+  /** The file closes with the "still being written" note (not part of `body`). */
+  unfinished: boolean;
   prev: Chapter | null;
   next: Chapter | null;
 };
@@ -88,10 +103,12 @@ export function getChapter(slug: string): LoadedChapter | null {
   const chapter = chapters[idx];
   const raw = fs.readFileSync(path.join(CONTENT_DIR, chapter.file), "utf8");
   // Drop the leading H1 — the title is rendered in the reader chrome.
-  const body = raw.replace(/^﻿?#\s+.+\r?\n/, "");
+  const { text, unfinished } = splitUnfinished(raw);
+  const body = text.replace(/^﻿?#\s+.+\r?\n/, "");
   return {
     chapter,
     body,
+    unfinished,
     prev: chapters[idx - 1] ?? null,
     next: chapters[idx + 1] ?? null,
   };
