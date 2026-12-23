@@ -33,7 +33,7 @@ after it are being written. New chapters appear on the site as they're finished.
 
 ## How it was written
 
-The early chapters were written entirely by hand, then fully reprocessed with AI. The one
+The early chapters (up to chapter 11) were written entirely by hand, then fully reprocessed with AI. The one
 exception is the Naiad scene: it began as a random, unusable hallucination from ChatGPT 3.0
 in its playground, which the author transformed into the abrupt change of scene of the
 Naiad ads. The artwork and video were generated with Nano Banana, with further layers added
