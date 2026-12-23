@@ -96,31 +96,31 @@ Michael Ward, a known sociopath with a Grade A risk factor for cybercrime, was a
 
 His sudden kidnapping, therefore, had seemed illogical to everyone involved. What possible value could a person like Mr. Ward hold in the grand scheme of things? But now, with the new data, the CIS has revealed a far-reaching perspective, one that reshapes the entire operation.
 
-[this] the director reflects, his mind awash with implications, [this is bad news…]
+*[this]* the director reflects, his mind awash with implications, *[this is bad news…]*
 
 In the nerve-racking silence of the cold meeting room, Lieutenant Hanna Herrera watches him intently, like the rest of the team. Her focus is broken by a notification flashing in her visual field: the chief has opened the main NYPD channel. His voice (calm, solemn, that of a seasoned general addressing his troops) echoes across the city’s entire law-enforcement network:
 
-<alert style="priority:emergency;" target="chat:NYPDall;"> EMERGENCY </alert>
+<alert style="priority:emergency;" target="chat:NYPDall;">EMERGENCY</alert>
 
-<alert> We may be facing an unprecedented hostile act with no known criminal precedent. </alert>
+<alert>We may be facing an unprecedented hostile act with no known criminal precedent.</alert>
 
 A ripple moves through the room. Chairs shift. Backs straighten. Every agent feels it at once. The director doesn’t trigger a city-wide emergency without cause. Not like this. He must have received something new. Something decisive.
 
-[this must be serious] the thought echoes through the windowless room.
+*[this must be serious]* the thought echoes through the windowless room.
 
-Across New York, every police officer halts at the unexpected words of Director Kudras. Jack narrows his eyes slightly, faint wrinkles forming at his temples and across his forehead as he tries to absorb the gravity of the director's statement. The Chief pauses briefly, his gaze meeting the confused eyes of his team. Some tilt their heads to the side, an ancient reflex etched into human evolution, as if this small motion could somehow help them process the weight of the moment.
+Across New York, every police officer halts at the unexpected words of Director Kudras. Jack narrows his eyes slightly, faint wrinkles forming at his temples and across his forehead as he tries to absorb the gravity of the director’s statement. The Chief pauses briefly, his gaze meeting the confused eyes of his team. Some tilt their heads to the side, an ancient reflex etched into human evolution, as if this small motion could somehow help them process the weight of the moment.
 
 Director Kudras takes a steady breath, preparing to lay out the facts and make his team see the peril ahead:
 
-<alert> The attack was executed with a level of precision and preparation that left almost no traces behind. No known criminal pattern accounts for this degree of coordination, timing, and procedural awareness. The operation displays a depth of familiarity with our systems that should not be possible under any established model. </alert>
+<alert>The attack was executed with a level of precision and preparation that left almost no traces behind. No known criminal pattern accounts for this degree of coordination, timing, and procedural awareness. The operation displays a depth of familiarity with our systems that should not be possible under any established model.</alert>
 
 Another pause, longer this time.
 
-<alert> This was not an impulsive act, nor the product of desperation or error. It was deliberate, patient, and controlled. Whether carried out by a single actor or more, it demonstrates an ability to anticipate our responses and operate without triggering normal failure points. </alert>
+<alert>This was not an impulsive act, nor the product of desperation or error. It was deliberate, patient, and controlled. Whether carried out by a single actor or more, it demonstrates an ability to anticipate our responses and operate without triggering normal failure points.</alert>
 
 And then, flat and unmistakable:
 
-<alert> This is not an isolated incident. It represents a capability we do not currently understand. Effective immediately, all units are to drop current assignments and report to the situation room. We are entering uncharted territory. </alert>
+<alert>This is not an isolated incident. It represents a capability we do not currently understand. Effective immediately, all units are to drop current assignments and report to the situation room. We are entering uncharted territory.</alert>
 
 He pauses, long enough for the silence to turn uncomfortable, longer than any announcement protocol would normally allow. But the pause is deliberate. Across the city, officers freeze mid-motion, attention locked, minds catching up with the implications as they are prompted to accept an invite and routed into the same virtual space where the initial task force had been meeting.
 
@@ -162,27 +162,27 @@ Jack looks down at the floor, replaying the exchange from moments earlier. What 
 
 The incident from earlier that morning had left everyone unsettled: an impact on the Moon caused by a stream of debris that none of the monitoring systems had flagged in advance. At the time, it was treated as an anomaly (improbable, but isolated). Now, with new information on the table, that assumption no longer holds. The event on the Fermi Planes no longer reads as an accident. It looks connected. And that connection makes the situation far more serious than anyone had first assumed.
 
-<alert> This case now takes precedence over all departmental activities. </alert> Kudras announces, his tone firm and resolute. The directive streams across the organisation, reaching every officer, including those not linked to the conference hall.
+<alert>This case now takes precedence over all departmental activities.</alert> Kudras announces, his tone firm and resolute. The directive streams across the organisation, reaching every officer, including those not linked to the conference hall.
 
-<alert> Captain Moses, you’re in charge. </alert> As he speaks, the face of a visibly startled Captain Moses appears in the shared feed, exposed to all NYPD personnel.
+<alert>Captain Moses, you’re in charge.</alert> As he speaks, the face of a visibly startled Captain Moses appears in the shared feed, exposed to all NYPD personnel.
 
-<alert> Your top priority is to locate Mr Ward and identify those responsible. Keep me informed of any developments as they arise. </alert>
+<alert>Your top priority is to locate Mr Ward and identify those responsible. Keep me informed of any developments as they arise.</alert>
 
 With those final words, Kudras terminates the high-priority connection and turns to Captain Moses.
 
 "Sir," Jack nods towards the director, then rises to address every member of New York’s police force listening remotely.
 
-<alert> Listen up, </alert> he says, firm and deliberate. <alert> This is an all-hands situation. No visual feeds. No tracking systems. No usable leads. They’ve covered their tracks, so we’re going back to basics. Stay sharp. Be ready. </alert>
+<alert>Listen up,</alert> he says, firm and deliberate. <alert>This is an all-hands situation. No visual feeds. No tracking systems. No usable leads. They’ve covered their tracks, so we’re going back to basics. Stay sharp. Be ready.</alert>
 
 He pauses, letting the silence do its work, then continues.
 
-<alert> Turn over every rock. If you’ve got any idea, any lead, any theory, don’t keep it to yourself. Feed it into the Ops chat. We need every ounce of brainpower, every intuition, no matter how crazy or absurd it might seem. [We’re already in a crazy and absurd situation…] </alert> His stray thought streams unintentionally to the entire force.
+<alert>Turn over every rock. If you’ve got any idea, any lead, any theory, don’t keep it to yourself. Feed it into the Ops chat. We need every ounce of brainpower, every intuition, no matter how crazy or absurd it might seem. *[We’re already in a crazy and absurd situation…]*</alert> His stray thought streams unintentionally to the entire force.
 
 Only then does he realise the direct cognitive stream is still open: the same channel the director had been using moments earlier. For Jack, with his biological brain, maintaining control over a direct-thought channel is orders of magnitude more complex than it is for a synth like the Lieutenant General.
 
 Regret hits immediately. The mistake lingers for a fraction of a second, visible in the pause that follows. He shakes it off, regains his composure, and continues, determination back in his voice.
 
-<alert> Get to work now, </alert> he commands sharply. <alert> Status reports: continuous. Operations: 24/7. </alert>
+<alert>Get to work now,</alert> he commands sharply. <alert>Status reports: continuous. Operations: 24/7.</alert>
 
 As the final directive goes out, the conference hall begins to thin. Silhouettes fade away, ranks dissolving as officers disconnect and return to their local positions. Within seconds, the seats are empty. The stage contracts, the lights flatten, and the virtual space collapses back into the smaller room, leaving only the core team behind.
 
@@ -226,7 +226,7 @@ Over their decade of working together, they’d faced nothing worse than petty t
 
 Hanna’s composed exterior falters briefly. The proud, independent gleam in her eyes softens, giving way to a rare glimpse of vulnerability. For a fleeting moment, her thoughts drift back to those occasional, secret nights when they had shared a bed. The firm grip of his hand on her shoulder anchors her, making her feel both shielded and exposed. A faint blush blooms across her synthetic cheeks, her artificial capillaries simulating the rush of blood to her skin.
 
-<cbu core="Derm-Flush: off;"> With a quick internal command, the Lieutenant activates the protocol designed to regulate emotional responses in high-pressure situations. Her automatic system kicks in, suppressing the reaction, and the blush in her cheeks gradually fades, restoring a calm and composed demeanour.</cbu>
+<cbu core="Derm-Flush:off;">With a quick internal command, the Lieutenant activates the protocol designed to regulate emotional responses in high-pressure situations. Her automatic system kicks in, suppressing the reaction, and the blush in her cheeks gradually fades, restoring a calm and composed demeanour.</cbu>
 
 A breath passes between them. He doesn’t move, doesn’t speak, and she hates that he sees her like this, even for a second.
 
@@ -320,35 +320,35 @@ The experienced lieutenant doubts whether this case will ever truly be solved. T
 
 Her eyes catch another man loitering ahead, his face tilted upward, likely engrossed in his personal feed.
 
-[god knows which lie he’s drowning himself in] she muses. She can’t help but wonder about the endless virtual worlds anyone can create and choose to inhabit, filling their minds with the most diverse distractions.
+*[god knows which lie he’s drowning himself in]* she muses. She can’t help but wonder about the endless virtual worlds anyone can create and choose to inhabit, filling their minds with the most diverse distractions.
 
-[well, he’s sure not one of them] she thinks, considering how the suspect they’re hunting seems anything but drifting in far‑away worlds. The intricate craftsmanship of the bot’s metallic body, the meticulous planning evident in every detail of its construction, all point to someone firmly grounded in reality. This fugitive isn’t immersing themselves in illusion; they are altering reality itself to their advantage, bending it to their will.
+*[well, he’s sure not one of them]* she thinks, considering how the suspect they’re hunting seems anything but drifting in far-away worlds. The intricate craftsmanship of the bot’s metallic body, the meticulous planning evident in every detail of its construction, all point to someone firmly grounded in reality. This fugitive isn’t immersing themselves in illusion; they are altering reality itself to their advantage, bending it to their will.
 
-[that could be an interesting man] she thinks suddenly, her thoughts drifting into an unwelcome fantasy. For a moment, she tries to picture his face, imagining the person behind such precision and audacity. [it might well be a she!] The thought jolts her back to focus, her lips pressing into a tight line as she reins in her rapidly escalating fantasies, pulling her attention firmly back to the task at hand. She knows she must stay grounded in her duty, but a heavy sense of futility gnaws at her. Something is missing, something pivotal, and without it, she feels destined to fail.
+*[that could be an interesting man]* she thinks suddenly, her thoughts drifting into an unwelcome fantasy. For a moment, she tries to picture his face, imagining the person behind such precision and audacity. *[it might well be a she!]* The thought jolts her back to focus, her lips pressing into a tight line as she reins in her rapidly escalating fantasies, pulling her attention firmly back to the task at hand. She knows she must stay grounded in her duty, but a heavy sense of futility gnaws at her. Something is missing, something pivotal, and without it, she feels destined to fail.
 
 She turns sharply and begins walking back toward the station. A faint unease settles over her as she moves. They’re looking in the wrong direction; she can feel it.
 
-[they always do] she thinks grimly, recalling the many times she has faced this same frustrating intuition.
+*[they always do]* she thinks grimly, recalling the many times she has faced this same frustrating intuition.
 
-<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;"> Crime Forecast Nearby </alert>
+<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">Crime Forecast Nearby</alert>
 
 A notification appears in the corner of her field of view, its sharp contrast jolting her out of her reverie. The system has flagged a nearby location where a crime is likely to occur, assigning her as the closest agent to respond. Her steps quicken instinctively as she prepares for what comes next.
 
-[why not?] she thinks, welcoming this change of pace [I’m stuck with the case after all]
+*[why not?]* she thinks, welcoming this change of pace *[I’m stuck with the case after all]*
 
-Hanna accepts the call and activates the map projection. [only one block away] she adjusts her stride to head in its direction. The street she walks down is unremarkable, the kind of downtown New York City street that blends into countless others. She crosses at the light and stops at a Takoyaki kiosk on the corner. A group of teenagers hangs around across the road, chatting in a semicircle. Their hands are shoved deep into the pockets of heavy winter jackets, and they bounce on their toes, half to keep warm, half from excitement.
+Hanna accepts the call and activates the map projection. *[only one block away]* she adjusts her stride to head in its direction. The street she walks down is unremarkable, the kind of downtown New York City street that blends into countless others. She crosses at the light and stops at a Takoyaki kiosk on the corner. A group of teenagers hangs around across the road, chatting in a semicircle. Their hands are shoved deep into the pockets of heavy winter jackets, and they bounce on their toes, half to keep warm, half from excitement.
 
 At the kiosk, the bot vendor notices her and activates the colourful light display in her field of view. A cheerful swirl of lights encircles its metallic face. Hanna stops and casually orders a skewer, her sharp eyes never straying far from the teenagers across the street.
 
 Pulling up the ID interface, she scans the group. Popups materialise around them in her visual field, showing names and ID pictures alongside unique IP numbers.
 
-[all green…] she notes, relieved to see no criminal records or red flags. [gosh… I know it can be boring sometimes] a half‑smile flickering across her face and, for a moment she slipped back to her youth. She was sixteen, sitting on the edge of an old amphitheatre in her neighborhood with friends. Their bodies grew day by day while hers stayed the same for weeks: she constantly felt out of place. Her synthetic body had to be readjusted now and then, and she would have to replace it entirely when she turned eighteen. While her friends grew steadily, she experienced bursts that added several centimetres at a time. Her friends didn’t mind it; they were more intrigued by the sudden changes than anything else, but she still felt different.
+*[all green…]* she notes, relieved to see no criminal records or red flags. *[gosh… I know it can be boring sometimes]* a half-smile flickering across her face and, for a moment she slipped back to her youth. She was sixteen, sitting on the edge of an old amphitheatre in her neighborhood with friends. Their bodies grew day by day while hers stayed the same for weeks: she constantly felt out of place. Her synthetic body had to be readjusted now and then, and she would have to replace it entirely when she turned eighteen. While her friends grew steadily, she experienced bursts that added several centimetres at a time. Her friends didn’t mind it; they were more intrigued by the sudden changes than anything else, but she still felt different.
 
 Hanna made a mess of things at that age, stirring others to chase the next thrill in an attempt to find that common ground she felt she lacked.
 
 One afternoon the police came by: "You aren’t planning anything stupid, are you?" the local officer asked.
 
-She knew police patrol areas likely to see a crime in the next hours, but this timing was remarkable. Hanna and her friends had a plan: to harass the high‑end boutique vendors across the plaza. While normal stores use crude workbots at kabap junctions and cleaner models in supermarkets and local shops, the boutique bots were almost human. They used the same sleek bodies that synths use but followed a tight AI script, tolerating politely every inappropriate joke. Tonight, though, they were planning to go further. A can of spray paint glinted in Hanna’s backpack; its green cap caught the streetlamp light. She imagined streaks of colour splashing across polished glass, turning a boutique’s immaculate window into an impromptu canvas. And what about the clerk: would it stay still while they painted its face?
+She knew police patrol areas likely to see a crime in the next hours, but this timing was remarkable. Hanna and her friends had a plan: to harass the high-end boutique vendors across the plaza. While normal stores use crude workbots at kabap junctions and cleaner models in supermarkets and local shops, the boutique bots were almost human. They used the same sleek bodies that synths use but followed a tight AI script, tolerating politely every inappropriate joke. Tonight, though, they were planning to go further. A can of spray paint glinted in Hanna’s backpack; its green cap caught the streetlamp light. She imagined streaks of colour splashing across polished glass, turning a boutique’s immaculate window into an impromptu canvas. And what about the clerk: would it stay still while they painted its face?
 
 "And what do you have there?" the officer asked, pointing at the spray can protruding from her backpack.
 
@@ -364,15 +364,15 @@ The officer grunted, then gave the same intense glance to the rest of the group.
 
 It was a few days later, thinking how cool those uniformed agents were, that she first toyed with the idea of becoming a police officer herself. She pictured herself in their uniform, badge glowing in the dark, carrying a sense of duty that was both her own and her city’s. A few years later, when she was more mature, she realised that the moment had changed her life for the better. In a heartbeat it could have taken a different direction, and serving her community offered a deeper meaning than any artistic ambition she might have had: painting the face of a workbot wasn’t about artistic expression after all.
 
-[just don’t do something stupid, would ya?] she instintively recalls that moment while looking at the group humming on the other side of the road.
+*[just don’t do something stupid, would ya?]* she instintively recalls that moment while looking at the group humming on the other side of the road.
 
 She scans them again then, without hesitation, she switches on her flashing patrol lights.
 
-<lan output="fov:scatter !override; mode:wigwag;" style="emergency"; target="all";>
+<lan output="fov:scatter !override; mode:wigwag;" style="priority:emergency;" target="all;">
 
 In an instant, everyone starts seeing red and blue lights shimmering all round her, projecting cones of coloured light on every surface around her body. Every passerby within the block sees the word "POLICE" floating prominently at the top of their field of view, followed by the message: "Police in operation: pay attention, give way."
 
-The teenagers freeze, startled by the sudden light show. A few glance around in confusion until one of them spots Hanna leaning casually against the kiosk, a Takoyaki skewer in hand, staring straight at them. She offers a fleeting smile before her expression hardens into stern authority. Ignoring the traffic, she crosses the street, keeping her eyes laser‑focused on them as the kaleidoscope of lights continues to swirl around.
+The teenagers freeze, startled by the sudden light show. A few glance around in confusion until one of them spots Hanna leaning casually against the kiosk, a Takoyaki skewer in hand, staring straight at them. She offers a fleeting smile before her expression hardens into stern authority. Ignoring the traffic, she crosses the street, keeping her eyes laser-focused on them as the kaleidoscope of lights continues to swirl around.
 
 She joins them as their circle opens, as if they all tried to keep a few centimetres of distance from her. Her gaze scans each of them silently from head to toe. She then takes a bite from her skewer and chews; chews; chews.
 
@@ -394,9 +394,9 @@ Hanna instantly pulls up the car’s information. Floating around it are details
 
 The driver slows as he passes, his fear palpable. At the last second, he glances back at his friends, who remain frozen on the sidewalk.
 
-[they’re screwed] he thinks, cursing himself immediately afterward. [shit! what if they can hear me?] He tries to dismiss the thought, but the persistent rumours about police potentially intercepting thoughts, creep back into his mind.
+*[they’re screwed]* he thinks, cursing himself immediately afterward. *[shit! what if they can hear me?]* He tries to dismiss the thought, but the persistent rumours about police potentially intercepting thoughts, creep back into his mind.
 
-Hanna smirks faintly, reading his anxiety, nothing more. A flicker of doubt lingers in his thoughts, a stubborn echo that refuses to fade. He wonders if the police are remotely monitoring him, whether a single slip could spark an arrest. All the conspiracies he has ever heard merge into one overwhelming sense of fear. His eyes are glued to the side‑window, and unable to look away, he keeps driving steadily. Then he snaps out of a trance that felt eternal but lasted less than a second, looks forward and drives on.
+Hanna smirks faintly, reading his anxiety, nothing more. A flicker of doubt lingers in his thoughts, a stubborn echo that refuses to fade. He wonders if the police are remotely monitoring him, whether a single slip could spark an arrest. All the conspiracies he has ever heard merge into one overwhelming sense of fear. His eyes are glued to the side-window, and unable to look away, he keeps driving steadily. Then he snaps out of a trance that felt eternal but lasted less than a second, looks forward and drives on.
 
 She straightens from her relaxed stance and calls out to the group, "Alright, kids, time to go home!"
 
@@ -410,18 +410,20 @@ As the group slowly shuffles away, she starts heading back toward the station. A
 
 Her voice echoes down the street as she disappears into the crowd, leaving the group and their nervous driver to ponder just how much she knows.
 
-</lan> The red and blue lights stop flickering. The alert ends.
+</lan>
+
+The red and blue lights stop flickering. The alert ends.
 
 While walking back to the station, cold air bites at her synthetic skin. She could deactivate it with a simple command but keeps the function on. The chill is unpleasant yet grounding, reminding her what it feels like to be alive. She had invested heavily in upgrading her body for this level of sensory detail, and turning it off now would feel like discarding part of that effort, part of herself. She lifts a hand to touch the metal rail on the side of the building, feeling the cold beneath her fingertips. It is a small comfort: contact with real metal, the cue she has trained to recognise as proof that she is still tethered to her body.
 
-She passes a corner where a few workbots (massive, utilitarian units with dented panels and essential components) stand in line. Their bodies are plain, engineered for efficiency rather than appearance. In the distance one moves with inhuman speed and precision; its servos hum like clockwork. Hanna freezes as the scene catches her eye, her mind returning to the white bot they’re chasing, its movements too natural to be purely AI‑driven. They had taken for granted that it was either programmed to kidnap Michael Ward or remotely piloted. She’s now almost certain of the latter, but what if the perpetrator is a bit like her?
+She passes a corner where a few workbots (massive, utilitarian units with dented panels and essential components) stand in line. Their bodies are plain, engineered for efficiency rather than appearance. In the distance one moves with inhuman speed and precision; its servos hum like clockwork. Hanna freezes as the scene catches her eye, her mind returning to the white bot they’re chasing, its movements too natural to be purely AI-driven. They had taken for granted that it was either programmed to kidnap Michael Ward or remotely piloted. She’s now almost certain of the latter, but what if the perpetrator is a bit like her?
 
-Hanna recalls nights in her apartment, scrolling through forums and schematics, ordering parts and planning the next upgrade. She replaced the original synthetic dermis with a composite that mimicked sweat and warmth, tuned her internal sensors to read ambient temperature changes, and installed a micro‑tactile array that could feel the faint pressure of rain. She paid for the latest neural interface chip, allowing her to regulate the latency of her prosthetic limbs, making them a little less perfect and a little more human. All that work to feel alive in her body again, an attempt to bridge the gap between silicon and flesh.
+Hanna recalls nights in her apartment, scrolling through forums and schematics, ordering parts and planning the next upgrade. She replaced the original synthetic dermis with a composite that mimicked sweat and warmth, tuned her internal sensors to read ambient temperature changes, and installed a micro-tactile array that could feel the faint pressure of rain. She paid for the latest neural interface chip, allowing her to regulate the latency of her prosthetic limbs, making them a little less perfect and a little more human. All that work to feel alive in her body again, an attempt to bridge the gap between silicon and flesh.
 
-In her hardest moments she had almost given up. The endless cycle of upgrades and the lingering smell that never went away, an oily undertone that constantly reminded her her body was just a shell, made her feel trapped in someone else’s body and consider letting go. In her darkest hours she imagined transferring her consciousness into a barren machine (like many off‑worlders do), a simple, efficient workbot that could better withstand lunar regolith, Martian radiation or the temperature swings of the outer solar system. To imagine abandoning human‑looking skin felt both liberating and terrifying: a radical choice many end up taking, after many years after transitioning to a fully synthetic existence.
+In her hardest moments she had almost given up. The endless cycle of upgrades and the lingering smell that never went away, an oily undertone that constantly reminded her her body was just a shell, made her feel trapped in someone else’s body and consider letting go. In her darkest hours she imagined transferring her consciousness into a barren machine (like many off-worlders do), a simple, efficient workbot that could better withstand lunar regolith, Martian radiation or the temperature swings of the outer solar system. To imagine abandoning human-looking skin felt both liberating and terrifying: a radical choice many end up taking, after many years after transitioning to a fully synthetic existence.
 
 The realization hits her with the same weight as the chill that bites at her finely tuned skin. Their white bot is not a tool; it is a person.
 
-She pulls up the recording of the scene and inspects the kidnapper’s frame. No dents; brand‑new composite panels shield the circuits below with an immaculate white coat. Shiny anodised junctions and a blued frame that faintly reflects light off the darkened metal beneath. The perpetrator has taken over a machine designed to be anonymous and unremarkable, turning it into an identity that screams efficiency and precision. It’s essential, yet immaculate in its mechanical perfection.
+She pulls up the recording of the scene and inspects the kidnapper’s frame. No dents; brand-new composite panels shield the circuits below with an immaculate white coat. Shiny anodised junctions and a blued frame that faintly reflects light off the darkened metal beneath. The perpetrator has taken over a machine designed to be anonymous and unremarkable, turning it into an identity that screams efficiency and precision. It’s essential, yet immaculate in its mechanical perfection.
 
 She’s spent years upgrading her own body to feel human, but her mind now echoes the choice of someone who’s taken the polar opposite route: discarding flesh for a flawless, efficient machine. She now knows the perpetrator is a synth like herself, yet how many synths have chosen to inhabit a bot instead of a synthetic body? Very few.

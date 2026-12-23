@@ -34,7 +34,7 @@ Like everyone else, he spends much of his time immersed in virtual worlds, yet w
 
 To be fair, while Michael may appear disconnected from reality, he is perhaps too connected, dividing his attention among a dozen pursuits. Absorbed in his own multiplicity, he has little patience for trivial social exchanges; he is not a people person. Asked to describe himself, he would call himself curious: easily bored by others but fascinated by life itself. A more detached observer might struggle to decide which side of the fine line between genius and madness he occupies. His logic and programming skills remain exceptional despite the trauma of fifteen years ago, yet his emotional intelligence, and his basic social instinct, are in ruins. He is a sociopathic savant with the improbable passion of historic cosplay.
 
-Michael is particularly fond of Japanese retro-worlds, especially the earliest ones from when "Japan" still meant a nation rather than just a geographical area, language, or culture. He’s fascinated by ideas that seem almost irrelevant today but once defined whole generations, like nations and languages. Imagine having to travel just to meet someone in person, without an instant way to understand each other; you’d have to translate every sentence or even [crazy] learn the language.
+Michael is particularly fond of Japanese retro-worlds, especially the earliest ones from when "Japan" still meant a nation rather than just a geographical area, language, or culture. He’s fascinated by ideas that seem almost irrelevant today but once defined whole generations, like nations and languages. Imagine having to travel just to meet someone in person, without an instant way to understand each other; you’d have to translate every sentence or even *[crazy]* learn the language.
 
 Many virtual worlds recreate the iconic look and atmosphere of those early games, and one of his favourites is Kano Draws, a cartoonish simulation from the era when the real and virtual worlds were still clearly separate. There, he plays as one of the Seven Gods of Luck, and it’s a pastime he treasures so much that in his private virtual room, the first node he enters when diving into the net, he has placed the door to Kano Draws directly in front of his virtual armchair. He savours the moment when, stepping through it, his avatar transforms and he finds himself, dressed in absurdly colourful samurai armour, inside his dojo, the grandest upgrade he could unlock after his last rise in the players’ rankings.
 
@@ -62,7 +62,7 @@ He knows what a real chicken looks like, but *[I mean…]* how it turns into foo
 
 After searching online for *[chicken, animal to food]* and scrolling through endless images and videos, he finally stumbles on a flat video.
 
-<net query=trivia; output=fov:fixed;>chicken, animal to food</net>
+<net query="trivia;" output="fov:fixed;">chicken, animal to food</net>
 
 *[she’s old!]* he notes, watching the grandmother in the ancient footage. She looks incredibly elderly, yet she’s handling this macabre, physically demanding task. She grabs a chicken, and a quick, desperate struggle ensues as the bird flaps its wings, clearly sensing its fate. Calmly, she grips its neck with her strong, weathered hands and snaps it. The wings keep flapping for a second or two, but she pays no mind, holding the body steady as it contorts, then goes limp.
 
@@ -70,7 +70,7 @@ After searching online for *[chicken, animal to food]* and scrolling through end
 
 Now he just has a dead chicken. The first step, killing it, seems clear enough, and disturbingly simple. But it’s the murky gap between death and the Tikka Masala he loves that truly piques his curiosity.
 
-Another clip, this time a standard 3D video, drops him into an industrial butchery. Rows of skinned chickens, pigs, and cows hang in what looks like a massive fridge, or maybe a morgue. *[holy shit.]* The sight disturbs him deeply. He’s always known human nature could be harsh, but to go to such lengths for food... *[man is certainly a resilient animal]*
+Another clip, this time a standard 3D video, drops him into an industrial butchery. Rows of skinned chickens, pigs, and cows hang in what looks like a massive fridge, or maybe a morgue. *[holy shit.]* The sight disturbs him deeply. He’s always known human nature could be harsh, but to go to such lengths for food… *[man is certainly a resilient animal]*
 
 Michael exits the video, his curiosity not fully satisfied, but now his thoughts are drifting elsewhere. *[a real one?]* Wouldn’t it be something to visit one of those protected areas and see an actual animal? A real horse?
 
@@ -98,7 +98,7 @@ Vivid images of old friends would draw him into cheerful conversations, only to 
 
 He’d wake, bewildered by the lingering strangeness, and as he drifted back to sleep, new, seemingly trustworthy faces would appear: families, lovers, friends he never knew, beckoning him to join them, their joy almost tangible. Michael would feel part of their world, swept up in the warmth of these impostors, their confidence seeping into him. For a moment, he recognised them all, his heart racing as he reached to embrace them, but as soon as he tried to name them, a sharp clarity cut through. He didn’t know them. He couldn’t trust them.
 
-Only much later would he understand that this experience had been a reflection of a technique to hack his mind, a prophetic glimpse of what would happen to him later that day. Someone had tried to infiltrate his thoughts, not to extract information but to manipulate him, planting a message that would guide his actions upon waking. The real twist, one he wouldn't recognise until much later, was that the dreams hadn’t lied. They’d simply framed the truth in ways he wasn’t ready to trust.
+Only much later would he understand that this experience had been a reflection of a technique to hack his mind, a prophetic glimpse of what would happen to him later that day. Someone had tried to infiltrate his thoughts, not to extract information but to manipulate him, planting a message that would guide his actions upon waking. The real twist, one he wouldn’t recognise until much later, was that the dreams hadn’t lied. They’d simply framed the truth in ways he wasn’t ready to trust.
 
 Yet amid this alien intrusion, one truth remained clear to Michael: he had never had any real friends. That realisation, more than fear or curiosity, was what finally drove him out of bed at five in the morning.
 
@@ -126,13 +126,13 @@ And now, without knowing it, he was approaching the end of that watch. By tomorr
 
 As the train doors beep, signalling that they’re about to close, a red alert pulses in the corner of his vision. It expands, capturing his attention as block letters appear before him:
 
-<alert output=fov:fixed; snooze:off; style=priority:moderate;> GET OFF NOW! </alert>
+<alert output="fov:fixed; snooze:off;" style="priority:moderate;">GET OFF NOW!</alert>
 
 "The stop!" he exclaims, springing up with a muffled curse and rushing through the doors just as they start to close.
 
 Standing on the platform, he catches his breath, still shaking off his drowsiness. He made it, but the alert doesn’t disappear. Instead, it intensifies, adding a large red arrow pointing at the train, now slowly pulling away, and changing to read:
 
-<alert output=fov:fixed; snooze:on; gps=tracking:property; style=priority:high;> BAG LOST! </alert>
+<alert output="fov:fixed; snooze:on;" gps="tracking:property;" style="priority:emergency;">BAG LOST!</alert>
 
 *[The bag!]*
 
@@ -168,7 +168,7 @@ The man’s gaze flicks up, catching Michael’s eye with a glimmer of surprise,
 
 "Need a transfer?" Michael asks, more abruptly than he intends.
 
-He feels a pang of sadness for the man. Most likely, when his own time comes to leave the planet, he’ll end up confined to a mental institution, his core sent to one of the brainfarms on the Moon to live out his endless days in a virtual world managed by mental health AIs *[at least it won’t be as rough as it is today].*
+He feels a pang of sadness for the man. Most likely, when his own time comes to leave the planet, he’ll end up confined to a mental institution, his core sent to one of the brainfarms on the Moon to live out his endless days in a virtual world managed by mental health AIs *[at least it won’t be as rough as it is today]*.
 
 The man’s eyes widen, his fingers tightening around the dying device as if sheer will might coax it back to life. A silence stretches between them, filled only by the distant hum of the city, a city almost empty of people who truly live in it anymore.
 
@@ -330,8 +330,10 @@ The newcomer stares into the server room, mesmerised by the speed and precision 
 
 The others, though, veterans of this particular show, spot it immediately. They’ve seen Michael’s party trick a hundred times, but not a live alert cutting through it. One by one, their focus drifts from Michael to the translucent window in their visual fields, the reporter’s voice fading in with quiet urgency:
 
-<alert src="news:live !important;" output="fov:fixed;"> **BREAKING NEWS:** "A small group of asteroids is on a collision course with the far side of the Moon. It remains unclear why the monitoring system failed to alert authorities sooner, and there now appears to be insufficient time to intercept the objects. The swarm is expected to impact near the Fermi Planes within moments — a sparsely populated area known for its shipyards, which are likely to suffer substantial damage, estimated in the billions of Terras (Ŧ).
+<alert src="news:live !important;" output="fov:fixed;">
 
-There is concern within the medical community, as one of the Moon’s largest brainfarms lies in the swarm’s path. However, no casualties are expected: the Ministry of Infrastructure confirms that all backups are active and fully operational..."
+**BREAKING NEWS:** "A small group of asteroids is on a collision course with the far side of the Moon. It remains unclear why the monitoring system failed to alert authorities sooner, and there now appears to be insufficient time to intercept the objects. The swarm is expected to impact near the Fermi Planes within moments — a sparsely populated area known for its shipyards, which are likely to suffer substantial damage, estimated in the billions of Terras (Ŧ).
+
+There is concern within the medical community, as one of the Moon’s largest brainfarms lies in the swarm’s path. However, no casualties are expected: the Ministry of Infrastructure confirms that all backups are active and fully operational…"
 
 </alert>

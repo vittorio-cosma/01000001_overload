@@ -6,7 +6,7 @@ She sits cross-legged beneath a single circle of light, skin faintly aglow, moti
 
 In this weightless chamber of her design, a faint pulsating light brings her back to reality.
 
-[it’s time]
+*[it’s time]*
 
 She reaches out calmly, fingertips over controls that glow with soft blue light in mid-air, and logs into the next session. A new window blinks open. The patient’s ID tag hovers:
 
@@ -14,7 +14,7 @@ She reaches out calmly, fingertips over controls that glow with soft blue light 
 
 But the connection remains empty.
 
-[late again…] Mina exhales a thin sigh and lets the moment pull her in.
+*[late again…]* Mina exhales a thin sigh and lets the moment pull her in.
 
 In the meditation room, a vast black plane stretching in every direction, the silence is clean and absolute. Here, she lets the traces of earlier sessions fade from her mind, the lingering emotions and fragments of thought dissolving one by one. This long pause between patients is meant to reset her: an emptying of noise before she opens herself to someone else’s pain.
 
@@ -46,7 +46,7 @@ The fall shattered his body, and what remains now is synthetic; what was once ju
 
 For Jamie, the physical world feels like the illusion: dense, limited, resistant to his will. The more he measures it against the fluid ease of virtual life, the more estranged he becomes. There, he is omnipotent; here, even movement feels uncertain.
 
-[This is the biggest lie of all!] The thought flares through Jamie’s mind. He’s sure he sees it now: the system, for reasons it keeps hidden, is trying to trap him in this dense synthetic body and chain him to a hollow life. He can’t define their motives, but he knows they fear his freedom and want him contained.
+*[This is the biggest lie of all!]* The thought flares through Jamie’s mind. He’s sure he sees it now: the system, for reasons it keeps hidden, is trying to trap him in this dense synthetic body and chain him to a hollow life. He can’t define their motives, but he knows they fear his freedom and want him contained.
 
 "Even me?" Mina asks, eyebrows lifting as she tilts her head slightly.
 

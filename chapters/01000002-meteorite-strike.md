@@ -74,11 +74,15 @@ Then, a tremor.
 
 It begins as a faint ripple across the seismic grid, a vibration too low to classify. The supervisory unit spawns a process thread, labels it ANOMALOUS, and tracks the waveform as it multiplies across sensors, an event so rare that few benchmarks exist to measure it. Half a second later, the feed spikes into red.
 
-<alert priority=critical> EXTERNAL IMPACT — VECTOR 337.84 / GROUND SHOCK 8.2 g </alert>
+<alert style="priority:emergency;">EXTERNAL IMPACT — VECTOR 337.84 / GROUND SHOCK 8.2 g</alert>
 
 From its distant post in Warehouse Four, a maintenance bot detects a burst of particulate striking hard against the ceiling joints. It pivots its optical head, captures a high-speed sequence of the windowless structure and stores the images in a temporary buffer. Its logic tree resolves the analysis:
 
-<sys_log> VIBRATION SOURCE — EXTERNAL / CONTINUE ROUTINE </sys_log>
+<sys_log>
+
+VIBRATION SOURCE — EXTERNAL / CONTINUE ROUTINE
+
+</sys_log>
 
 The bot resumes its circuit through the aisle, scanning the recessed cubes beneath the grated floor, unaware that three of the other warehouses have already gone dark.
 
@@ -144,37 +148,37 @@ While his colleagues are long accustomed to this strange ritual, the new contrib
 
 Michael stands by the reinforced window, his slim frame frozen in victory, gazing across the open workspace. The entire performance has taken less than a minute. He rattled off the numbers with flawless precision ("ZeroOneOneOne ZeroOne ZeroZero…") and in doing so, has broken his own record, adding two hundred bits to his previous best.
 
-[what are they looking at?]
+*[what are they looking at?]*
 
 Everyone faces him, yet no one truly looks. Their focus is elsewhere, their minds absorbed in silent streams only they can see. Some appear stunned, as if caught mid-thought, their mouths slightly open, motionless in the afterglow of his feat.
 
 Michael reaches for the door, a confused smile on his face, unsure what to expect from the bewildered crowd of colleagues. As he pulls it open, his vision flickers: a brief burst of static that distorts the room for less than a second.
 
-[strange] he thinks. [that reconnection spike isn’t from my field… is somebody trying to hack me? maybe it’s—]
+*[strange]* he thinks. *[that reconnection spike isn’t from my field… is somebody trying to hack me? maybe it’s—]*
 
-He never finishes the thought. The distortion returns, sharper this time. A flood of noise and voices bursts through his mind, overwhelming his senses and filling his head with fractured images and—[PAIN?]
+He never finishes the thought. The distortion returns, sharper this time. A flood of noise and voices bursts through his mind, overwhelming his senses and filling his head with fractured images and—*[PAIN?]*
 
 He grips his temple, frozen in place, eyes clamped shut, his lips pressed tight in a grimace of agony.
 
-He is blinded by a burst of kaleidoscopic patterns, buzzing distortions flooding his field of view. Shapes split and double; his vision bends until everything merges into something unrecognisable. [memories?]
+He is blinded by a burst of kaleidoscopic patterns, buzzing distortions flooding his field of view. Shapes split and double; his vision bends until everything merges into something unrecognisable. *[memories?]*
 
-An old bell tower, half-buried in snow on a dark evening. The flashing lights of holiday decorations on a countryside house. The grime of an alleyway: [not New York] no, not New York, another city, one he knows but cannot name. [but where?] The familiarity gnaws at him, tugging at recognition he can’t quite reach. It must be one of the countless virtual worlds he has wandered through.
+An old bell tower, half-buried in snow on a dark evening. The flashing lights of holiday decorations on a countryside house. The grime of an alleyway: *[not New York]* no, not New York, another city, one he knows but cannot name. *[but where?]* The familiarity gnaws at him, tugging at recognition he can’t quite reach. It must be one of the countless virtual worlds he has wandered through.
 
 The visions scorch his sight as sound rises into a wild crescendo: bells, sirens, disembodied voices colliding in his head. He drops to his knees, clutching the sides of his skull as the noise swells, the visions twisting and fracturing until they collapse into pure confusion.
 
-[fuck! they ARE hacking me!] Michael can’t believe it’s actually happening. He’s not famous or important; they can’t be after his data. Maybe they’re trying to take control of his motor cortex? [but there are better ways to do that!]
+*[fuck! they ARE hacking me!]* Michael can’t believe it’s actually happening. He’s not famous or important; they can’t be after his data. Maybe they’re trying to take control of his motor cortex? *[but there are better ways to do that!]*
 
-He forces himself to focus, pushing through the storm flooding his senses. He needs to act. Now. [the room!] Summoning what strength remains, he fixes on the server room ahead. It’s only a few steps away, yet every movement feels heavy, distorted. He drives himself forward, desperate to isolate whatever has breached him.
+He forces himself to focus, pushing through the storm flooding his senses. He needs to act. Now. *[the room!]* Summoning what strength remains, he fixes on the server room ahead. It’s only a few steps away, yet every movement feels heavy, distorted. He drives himself forward, desperate to isolate whatever has breached him.
 
 He bursts into the room, slamming the door shut behind him before collapsing to the floor. The impact jars his senses, leaving him momentarily dazed, but he quickly realises the bizarre visions and sounds haven’t stopped. They still fill his mind with meaningless noise and chaotic imagery, spiraling deeper into incoherence. His consciousness starts fragmenting, spiraling out of control:
 
-[they should have gone away, somewhere] [nowhere] [foreeeever]
+*[they should have gone away, somewhere]* *[nowhere]* *[foreeeever]*
 
-[oh, this is bad] [badbadbadbad] [a trojan?] [a horse!]
+*[oh, this is bad]* *[badbadbadbad]* *[a trojan?]* *[a horse!]*
 
-[this_is_big] [big?] [agencies?] [maybe corporations]
+*[this_is_big]* *[big?]* *[agencies?]* *[maybe corporations]*
 
-[but me? it makes no sense] [no sense no] [no sense no sense]
+*[but me? it makes no sense]* *[no sense no]* *[no sense no sense]*
 
 He knows the Faraday cage around him should block any form of attack, yet this is clearly nothing ordinary. He can’t make sense of it, and the failure to understand only feeds his confusion. The noise in his head grows harsher, each piercing wave tangled with vivid, jumbled visions that fracture his thoughts.
 
@@ -194,7 +198,7 @@ The storm in his mind is too vast to hold. It spills out through his mouth in a 
 
 The torrent spilling from his mouth is only a faint echo of the storm inside his mind. Fragments of images, fleeting clips, and splintered memories crash together, layered over a constant murmur of alien voices dragging him deeper into confusion. He slumps onto the elevator floor, his head buried between his knees, rocking back and forth, the motion small and desperate, his mind trying to hold itself together.
 
-Suddenly, the strange lullaby spilling from his lips cuts short. Michael lifts his head, mesmerised by a vision: a woman in black lingerie hovering above him. Two full breasts, impossibly close, so vivid they seem real. Hypnotised by her pale skin and the soft motion of breath, he almost whispers the word [beautiful!], a brief moment of calm, his mind suddenly clear, blissfully silent.
+Suddenly, the strange lullaby spilling from his lips cuts short. Michael lifts his head, mesmerised by a vision: a woman in black lingerie hovering above him. Two full breasts, impossibly close, so vivid they seem real. Hypnotised by her pale skin and the soft motion of breath, he almost whispers the word *[beautiful!]*, a brief moment of calm, his mind suddenly clear, blissfully silent.
 
 He reaches out, drawn to the image, but just as his fingers near it, the vision dissolves. His hand remains suspended in empty air.
 
@@ -206,19 +210,19 @@ Outside, the cold sunlight blinds him. A sharp gust slams into his face, forcing
 
 The snow here is thicker, making each step unsteady as his mind reels in chaotic confusion. His frantic run comes to an abrupt halt as he trips over a trash bin, crashing face-first into the snow. The impact shocks him into fleeting clarity. He feels the wet, icy surface against his cheek, and for the briefest moment, he becomes aware of his situation.
 
-[fuck! I’m so fucked up! what’s happening?] the thought flashes through his mind.
+*[fuck! I’m so fucked up! what’s happening?]* the thought flashes through his mind.
 
 But the lucidity is gone as quickly as it arrived. The flood of chaotic thoughts and visions returns with brutal intensity, drowning him once again. His hands fly back to his head, pressing hard as if to contain the explosion within. His body twists and rolls on the ground, wracked by a choking scream that rises from his throat: a sound born of fear, frustration, and searing pain.
 
 The homeless man who had taken Michael’s charity earlier that day stirs at the sound of the cry. Alarmed, he lifts the flap of the cardboard box that shelters him and peers out.
 
-In the alley, Michael is on his knees, striking his head against a metal bin. The dull thuds echo faintly, each blow precise and rhythmic, ten or more, a grim, mechanical tempo. Then something flickers in his mind: a spark of desperate clarity. [inside! inside!]
+In the alley, Michael is on his knees, striking his head against a metal bin. The dull thuds echo faintly, each blow precise and rhythmic, ten or more, a grim, mechanical tempo. Then something flickers in his mind: a spark of desperate clarity. *[inside! inside!]*
 
 He lunges for the bin, tearing through the rubbish with his bare hands, flinging pieces aside until it’s nearly empty. Then, in one frantic motion, he plunges his head into the empty bin, seeking refuge: a severance from the crushing tide of the mindframe.
 
 The desperate attempt to block the connection from the net is nothing like the Faraday cage that, only minutes earlier, had proved useless. Instead of darkness, the world bursts into colour, sound, and wild hallucinations. The bin turns into a boxing ring, bright and alive. In front of him, a wiry boxer bounces on his feet, blue headgear flashing against a shifting, multicoloured background.
 
-He looks down: red gloves. His gloves. [my gloves…] He recognises them as the surreal scene consumes him.
+He looks down: red gloves. His gloves. *[my gloves…]* He recognises them as the surreal scene consumes him.
 
 Adrenaline floods his body. The figure moves, and Michael reacts without thought. He is no longer himself but a furious fighter, fists hammering a fallen opponent. Rage overtakes him, raw and primal, until unseen hands seize his arms and wrench him backward.
 
