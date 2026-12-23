@@ -42,12 +42,12 @@ const ROWS: Row[] = [
   {
     label: "alert · warning",
     note: "pulse (amber)",
-    src: `<alert style="priority:warning;" target="chat:name;">Crime forecast nearby</alert>`,
+    src: `<alert style="priority:warning;" target="chat:name;">CRIME FORECAST NEARBY</alert>`,
   },
   {
     label: "slan · auth request",
     note: "flush — a classified request leaving",
-    src: `<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">[file: Ward, Michael A.] [observer: Moses, J.G.]</slan>`,
+    src: `<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">file: Ward, Michael A. / observer: Moses, J.G.</slan>`,
   },
   {
     label: "lan · output off !override",
@@ -67,17 +67,17 @@ const ROWS: Row[] = [
   {
     label: "sys_chat",
     note: "sweep + caret — telemetry resolving under a scanline",
-    src: `<sys_chat>[unit: hub] [status: synced]</sys_chat>`,
+    src: `<sys_chat>unit: hub / status: synced</sys_chat>`,
   },
   {
     label: "sys_log · null read-out",
     note: "stutter (red) — DATA INSUFFICIENT / NO MODEL",
-    src: `<sys_log>[resonance:threshold] — DATA INSUFFICIENT / [sync:scale] — NO MODEL</sys_log>`,
+    src: `<sys_log>resonance:threshold — DATA INSUFFICIENT / sync:scale — NO MODEL</sys_log>`,
   },
   {
     label: "sys_auth · clearance granted",
-    note: "sweep + caret (inline sys)",
-    src: `<sys_auth output="confirm:approved;" style="priority:moderate;">[file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED</sys_auth>`,
+    note: "sweep + caret",
+    src: `<sys_auth output="confirm:approved;" style="priority:moderate;">file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED</sys_auth>`,
   },
   {
     label: "strm · short",

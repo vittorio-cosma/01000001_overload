@@ -51,7 +51,7 @@ const TAG_KINDS: Record<string, string> = {
 };
 
 // Which kinds render as block (<aside>) vs inline (<span>).
-const BLOCK = new Set(["strm", "syslog", "syschat"]);
+const BLOCK = new Set(["strm", "syslog", "syschat", "sysauth"]);
 
 type IWProps = { children?: ReactNode; "data-meta"?: string };
 
