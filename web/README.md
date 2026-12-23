@@ -57,7 +57,7 @@ The default reader is a Kindle-like, mobile-first "Focus" reader: dark / light /
 sepia, adjustable text size, line spacing, font (incl. a dyslexia-friendly
 option) and width — all in one compact panel behind the **Aa** button, persisted
 in the reader's own browser. (The animated **Immersive** skin is live on top:
-telemetry HUD, AR annotation, decode boot, and a per-visit seeded interference
+telemetry HUD, AR annotation, a decode boot on every chapter load, and a per-visit seeded interference
 collage — glitch bursts, drifting halftone stickers, torn broadcast tape.
 Faraday strips all of it.) Faraday carries **zero colour and zero flourish**, so
 even the chapter title's ornate opening capital is rendered plain there — its
