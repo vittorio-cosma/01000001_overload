@@ -16,7 +16,7 @@ thing no model reliably fakes.
 
 > Don't over-correct. This book has earned signature devices that a naïve
 > "AI purge" would wrongly flag — the narrator's philosophical aside
-> (`01-voice-pov-and-tense.md`), free-indirect interiority, `[bracket]` read-outs,
+> (`01-voice-pov-and-tense.md`), free-indirect interiority, `[bracket]` thoughts,
 > the `<angle-tag>` overlays. Those stay. The target is *reflexive* tells, not
 > deliberate craft.
 

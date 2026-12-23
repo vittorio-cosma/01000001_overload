@@ -217,7 +217,7 @@ The most abused rule in craft. Precisely:
    consistent.
 8. **Don't explain the theme or the tech** — dramatise; trust the reader (`03` §5).
 9. **Honour the house rules** as you go — present tense, close third, `[brackets]` for
-   read-out thought, `<angle-tags>` for system content, British English, Michael/Mike &
+   private thought, `<angle-tags>` for system content, British English, Michael/Mike &
    Caine/C41N3 canon ([`../style/`](../style/README.md)).
 10. **Then stop and generate** — don't edit while drafting; the passes in `04` come later.
 

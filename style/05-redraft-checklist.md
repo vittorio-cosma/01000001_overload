@@ -12,8 +12,8 @@ Run this against **every chapter**, especially when bringing the later chapters
 ## Mechanics
 - [ ] **British English** spelling (colour, realise, centre, defence, grey, towards).
 - [ ] Dialogue in straight double quotes; new speaker → new paragraph.
-- [ ] Internal thoughts / system read-outs in **[brackets]**, used sparingly;
-      thoughts italicised, consistent within the scene.
+- [ ] Internal thoughts in italic *[brackets]*, used sparingly; nothing else in
+      brackets (system read-outs live inside their tags). `<alert>` text in ALL CAPITALS.
 - [ ] Sentence rhythm varied (long sensory ↔ short punchy); **em dashes stripped**
       from narration (comma / semicolon / colon / full stop / parens), kept only for
       genuinely interrupted *dialogue* — the early-chapter dashes are an AI artifact.

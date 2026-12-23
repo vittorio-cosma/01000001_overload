@@ -10,17 +10,17 @@ A few minutes later Michael comes to, his wrists and ankles locked in cold metal
 
 "You metallic fat-ass maniac!" he spits, his voice raw with outrage. "Why did you strap me to this chair? Why the hell did you kidnap me?"
 
-The room's sterile silence absorbs his words, leaving only the hum of the ventilation and the quick thud of his pulse.
+The room’s sterile silence absorbs his words, leaving only the hum of the ventilation and the quick thud of his pulse.
 
 The robot sits in the corner behind a bare desk, its form rigid yet focused. It seems immersed in the net, searching intently for answers. With a slight tilt of its head, it turns toward Michael, emitting a sound that resembles a mechanical snort.
 
 "I didn’t think you could still be that funny," it remarks calmly, its tone tinged with dry amusement.
 
-Michael stares at the metallic face, narrowing his eyes as if trying to decipher a puzzle. His voice lowers to a whisper "You look familiar... do I—" He stops. The rest of the sentence breaks off as a new hallucination seizes him. Something has appeared a few centimetres from his face: a pale, translucent figure of a woman, her eyes fixed on his. A veil draped over her blonde hair, floating in the air like smoke.
+Michael stares at the metallic face, narrowing his eyes as if trying to decipher a puzzle. His voice lowers to a whisper "You look familiar… do I—" He stops. The rest of the sentence breaks off as a new hallucination seizes him. Something has appeared a few centimetres from his face: a pale, translucent figure of a woman, her eyes fixed on his. A veil draped over her blonde hair, floating in the air like smoke.
 
 For a moment he can’t breathe. Then recognition cuts through the shock. "Megs?" he manages, his voice unsteady. "Is that you?"
 
-The robot pauses, caught off guard by the sight of his prisoner muttering to empty air. Michael’s condition is worse than he'd imagined.
+The robot pauses, caught off guard by the sight of his prisoner muttering to empty air. Michael’s condition is worse than he’d imagined.
 
 "They really screwed you up, didn’t they, Mike?" he says, leaning back in his chair with a calculated tilt, testing for a response. But Michael doesn’t react. His attention is fixed elsewhere, lost in something only he can see.
 
@@ -36,7 +36,7 @@ He steps back to the desk and sits, the motion weighted with reluctant resignati
 
 Michael stays lost in his visions, his body shuddering faintly as his mind wrestles with its own chaos. The bot turns back and walks to the corner of the room; he folds down into himself, crouching and packing the giant frame into a surprisingly small volume of space, then connects to the mindframe. As data floods his view, a single thought echoes through his circuits.
 
-[let’s hope there’s still something left to save in there]
+*[let’s hope there’s still something left to save in there]*
 
 The virtual room the robot uses connects to the net resembles a vast garage, its grey walls and white floor washed in sterile light. The emptiness is stark: a featureless expanse broken only by a desk and chair set precisely at the centre. There are no doors, no windows, no visible paths to other virtual worlds. The desk, a slab of cold metal on thin, sturdy legs, shows no ornament or clue to its use.
 
@@ -54,9 +54,9 @@ His fingers finally move, drumming softly on the table. The holographic screen f
 
 For a moment, this perfect copy of Michael stares into the void, motionless and silent, grappling with the weight of a problem that seems to exceed even his meticulous preparation.
 
-[she may be our only solution, but…] He hesitates, his thoughts circling. The pause stretches just long enough for him to accept the truth: she is his only chance, or at least the only person who comes to mind at this moment. He steels himself, straightening his posture and leaning slightly toward the desk. At that instant, the interface in front of him surges back to life. Panels bloom around him, opening in quick succession as strings of code cascade across the main screen, executing a search.
+*[she may be our only solution, but…]* He hesitates, his thoughts circling. The pause stretches just long enough for him to accept the truth: she is his only chance, or at least the only person who comes to mind at this moment. He steels himself, straightening his posture and leaning slightly toward the desk. At that instant, the interface in front of him surges back to life. Panels bloom around him, opening in quick succession as strings of code cascade across the main screen, executing a search.
 
-[well…that settles it!] he thinks, the certainty washing over him. Upload times to Mars are brief this time of year, just a few minutes, which dispels any lingering hesitation. Time is on his side, and the window to act is still open.
+*[well…that settles it!]* he thinks, the certainty washing over him. Upload times to Mars are brief this time of year, just a few minutes, which dispels any lingering hesitation. Time is on his side, and the window to act is still open.
 
 With renewed resolve, he initiates another search: Mina Sarkar.
 
@@ -82,19 +82,19 @@ Serial numbers flicker into view, floating near every door and access point in t
 
 With deliberate concentration, he pushes his intent outward, relying on the silent communication of thought alone. One serial number reacts, blinking crimson amidst the visual clutter, a beacon across the square. It glows steadily:
 
-[svewR-d43kew!%sK43ftyRfsd4_9821e]
+<lan output="target:highlight;">svewR-d43kew!%sK43ftyRfsd4_9821e</lan>
 
 It’s the signal he was looking for. His target is within reach.
 
-The discoloured red wood of the door blends into its surroundings, part of a weathered clay building two or three storeys tall that anchors the corner of the square. Drapes hang lazily from a first-floor window on the far right, swaying faintly in the breeze, and beneath them the vibrant trades of the colourful piazza unfold. He paces toward the entrance, his steps steady but his mind racing with apprehension about meeting the legendary woman. [good morning, I’m... no! hello... more informal, yes... maybe I should call her madam or something?]
+The discoloured red wood of the door blends into its surroundings, part of a weathered clay building two or three storeys tall that anchors the corner of the square. Drapes hang lazily from a first-floor window on the far right, swaying faintly in the breeze, and beneath them the vibrant trades of the colourful piazza unfold. He paces toward the entrance, his steps steady but his mind racing with apprehension about meeting the legendary woman. *[good morning, I’m… no! hello… more informal, yes… maybe I should call her madam or something?]*
 
 The rhythm of his thoughts breaks under the piercing stares of two men seated at a café across the square. Reclining casually, they puff on hookahs while keeping their eyes fixed on him. A wave of unease tightens his chest as he registers the potential danger they pose. Someone with Mina’s past is bound to attract some degree of surveillance, even if only a token watch. Anyone loitering too long near her address risks drawing attention.
 
 The doubts stay, dull and insistent, but he pushes past them. The sharp, tactical focus he has relied on countless times cuts back in, steady enough to move. Hesitation has no place here: at any moment someone could blow his cover, forcing him to flee and evade the authorities yet again.
 
-He reaches for the door, gripping the handle firmly. [locked] The thought surfaces reflexively as the handle refuses to budge. Without pause, he presses his left palm against the wood and leans his ear against the surface.
+He reaches for the door, gripping the handle firmly. *[locked]* The thought surfaces reflexively as the handle refuses to budge. Without pause, he presses his left palm against the wood and leans his ear against the surface.
 
-<lan mlwr="worm:break_lock;"> Moments later, a soft click announces success. The door unlocks, and he eases it open, stepping inside. </lan>
+<lan malware="worm:break_lock;">Moments later, a soft click announces success. The door unlocks, and he eases it open, stepping inside.</lan>
 
 The wide entrance is steeped in shadow. Stairs ahead ascend to the first floor, their wooden treads softened by a thick carpet, faintly lit by light filtering through a small window. The air is heavy with the rich scent of sandalwood. A thin plume of smoke rises from an incense burner perched on a side altar.
 
@@ -102,11 +102,11 @@ He moves with purpose, climbing the stairs two at a time. At the top, he steps i
 
 Drawn toward the centre, he notices a soft, diffuse glow emanating from no clear source. The surrounding expanse fades into obscurity. He turns again, instincts kicking in, searching for the stairs that should be there, but finds only emptiness. The old colonial house has vanished, replaced by a dark void encircling him in silence.
 
-[a portal?] The thought lingers as he hesitates, tempted to analyse the transition. There was a fading, a seamless blending between the two spaces, likely tied to his shifting focus. The mechanics intrigue him, but now is not the time to indulge his curiosity. Even if he tried to retrace his steps, finding the passage again wouldn’t be so simple. The only option is to move forward; and forward offers just one path.
+*[a portal?]* The thought lingers as he hesitates, tempted to analyse the transition. There was a fading, a seamless blending between the two spaces, likely tied to his shifting focus. The mechanics intrigue him, but now is not the time to indulge his curiosity. Even if he tried to retrace his steps, finding the passage again wouldn’t be so simple. The only option is to move forward; and forward offers just one path.
 
 He steps into the brightest circle of the glowing light, expecting another shift, another transition. But nothing happens. The floor beneath him feels different now, softer, with the texture of a boundless carpet that, like the rest of the room, dissolves into the surrounding void.
 
-[this is it!] The place where Mina Sarkar likely conducts her meditations. He feels it instinctively, as if the space itself has revealed its unspoken purpose. Trusting his instincts, he lowers himself onto the carpet, crossing his legs and closing his eyes. He waits, allowing the stillness of the sanctuary to envelop him.
+*[this is it!]* The place where Mina Sarkar likely conducts her meditations. He feels it instinctively, as if the space itself has revealed its unspoken purpose. Trusting his instincts, he lowers himself onto the carpet, crossing his legs and closing his eyes. He waits, allowing the stillness of the sanctuary to envelop him.
 
 This was probably the only class he ever truly enjoyed in school. Coding had fascinated him from the start: the logic, the elegance, the sheer possibility of it. But in class, that excitement wore thin. His skills and creativity outpaced his teachers, human and AI alike, leaving no real challenges to tackle. Other subjects held some appeal, but overall, despite the customised delivery, nothing truly resonated with him. Everything changed after his baptism, when the nano smartdust was injected into his system and linked him to the mindframe for the first time. Suddenly, he could access the net, build apps and devise ever more ingenious ways to lose himself in personal projects while appearing to pay attention during lectures.
 
@@ -186,25 +186,25 @@ She turns sharply and strides away from Caine, her movements quick and deliberat
 
 Caine, who had instinctively reached out, his hand frozen mid-air in a futile attempt to stop her, lets his arm drop limply to his side like a lifeless puppet. His eyes stare into the fading darkness where she once stood, her sudden departure leaving an ache of regret that threatens to swallow him whole.
 
-[beautiful? what the hell was I thinking?!] The thought pounds through his head as frustration wells up. He clenches his fists, itching to punch a wall, if only there were one in this infinite void. Stupidity burns through him, and the weight of failure presses down on his chest. He’s just blown his best, maybe only, chance to save Michael.
+*[beautiful? what the hell was I thinking?!]* The thought pounds through his head as frustration wells up. He clenches his fists, itching to punch a wall, if only there were one in this infinite void. Stupidity burns through him, and the weight of failure presses down on his chest. He’s just blown his best, maybe only, chance to save Michael.
 
 Her parting words echo in his mind, snuffing out any remaining hope of seeing her again soon.
 
-[mmm…] Of course she’d leave Mars behind, retreat to some distant asteroid and cut ties with everything, he thinks bitterly. Jumping to a remote outpost in the far reaches of the system would isolate her completely; only those willing to endure a full core upload could hope to reach her. [who’d waste thirty minutes just for the data transfer] he mutters in frustration.
+*[mmm…]* Of course she’d leave Mars behind, retreat to some distant asteroid and cut ties with everything, he thinks bitterly. Jumping to a remote outpost in the far reaches of the system would isolate her completely; only those willing to endure a full core upload could hope to reach her. *[who’d waste thirty minutes just for the data transfer]* he mutters in frustration.
 
 The failure hits harder now, heavier with every second. He’s not just lost a lead; he’s blown the only shot he had at working with someone he actually respects.
 
 His arms hang at his sides, slack. The room feels emptier than before, colder.
 
-[i need *her*] The thought barrels through him, reckless and loud.
+*[i need *her*]* The thought barrels through him, reckless and loud.
 
 But there’s no way forward. No plan.
 
-[how the hell do i fix this]
+*[how the hell do i fix this]*
 
 The question loops, useless. Desperation tightens its grip, coiling around him as he sinks deeper into the suffocating realisation of his helplessness.
 
-Faced with the impossible task of tracing Mina again, especially after botching his one chance to explain who he is and why he needs her so badly [stupid stupid stupid!], Caine’s virtual body fades, and his consciousness re-emerges inside the hulking metallic brute that kidnapped Michael.
+Faced with the impossible task of tracing Mina again, especially after botching his one chance to explain who he is and why he needs her so badly *[stupid stupid stupid!]*, Caine’s virtual body fades, and his consciousness re-emerges inside the hulking metallic brute that kidnapped Michael.
 
 His metallic body remains seated, facing the cold, unyielding wall in front of his workstation. Motionless. The whirlwind of emotion in his mind stays hidden behind the machine’s blank exterior: a body built for precision and function, stripped of anything unnecessary. The heavy workbot hasn’t moved a millimetre since he entered Mina’s sanctuary minutes ago. Now he stays frozen a few seconds longer, trapped in a vacuum of thoughtless despair, carved out by failure, unable to form a plan.
 
@@ -226,23 +226,23 @@ Amid the chaos, directly in front of Michael, an oversized window dominates the 
 
 Caine freezes.
 
-His eyes lock on the display. [wait… what is this] The air feels heavier, the distorted aria receding into the background as his focus narrows. He takes a step forward.
+His eyes lock on the display. *[wait… what is this]* The air feels heavier, the distorted aria receding into the background as his focus narrows. He takes a step forward.
 
-[how the hell… was he watching us?]
+*[how the hell… was he watching us?]*
 
 His jaw tightens. This wasn’t just noise. Michael wasn’t just spiralling. He was recording. Tracking.
 
-Caine’s stomach turns, the realisation clicking into place [he saw everything].
+Caine’s stomach turns, the realisation clicking into place *[he saw everything]*.
 
 Somehow, Michael had tapped into his channel, piggybacked on the stream.
 
-[no, doesn’t matter how]
+*[no, doesn’t matter how]*
 
 Caine shakes off the shock, a mix of urgency and anger overtaking disbelief.
 
 "Move, demented!" Caine growls, shoving Michael aside and focusing on the oversized window. Just to the right, a smaller one hovers, unobtrusive but pulsing faintly, standard system layout. Text flickers across it, bracketed in the stylised "quote marks" used for speech recognition.
 
-As he mentally scrolls through its contents, realisation dawns. [it’s the full transcription of my conversation with Mina!] His circuits buzz with shock.
+As he mentally scrolls through its contents, realisation dawns. *[it’s the full transcription of my conversation with Mina!]* His circuits buzz with shock.
 
 "Your chick is going to Makemake, Tin Man!" Michael shouts gleefully before dissolving into raucous laughter.
 
@@ -252,7 +252,7 @@ The steel giant scans the chaotic mess of open interfaces, searching for the tra
 
 And then he stops. His body stiffens for a millisecond.
 
-[there]
+*[there]*
 
 Michael has traced Mina’s movements after she left the virtual room, followed her through a labyrinth of IP addresses and pinpointed the location of her physical body: a secluded road near the edge of Arsia’s central district, close to Mars’s equator.
 
@@ -272,7 +272,7 @@ In a sweep gesture Caine closes the chaotic mess of music, interfaces and hologr
 
 "Happy to see the nanobots worked perfectly," he mutters sarcastically in a dry tone.
 
-[this time, no screw-ups] he vows silently, Mina’s face flashing vividly in his mind as he centres his thoughts and regains focus. With a sharp, fluid gesture, he taps in mid-air and initiates the protocol to transfer his consciousness to his house on Mars.
+*[this time, no screw-ups]* he vows silently, Mina’s face flashing vividly in his mind as he centres his thoughts and regains focus. With a sharp, fluid gesture, he taps in mid-air and initiates the protocol to transfer his consciousness to his house on Mars.
 
 Caine’s massive metallic body halts all functions, collapsing inward once again but now entering a storage booth embedded in the wall. The unit seals itself automatically, locking the dormant machine in place.
 
@@ -298,7 +298,7 @@ His avatar materialises instantly, once again appearing as Michael’s doppelgä
 
 Caine locates a cleaning unit designed for garbage collection and street maintenance idling just a few blocks away from Mina’s last known position.
 
-<net malware="worm:infiltrate;">
+<net malware="worm:infiltrate;"></net>
 
 He launches the latest, unreleased version of one of his bestselling malwares. Almost instantly, the program breaches the droid’s systems, granting him full access to its CPU. From his position, Caine could easily pilot the bot remotely, but he opts for a more radical solution to maximise speed and efficiency: he partitions a portion of his consciousness and uploads it directly into the machine.
 
@@ -310,7 +310,7 @@ It wasn’t designed to be useful. It was curiosity, speculation, another experi
 
 To get through, he has to be present: reduced, maybe, but direct. Stripped of the buffers and filters he usually hides behind. If she’s going to listen, it has to be to him: not a projection, not a puppet, not a remote feed stitched together by code and cleverness. Just him, pared down and unguarded.
 
-In mere seconds, the upload completes, and a streamlined, simplified version of Caine's consciousness takes control of the cleaning droid.
+In mere seconds, the upload completes, and a streamlined, simplified version of Caine’s consciousness takes control of the cleaning droid.
 
 Emerging from its dented and dirty storage compartment, the small, rusty bot begins navigating the bustling streets of Arsia, now the most populous city on Mars. Caine’s mental capacity is limited in this fragmented state; his primary focus narrows to the urgent task at hand: finding Mina and convincing her to meet. With the coordinates locked in, the droid takes off at a breakneck pace, its fragile joints creaking and thumping with each stride.
 
@@ -376,7 +376,7 @@ He reaches for the tiny speaker the bot uses to signal work-in-progress and forc
 
 Mina’s jaw drops, her astonishment plain as she stares at the battered machine.
 
-Not only has the weirdo who stormed her meditation room tracked her down, he’s done it through a service droid. [what?] A brief flicker of distraction cuts through her irritation. The sheer audacity and disregard for law and basic decency is astounding: violating her privacy, hijacking a city asset, and stalking her to her doorstep.
+Not only has the weirdo who stormed her meditation room tracked her down, he’s done it through a service droid. *[what?]* A brief flicker of distraction cuts through her irritation. The sheer audacity and disregard for law and basic decency is astounding: violating her privacy, hijacking a city asset, and stalking her to her doorstep.
 
 She doesn’t think twice. With a swift movement, she kicks the bot squarely in the chest, sending it flying across the corridor.
 
@@ -404,7 +404,7 @@ She hesitates for a moment.
 
 The bot tilts its head, like a dog trying to follow a conversation it cannot understand.
 
-[that’s a weird bot] she thinks. Her sense of duty, her deeply empathic nature, and perhaps a faint, subconscious dissonance in the bot’s behaviour (a small, human-like movement it shouldn’t be capable of) all press on her at once, each harder to ignore than the last.
+*[that’s a weird bot]* she thinks. Her sense of duty, her deeply empathic nature, and perhaps a faint, subconscious dissonance in the bot’s behaviour (a small, human-like movement it shouldn’t be capable of) all press on her at once, each harder to ignore than the last.
 
 "So, you said you were in New York?" she asks at last, strangely calm and welcoming, though a river of emotion still runs under the surface.
 
@@ -450,7 +450,7 @@ She raises a single eyebrow in a sceptical expression that says more than words 
 
 "There are many things I need to tell you," he begins, his tone turning grave, "but we don’t have much time. I feel…" He hesitates for a moment, then continues, "I feel that if I’m not completely honest and transparent with you, I won’t have a chance at convincing you to help me. Would you mind a direct connection?"
 
-Mina studies him, incredibly sceptical. She doesn’t move, just tilts her head a fraction, as if checking whether he actually believes what he’s saying or is about to try something painfully clumsy. [not the first weird thing he did...] she thinks.
+Mina studies him, incredibly sceptical. She doesn’t move, just tilts her head a fraction, as if checking whether he actually believes what he’s saying or is about to try something painfully clumsy. *[not the first weird thing he did…]* she thinks.
 
 "Do you know most people can’t pass a single thought without bundling it up with garbage and nonsense?"
 
@@ -482,53 +482,53 @@ Michael, as young as the figure in the virtual room with her, but in the past. H
 
 Several layers of thoughts speak to her at once, on top of each other, each echoing the others:
 
-[that’s me creating a failsafe]
+*[that’s me creating a failsafe]*
 
-[they can’t catch me!]
+*[they can’t catch me!]*
 
-[disconnected from the network with a backup core on a private server]
+*[disconnected from the network with a backup core on a private server]*
 
-[where the mindframe can’t reach]
+*[where the mindframe can’t reach]*
 
 The memory settles into the connection, simple and direct: a private backup, hidden off-grid, built long before anyone thought to look for it.
 
-The memories skip forward a bit: the same white printer he has in his New York apartment. He takes an injector out of it [a new layer of nanodust] the voice rings in Mina’s ears. A fresh batch of nanoparticles he designed, to layer over the ones he’d received as a boy. The first injection had linked him to the mindframe, marking his induction into the connected world. This second one, however, was printed by his own hand in his studio. It blocked the signal of the old particles and let him slip past the System’s oversight, rerouting his neural connections to a private network of his own making.
+The memories skip forward a bit: the same white printer he has in his New York apartment. He takes an injector out of it *[a new layer of nanodust]* the voice rings in Mina’s ears. A fresh batch of nanoparticles he designed, to layer over the ones he’d received as a boy. The first injection had linked him to the mindframe, marking his induction into the connected world. This second one, however, was printed by his own hand in his studio. It blocked the signal of the old particles and let him slip past the System’s oversight, rerouting his neural connections to a private network of his own making.
 
-[what?] The direct mind-stream is a two-way avenue, and Mina’s incredulity slips straight back at Caine. [that’s…]
+*[what?]* The direct mind-stream is a two-way avenue, and Mina’s incredulity slips straight back at Caine. *[that’s…]*
 
-[illegal]
+*[illegal]*
 
-[unprecedented]
+*[unprecedented]*
 
 The two streams of thought mix, both Mina’s and Caine’s surprise overlapping, strangely synchronised, yet coming at it from different angles.
 
-[and that means…] Mina realises the biggest implication of this very illegal and morally questionable act and Caine completes her thought:
+*[and that means…]* Mina realises the biggest implication of this very illegal and morally questionable act and Caine completes her thought:
 
-[that there was another Michael, still linked to the mindframe]
+*[that there was another Michael, still linked to the mindframe]*
 
 The images in her consciousness shift a few months ahead: Michael is now monitoring a synth. Its features resemble his own, but it’s clearly a synthetic body, walking the streets of New York while he watches from a distance.
 
 When the mindframe lost its connection to Michael’s body and, unable to restore it, assumed he was dead, it downloaded his backup into a new shell. Ironically, when they couldn’t find a body, the CIS launched an investigation and uncovered many of the crimes he had committed. That version of Michael got arrested fast.
 
-[but hey, it gave me more time to cover my tracks!]
+*[but hey, it gave me more time to cover my tracks!]*
 
 The unintentional boast cuts through Mina’s thoughts but draws no reaction. She is too stunned. His blunt explanation, his recklessness, the sheer audacity of what he’d done and the scale of its consequences settle over her like a heavy silence. Her mind empties out: no judgement, no words, just the still shock of a truth she can’t quite absorb.
 
 She sits there, suspended in that shared space, staring at the echo of the memory with a mute, astonished clarity, unable to decide whether she’s witnessing genius, madness, or something that doesn’t fit either word.
 
-[sorry] Caine’s remorse flickers through the link at his maybe too-genuine remark.
+*[sorry]* Caine’s remorse flickers through the link at his maybe too-genuine remark.
 
-[but it gave us a few more years of freedom] he spills again.
+*[but it gave us a few more years of freedom]* he spills again.
 
 Mina’s attention snaps back to this last line. It feels like the story isn’t over.
 
-[far from it!] Caine senses her thought and shoots back. [this is the reason I need your help:]
+*[far from it!]* Caine senses her thought and shoots back. *[this is the reason I need your help:]*
 
-An image forms in front of her: himself [michael?] unconscious, tied to a metal chair in a bare lab.
+An image forms in front of her: himself *[michael?]* unconscious, tied to a metal chair in a bare lab.
 
 She doesn’t understand. The image hangs there with no label, no anchor. Is this him? Caine? Michael? A copy?
 
-[what’s happening here?] Instinct kicks in before thought does, and she severs the mind-stream in a clean, sharp break. She snaps back into herself, all senses returning at once, standing in the virtual room where they are, breath caught halfway in her chest, the echo of that chair and that body still burning behind her eyes.
+*[what’s happening here?]* Instinct kicks in before thought does, and she severs the mind-stream in a clean, sharp break. She snaps back into herself, all senses returning at once, standing in the virtual room where they are, breath caught halfway in her chest, the echo of that chair and that body still burning behind her eyes.
 
 </strm>
 
@@ -594,23 +594,23 @@ Micheal disappeared for a couple of years after his arrest, almost fifteen years
 
 Mina now feels the anguish of his agitation: the choice to sever ties with society stemmed from an unyielding fear of capture. He wanted to preserve his autonomy and make sure imprisonment could never reach his mind. But what became of Michael’s physical body during that period is still a mystery.
 
-The stream shifts again: Caine had received a ping. It’s Michael. He’s back. Now living a very quiet life, probably because he had no other choice. Spending his days curating the nerdiest virtual worlds he could imagine [even I was surprised by some] or sinking into the latest RPG.
+The stream shifts again: Caine had received a ping. It’s Michael. He’s back. Now living a very quiet life, probably because he had no other choice. Spending his days curating the nerdiest virtual worlds he could imagine *[even I was surprised by some]* or sinking into the latest RPG.
 
 Caine assumes they injected him with a third layer of smartdust, engineered to override the two previous layers of nanobots. The new system would have rerouted his neural pathways, blocking the connection to his private backup and reconnecting him to the mindframe.
 
 And for decades the two of them live their separate lives, siblings with a shared past who no longer speak to each other. Caine still keeps an eye on him, an act of brotherly instinct, perhaps. And then, this morning, another ping: something is wrong.
 
-[I’ve recorded this as he remembers it]
+*[I’ve recorded this as he remembers it]*
 
 The moment Michael steps out of the server room, everything comes crashing down.
 
 A pressure wave (not physical, but inside) folds him in half. Mina feels it as Micheal felt it.
 
-[it happened this morning]
+*[it happened this morning]*
 
 A spike of panic moves through Mina, then the softened memory of a thousand voices trying to reorder themselves through a single skull. No warning. No filter. Just impact the moment he leaves the room.
 
-A blur of fluorescent light. The corridor tilts. He’s on the floor; fragments of lives lived elsewhere flood his mind, places he has never stepped into and yet somehow recognises. A child’s laugh from a world that never existed. A lover’s hand behind his neck [I know her]. The cold stare of a police officer. All of it flooding through him at once, fighting for a place in the narrow channel of his biological brain.
+A blur of fluorescent light. The corridor tilts. He’s on the floor; fragments of lives lived elsewhere flood his mind, places he has never stepped into and yet somehow recognises. A child’s laugh from a world that never existed. A lover’s hand behind his neck *[I know her]*. The cold stare of a police officer. All of it flooding through him at once, fighting for a place in the narrow channel of his biological brain.
 
 He tries to breathe.
 
@@ -654,7 +654,7 @@ The words spill out with the urgency of someone who’s held them in for too lon
 
 "Didn’t you say you made only three copies?"
 
-Her tone isn’t confrontational, but the scepticism is plain. She studies him closely, trying to decide whether he’s drifting back into evasions, whether this is another attempt to manipulate her, or conceal the truth. He’d been so direct in the mindstream, so unfiltered… [except for that one thing he tried to hide]. That small omission still tugs at her, an itch she can’t quite locate. She believes him. But can she really trust a criminal?
+Her tone isn’t confrontational, but the scepticism is plain. She studies him closely, trying to decide whether he’s drifting back into evasions, whether this is another attempt to manipulate her, or conceal the truth. He’d been so direct in the mindstream, so unfiltered… *[except for that one thing he tried to hide]*. That small omission still tugs at her, an itch she can’t quite locate. She believes him. But can she really trust a criminal?
 
 Silence spreads across the room, quiet but weighted. Caine doesn’t look away. No smirk, no correction, no clever footwork.
 
@@ -686,7 +686,7 @@ She isn’t asking for permission. She’s asking for coordinates.
 
 Caine exhales, a mix of relief and confusion at her intensity.
 
-"He’s safe," he replies. "He’s at my house in New York." He hesitates before thinking [she’s intense… well, it’s good I guess]
+"He’s safe," he replies. "He’s at my house in New York." He hesitates before thinking *[she’s intense… well, it’s good I guess]*
 
 Then, turning his focus back to the matter at hand, he says: "I’ve already set up everything for the extraction, but I need someone who can identify the streams and guide them to separate units."
 
@@ -722,7 +722,7 @@ The page reads:
 
 She leans in, trying to piece together the order; she pressed the key with the **s** on it, the mechanic arm sprang into action and must have left the first **s**. But the answer in the middle?
 
-[so? what’s…]
+*[so? what’s…]*
 
 The question barely forms before the typewriter convulses into motion. Keys rattle in a fast, almost irritated volley, the carriage jerking as if shaking off sleep. A new line slams onto the page in one blunt stroke:
 

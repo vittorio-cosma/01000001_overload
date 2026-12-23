@@ -24,6 +24,7 @@ which copies the manuscript from `../chapters` into `content/chapters`
 |---|---|
 | Chapter discovery (order, title, reading time) | `lib/chapters.ts` |
 | In-world markup renderer (`<alert>`, `<net>`, `<strm>`, feed-speech…) | `components/manuscript.tsx` |
+| Font, look and motion of each in-world tag, and every graphic tied to a paragraph (**the full record is [`../style/06`, section 4](../style/06-inworld-markup-and-pseudocode.md#4--how-the-website-shows-each-element)**) | `app/globals.css`, `lib/pseudocode-motion.ts`, `components/pseudocode-motion.tsx`; audit page `/dev/pseudocode-trial` |
 | Faraday reader chrome (themes, readability panel, progress, resume) | `components/reader-chrome.tsx` |
 | Interference layer (seeded bursts; glyphs ride with the prose; a seeded 1–5 cutouts total (any FIG. plate counted in that five) fan across the gutters — never two of a motif family at once (the pointer-tracking Watcher is the only eye — weighted to headline the collage, but spawned like anything else, never pinned) — each with its own ambient motion (still · a slow bounce off the walls · a rare fast flyer) and its own pointer reaction (dodge, carry, pinball-with-physics and more); the halftone print follows the reader's palette, subtly; broadcast tape at the edges; the count itself breathes within that 1–5 as you scroll — any cutout can slip in or out (the Watcher and plates included), never fewer than one nor more than five — never crossing the prose; Immersive only) | `components/glitch-layer.tsx`, `lib/glitch.ts` |
 | Collage sticker library (28 motif families, 156 discrete designs; dev audit sheet at `/dev/glitch-gallery`) | `components/cutout-art.tsx` |
@@ -75,6 +76,13 @@ new visual feature inherits it by default and it is never re-opened at a design
 or review gate. The opening capital above is not an exception — it renders
 plain rather than disappearing only because it *is* the prose (the title's
 first letter cannot be removed). Anything that is not the text itself goes.
+
+**Faraday's notation is typography, not an effect.** With fonts, colour and motion gone,
+the text still has to say what each passage is: *[italic brackets]* for a thought,
+‹ › around words travelling a network, full capitals for an alert (typed in the chapter,
+not added by CSS), an indented side rule for a thought stream or a log. All of it is
+set in the reader's own font. The key is in
+[`../style/02`](../style/02-prose-mechanics-and-formatting.md#reading-notation-what-the-reader-sees-in-faraday).
 
 ## Fork it
 

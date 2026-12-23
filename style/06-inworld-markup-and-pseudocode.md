@@ -31,7 +31,7 @@ Each tag names the **channel / layer** the content travels on:
 | `<lan>`   | The general, always-on connection to the **wider net and the world** — the everyday link a core rides to reach everything around it. Severing it cuts the mind off from the world. |
 | `<slan>`  | A private, **secured direct connection** between two parties (a *secure* LAN) — the isolated link opened to reach one person alone. |
 | `<net>`   | Queries and visits to other servers on the **net**. |
-| `<alert>` | Intrusive alarms and public communications. |
+| `<alert>` | Intrusive alarms and public communications. The payload is typed in ALL CAPITALS. |
 | `<strm>`  | A direct **stream of thought** — one mind streaming raw consciousness/memory into another (transmitted, not private). Long-form spelling `<stream>` also appears. |
 
 The content between the tags is the human-readable payload (spoken/transmitted text,
@@ -52,15 +52,18 @@ A payload takes one of two forms. Never borrow the attribute grammar
 | Payload carries | Form | Example |
 |-----------------|------|---------|
 | Words: speech, a message, an ad, an alert, a stage direction | **Plain prose**, as said or shown | `<slan …>On my way.</slan>` |
-| Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `[field: value]` by default — space-separated, one line or one per line, a verdict following after an em dash in capitals (`[field: value] — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
+| Structured data: a request's parameters, a system's status or verdict | **Read-out fields** `field: value` by default, with no brackets — separated by ` / ` on one line, or one per line, a verdict following after an em dash in capitals (`field: value — VERDICT`); *or* a short readable prose line (a message/log) where the codes would obscure more than they convey | `<sys_auth …>file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED</sys_auth>`  ·  `<slan … query="est:prob,measure;">resonance threshold — nanodust sync — Ward M.A. cascade</slan>` |
 
 Read-out conventions:
-- **Field names** are lower-case single words (`file`, `observer`, `tier`, `node`, `component`);
+- **No square brackets.** The tag already marks a read-out; brackets are only ever a
+  character's thought.
+- **Field names** are short and lower-case (`file`, `observer`, `tier`, `node`, `component`);
+  a named unit or place used as a field keeps its own spelling (`NW-01`, `Control hub`);
   values keep their natural spelling, so names stay legible (`Ward, Michael A.`, not
   `ward_m.a.`).
 - **Verdicts** are short capitalised phrases: `CLEARANCE GRANTED`, `CLEARANCE DENIED`,
   `DATA INSUFFICIENT`, `NO MODEL`, `FLAGGED`. A field with no value (a null) drops the colon:
-  `[node] — DATA INSUFFICIENT`.
+  `node — DATA INSUFFICIENT`.
 - Prefer read-outs for **requests a character's core sends** (the fields are the request's
   parameters) and for **everything a `<sys_*>` channel emits** — but a readable prose line
   is allowed in a request payload when terse fields would obscure more than they convey
@@ -74,10 +77,10 @@ is fixed here from how they behave in the text.
 | Tag | Channel — what it carries | Seen in |
 |-----|---------------------------|---------|
 | `<stream>`   | Long-form spelling of `<strm>`: a **direct stream of consciousness** pushed mind-to-mind — raw memory, emotion and thought bypassing words. | ch4 (Caine → Mina) |
-| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `[node: status]` read-outs. A null result (data gap) is rendered as `[node] — DATA INSUFFICIENT` or `[node] — NO MODEL` — the system's own silence made visible. A single element it picks out can be flagged and highlighted — `output="target:highlight;"` with a `[component: …] — FLAGGED` read-out. | ch2, ch6 |
+| `<sys_log>`  | A **system/machine log** emitted by an automated unit (maintenance bot, supervisory hub): status and telemetry lines, usually multi-line `node: status` read-outs. A null result (data gap) is rendered as `node — DATA INSUFFICIENT` or `node — NO MODEL` — the system's own silence made visible. A single element it picks out can be flagged and highlighted — `output="target:highlight;"` with a `component: … — FLAGGED` read-out. | ch2, ch6 |
 | `<sys_chat>` | **Machine-to-machine messaging** — one unit transmitting to the hub or another unit (as opposed to `<lan>`/`<slan>`, which carry *people's* messages). | ch2 |
 | `<download>` | **Fetch and install a package** (skill, content, memory) into the core; the payload is the package identifier, e.g. `pkg_id`. | (later) |
-| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `[file: …] [tier: …] — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
+| `<sys_auth>`  | **CIS authorization response** — the system-generated reply to a `query="auth:classify;"` request. Uses `output="confirm:approved;"` (or `confirm:denied;`). Payload is a read-out naming the granted file and classification tier, then the verdict: `file: … / tier: … — CLEARANCE GRANTED` (or `— CLEARANCE DENIED`). No `fov:` — this is a backend confirmation, not a visual overlay. | ch6 |
 
 The `<sys_*>` prefix marks **system-generated** output (as opposed to a person's
 transmission); extend it as `<sys_…>` for other automated channels rather than coining
@@ -123,7 +126,7 @@ from context.
 | `data`   | A specific parameter: `date`; `measure`; `temperature`; `id` (identity); `accesslan`; `accessIoT`; `all`; `history`. |
 | `ip`     | `display`; `navto` (navigate to); `navprox` (navigate to proximity server); `#`. |
 | `poll`   | `instant`. |
-| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload is a read-out naming the file's subject and the observer: `[file: …] [observer: …]`. Response comes back as `<sys_auth>`. |
+| `auth`   | `classify` — CIS agent requests authorization to share a classified file with a named third party. Payload is a read-out naming the file's subject and the observer: `file: … / observer: …`. Response comes back as `<sys_auth>`. |
 
 ### `output` — how the result is rendered
 | Group | Values |
@@ -137,7 +140,8 @@ from context.
 | `smell` | *(to expand)* |
 | `style` | *(to expand — see the `style` attribute)* |
 | `snooze` | `on`; `off` |
-| `confirm` | `yes-no`; `signature`; `date-time` |
+| `confirm` | `yes-no`; `signature`; `date-time`; `approved`; `denied` (the last two on `<sys_auth>`) |
+| `mode` | `wigwag` (alternating red and blue police lights, ch5) |
 | `data` | `all` |
 | `target` | `highlight` |
 | `list` | `3sec`; `3min`; `3mon`; `3yr` (temporal limitations) |
@@ -184,56 +188,56 @@ the model for how attributes combine. (Curly quotes and draft typos are the sour
 own; see the notes below.)
 
 ```text
-<alert src="news:live;" output="fov:fixed;"></alert>
+<alert src="news:live !important;" output="fov:fixed;"></alert>
 
-<cbu src="object:fov;" query="est:measure;" output="vover; fov:float;"> Twenty-one point seven four two meters </cbu>
+<cbu src="object:fov;" query="est:measure;" output="vover; fov:float;">Twenty-one point seven four two meters</cbu>
 
-<net query="trivia;" output="fov:fixed;"> chicken, animal to food </net>
+<net query="trivia;" output="fov:fixed;">chicken, animal to food</net>
 
-<net ads="vover:insura49;" output="jingle:off; vover:on;">It's just few thoughts away</net>
+<net ads="vover:insura49;" output="jingle:off; vover:on;">It’s just a few thoughts away</net>
 <net ads="blbrd:bandwidth_dec98;">fastest bandwidth and unlimited storage for you and your family<br /> grade A temporary dummy and welding included</net>
 
 <net query="data:date;" output="jingle:off; vover:on;">the subscription ended its locked period today</net>
 
-<alert output="fov:fixed; snooze:off;" style="priority:emergency;">GET OFF NOW!</alert>
+<alert output="fov:fixed; snooze:off;" style="priority:moderate;">GET OFF NOW!</alert>
 
-<alert output="fov:fixed; snooze:on;" gps="tracking:property;" style="priority:emergency;"> BAG LOST! </alert>
+<alert output="fov:fixed; snooze:on;" gps="tracking:property;" style="priority:emergency;">BAG LOST!</alert>
 
 <slan output="data:log;"></slan>
 
-<net query="data:id; ip:display"> local repair shop, nearest branch, opening hours </net>
+<net query="data:id; ip:display">local repair shop, nearest branch, opening hours</net>
 
 <lan query="data:accessIoT" src="spec:cuff*; IoT*; proxaccess" output="list: 15min"></lan>
 
-<slan core="ip:01000001; aras:on;"> the unit sends the wake sequence to a dormant core </slan>
+<slan core="ip:01000001; aras:on;">the unit sends the wake sequence to a dormant core</slan>
 
-<slan core="ip:01000001; aras:off important!"> </slan>
+<slan core="ip:01000001; aras:off important!"></slan>
 
-<slan core="ip:01000001" query="data: history;" output="data: all; fov: scatter"> a technician opens a screen and pulls a core's full history into a scattered field </slan>
+<slan core="ip:01000001" query="data: history;" output="data: all; fov: scatter">a technician opens a screen and pulls a core's full history into a scattered field</slan>
 
 <slan src="data:ppl;" query="data:id; ip:display"></slan>
 
-<slan core="ip:593287295;" output="vover:whisper;"> You know what I mean… </slan>
+<slan core="ip:593287295;" output="vover:whisper;">You know what I mean…</slan>
 
-<cbu core="DHA-RPa: off;"> </cbu>
+<cbu core="DHA-RPa: off;"></cbu>
 
 <alert src="calendar: meeting;" output="FOV:fixed; confirm: yes-no;"></alert>
 
-<alert><lan room="enter:knocknock;"> </lan></alert>
+<alert><lan room="enter:knocknock;"></lan></alert>
 
-<alert style="priority:emergency;" target="chat:NYPDall;"> All units respond </alert>
+<alert style="priority:emergency;" target="chat:NYPDall;">ALL UNITS RESPOND</alert>
 
-<alert style="priority:moderate;" target="chat:name;"> Meeting moved to the east dock — join if you're nearby. </alert>
+<alert style="priority:moderate;" target="chat:name;">MEETING MOVED TO THE EAST DOCK — JOIN IF YOU'RE NEARBY.</alert>
 
 <slan target="slan:all;" output="vover:on;">On my way.</slan>
 
 <slan target="slan:all;" output="vover:on;">Same here.</slan>
 
-<slan target="slan:all;" query="poll:instant;" output="fov:fixed; align:center;"> ANYONE SEEN THIS MODEL? </slan>
+<slan target="slan:all;" query="poll:instant;" output="fov:fixed; align:center;">ANYONE SEEN THIS MODEL?</slan>
 
-<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;"> Crime Forecast Nearby </alert>
+<alert style="priority:warning;" target="ID:AgentHannaNYPD;" output="fov:fixed;">CRIME FORECAST NEARBY</alert>
 
-<lan output="fov:scatter !override; mode:wigwag;" style="emergency" target="all">
+<lan output="fov:scatter !override; mode:wigwag;" style="priority:emergency;" target="all;">
 ```
 
 ### Manuscript examples (read-out payloads)
@@ -241,9 +245,13 @@ own; see the notes below.)
 The pattern for a classified-file request and its reply (ch6):
 
 ```text
-<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;"> [file: Ward, Michael A.] [observer: Moses, J.G.] </slan>
+<slan target="IP:CIS;" query="auth:classify;" src="data:file;" output="confirm:signature;">file: Ward, Michael A. / observer: Moses, J.G.</slan>
 
-<sys_auth output="confirm:approved;" style="priority:moderate;"> [file: Ward, Michael A.] [tier: eyes-only] — CLEARANCE GRANTED </sys_auth>
+<sys_auth output="confirm:approved;" style="priority:moderate;">
+
+file: Ward, Michael A. / tier: eyes-only — CLEARANCE GRANTED
+
+</sys_auth>
 ```
 
 The pattern for an automated process flagging a single component on analysis footage
@@ -251,14 +259,93 @@ The pattern for an automated process flagging a single component on analysis foo
 human then explains its significance:
 
 ```text
-<sys_log output="target:highlight;"> [component: neck actuator] — FLAGGED </sys_log>
+<sys_log output="target:highlight;">
+
+component: neck actuator — FLAGGED
+
+</sys_log>
 ```
 
-## 4 · Authoring notes & open items
+## 4 · How the website shows each element
 
-- **Rendering.** In Markdown these tags must be written inside backticks or a code
-  block, or the renderer will swallow them as HTML. In the Word master and the
-  finished prose they appear as literal, styled text.
+The record of the fonts, graphics and motion given to each element of the text. The
+code holds the exact values: `web/app/globals.css` (look), `web/lib/pseudocode-motion.ts`
+(which motion a tag gets), `web/components/manuscript.tsx` (tag to page). **When one of
+those changes, change this section in the same commit.** What Faraday shows is defined in
+[`02`, Reading notation](02-prose-mechanics-and-formatting.md#reading-notation-what-the-reader-sees-in-faraday).
+
+### Fonts
+
+| Font | Used for |
+|---|---|
+| **Literata** | The prose (default); readers can switch to **Geist** or a dyslexia-friendly face |
+| **Share Tech Mono** | Alerts and machine logs in the text (Immersive); the HUD and controls |
+| **JetBrains Mono** | The decode and boot sequence |
+| **Geist Mono** | Fallback for the two above |
+| **Silkscreen** | Interference glyphs, stamps and broadcast tape |
+| **Cinzel, Pirata One, Playfair Display, Cormorant SC** | The Naiads advertising boards (ch1) |
+
+### Look and motion, by element
+
+Motion is **Immersive only**. Each element plays once, as the reader reaches it, then
+keeps a faint glow. With reduced motion switched on, the final text shows at once.
+
+| Element | Immersive look | Entry motion |
+|---|---|---|
+| `*[thought]*` | Italic in the reading font | None |
+| `<net>` `<lan>` `<slan>` `<cbu>` | Soft-coloured italic | **Decode**: blurred and flickering, then sharp |
+| Bare feed line `<are you seeing this?>` | As above, between accent-coloured ‹ › | **Decode** |
+| `<alert>` | Red Share Tech Mono (capitals typed in the chapter) in a bordered box, `▲` in front | **Pulse**: one flash, then a slow pulse |
+| `<strm>` | Side rule, soft italic | **Type-on** up to 90 characters; longer streams decode |
+| `<sys_log>` `<sys_chat>` `<sys_auth>` | Side rule, small upright Share Tech Mono | **Sweep**: a scan line passes down, then a terminal caret |
+| Any empty network tag | Nothing (hidden) | None |
+
+What a tag **does** then bends its motion:
+
+| Written in the tag | Effect |
+|---|---|
+| `output="off…"` | **Sever**: glitches, then dims to grey (needs a payload; an empty tag stays hidden) |
+| `query="…"` | **Flush**: pushes outward, then the reply returns |
+| `output="fov:scatter…"` | **Scatter**: gathers from a scattered field |
+| `style="priority:emergency;"` | Red glow |
+| `style="priority:warning;"` | Amber glow |
+| `!override` | Red glow: a forced action |
+| `DATA INSUFFICIENT` or `NO MODEL` in a `<sys_*>` payload | **Stutter**: a hitched settle |
+
+A chapter can tune one element through `pseudo` in `web/lib/semantics.ts` (none does
+yet). Every effect can be inspected at `/dev/pseudocode-trial`.
+
+### Graphics tied to a place in the text
+
+These find their paragraph by its **opening words**. Editing those words in the chapter
+makes the graphic vanish without an error, so update the anchor with them. All are
+Immersive only.
+
+| Chapter | Paragraph begins | Graphic | Anchor set in |
+|---|---|---|---|
+| 1 | "The voice of a middle-aged man" | The monorail through the waking city, before the paragraph | `web/lib/scenes/inline.ts` |
+| 1 | "Today he" | The Naiads video feed opens once before the paragraph, dissolves into the ad board, then closes | `web/lib/scenes/reveals.ts` |
+| 2 | "Then, a tremor" | Meteorite swarm strikes the prose | `web/lib/scenes/strikes.ts` |
+| 2 | "He calmly moves forward" | The black van in the snow, before the paragraph | `web/lib/scenes/inline.ts` |
+| 2 | None: placed after the last line | Looping bot portrait | `web/lib/scenes/bots.ts` |
+| 4 | "The stream shifts again: Caine had received a ping" | The Kano Draws dojo samurai drifts past in the margin | `web/lib/scenes/floating.ts` |
+
+Also in the text: small AR labels on the first mention of certain terms in a chapter
+(`web/lib/annotations.ts`), and an ornate first letter on each chapter title, plain in
+Faraday (`web/lib/initial.ts`). The collage and tape around the prose belong to a chapter
+and not to a passage (`web/lib/semantics.ts`); see [`../web/README.md`](../web/README.md).
+
+### Not shown yet
+
+`<stream>`, `<ads>` and `<download>` are defined above but the site does not recognise
+them. Use `<strm>` for a stream and `<net ads="…">` for an advert, or add the tag to
+`TAG_KINDS` in `manuscript.tsx` first.
+
+## 5 · Authoring notes & open items
+
+- **Rendering.** In the chapters, write tags bare: the site turns them into styled text.
+  In every other Markdown file (like this one), put them in backticks or a code block, or
+  they are swallowed as HTML.
 - **Manuscript tags now folded into the canon (§1).** `<sys_log>`, `<sys_chat>`,
   `<stream>` (= `<strm>`) and `<download>` are defined above from their manuscript
   usage. Two irregular constructs remain to **normalise, not adopt**:
@@ -270,8 +357,10 @@ human then explains its significance:
     `<are you seeing this?>` (ch4, `01000004-new-and-old.md:331`) — are transmitted
     feed dialogue written **without a channel tag**. Normalise to the channel actually
     used (two synths over a shared feed → `<lan>` or `<slan>`).
-- **`<alert>` bare attribute.** Ch2 writes `<alert priority=critical>`; the canonical
-  form is quoted and colon-delimited — `style="priority:emergency;"`. Reconcile.
+- **Blushing token.** The registry has `core="DHA-RPa:off;"`; ch5 writes
+  `core="Derm-Flush:off;"` for the same thing. Pick one.
+- **Stray `</backup>`** opens ch5 with no opening tag, and `<backup>` is not in this
+  registry. The site shows nothing. Define it or delete it.
 - **Draft typos to confirm (kept verbatim above).** `taxy` → *taxi*; `navigato` →
   *navigate to*; `wakefullness` → *wakefulness*; `!ovverride` → `!override`;
   inconsistent `FOV` vs `fov`. Decide the canonical spelling of each token, then make

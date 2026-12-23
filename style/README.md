@@ -9,8 +9,8 @@ voice. When rewriting the later chapters (`01000006`+), make them match these.
 
 > Literary, immersive science fiction told in the **present tense**, in **close
 > third person** on one character at a time (usually Michael). **British English.**
-> The world is revealed through use, not explained. Internal thoughts and system
-> read-outs appear in **[square brackets]**; transmitted/system content uses the
+> The world is revealed through use, not explained. Internal thoughts,
+> and only thoughts, appear in **[square brackets]**; transmitted/system content uses the
 > **`<angle-tag>` markup** catalogued in the pseudocode registry. Long, flowing,
 > sensory sentences are cut with short, sharp ones. The narrator occasionally steps
 > back to ask a quiet philosophical question or foreshadow what's to come. The prose

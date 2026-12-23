@@ -61,7 +61,7 @@ draft nor a good edit (Stein, *Stein on Writing*).
   information; **beats** (a character's action) often beat tags and do extra work.
 - **Interior monologue** — in close-third present tense, **free indirect discourse** is the
   main tool; don't over-tag thought (*she thought that…*) — let the register shift carry it.
-  (Our house convention reserves `[brackets]` for the short, direct read-out kind of
+  (Our house convention reserves `[brackets]` for the short, direct, verbatim kind of
   thought — see the style guide — while ambient interiority runs as free indirect prose.)
 - **-ing constructions** — simultaneous-action openers (*Reaching for the door, she
   fired…*) must be physically possible and shouldn't flatten cause-and-effect.
