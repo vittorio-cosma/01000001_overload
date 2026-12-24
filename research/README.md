@@ -42,6 +42,18 @@ book stays anchored to plausible science rather than hand-waving.
 7. [Neuroscience of memory & consciousness](axes/07-neuroscience-memory-consciousness.md)
 8. [Surveillance, privacy & information theory](axes/08-surveillance-privacy-information.md)
 
+## When to open the social physics page
+
+Writers and agents should read the relevant principles in
+[`social-physics.md`](social-physics.md) before they:
+
+- invent or change a law, a custom, an institution, a community or a historical event;
+- plan or write a scene in which a crowd, a group or the Council makes a decision;
+- check whether an existing chapter shows people behaving in a believable way.
+
+The principles describe what people usually do. A scene that breaks one is not an error,
+but the reader should be able to understand why.
+
 ## Workflow
 
 1. Open [`consensus-search-playbook.md`](consensus-search-playbook.md), pick an axis, and
@@ -53,7 +65,10 @@ book stays anchored to plausible science rather than hand-waving.
 3. **Verify before you store.** Record only papers that actually exist — real title,
    authors, venue, year, and a working link (DOI preferred). An unverifiable citation is
    worse than none; mark anything unconfirmed as `⚠ unverified`.
-4. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
+4. If a paper is about how people, groups or institutions behave, also add it to the
+   matching principle in [`social-physics.md`](social-physics.md), in the plain style of
+   that page.
+5. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
    it against the [canon](../canon/README.md) rather than editing prose directly.
 
 ### Two ways to add a paper

@@ -34,6 +34,11 @@ The rest of the public bible fills these out:
 - [`../style/`](../style/README.md) — the house voice: how prose in this world must read.
 - [`../craft/`](../craft/README.md) — the writing-craft manual the book is built with.
 
+One more page is useful but is **not canon**:
+[`../research/social-physics.md`](../research/social-physics.md) collects published research
+on how people, crowds and institutions behave. Use it to check that a new law, custom or
+community would work as you imagine.
+
 ## What is *not* here
 
 This is **spoiler-free world canon**. The plot, the arc, the twists, and the characters'

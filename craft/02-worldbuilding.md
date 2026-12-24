@@ -134,6 +134,10 @@ trend crests, ebbs, provokes counter-movements, and lands differently on differe
 groups. First-order: the tech exists. Second-order: the industries and laws that grow
 around it. Third-order: the cultural and personal habits that reshape around *those*.
 
+**Check it against real behaviour.** [`../research/social-physics.md`](../research/social-physics.md)
+lists what people, crowds and institutions usually do, with sources. Use it to find the
+second- and third-order effects, and to notice a society that behaves too conveniently.
+
 **No monocultures.** Even a homogeneous-seeming society holds regional variation,
 generational tension, heresies, and counter-cultures. Whatever the dominant ideology of
 2150 is, it has schisms and dissenters. (Richard Morgan encapsulates an entire political
@@ -262,7 +266,9 @@ specific social texture.**
    rooms never entered, skills that arrive before the memory of learning them.
 9. Use **close-third present tense** as the ally of incluing — the tense itself blocks the
    retrospective info-dump (see [`03-literary-sf-and-consciousness.md`](03-literary-sf-and-consciousness.md)).
-10. Keep the bible a **tracking** document from day one; log every term, rule, and legal
+10. **Check the society** against [`../research/social-physics.md`](../research/social-physics.md):
+    where people behave differently from its principles, make the reason clear to the reader.
+11. Keep the bible a **tracking** document from day one; log every term, rule, and legal
     detail as written.
 
 ---

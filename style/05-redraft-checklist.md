@@ -30,6 +30,9 @@ Run this against **every chapter**, especially when bringing the later chapters
 - [ ] New tech dropped in without hand-holding; backstory delivered in small,
       motivated doses.
 - [ ] Speculation stays sociological/human, not gadget-driven.
+- [ ] People, crowds and institutions behave believably. Where they act against a principle
+      in [`../research/social-physics.md`](../research/social-physics.md), the reader can
+      understand why.
 
 ## Canon & continuity
 - [ ] Invented terms match `../dictionary/glossary.md`; any new coinage added there.

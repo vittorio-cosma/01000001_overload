@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 23 general principles about human behaviour, all taken from published
+It contains 28 general principles about human behaviour, all taken from published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 23 principles
+## The 28 principles
 
 **Power**
 
@@ -90,6 +90,14 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 22. [People choose friends like themselves and favour their own group](#22-people-choose-friends-like-themselves-and-favour-their-own-group)
 23. [New ideas spread more easily after powerful older figures leave](#23-new-ideas-spread-more-easily-after-powerful-older-figures-leave)
 
+**Communities and isolation**
+
+24. [People gather in information bubbles, but few live entirely inside one](#24-people-gather-in-information-bubbles-but-few-live-entirely-inside-one)
+25. [Groups become hostile tribes when attacking outsiders earns attention](#25-groups-become-hostile-tribes-when-attacking-outsiders-earns-attention)
+26. [Rejected people look for a group that will accept them](#26-rejected-people-look-for-a-group-that-will-accept-them)
+27. [Long isolation harms the mind and the body](#27-long-isolation-harms-the-mind-and-the-body)
+28. [A person can be lonely while surrounded by other people](#28-a-person-can-be-lonely-while-surrounded-by-other-people)
+
 ---
 
 ## Power
@@ -99,25 +107,27 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 When one person or system holds most of the power, nobody else is able to stop its
 mistakes. Good intentions do not solve this problem, because a well-meaning ruler can
 still be wrong or fail to notice who is suffering. Power also tends to last, because
-powerful people can use their position to keep it.
+powerful people can use their position to keep it. Being an honest person does not fully
+protect a leader from the temptation to misuse power.
 
 **In the story:** The Mindframe sincerely tries to serve humanity, and there is no second
 Mindframe to correct it. Imagine that one of its decisions harms a small group of people.
 The group would probably notice the harm long before anyone in authority did.
 
 **Hard to believe:** A reader would doubt a world in which every injustice is the work of
-an evil person. Some injustices should come from decent people, or from a decent system,
+an evil person or entity. Some injustices come from decent people, or from a decent system,
 making decisions that nobody could challenge.
 
 **When it may not happen:** The danger is smaller when power is shared between several
 people or bodies. It is also smaller when leaders must step down after a fixed time, or
 when ordinary people can appeal against a decision and win.
 
-**Research:** The evidence is limited. Scholars argue this point well, but experiments
-have not settled it.
+**Research:** Experiments have measured how power affects leaders of small groups. The
+wider claim, that the same thing happens to whole societies, comes from argument and not
+from experiments.
 
 - [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628) (Magee and Galinsky, *Academy of Management Annals*, 2008). This review of earlier studies concludes that having power changes how people think and act, in ways that help them to keep their power and gain more.
-- [Leader corruption depends on power and testosterone](https://doi.org/10.1016/j.leaqua.2014.07.010) (Bendahan and others, *The Leadership Quarterly*, 2015). This paper studies what makes leaders corrupt. ⚠ unverified: we confirmed that the paper exists, but could not read its summary.
+- [Leader corruption depends on power and testosterone](https://doi.org/10.1016/j.leaqua.2014.07.010) (Bendahan, Zehnder, Pralong and Antonakis, *The Leadership Quarterly*, 2015). In these experiments, leaders decided how to share money between themselves and their followers. They could take more for themselves by making the group as a whole poorer. Leaders did this more when they had more followers, and also when they had more freedom to decide. Honest people behaved better at first, but their honesty did not protect them from the effect of power over time. The most corrupt leaders were those who had both a lot of power and a naturally high level of testosterone.
 - Not peer-reviewed: [Extreme power concentration](https://80000hours.org/problem-profiles/extreme-power-concentration/) (80,000 Hours). This essay argues that even well-meaning rulers lose their reason to serve other people once nobody can remove them.
 
 ### 2. A society can lose its freedom through many small steps
@@ -173,8 +183,9 @@ it affects a great many lives.
 
 **In the story:** The Council of Elders tells the public what it has read in the
 Collective Mind, which is the sum of what people think and value. Imagine that the Council
-reports nine findings truthfully and never mentions a tenth. It has told no lies, but it
-has decided what the public will discuss.
+finds ten important things and announces only nine. One Elder argues for announcing the
+tenth, and the others refuse. The Council has told no lies, but it has decided what the
+public will discuss.
 
 **Hard to believe:** A reader would doubt a society in which nobody ever asks who chose
 the options, or why a certain subject was never raised.
@@ -199,7 +210,7 @@ Counting votes honestly does not guarantee a fair result. If the same small grou
 every vote, its members live under rules that other people chose for them. The majority may
 not even dislike this group. It may simply never think about the group's needs.
 
-**In the story:** This is one of the main themes of the book. The Mindframe follows the
+**In the story:** The Mindframe follows the
 majority faithfully, and for that very reason it fails the minority. Imagine a member of
 the majority who honestly believes that the System is fair, talking to a member of the
 minority who can list all the ways in which it is not.
@@ -226,14 +237,18 @@ to themselves. Because they all stay silent, each of them thinks that almost nob
 shares the opinion. An opinion can therefore be common while everyone believes that it is
 rare.
 
-**In the story:** The Mindframe knows what people privately think, but their neighbours do
-not. Two neighbours could share the same forbidden doubt for a hundred years without
-either of them knowing. Imagine how they would feel if the Council announced how many
-people had the same doubt.
+**In the story:** An unpopular opinion can be hidden from the neighbours, but it cannot be
+hidden from the Mindframe. The Council of Elders reads the Collective Mind, and its members
+are a diverse group of people. At least one of them would notice that many people secretly
+share the same opinion, and would raise it with the others. If the Council then told the
+public, a great many people would discover on the same day that they had never been alone.
+The silence between neighbours would therefore last only until the Council spoke. (The canon
+does not yet say how the members of the Council are chosen.)
 
-**Hard to believe:** A reader would doubt an ordinary character who knows exactly how many
-people secretly hold an unpopular opinion, if the story does not say how the character
-found out.
+**Hard to believe:** A reader would doubt a Council that is completely surprised by an
+opinion that millions of people secretly share. If the Council knows about the opinion and
+the public does not, the story should show who decided to stay silent, and which Elder
+disagreed.
 
 **When it may not happen:** People speak more openly when nobody can identify them, or when
 they have little to lose. The pressure to stay silent is usually mild. It is strongest in
@@ -293,7 +308,7 @@ or when nobody gains or loses anything because of it.
 **Research:** This has been documented in real institutions.
 
 - [What's measured is what matters](https://doi.org/10.1111/j.1467-9299.2006.00600.x) (Bevan and Hood, *Public Administration*, 2006). The English health service was given strict targets. It reported successes, but the authors also found unreliable measurements and staff who manipulated the system.
-- [Assessing the impact of planned social change](https://doi.org/10.1016/0149-7189(79)90048-x) (Campbell, *Evaluation and Program Planning*, 1979). This paper is widely cited as the source of the idea that a number becomes less reliable when it is used to make important decisions. ⚠ unverified: we confirmed that the paper exists, but could not read its summary.
+- [Assessing the impact of planned social change](https://doi.org/10.1016/0149-7189(79)90048-x) (Campbell, *Evaluation and Program Planning*, 1979; [free reprint](https://jmde.com/index.php/jmde_1/article/view/297)). This paper is mainly about how to find out whether a social project has worked. It also contains a famous warning: the more a number is used to make decisions about society, the more people will be tempted to corrupt it. One of the examples is police work, where officers can improve their record of solved crimes by not writing down some complaints. The author says that the evidence for the warning is mostly anecdotal, which means that it comes from individual cases.
 - Not peer-reviewed: [Categorizing Variants of Goodhart's Law](https://doi.org/10.48550/arxiv.1803.04585) (Manheim and Garrabrant, 2018). This paper describes several different ways in which a useful measurement can become misleading.
 - Not peer-reviewed: [What failure looks like](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like) (Alignment Forum). This essay imagines a society run by AI that slowly begins to pursue what is easy to measure instead of what people really want.
 
@@ -336,12 +351,15 @@ that the others know it too.
 for generations and still understands ordinary people perfectly.
 
 **When it may not happen:** A group makes this mistake less often if it regularly asks each
-member what they know that the others do not.
+member what they know that the others do not. A group whose members disagree at the
+start is also more likely to bring hidden facts into the open. The diversity of the Council
+should therefore protect it from this mistake, as long as its members feel free to disagree.
 
 **Research:** The evidence is mixed. The habit of not sharing facts has been measured. The
 claim that power makes people worse at understanding others is disputed.
 
 - [Pooling of Unshared Information in Group Decision Making](https://doi.org/10.1037/0022-3514.48.6.1467) (Stasser and Titus, *Journal of Personality and Social Psychology*, 1985). Each member of a group received different facts about several candidates. Together, the members had enough facts to identify the best candidate. They mostly discussed the facts that they all shared, and chose someone else.
+- [Group decision making in hidden profile situations](https://doi.org/10.1037/0022-3514.91.6.1080) (Schulz-Hardt and others, *Journal of Personality and Social Psychology*, 2006). In this experiment, each member of a group again knew different facts. Groups whose members disagreed at the start found the best answer much more often than groups whose members agreed on a wrong one. Disagreement helped even when nobody had the right answer at first.
 - [Power and Perspectives Not Taken](https://doi.org/10.1111/j.1467-9280.2006.01824.x) (Galinsky and others, *Psychological Science*, 2006). People who were made to feel powerful were worse at remembering that others did not know what they knew. A later project that repeated many experiments, [Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012) (2016), is [reported](https://forrt.org/flora-replication-atlas/doi/10.1111/j.1467-9280.2006.01824.x/) not to have found this effect.
 - Not peer-reviewed: [Which Future?](https://michaelnotebook.com/whichfuture/) (Michael Nielsen). This essay repeats a warning from Daniel Ellsberg, who had access to secret government documents. He said that people with such access eventually become unable to learn from anyone who does not have it.
 
@@ -659,6 +677,163 @@ happens to people who live for centuries.
 
 ---
 
+## Communities and isolation
+
+These five principles draw partly on research into social media. The Mindframe is not a
+social network, but people in this world are connected all the time, and they can choose
+among countless virtual worlds. The research on social media is the closest thing we have
+to a study of such a life.
+
+### 24. People gather in information bubbles, but few live entirely inside one
+
+An information bubble is a situation in which a person hears mostly from people who already
+agree with them. Bubbles form because people choose friends and news that they like, and
+because websites show people more of what they have chosen before. Most people still meet
+other opinions from time to time. They know that other views exist, even if they dislike
+them.
+
+**In the story:** People can spend much of their lives in virtual worlds of their own
+choosing. Imagine two sisters who live in the same street on Mars and spend every evening
+in different worlds. When they discuss the same event, they disagree about its meaning, and
+also about what took place.
+
+**Hard to believe:** A reader would doubt a bubble so perfect that the people inside it have
+never heard of any other opinion, unless someone is deliberately keeping them from the
+truth. A reader would also doubt a society with countless virtual worlds in which everyone
+knows the same facts.
+
+**When it may not happen:** Bubbles are weaker when people get their news from many
+different sources, and when they are curious about public affairs.
+
+**Research:** Studies have measured this effect. They disagree about how strong bubbles are
+and how much harm they do.
+
+- [The echo chamber effect on social media](https://doi.org/10.1073/pnas.2023301118) (Cinelli and others, *PNAS*, 2021). The authors studied more than 100 million pieces of content on four social networks. On Facebook and Twitter, people mostly interacted with others who shared their opinions. The effect differed from one network to another, so the design of a network matters.
+- [Exposure to ideologically diverse news and opinion on Facebook](https://doi.org/10.1126/science.aaa1160) (Bakshy, Messing and Adamic, *Science*, 2015). This study followed 10.1 million Facebook users in the United States. People's own choices kept them away from opposing views more than Facebook's automatic selection did. The authors worked with Facebook's own data.
+- [Filter Bubbles, Echo Chambers, and Online News Consumption](https://doi.org/10.1093/poq/nfw006) (Flaxman, Goel and Rao, *Public Opinion Quarterly*, 2016). This study of 50,000 people who read news online found evidence for both sides. Social networks and search engines were linked to larger differences between people. They were also linked to more contact with opposing views.
+- [The echo chamber is overstated](https://doi.org/10.1080/1369118x.2018.1428656) (Dubois and Blank, *Information, Communication & Society*, 2018). This survey of 2,000 internet users in the United Kingdom concluded that only a small part of the population is likely to live in a bubble. People who followed politics or used many news sources tended to avoid one.
+
+### 25. Groups become hostile tribes when attacking outsiders earns attention
+
+People can disagree about many things and still live together peacefully. The danger grows
+when every disagreement follows the same line, so that people on one side share the same
+politics, the same friends and the same enemies. An argument about one subject then feels
+like an attack on the whole group. Messages that attack the other side attract more
+attention, so people who want attention learn to write them.
+
+**In the story:** Imagine that a small dispute begins between Bios and Synths about who may
+use a public garden. Within a month, people who have never seen the garden have taken a
+side. A person who tries to be fair to both groups is called a traitor by each of them.
+
+**Hard to believe:** A reader would doubt two groups that hate each other fiercely, if
+nobody in the story gains attention, power or friends from the quarrel. A reader would also
+doubt a quarrel that ends as soon as someone explains the facts.
+
+**When it may not happen:** Hostility stays lower when people belong to several groups that
+overlap. A Bio and a Synth who sing in the same choir have a reason to remain friends.
+Forcing people to listen to their opponents is not a reliable cure, and it can make them
+more hostile.
+
+**Research:** Studies have measured how hostile messages spread. Researchers still disagree
+about whether social media causes the hostility.
+
+- [Out-group animosity drives engagement on social media](https://doi.org/10.1073/pnas.2024292118) (Rathje, Van Bavel and van der Linden, *PNAS*, 2021). The authors studied 2.7 million posts by American politicians and news organisations. Posts about the opposing political side were shared about twice as often as posts about the writer's own side.
+- [Emotion shapes the diffusion of moralized content in social networks](https://doi.org/10.1073/pnas.1618923114) (Brady and others, *PNAS*, 2017). In messages about divisive political subjects, each additional word that expressed moral emotion was linked to about 20% more sharing. The effect was stronger among people on the same political side than between the two sides.
+- [The Origins and Consequences of Affective Polarization in the United States](https://doi.org/10.1146/annurev-polisci-051117-073034) (Iyengar and others, *Annual Review of Political Science*, 2019). This review shows that ordinary Americans increasingly dislike and distrust supporters of the other party. This dislike also affects their lives outside politics.
+- [How digital media drive affective polarization through partisan sorting](https://doi.org/10.1073/pnas.2207159119) (Törnberg, *PNAS*, 2022). This computer model suggests that isolation from other opinions is not the main problem. Digital media connect people far beyond their own neighbourhood, and this encourages many small local disagreements to merge into one large conflict between two sides.
+- [Exposure to opposing views on social media can increase political polarization](https://doi.org/10.1073/pnas.1804840115) (Bail and others, *PNAS*, 2018). The researchers paid people to follow an account that shared opinions from the other political side for one month. Republicans became more conservative. Democrats showed no clear change.
+- [Like-minded sources on Facebook are prevalent but not polarizing](https://doi.org/10.1038/s41586-023-06297-w) (Nyhan and others, *Nature*, 2023). The researchers reduced the amount of agreeable content that 23,377 Facebook users saw during an American election. The users' political opinions and their feelings about the other side did not measurably change.
+
+### 26. Rejected people look for a group that will accept them
+
+Being ignored or excluded hurts, and people try to repair the damage by finding somewhere
+to belong. For some people, this leads to a community that gives them courage and
+friendship. For others, it leads to an extreme group, because that group was the first to
+welcome them. The need is the same in both cases, and the result depends partly on who
+opens the door.
+
+**In the story:** People whose values differ from the majority's have the strongest reason
+to look for one another. Imagine a young person who feels like a stranger everywhere and
+finds a hidden virtual world full of people who feel the same. The first visit brings
+enormous relief. Only much later does the young person ask what the group expects in return.
+
+**Hard to believe:** A reader would doubt an extreme group whose members all joined because
+they had carefully studied its ideas. Many of them should have come for the company, and
+adopted the ideas afterwards.
+
+**When it may not happen:** Many rejected people never join an extreme group. Some work
+harder to please the people who rejected them. Others become sad and withdraw from
+everyone, especially when the rejection lasts for a long time.
+
+**Research:** Experiments have measured the first reactions to rejection. They did not
+follow people into real extreme groups.
+
+- [Ostracism](https://doi.org/10.1146/annurev.psych.58.110405.085641) (Williams, *Annual Review of Psychology*, 2007). This review explains that being ignored causes pain, sadness and anger. Some people respond by being kinder and trying to belong, while others respond with aggression. People who are ignored for a long time may become depressed and helpless.
+- [Marginalized Individuals and Extremism](https://doi.org/10.1111/josi.12257) (Hales and Williams, *Journal of Social Issues*, 2018). In two experiments, people who had just been excluded became more interested in joining a campaigning student group, and more open to joining a gang.
+- [Coming out in the age of the Internet](https://doi.org/10.1037/0022-3514.75.3.681) (McKenna and Bargh, *Journal of Personality and Social Psychology*, 1998). This study looked at people with a hidden identity that society disapproved of, such as gay people at that time. Those who took part in online groups with others like them accepted themselves more. Some then told their family and friends.
+- [The spreading of misinformation online](https://doi.org/10.1073/pnas.1517441113) (Del Vicario and others, *PNAS*, 2016). This study of Facebook users found that people who followed conspiracy stories and people who followed science news formed separate communities. Stories spread mainly inside the community that already liked them.
+
+### 27. Long isolation harms the mind and the body
+
+People need contact with other people, much as they need food. After only a few hours alone,
+many people begin to long for company. After weeks or months, isolated people often sleep
+badly, think less clearly and become irritable or sad. People who remain isolated for years
+also tend to die earlier.
+
+**In the story:** People who are always connected may find silence especially hard. In the
+Temple, visitors disconnect from the net and are left alone with their own minds. Imagine a
+visitor who enjoys the first hour, grows restless in the third, and by evening is talking
+to the furniture. A crew on a slow cargo ship would face the same problem for months, and
+its members would also grow tired of one another.
+
+**Hard to believe:** A reader would doubt a character who spends years completely alone and
+returns with the same mood, habits and social skills as before.
+
+**When it may not happen:** Isolation is easier to bear when people have chosen it, know
+when it will end and understand its purpose. Some people even grow stronger from it. A
+trained Monk would probably cope far better than a person who had been locked away.
+
+**Research:** Many studies support this principle. Most of the studies of early death show
+that isolation and death are linked, and they cannot fully prove that one causes the other.
+Nobody has studied isolation in people whose minds are backed up or whose bodies are
+artificial.
+
+- [Loneliness and Social Isolation as Risk Factors for Mortality](https://doi.org/10.1177/1745691614568352) (Holt-Lunstad and others, *Perspectives on Psychological Science*, 2015). This review combined many earlier studies. Isolated people were 29% more likely to die during the period that was studied, and lonely people were 26% more likely.
+- [Acute social isolation evokes midbrain craving responses similar to hunger](https://doi.org/10.1038/s41593-020-00742-z) (Tomova and others, *Nature Neuroscience*, 2020). Forty people spent ten hours completely alone, and on another occasion ten hours without food. After being alone, their brains responded to pictures of social contact in a similar way to how hungry brains respond to pictures of food.
+- [Psychological effects of polar expeditions](https://doi.org/10.1016/s0140-6736(07)61056-3) (Palinkas and Suedfeld, *The Lancet*, 2008). People who live in isolated polar stations often have poor sleep, low mood, difficulty in thinking and quarrels with colleagues. About 5% develop a psychiatric disorder. Many others say that the experience made them stronger.
+- [The psychological impact of quarantine and how to reduce it](https://doi.org/10.1016/s0140-6736(20)30460-8) (Brooks and others, *The Lancet*, 2020). This review of 24 studies found that quarantine often caused confusion, anger and signs of trauma. Long periods, boredom and poor information made it worse. A clear explanation of the reasons helped people to cope.
+
+### 28. A person can be lonely while surrounded by other people
+
+Loneliness is the feeling that one's relationships are not close enough. It does not depend
+on how many people are nearby or how many messages arrive. Lonely people also become more
+alert to signs of rejection, so they may see an insult where none was intended. They then
+protect themselves by keeping their distance, which makes them lonelier still.
+
+**In the story:** Everybody is linked to the Mindframe, yet a link to a System is not a
+friendship. Imagine a character who receives hundreds of greetings every day and cannot
+name one person who would notice their sadness. A friend finally asks what is wrong, and
+the character suspects a trick.
+
+**Hard to believe:** A reader would doubt a society that has ended loneliness simply by
+connecting everyone. A reader would also doubt a very lonely character who is cured by one
+cheerful party.
+
+**When it may not happen:** Technology can reduce loneliness when people use it to
+strengthen friendships or to make new ones. It tends to increase loneliness when people use
+it to hide from others.
+
+**Research:** Many studies support this principle. The effect of digital technology is
+still disputed, and different studies have reached opposite conclusions.
+
+- [Loneliness Matters](https://doi.org/10.1007/s12160-010-9210-8) (Hawkley and Cacioppo, *Annals of Behavioral Medicine*, 2010). This review explains that loneliness is different from being alone. It makes people more watchful for social danger, and it is linked to poor sleep and worse health.
+- [Perceived social isolation and cognition](https://doi.org/10.1016/j.tics.2009.06.005) (Cacioppo and Hawkley, *Trends in Cognitive Sciences*, 2009). This review links loneliness to weaker thinking and to gloomier thoughts. It also finds that lonely people more readily treat things that are not human as if they were.
+- [Loneliness and Social Internet Use](https://doi.org/10.1177/1745691617713052) (Nowland, Necka and Cacioppo, *Perspectives on Psychological Science*, 2018). This review proposes that the internet reduces loneliness when it leads people towards others, and increases it when people use it to escape from others. The authors warn that earlier studies contradict one another.
+- [A Meta-Analysis of Interventions to Reduce Loneliness](https://doi.org/10.1177/1088868310377394) (Masi and others, *Personality and Social Psychology Review*, 2011). This review compared different ways of helping lonely people. In the most careful studies, the best results came from helping people to change their negative expectations of others. This worked better than simply giving them more chances to meet people.
+- [The Welfare Effects of Social Media](https://doi.org/10.1257/aer.20190658) (Allcott and others, *American Economic Review*, 2020). In this experiment, people stopped using Facebook for four weeks. They spent more time with family and friends, and felt happier. They also knew less about the news, and their political opinions became less extreme.
+
+---
+
 ## Principles that work against each other
 
 Two principles can apply to the same situation and push people in opposite directions. This
@@ -673,14 +848,21 @@ is normal, and it can be a good source of conflict in a story.
 - **Trust can make a government stable and also make it dangerous.** Principle 21 says that
   people willingly obey an authority they respect. Principle 1 says that power is dangerous
   when nobody challenges it. People rarely challenge an authority that they respect deeply.
+- **Contact can create friendship and can also create anger.** Principle 22 says that
+  prejudice usually becomes weaker when groups spend time together. Principle 25 says that
+  hearing the opinions of opponents online can make people more hostile. Meeting a person
+  and being shown a stranger's opinions are very different experiences.
+- **A close community can cure loneliness and can also cut people off.** Principle 26 says
+  that rejected people need a group that accepts them. Principle 24 says that people who
+  hear mostly from their own group may lose touch with everyone else.
 
 ## How far to trust this page
 
 - **We read summaries, not whole papers.** We confirmed that every paper exists. We then
   compared what this page says about each paper's findings with the paper's own published
-  summary. We could not do this for the two papers marked `⚠ unverified`. We also could not
-  read summaries of Many Labs 3 or of Thompson's criticism, which are mentioned under
-  principles 10 and 16.
+  summary. For Campbell's paper under principle 8, we read the passage that contains the
+  warning. We could not read summaries of Many Labs 3 or of Thompson's criticism, which are
+  mentioned under principles 10 and 16.
 - **Peer-reviewed sources come first.** A peer-reviewed paper has been checked by other
   experts before publication. Sources that have not been checked in this way are marked
   "Not peer-reviewed".
@@ -693,6 +875,7 @@ is normal, and it can be a good source of conflict in a story.
   which does not prove that people behave in the same way.
 
 Other research files cover related subjects:
+[psychology](axes/02-psychology.md),
 [political science](axes/03-political-science.md),
 [game theory](axes/04-game-theory.md), and
 [surveillance and privacy](axes/08-surveillance-privacy-information.md).

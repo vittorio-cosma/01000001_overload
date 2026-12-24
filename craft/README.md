@@ -37,7 +37,8 @@ we can revisit the rule.
   drafting-vs-revising mindset".)
 - **When the world needs a new element:** `02` before you invent — decide the rule and
   its cost, then add the term to [`../dictionary`](../dictionary/glossary.md) in the same
-  pass so canon stays single-sourced.
+  pass so canon stays single-sourced. If the new element affects how people live together,
+  also check it against [`../research/social-physics.md`](../research/social-physics.md).
 - **When revising:** run `04`'s four passes **in order**, top-down. The redraft gate in
   [`../style/05-redraft-checklist.md`](../style/05-redraft-checklist.md) is the per-chapter
   pass/fail; `04` is the manuscript-level method around it.

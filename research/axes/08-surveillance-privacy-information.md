@@ -63,6 +63,10 @@ supporting theme and the world's metaphysical floor).
 - **Divergence from canon:** the paper decentralises *control*; the Mindframe centralises the whole of lived memory — the political choice the world turns on.
 - Also: [A Survey on Blockchain-based Identity Management and Decentralized Privacy for Personal Data](https://doi.org/10.1109/brains49436.2020.9223312) — Gilani, Bertin & Hatin · *IEEE BRAINS* · 2020 ✅ — surveys self-sovereign identity, the kin of "who gets to prove they are themselves." *(The proof-of-personhood / "captcha when everyone is a robot" sub-thread stays only lightly covered — a good future query.)*
 
+## Related principles of behaviour
+
+- [`Social physics`](../social-physics.md): principles 6, 9, 10 and 13 (hidden opinions, being watched, secrets and copied information).
+
 ## Related canon
 
 - Canon: [`02 The Nanodust`](../../canon/02-nanodust-mechanics.md) (memory as lawful

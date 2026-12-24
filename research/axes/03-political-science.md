@@ -52,6 +52,10 @@ right to its own rules.
 - **Divergence from canon:** the measured effect is real but bounded; the book treats the gap between stated and true will as civilisation-shaping.
 - Also: [Do Chinese Citizens Conceal Opposition to the CCP in Surveys?](https://doi.org/10.1017/s0305741023001819) — Carter, Carter & Schick · *The China Quarterly* · 2024 ✅ — under repression, concealment is large and systematic — the surveillance-state texture made empirical.
 
+## Related principles of behaviour
+
+- [`Social physics`](../social-physics.md): principles 1 to 7, 21 and 25 (power, majorities, legitimate authority and hostile tribes).
+
 ## Related canon
 
 - Canon: [`03 World & Society`](../../canon/03-world-and-society.md) (the tyranny of the
