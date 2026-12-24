@@ -4,7 +4,7 @@ This file holds the papers on surveillance, privacy and information theory that 
 the world of *01000001 · Overload*. It is subject 8 of the eight in the
 [research folder](../README.md). The questions used to find these papers are in section 8
 of the
-[search questions](../search-questions.md#8-surveillance-privacy-and-information-theory).
+[starting searches](../finding-new-science.md#8-surveillance-privacy-and-information-theory).
 
 ## What these papers support
 

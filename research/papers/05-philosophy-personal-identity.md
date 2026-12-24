@@ -3,7 +3,7 @@
 This file holds the papers on the philosophy of personal identity that support the world
 of *01000001 · Overload*. It is subject 5 of the eight in the
 [research folder](../README.md). The questions used to find these papers are in section 5
-of the [search questions](../search-questions.md#5-philosophy-of-personal-identity).
+of the [starting searches](../finding-new-science.md#5-philosophy-of-personal-identity).
 
 ## What these papers support
 

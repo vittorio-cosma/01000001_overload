@@ -5,7 +5,7 @@
 This file holds the papers on <subject> that support the world of *01000001 · Overload*.
 It is subject <N> of the eight in the [research folder](../README.md). The questions used
 to find these papers are in section <N> of the
-[search questions](../search-questions.md#<anchor>).
+[starting searches](../finding-new-science.md#<anchor>).
 
 ## What these papers support
 
@@ -24,7 +24,7 @@ and this year, and that the link opens it.
 <!-- Add each paper with the form in _templates/paper-note.md. Put the paper that the
      story depends on most at the top. -->
 
-No papers are stored yet. Use the [search questions](../search-questions.md#<anchor>) to
+No papers are stored yet. Use the [starting searches](../finding-new-science.md#<anchor>) to
 find some.
 
 ## Related canon

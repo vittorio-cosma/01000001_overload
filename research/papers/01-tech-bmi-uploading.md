@@ -3,7 +3,7 @@
 This file holds the papers on technology that support the world of *01000001 · Overload*.
 It is subject 1 of the eight in the [research folder](../README.md). The questions used to
 find these papers are in section 1 of the
-[search questions](../search-questions.md#1-technology).
+[starting searches](../finding-new-science.md#1-technology).
 
 ## What these papers support
 

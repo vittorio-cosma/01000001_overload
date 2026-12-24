@@ -3,7 +3,7 @@
 This file holds the papers on AI alignment and value learning that support the world of
 *01000001 · Overload*. It is subject 6 of the eight in the
 [research folder](../README.md). The questions used to find these papers are in section 6
-of the [search questions](../search-questions.md#6-ai-alignment-and-value-learning).
+of the [starting searches](../finding-new-science.md#6-ai-alignment-and-value-learning).
 
 ## What these papers support
 

@@ -23,7 +23,7 @@ Everything else is meant to be a believable extension of real science.
 | Path | What it holds |
 |------|---------------|
 | [`papers/`](papers/) | The papers we have collected. There is one file for each of the eight subjects below, and each paper is a short note with a link. Start here when you want to read what we already have. |
-| [`search-questions.md`](search-questions.md) | Questions to paste into [consensus.ai](https://consensus.app), a search engine for scientific papers. They are grouped by the same eight subjects. Start here when you want to find new papers. |
+| [`finding-new-science.md`](finding-new-science.md) | A guide for an agent or a person who needs to find a new scientific fact or paper. It explains where to search, how to decide whether a source is good enough, and what to do with the result. It also lists searches to start from, grouped by the same eight subjects. Start here when you want to find new papers. |
 | [`social-physics.md`](social-physics.md) | General principles about how people, crowds and institutions behave, each with its sources. Start here to check whether a society in the story would really act that way. |
 | [`_templates/paper-note.md`](_templates/paper-note.md) | The form to copy when you add one paper. |
 | [`_templates/subject-file.md`](_templates/subject-file.md) | The layout that every file in `papers/` follows. |
@@ -53,35 +53,25 @@ but the reader should be able to understand why.
 
 ## How to add a paper
 
-1. Open [`search-questions.md`](search-questions.md), choose a subject, and paste its
-   questions into consensus.ai or another search engine for scientific papers.
-2. Keep the papers that are worth keeping. Write one note for each paper, using the form
-   in [`_templates/paper-note.md`](_templates/paper-note.md), and put it in the matching
-   file in [`papers/`](papers/). The title of the paper is the link, so a reader can open
-   the paper with one click.
-3. Check each paper before you store it. Store only papers that really exist, with the
-   real title, authors, journal and year, and a link that works. A DOI link is best. A
-   citation that cannot be checked is worse than no citation. If you cannot confirm a
-   paper, mark it `⚠ unverified`.
-4. If a paper is about how people, groups or institutions behave, also add it to the
-   matching principle in [`social-physics.md`](social-physics.md). That page is stricter
-   than the rest of this folder: add a paper only if it passes the four tests under "How
-   far to trust this page", which include reading the whole paper. Never add a paper
-   marked `⚠ unverified`.
-5. If a paper changes how something in the world should work, write down what follows from
-   it. If it touches the canon, raise the question against the
+1. Follow [`finding-new-science.md`](finding-new-science.md). It explains where to search
+   and which four tests a source must pass before we store it. One of the tests is that
+   you have read the whole paper.
+2. Confirm the reference in Crossref or OpenAlex, which are free catalogues of published
+   papers. Take the real title, authors, journal and year, and the permanent
+   `https://doi.org/…` link. A citation that cannot be checked is worse than no citation,
+   so do not store a paper that you cannot confirm.
+3. Write one note for the paper, using the form in
+   [`_templates/paper-note.md`](_templates/paper-note.md), and put it in the matching file
+   in [`papers/`](papers/). The title of the paper is the link, so a reader can open the
+   paper with one click.
+4. If the paper is about how people, groups or institutions behave, also add it to the
+   matching principle in [`social-physics.md`](social-physics.md).
+5. If the paper changes how something in the world should work, write down what follows
+   from it. If it touches the canon, raise the question against the
    [canon](../canon/README.md). Do not edit the story to fit the paper.
 
-There are two ways to write the note:
-
-- **By hand.** Copy [`_templates/paper-note.md`](_templates/paper-note.md) into the file
-  for the subject and fill it in. Put the DOI link in the title.
-- **With Claude Code.** Copy one of three things from the Consensus results: the paper's
-  DOI, its reference (title, authors and year), or a Consensus share link. Paste it into
-  a Claude Code session and ask it to file the paper. Claude Code looks the paper up in
-  Crossref or OpenAlex, which are free catalogues of published papers. It confirms that
-  the paper is real, takes the permanent `https://doi.org/…` link, and writes the note
-  into the right file in `papers/`. This works for one paper or for many at once.
+You can also give Claude Code a DOI, or a reference with the title, authors and year, and
+ask it to file the paper. It follows the same five steps.
 
 This folder is written in British English. The Markdown files here are the source of
 truth.

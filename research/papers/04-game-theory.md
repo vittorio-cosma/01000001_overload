@@ -3,7 +3,7 @@
 This file holds the papers on game theory that support the world of
 *01000001 · Overload*. It is subject 4 of the eight in the
 [research folder](../README.md). The questions used to find these papers are in section 4
-of the [search questions](../search-questions.md#4-game-theory).
+of the [starting searches](../finding-new-science.md#4-game-theory).
 
 ## What these papers support
 

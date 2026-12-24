@@ -3,7 +3,7 @@
 This file holds the papers on psychology that support the world of *01000001 · Overload*.
 It is subject 2 of the eight in the [research folder](../README.md). The questions used to
 find these papers are in section 2 of the
-[search questions](../search-questions.md#2-psychology).
+[starting searches](../finding-new-science.md#2-psychology).
 
 ## What these papers support
 

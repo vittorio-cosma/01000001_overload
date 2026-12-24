@@ -3,7 +3,7 @@
 This file holds the papers on political science that support the world of
 *01000001 · Overload*. It is subject 3 of the eight in the
 [research folder](../README.md). The questions used to find these papers are in section 3
-of the [search questions](../search-questions.md#3-political-science).
+of the [starting searches](../finding-new-science.md#3-political-science).
 
 ## What these papers support
 
