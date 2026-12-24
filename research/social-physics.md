@@ -637,8 +637,8 @@ People do not only care about how much they receive. They also care about whethe
 shared fairly. Many people will refuse a bad offer, or spend their own money to punish a
 cheat, even though this leaves them worse off.
 
-**In the story:** Imagine that two towns are offered a deal that helps both of them, but
-helps one town far more. The other town might refuse out of anger, although accepting would
+**In the story:** Imagine that two groups are offered a deal that helps both of them, but
+helps one group far more. The other one might refuse out of anger, although accepting would
 have made it richer.
 
 **Hard to believe:** A reader would doubt people who calmly accept an insulting offer
@@ -663,7 +663,7 @@ be careful. The two groups may describe the same society in completely different
 
 **In the story:** Imagine a character who trusts companions from a virtual world
 completely, although they have never met in person, because everyone in that world is
-treated alike. The same character is wary of strangers in their own street, where some
+treated alike. The same character is wary of strangers in society at large, where some
 people are plainly treated better than others.
 
 **Hard to believe:** A reader would doubt a society with deep inequality in which the
@@ -708,10 +708,9 @@ their own group somewhat better than outsiders. This happens even when researche
 created the groups only for an experiment.
 
 **In the story:** Bios, Synths and Workbots are all people, and the form of a synthetic
-body is a choice. The lines between groups are therefore more likely to follow age, shared
-interests and shared virtual worlds than bodies. Imagine an old person who sincerely
-claims to enjoy the company of the young, and whose friends all made the transition in the
-same decade.
+body is a choice. Groups are therefore more likely to form around age, shared interests
+and shared virtual worlds than around bodies. Some ill feeling between Bios, Synths and
+Workbots may still occur.
 
 **Hard to believe:** A reader would doubt a city in which very different kinds of people
 mix perfectly evenly, if nobody in the story finds this unusual.
