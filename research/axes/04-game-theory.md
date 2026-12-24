@@ -53,7 +53,7 @@ without a centre.
 
 ## Related principles of behaviour
 
-- [`Social physics`](../social-physics.md): principles 8, 11, 12 and 15 (scores, shared rules, bans and competition).
+- [`Social physics`](../social-physics.md): principles 8, 11, 12 and 15 (scores, shared rules, bans and clashing systems).
 
 ## Related canon
 

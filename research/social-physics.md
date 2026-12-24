@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 28 general principles about human behaviour, all taken from published
+It contains 28 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -856,7 +856,7 @@ The review presents that link as a possibility and not as a finding.
 
 ### 27. Long isolation harms the mind and the body
 
-People need contact with other people, much as they need food. After only a few hours
+People need contact with other people, much as they need food. After only ten hours
 alone, many people begin to long for company. People who are kept apart from others for
 days or weeks often become confused, angry or distressed. Small crews that spend months
 cut off from the rest of the world tend to sleep worse and to become more irritable and

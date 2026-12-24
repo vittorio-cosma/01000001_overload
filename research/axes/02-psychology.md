@@ -80,7 +80,7 @@ beside deep autobiographical amnesia**.
 
 ## Related principles of behaviour
 
-- [`Social physics`](../social-physics.md): principles 6, 14 and 22 to 28 (hidden opinions, groups, loneliness and isolation).
+- [`Social physics`](../social-physics.md): principles 6, 14, 22 and 24 to 28 (hidden opinions, groups, loneliness and isolation).
 
 ## Related canon
 

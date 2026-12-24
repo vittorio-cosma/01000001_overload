@@ -67,7 +67,9 @@ but the reader should be able to understand why.
    worse than none; mark anything unconfirmed as `⚠ unverified`.
 4. If a paper is about how people, groups or institutions behave, also add it to the
    matching principle in [`social-physics.md`](social-physics.md), in the plain style of
-   that page.
+   that page. That page is stricter than the rest of this folder: add a paper only if it
+   passes the four tests under "How far to trust this page", which include reading the
+   whole paper. Never add a paper marked `⚠ unverified`.
 5. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
    it against the [canon](../canon/README.md) rather than editing prose directly.
 
