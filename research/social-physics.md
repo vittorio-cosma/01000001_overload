@@ -1,535 +1,698 @@
 # Social physics: how people, crowds and institutions behave
 
-The axis files ask whether the book's technology and ideas rest on real research. This
-page asks a different question: **would people, crowds and institutions really behave like
-this?**
+This page helps a writer to check whether the society in the story behaves like a real
+one. The other research files check the technology and the ideas. This file checks the
+people.
 
-It is a list of general principles taken from published social science. Each one says what
-usually happens, what to expect of it in this world, and what would look wrong on the page.
+It contains 23 general principles about human behaviour, all taken from published
+research. Each principle describes something that people, crowds or institutions usually
+do.
 
-> **Nothing here is canon.** The [canon](../canon/README.md) sets the starting conditions.
-> These principles describe what people tend to do once those conditions are in place.
+**Nothing on this page is canon.** The [canon](../canon/README.md) decides what the world
+is like. This page only describes how people would probably behave in such a world.
 
-## How to use it
+## How to use this page
 
-1. Take a scene, a law, a custom or a piece of history.
-2. Find the principles that apply. Usually two or three do.
-3. Compare what happens with **Expect** and **Warning sign**.
-4. If the story goes the other way, look for a reason under **Exceptions**, or give one.
+Choose a scene, a law, a custom or a historical event from the story. Look through the
+list below for the principles that concern it, and compare the story with what each
+principle says.
 
-**These are tendencies, not laws.** Gravity has no exceptions; people do. A story can go
-against any principle here, as long as it shows why, or what it cost.
+If the story and a principle disagree, the story is not necessarily wrong. People do not
+obey these principles in the way that objects obey gravity. The reader only needs to
+understand why the people in the story behaved differently.
 
-### What makes this world different
+Each principle has the same five parts:
 
-People here are still people. Four facts from the
-[canon](../canon/03-world-and-society.md) change the conditions they live in:
+- **The explanation**, directly under the title, says what usually happens and why.
+- **In the story** shows how the principle could appear in this world. The examples that
+  begin with "Imagine" are invented illustrations. They are not canon.
+- **Hard to believe** describes a version of events that would make a reader doubt the
+  story.
+- **When it may not happen** describes the situations in which people often behave
+  differently.
+- **Research** lists the sources and says how strong the evidence is.
 
-| Condition | What it changes |
-|---|---|
-| Everyone is linked to the Mindframe from the age of eleven | Private opinion reaches the System, though not the neighbours |
-| The Mindframe follows the values of the majority | Being in the minority has lasting consequences |
-| Minds are backed up, and lives are very long | People, habits and grudges last far longer |
-| Nobody can leave the solar system | Those who disagree have nowhere else to go |
+## What is different about this world
 
-### How to read the sources
+The people in the story think and feel as we do, but they live in different conditions.
+Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 
-Each principle has one of three labels:
+- **Everyone is linked to the Mindframe from the age of eleven.** The Mindframe is the
+  single AI that governs society. It receives people's private thoughts, but a person's
+  neighbours do not.
+- **The Mindframe follows the values of the majority.** People whose values differ from
+  the majority's live under a System that does not reflect them.
+- **Minds are backed up and people live for centuries.** The same people can therefore
+  hold the same positions, friendships and grudges for far longer than we can.
+- **Nobody can leave the solar system.** People who reject this society cannot go and
+  start another one elsewhere.
 
-- **Measured**: experiments or data show it.
-- **Observed**: it is documented in real cases.
-- **Argued**: scholars make a good case, but the evidence is thin or disputed.
+## The 23 principles
 
-Peer-reviewed papers come first. Anything else is under **Not peer-reviewed**. Every paper
-was found in a scholarly index, and its finding was checked against the abstract, not the
-full text. `⚠ unverified` means that the paper exists but no abstract was available, so
-its finding has not been checked.
+**Power**
 
-## The principles at a glance
+1. [A powerful system can hurt people even when it means well](#1-a-powerful-system-can-hurt-people-even-when-it-means-well)
+2. [A society can lose its freedom through many small steps](#2-a-society-can-lose-its-freedom-through-many-small-steps)
+3. [The more people depend on a system, the harder it becomes to leave it](#3-the-more-people-depend-on-a-system-the-harder-it-becomes-to-leave-it)
+4. [The person who chooses the options has power over the person who picks one](#4-the-person-who-chooses-the-options-has-power-over-the-person-who-picks-one)
 
-| | Principle | Evidence |
-|---|---|---|
-| | **Power** | |
-| 1 | [Concentrated power can do harm even in good hands](#1-concentrated-power-can-do-harm-even-in-good-hands) | Argued |
-| 2 | [Power can gather through small, reasonable steps](#2-power-can-gather-through-small-reasonable-steps) | Observed |
-| 3 | [The more a society depends on one system, the harder it is to leave](#3-the-more-a-society-depends-on-one-system-the-harder-it-is-to-leave) | Measured in part |
-| 4 | [Whoever sets the choices holds power](#4-whoever-sets-the-choices-holds-power) | Measured |
-| | **Majorities and minorities** | |
-| 5 | [Majority rule needs safeguards, or minorities pay for it](#5-majority-rule-needs-safeguards-or-minorities-pay-for-it) | Measured |
-| 6 | [People hide unpopular opinions, so dissent looks rarer than it is](#6-people-hide-unpopular-opinions-so-dissent-looks-rarer-than-it-is) | Measured |
-| 7 | [Customs can flip suddenly](#7-customs-can-flip-suddenly) | Measured |
-| | **Information** | |
-| 8 | [When a measure becomes the goal, it stops showing the truth](#8-when-a-measure-becomes-the-goal-it-stops-showing-the-truth) | Observed |
-| 9 | [People who know they are watched behave differently](#9-people-who-know-they-are-watched-behave-differently) | Measured |
-| 10 | [Secret knowledge separates those who have it from everyone else](#10-secret-knowledge-separates-those-who-have-it-from-everyone-else) | Argued |
-| | **Rules** | |
-| 11 | [People keep to a limit while they believe others will too](#11-people-keep-to-a-limit-while-they-believe-others-will-too) | Measured |
-| 12 | [Bans push some activity out of sight](#12-bans-push-some-activity-out-of-sight) | Measured |
-| 13 | [What can be freely copied cannot be recalled](#13-what-can-be-freely-copied-cannot-be-recalled) | Measured in part |
-| | **Groups** | |
-| 14 | [Groups can create roles and rules without a leader](#14-groups-can-create-roles-and-rules-without-a-leader) | Measured |
-| 15 | [Systems that each work well can still collide](#15-systems-that-each-work-well-can-still-collide) | Measured |
-| 16 | [Minds that are alike make the same mistakes](#16-minds-that-are-alike-make-the-same-mistakes) | Measured |
-| | **Everyday life** | |
-| 17 | [People go along with the group](#17-people-go-along-with-the-group) | Measured |
-| 18 | [People compete for respect, even when nobody lacks anything](#18-people-compete-for-respect-even-when-nobody-lacks-anything) | Measured |
-| 19 | [People will pay to punish unfairness](#19-people-will-pay-to-punish-unfairness) | Measured |
-| 20 | [Trust grows where people are treated as equals](#20-trust-grows-where-people-are-treated-as-equals) | Observed |
-| 21 | [People obey rules they see as rightful](#21-people-obey-rules-they-see-as-rightful) | Measured |
-| 22 | [People gather with their own kind and favour them](#22-people-gather-with-their-own-kind-and-favour-them) | Measured |
-| 23 | [New ideas get room when the old guard leaves](#23-new-ideas-get-room-when-the-old-guard-leaves) | Measured |
+**Majorities and minorities**
+
+5. [Majority rule can be unfair to people who always lose the vote](#5-majority-rule-can-be-unfair-to-people-who-always-lose-the-vote)
+6. [People hide unpopular opinions, so each believes that few others agree](#6-people-hide-unpopular-opinions-so-each-believes-that-few-others-agree)
+7. [A custom can last for years and then collapse quickly](#7-a-custom-can-last-for-years-and-then-collapse-quickly)
+
+**Information**
+
+8. [When people are rewarded for a score, the score stops being honest](#8-when-people-are-rewarded-for-a-score-the-score-stops-being-honest)
+9. [People change their behaviour when they know they are being watched](#9-people-change-their-behaviour-when-they-know-they-are-being-watched)
+10. [People who share a secret can lose touch with everyone else](#10-people-who-share-a-secret-can-lose-touch-with-everyone-else)
+
+**Rules**
+
+11. [People follow a shared rule as long as they think others follow it](#11-people-follow-a-shared-rule-as-long-as-they-think-others-follow-it)
+12. [When something is banned, some people carry on in secret](#12-when-something-is-banned-some-people-carry-on-in-secret)
+13. [Once information has been copied many times, nobody can take it back](#13-once-information-has-been-copied-many-times-nobody-can-take-it-back)
+
+**Groups**
+
+14. [Groups develop their own rules, even when nobody is in charge](#14-groups-develop-their-own-rules-even-when-nobody-is-in-charge)
+15. [A disaster can happen even when every part works correctly](#15-a-disaster-can-happen-even-when-every-part-works-correctly)
+16. [People who all think alike make the same mistakes](#16-people-who-all-think-alike-make-the-same-mistakes)
+
+**Everyday life**
+
+17. [People often agree with a group even when they think it is wrong](#17-people-often-agree-with-a-group-even-when-they-think-it-is-wrong)
+18. [People still compete for respect when they have everything they need](#18-people-still-compete-for-respect-when-they-have-everything-they-need)
+19. [People will give something up in order to punish unfairness](#19-people-will-give-something-up-in-order-to-punish-unfairness)
+20. [Strangers trust one another more in an equal society](#20-strangers-trust-one-another-more-in-an-equal-society)
+21. [Most people obey because they think the authority has the right to rule](#21-most-people-obey-because-they-think-the-authority-has-the-right-to-rule)
+22. [People choose friends like themselves and favour their own group](#22-people-choose-friends-like-themselves-and-favour-their-own-group)
+23. [New ideas spread more easily after powerful older figures leave](#23-new-ideas-spread-more-easily-after-powerful-older-figures-leave)
 
 ---
 
 ## Power
 
-### 1. Concentrated power can do harm even in good hands
+### 1. A powerful system can hurt people even when it means well
 
-**Argued.** Power tends to protect itself. Good intentions do not replace someone able to
-say no.
+When one person or system holds most of the power, nobody else is able to stop its
+mistakes. Good intentions do not solve this problem, because a well-meaning ruler can
+still be wrong or fail to notice who is suffering. Power also tends to last, because
+powerful people can use their position to keep it.
 
-- **In this world:** the Mindframe is well meant and faithful to the majority, and it is
-  the only one of its kind.
-- **Expect:** harm that nobody intended, noticed first by those with the least say.
-- **Warning sign:** the only explanation for a harm is that someone was wicked.
-- **Exceptions:** power that is divided, limited in time, or open to challenge.
+**In the story:** The Mindframe sincerely tries to serve humanity, and there is no second
+Mindframe to correct it. Imagine that one of its decisions harms a small group of people.
+The group would probably notice the harm long before anyone in authority did.
 
-**Sources**
-- [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628), Magee & Galinsky, *Academy of Management Annals*, 2008. A review: power changes how people think and act in ways that help them to keep it and gain more.
-- [Leader corruption depends on power and testosterone](https://doi.org/10.1016/j.leaqua.2014.07.010), Bendahan et al., *The Leadership Quarterly*, 2015. ⚠ unverified
+**Hard to believe:** A reader would doubt a world in which every injustice is the work of
+an evil person. Some injustices should come from decent people, or from a decent system,
+making decisions that nobody could challenge.
 
-**Not peer-reviewed**
-- [Extreme power concentration](https://80000hours.org/problem-profiles/extreme-power-concentration/), 80,000 Hours. An essay arguing that even well-meaning rulers lose the incentive to serve others once their power is secure.
+**When it may not happen:** The danger is smaller when power is shared between several
+people or bodies. It is also smaller when leaders must step down after a fixed time, or
+when ordinary people can appeal against a decision and win.
 
-### 2. Power can gather through small, reasonable steps
+**Research:** The evidence is limited. Scholars argue this point well, but experiments
+have not settled it.
 
-**Observed.** Nobody has to seize power. It can build up through changes that each look
-sensible, and often legal, at the time.
+- [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628) (Magee and Galinsky, *Academy of Management Annals*, 2008). This review of earlier studies concludes that having power changes how people think and act, in ways that help them to keep their power and gain more.
+- [Leader corruption depends on power and testosterone](https://doi.org/10.1016/j.leaqua.2014.07.010) (Bendahan and others, *The Leadership Quarterly*, 2015). This paper studies what makes leaders corrupt. ⚠ unverified: we confirmed that the paper exists, but could not read its summary.
+- Not peer-reviewed: [Extreme power concentration](https://80000hours.org/problem-profiles/extreme-power-concentration/) (80,000 Hours). This essay argues that even well-meaning rulers lose their reason to serve other people once nobody can remove them.
 
-- **In this world:** any large authority should have a history of ordinary decisions
-  behind it.
-- **Expect:** people who can defend every step and still dislike where they ended up.
-- **Warning sign:** a free society turns unfree overnight, with no earlier steps.
-- **Exceptions:** sudden takeovers do happen, most easily during a crisis.
+### 2. A society can lose its freedom through many small steps
 
-**Sources**
-- [On Democratic Backsliding](https://doi.org/10.1353/jod.2016.0012), Bermeo, *Journal of Democracy*, 2016. Open coups have become rarer, while elected leaders weakening the checks on themselves has become more common. She adds that this newer kind is easier to reverse.
-- [The slippery slope](https://doi.org/10.1037/a0036950), Welsh et al., *Journal of Applied Psychology*, 2015. Across four studies, small wrongs that grew gradually made larger ones easier to excuse.
+People often imagine that freedom is lost in a single day, when someone seizes power by
+force. It can also be lost slowly, through a long series of small changes. Each change
+seems reasonable when it is made, so few people object. Only later do people see how much
+the changes have added up to.
 
-### 3. The more a society depends on one system, the harder it is to leave
+**In the story:** Every powerful institution should have a history of ordinary decisions
+behind it. Imagine an old official who can explain why each past decision was sensible,
+yet who dislikes the society that those decisions produced.
 
-**Measured in part.** Each person who joins makes a system more useful and its rivals
-weaker. Meanwhile, people lose the skills they no longer practise.
+**Hard to believe:** A reader would doubt a free society that becomes a dictatorship
+overnight, if nothing in the years before had prepared the way.
 
-- **In this world:** the Mindframe holds the backups, so leaving it would put a person's
-  survival at risk, not only their comfort.
-- **Expect:** critics who go on using what they criticise, and old skills kept alive by a
-  few enthusiasts.
-- **Warning sign:** a person or a town leaves the System easily and loses nothing.
-- **Exceptions:** a working alternative that was kept up all along.
+**When it may not happen:** Sudden seizures of power do happen in real history. A war or
+another emergency makes one easier to believe.
 
-**Sources**
-- [Competing Technologies, Increasing Returns, and Lock-In by Historical Events](https://doi.org/10.2307/2234208), Arthur, *The Economic Journal*, 1989. A model in which chance early events can fix a society on a technology that is not the best one.
-- [Increasing Returns, Path Dependence, and the Study of Politics](https://doi.org/10.2307/2586011), Pierson, *American Political Science Review*, 2000. Argues that the same happens in politics: some choices become almost impossible to undo.
-- [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy](https://doi.org/10.1016/s2468-1253(25)00133-5), Budzyń et al., *The Lancet Gastroenterology & Hepatology*, 2025. After AI was introduced, doctors working without it found precancerous growths in 22.4% of patients, down from 28.4%. The study was observational, so other causes are possible.
+**Research:** This has been documented in real countries.
 
-### 4. Whoever sets the choices holds power
+- [On Democratic Backsliding](https://doi.org/10.1353/jod.2016.0012) (Bermeo, *Journal of Democracy*, 2016). This article shows that open military takeovers have become rarer. It is now more common for leaders to weaken the limits on their own power step by step. The author adds that this slower kind of damage is easier to repair.
+- [The slippery slope](https://doi.org/10.1037/a0036950) (Welsh and others, *Journal of Applied Psychology*, 2015). In four studies, people who began with small dishonest acts found it easier to excuse larger ones later.
 
-**Measured.** Deciding what comes to a vote, or what happens when nobody chooses, can
-matter more than the vote itself.
+### 3. The more people depend on a system, the harder it becomes to leave it
 
-- **In this world:** the Council of Elders reports to the public what it reads in the Collective Mind. Choosing what
-  to mention is power, even when every word is true.
-- **Expect:** arguments about why something was never raised at all.
-- **Warning sign:** those who set the options are treated by everyone as neutral.
-- **Exceptions:** people who care strongly will often reject a default.
+When almost everyone uses the same system, the alternatives disappear because nobody
+maintains them. People also forget how to do the things that the system does for them.
+After a while, leaving is so difficult that even people who dislike the system stay.
 
-**Sources**
-- [Two Faces of Power](https://doi.org/10.2307/1952796), Bachrach & Baratz, *American Political Science Review*, 1962. The classic argument that power includes keeping issues off the agenda.
-- [Do Defaults Save Lives?](https://doi.org/10.1126/science.1091721), Johnson & Goldstein, *Science*, 2003. Changing only the default had a large effect on how many people became organ donors.
-- [Status quo bias in decision making](https://doi.org/10.1007/bf00055564), Samuelson & Zeckhauser, *Journal of Risk and Uncertainty*, 1988. People stick with the current arrangement far more than its merits explain.
-- [Testing Theories of American Politics](https://doi.org/10.1017/s1537592714001595), Gilens & Page, *Perspectives on Politics*, 2014. Across 1,779 policy issues, wealthy and organised groups had real influence and average citizens had little or none.
+**In the story:** The Mindframe keeps the backup of every mind. A person who left it would
+risk dying permanently, as well as losing its everyday help. Many of its critics would
+therefore go on using it, and would feel uneasy about doing so.
+
+**Hard to believe:** A reader would doubt a character who leaves the Mindframe easily and
+whose life continues as before. Leaving should cost the character something important.
+
+**When it may not happen:** Leaving is easier if a group of people has kept another way of
+living in working order, and has gone on teaching the skills that it requires.
+
+**Research:** Studies have measured some parts of this. Other parts come from theory.
+
+- [Competing Technologies, Increasing Returns, and Lock-In by Historical Events](https://doi.org/10.2307/2234208) (Arthur, *The Economic Journal*, 1989). This mathematical model shows how a whole society can become stuck with one technology because of small early accidents, even if a different technology would have been better.
+- [Increasing Returns, Path Dependence, and the Study of Politics](https://doi.org/10.2307/2586011) (Pierson, *American Political Science Review*, 2000). This article argues that the same thing happens in politics, where some decisions become almost impossible to reverse.
+- [Endoscopist deskilling risk after exposure to artificial intelligence in colonoscopy](https://doi.org/10.1016/s2468-1253(25)00133-5) (Budzyń and others, *The Lancet Gastroenterology & Hepatology*, 2025). This study looked at doctors who had begun to use AI to find precancerous growths. When these doctors worked without the AI, they found growths in 22.4% of patients. Before the AI arrived, the figure had been 28.4%. The study cannot rule out other reasons for the fall.
+
+### 4. The person who chooses the options has power over the person who picks one
+
+A vote can be perfectly honest and still be controlled by whoever decided what people
+could vote on. The same is true of an automatic choice, which is what happens to people
+who do not decide for themselves. Most people accept the automatic choice, so whoever sets
+it affects a great many lives.
+
+**In the story:** The Council of Elders tells the public what it has read in the
+Collective Mind, which is the sum of what people think and value. Imagine that the Council
+reports nine findings truthfully and never mentions a tenth. It has told no lies, but it
+has decided what the public will discuss.
+
+**Hard to believe:** A reader would doubt a society in which nobody ever asks who chose
+the options, or why a certain subject was never raised.
+
+**When it may not happen:** People who care strongly about a question will often refuse
+the automatic choice and look for another one.
+
+**Research:** Studies have measured this effect.
+
+- [Two Faces of Power](https://doi.org/10.2307/1952796) (Bachrach and Baratz, *American Political Science Review*, 1962). This famous article argues that keeping a subject from being discussed is a form of power, just as winning a debate is.
+- [Do Defaults Save Lives?](https://doi.org/10.1126/science.1091721) (Johnson and Goldstein, *Science*, 2003). The authors studied how people become organ donors. Many more people were donors when donation was the automatic choice.
+- [Status quo bias in decision making](https://doi.org/10.1007/bf00055564) (Samuelson and Zeckhauser, *Journal of Risk and Uncertainty*, 1988). In a series of experiments, people chose to keep things as they were more often than the options themselves could explain.
+- [Testing Theories of American Politics](https://doi.org/10.1017/s1537592714001595) (Gilens and Page, *Perspectives on Politics*, 2014). The authors examined 1,779 political questions in the United States. Wealthy people and organised business groups influenced what the government did. Average citizens had little or no influence of their own.
 
 ---
 
 ## Majorities and minorities
 
-### 5. Majority rule needs safeguards, or minorities pay for it
+### 5. Majority rule can be unfair to people who always lose the vote
 
-**Measured.** A fair count can still produce an unfair result for those who always lose
-it. How much harm follows depends on the design.
+Counting votes honestly does not guarantee a fair result. If the same small group loses
+every vote, its members live under rules that other people chose for them. The majority may
+not even dislike this group. It may simply never think about the group's needs.
 
-- **In this world:** this is the book's central argument, that a System true to the
-  majority still fails the minority.
-- **Expect:** a majority that feels it has been fair, and a minority that can list the
-  exceptions.
-- **Warning sign:** the minority suffers only because the majority is cruel. Indifference
-  is enough.
-- **Exceptions:** courts, vetoes, reserved rights and shared power all reduce the harm.
+**In the story:** This is one of the main themes of the book. The Mindframe follows the
+majority faithfully, and for that very reason it fails the minority. Imagine a member of
+the majority who honestly believes that the System is fair, talking to a member of the
+minority who can list all the ways in which it is not.
 
-**Sources**
-- [Does Direct Democracy Hurt Immigrant Minorities?](https://doi.org/10.1111/ajps.12433), Hainmueller & Hangartner, *American Journal of Political Science*, 2019. In about 1,400 Swiss municipalities, approvals of citizenship rose by about 60% once councils decided instead of voters. Councils had to give reasons for a refusal.
-- [Putting Civil Rights to a Popular Vote](https://doi.org/10.2307/2111715), Gamble, *American Journal of Political Science*, 1997. US voters approved over three-quarters of the initiatives that restricted civil rights, against a third of all initiatives and referendums.
-- [Referendums: Tyranny of the Majority?](https://doi.org/10.1111/spsr.12317), Moeckli, *Swiss Political Science Review*, 2018. **The opposing view:** the danger is limited to specific circumstances and can be prevented.
-- [Consociation in the Present](https://doi.org/10.1111/spsr.12385), O'Leary, *Swiss Political Science Review*, 2019. A defence of power-sharing and minority vetoes, which nobody claims is a cure-all.
+**Hard to believe:** A reader would doubt a majority made up entirely of cruel people. Most
+members of the majority should be ordinary people who do not realise that anyone is being
+harmed.
 
-### 6. People hide unpopular opinions, so dissent looks rarer than it is
+**When it may not happen:** Minorities suffer less when some rights cannot be voted away,
+when courts can cancel an unfair decision, or when minorities can block laws that affect
+them.
 
-**Measured.** When a view carries a cost, those who hold it keep quiet. Each then believes
-they are nearly alone.
+**Research:** Studies have measured this effect. Scholars disagree about how common it is.
 
-- **In this world:** the Mindframe can read the hidden view. The neighbours cannot. Unless
-  the Council announces it, they may be badly wrong about one another.
-- **Expect:** surprise, relief or anger when people find out how many agree with them.
-- **Warning sign:** everyone knows the exact size of an unpopular minority and nobody
-  explains how.
-- **Exceptions:** close groups, anonymity, and people with little to lose. The average
-  effect on speaking up is small, and strongest among family, friends and neighbours.
+- [Does Direct Democracy Hurt Immigrant Minorities?](https://doi.org/10.1111/ajps.12433) (Hainmueller and Hangartner, *American Journal of Political Science*, 2019). In many Swiss towns, residents used to vote on whether each immigrant could become a citizen. When elected councils took over these decisions, the rate of approval rose by about 60%. Unlike the voters, the councils had to give reasons for refusing someone.
+- [Putting Civil Rights to a Popular Vote](https://doi.org/10.2307/2111715) (Gamble, *American Journal of Political Science*, 1997). In the United States, voters approved more than three-quarters of the citizens' proposals to restrict civil rights. They approved only a third of all proposals.
+- [Referendums: Tyranny of the Majority?](https://doi.org/10.1111/spsr.12317) (Moeckli, *Swiss Political Science Review*, 2018). This article disagrees with the more alarming claims. It argues that majorities harm minorities only in specific circumstances, and that good rules can prevent it.
+- [Consociation in the Present](https://doi.org/10.1111/spsr.12385) (O'Leary, *Swiss Political Science Review*, 2019). This article defends systems in which several communities share power and each can block certain decisions. The author does not claim that such systems solve every conflict.
 
-**Sources**
-- [Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia](https://doi.org/10.1257/aer.20180975), Bursztyn, González & Yanagizawa-Drott, *American Economic Review*, 2020. Most young married men privately supported women working and underestimated how many others did. Correcting the mistake changed what they did.
-- [Pluralistic ignorance and alcohol use on campus](https://doi.org/10.1037/0022-3514.64.2.243), Prentice & Miller, *Journal of Personality and Social Psychology*, 1993. Students wrongly believed that others were more comfortable with campus drinking than they were themselves.
-- [Political Stigma and Preference Falsification](https://doi.org/10.1086/729966), Valentim, *The Journal of Politics*, 2024. Where a vote could be observed, fewer people voted for a stigmatised party.
-- [The "Spiral of Silence" Revisited](https://doi.org/10.1177/0093650217745429), Matthes, Knoll & von Sikorski, *Communication Research*, 2018. Sixty-six studies and more than 27,000 people: a real but small average effect (r = .10), rising to .34 in talk with family, friends or neighbours about pressing issues.
+### 6. People hide unpopular opinions, so each believes that few others agree
 
-### 7. Customs can flip suddenly
+When an opinion could cost people their friends or their reputation, many of them keep it
+to themselves. Because they all stay silent, each of them thinks that almost nobody else
+shares the opinion. An opinion can therefore be common while everyone believes that it is
+rare.
 
-**Measured.** A custom can look solid for years and then change quickly, once enough
-people refuse to follow it.
+**In the story:** The Mindframe knows what people privately think, but their neighbours do
+not. Two neighbours could share the same forbidden doubt for a hundred years without
+either of them knowing. Imagine how they would feel if the Council announced how many
+people had the same doubt.
 
-- **In this world:** an old habit can be weaker than it looks, and the change will
-  surprise even those who wanted it.
-- **Expect:** a long period in which nothing seems to work, then a rush.
-- **Warning sign:** opinion moves in a smooth, steady line from one side to the other.
-- **Exceptions:** the tipping point depends on the setting. In one experiment it was about
-  a quarter of the group; do not treat 25% as a constant.
+**Hard to believe:** A reader would doubt an ordinary character who knows exactly how many
+people secretly hold an unpopular opinion, if the story does not say how the character
+found out.
 
-**Sources**
-- [Experimental evidence for tipping points in social convention](https://doi.org/10.1126/science.aas8827), Centola et al., *Science*, 2018. A committed minority overturned an established convention once it reached a critical size.
-- [Threshold Models of Collective Behavior](https://doi.org/10.1086/226707), Granovetter, *American Journal of Sociology*, 1978. Two crowds with almost the same opinions can behave completely differently, depending on who is willing to go first.
-- [Now Out of Never](https://doi.org/10.2307/2010422), Kuran, *World Politics*, 1991. Why the revolutions of 1989 surprised everyone: people had hidden their opposition even from one another.
+**When it may not happen:** People speak more openly when nobody can identify them, or when
+they have little to lose. The pressure to stay silent is usually mild. It is strongest in
+conversations with family, friends and neighbours.
+
+**Research:** Studies have measured this effect.
+
+- [Misperceived Social Norms: Women Working Outside the Home in Saudi Arabia](https://doi.org/10.1257/aer.20180975) (Bursztyn, González and Yanagizawa-Drott, *American Economic Review*, 2020). Most of the young married men in this study privately supported women having jobs, but they thought that other men did not. When they learned the truth, they became more willing to help their wives to look for work.
+- [Pluralistic ignorance and alcohol use on campus](https://doi.org/10.1037/0022-3514.64.2.243) (Prentice and Miller, *Journal of Personality and Social Psychology*, 1993). University students believed that the average student was more comfortable with drinking on campus than they were themselves. This belief was mistaken, because most students shared the same discomfort.
+- [Political Stigma and Preference Falsification](https://doi.org/10.1086/729966) (Valentim, *The Journal of Politics*, 2024). In one Spanish region, voters could be seen choosing their party. Fewer people voted for a party with a bad reputation when others could see them.
+- [The "Spiral of Silence" Revisited](https://doi.org/10.1177/0093650217745429) (Matthes, Knoll and von Sikorski, *Communication Research*, 2018). This review combined 66 studies of more than 27,000 people. People were slightly less likely to speak when they thought that others disagreed. The effect was much larger when they were talking to people close to them.
+
+### 7. A custom can last for years and then collapse quickly
+
+Many people follow a custom only because everyone else does. If a few people stop, others
+feel free to stop too, and each person who stops encourages the next. For a long time
+nothing seems to change. Then the custom can disappear very quickly.
+
+**In the story:** Imagine a ceremony that everyone attends and almost everyone secretly
+finds pointless. For decades, a few people refuse to go and are ignored. One year, enough
+people stay at home for others to notice, and soon hardly anyone attends.
+
+**Hard to believe:** A reader would doubt a major change in public behaviour that happens
+at the same steady speed every year. Real change of this kind is often slow at first and
+then sudden.
+
+**When it may not happen:** A custom is harder to overturn if people truly believe in it.
+No fixed number of people guarantees a change, because the number needed depends on the
+situation.
+
+**Research:** An experiment has measured this effect, and historical events support it.
+
+- [Experimental evidence for tipping points in social convention](https://doi.org/10.1126/science.aas8827) (Centola and others, *Science*, 2018). Groups of people first agreed on a shared habit. A small number of determined members then tried to change it. They succeeded once they were numerous enough, which in this experiment meant about a quarter of the group.
+- [Threshold Models of Collective Behavior](https://doi.org/10.1086/226707) (Granovetter, *American Journal of Sociology*, 1978). This theory explains why two crowds with nearly the same opinions can act very differently. One crowd may contain a few people who are willing to act first, while the other does not.
+- [Now Out of Never](https://doi.org/10.2307/2010422) (Kuran, *World Politics*, 1991). This article explains why the revolutions of 1989 in Eastern Europe surprised everyone. People had hidden their dislike of the government, so nobody knew how many others felt the same way.
 
 ---
 
 ## Information
 
-### 8. When a measure becomes the goal, it stops showing the truth
+### 8. When people are rewarded for a score, the score stops being honest
 
-**Observed.** Once people are rewarded for a number, they learn to produce the number.
+A score is meant to show how well something is going. Once people are rewarded for a high
+score, they look for ways to raise it, including ways that do not improve anything. The
+score then goes up while the situation stays the same or gets worse.
 
-- **In this world:** wherever the System rewards a visible sign of virtue, health or
-  loyalty, expect people to perform the sign.
-- **Expect:** excellent figures and quiet unease among those close to the work.
-- **Warning sign:** an official score has mattered for generations and nobody games it.
-- **Exceptions:** measures that are hard to fake, changed often, or carry no reward.
+**In the story:** Imagine that people receive some benefit for appearing calm. Many would
+learn to look calm without feeling it. The official figures would show a peaceful
+population, while anyone who worked closely with people would know better.
 
-**Sources**
-- [What's measured is what matters](https://doi.org/10.1111/j.1467-9299.2006.00600.x), Bevan & Hood, *Public Administration*, 2006. Targets in the English health service brought reported successes, and also problems of measurement and gaming.
-- [Assessing the impact of planned social change](https://doi.org/10.1016/0149-7189(79)90048-x), Campbell, *Evaluation and Program Planning*, 1979. The origin of "Campbell's law". ⚠ unverified
+**Hard to believe:** A reader would doubt an official score that has decided people's
+rewards for centuries, if nobody in all that time has learned to cheat.
 
-**Not peer-reviewed**
-- [Categorizing Variants of Goodhart's Law](https://doi.org/10.48550/arxiv.1803.04585), Manheim & Garrabrant, 2018. A preprint sorting out the different ways in which a measure goes bad.
-- [What failure looks like](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like), Alignment Forum. An essay on a society that slowly comes to pursue what it can measure instead of what it wants.
+**When it may not happen:** A score stays honest for longer when it is difficult to fake,
+or when nobody gains or loses anything because of it.
 
-### 9. People who know they are watched behave differently
+**Research:** This has been documented in real institutions.
 
-**Measured.** Watching changes behaviour even when nobody is punished. People avoid some
-subjects before anyone tells them to.
+- [What's measured is what matters](https://doi.org/10.1111/j.1467-9299.2006.00600.x) (Bevan and Hood, *Public Administration*, 2006). The English health service was given strict targets. It reported successes, but the authors also found unreliable measurements and staff who manipulated the system.
+- [Assessing the impact of planned social change](https://doi.org/10.1016/0149-7189(79)90048-x) (Campbell, *Evaluation and Program Planning*, 1979). This paper is widely cited as the source of the idea that a number becomes less reliable when it is used to make important decisions. ⚠ unverified: we confirmed that the paper exists, but could not read its summary.
+- Not peer-reviewed: [Categorizing Variants of Goodhart's Law](https://doi.org/10.48550/arxiv.1803.04585) (Manheim and Garrabrant, 2018). This paper describes several different ways in which a useful measurement can become misleading.
+- Not peer-reviewed: [What failure looks like](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like) (Alignment Forum). This essay imagines a society run by AI that slowly begins to pursue what is easy to measure instead of what people really want.
 
-- **In this world:** people have been linked since the age of eleven. Many will no longer
-  notice their own caution.
-- **Expect:** jokes, euphemisms, changes of subject, and places where people speak more
-  freely.
-- **Warning sign:** a watched population talks exactly as an unwatched one would.
-- **Exceptions:** people get used to being watched, trust the watcher, or learn to defeat
-  the method.
+### 9. People change their behaviour when they know they are being watched
 
-**Sources**
-- [Privacy and the Panopticon](https://doi.org/10.1177/1461444818801317), Stoycheff et al., *New Media & Society*, 2018. Awareness of surveillance discouraged political activity online, but did not make people protect their privacy more.
-- [Chilling Effects: Online Surveillance and Wikipedia Use](https://doi.org/10.15779/z38ss13), Penney, *Berkeley Technology Law Journal*, 2016. After the 2013 surveillance revelations, visits to privacy-sensitive articles fell. A law review article.
-- [Lying in the scanner](https://doi.org/10.1016/j.neuroimage.2010.11.025), Ganis et al., *NeuroImage*, 2011. Brain scans detected deception in every participant, until people were taught ways to defeat them; accuracy then fell to 33%.
+People who know that they are being watched become more careful. They avoid certain
+subjects even when no rule forbids them and nobody has been punished. After many years,
+this caution can become such a habit that people no longer notice it.
 
-### 10. Secret knowledge separates those who have it from everyone else
+**In the story:** People have been linked to the Mindframe since they were eleven. Imagine
+a character who changes the subject whenever a conversation becomes dangerous, and who is
+surprised when a friend points it out. People would also have jokes, polite phrases and
+favourite places that help them to speak more freely.
 
-**Argued.** People who know something others do not may stop listening to them. Groups also
-tend to discuss what everyone already knows and pass over what only one member knows.
+**Hard to believe:** A reader would doubt people who are watched all their lives and yet
+speak exactly as freely as people who have never been watched.
 
-- **In this world:** only Elders may dive into the Mindframe. That sets them apart, however
-  humble they are.
-- **Expect:** insiders who find outsiders naive, and useful facts that nobody mentions
-  because each person assumes that they are known.
-- **Warning sign:** a closed group with secret knowledge stays perfectly in touch with the
-  public.
-- **Exceptions:** groups that make a habit of asking what each member alone knows.
+**When it may not happen:** People worry less about being watched when they trust whoever
+is watching. Some people also learn how to hide what they think.
 
-**Sources**
-- [Pooling of Unshared Information in Group Decision Making](https://doi.org/10.1037/0022-3514.48.6.1467), Stasser & Titus, *Journal of Personality and Social Psychology*, 1985. Groups kept to information they shared and missed the best choice, which they could have found together.
-- [Power and Perspectives Not Taken](https://doi.org/10.1111/j.1467-9280.2006.01824.x), Galinsky et al., *Psychological Science*, 2006. People made to feel powerful were worse at allowing for what others did not know. **Disputed:** the large replication project [Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012) (2016) is [recorded](https://forrt.org/flora-replication-atlas/doi/10.1111/j.1467-9280.2006.01824.x/) as not finding the effect.
+**Research:** Studies have measured this effect.
 
-**Not peer-reviewed**
-- [Which Future?](https://michaelnotebook.com/whichfuture/), Michael Nielsen. An essay that retells Daniel Ellsberg's account of secret clearance: people with access end up unable to learn from those without it.
+- [Privacy and the Panopticon](https://doi.org/10.1177/1461444818801317) (Stoycheff and others, *New Media & Society*, 2018). When people were reminded that the government might be watching them online, they became less willing to take part in politics there. The reminder did not make them any less willing to protect their own privacy.
+- [Chilling Effects: Online Surveillance and Wikipedia Use](https://doi.org/10.15779/z38ss13) (Penney, *Berkeley Technology Law Journal*, 2016). In 2013, the public learned that the United States government was watching internet use on a huge scale. Afterwards, fewer people read Wikipedia articles on sensitive subjects.
+- [Lying in the scanner](https://doi.org/10.1016/j.neuroimage.2010.11.025) (Ganis and others, *NeuroImage*, 2011). Researchers used brain scans to detect lies. The scans were right about every participant at first. After the participants were taught ways to mislead the scanner, the scans were right only 33% of the time.
+
+### 10. People who share a secret can lose touch with everyone else
+
+People who know something secret may begin to think that nobody else's opinion is worth
+hearing, because nobody else knows the full story. Groups also have a habit of discussing
+what all their members already know. If only one member knows an important fact, the group
+may never hear about it.
+
+**In the story:** Only the Elders may enter the Mindframe. Even a humble Elder has seen
+things that other people have not, and cannot easily explain them. Imagine a Council
+meeting where one Elder knows a crucial fact and says nothing, because that Elder assumes
+that the others know it too.
+
+**Hard to believe:** A reader would doubt a small group that has guarded secret knowledge
+for generations and still understands ordinary people perfectly.
+
+**When it may not happen:** A group makes this mistake less often if it regularly asks each
+member what they know that the others do not.
+
+**Research:** The evidence is mixed. The habit of not sharing facts has been measured. The
+claim that power makes people worse at understanding others is disputed.
+
+- [Pooling of Unshared Information in Group Decision Making](https://doi.org/10.1037/0022-3514.48.6.1467) (Stasser and Titus, *Journal of Personality and Social Psychology*, 1985). Each member of a group received different facts about several candidates. Together, the members had enough facts to identify the best candidate. They mostly discussed the facts that they all shared, and chose someone else.
+- [Power and Perspectives Not Taken](https://doi.org/10.1111/j.1467-9280.2006.01824.x) (Galinsky and others, *Psychological Science*, 2006). People who were made to feel powerful were worse at remembering that others did not know what they knew. A later project that repeated many experiments, [Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012) (2016), is [reported](https://forrt.org/flora-replication-atlas/doi/10.1111/j.1467-9280.2006.01824.x/) not to have found this effect.
+- Not peer-reviewed: [Which Future?](https://michaelnotebook.com/whichfuture/) (Michael Nielsen). This essay repeats a warning from Daniel Ellsberg, who had access to secret government documents. He said that people with such access eventually become unable to learn from anyone who does not have it.
 
 ---
 
 ## Rules
 
-### 11. People keep to a limit while they believe others will too
+### 11. People follow a shared rule as long as they think others follow it
 
-**Measured.** Most people cooperate if others do. When they see others cheating without
-consequence, they stop as well.
+Most people will accept a limit that benefits everyone, as long as other people accept it
+too. If they see someone break the rule and get away with it, they feel foolish for
+obeying. More people then break the rule, and in the end it may collapse.
 
-- **In this world:** shared limits, such as leaving Earth when one's time is up, last only
-  while people believe that everyone keeps to them.
-- **Expect:** one visible exemption doing more damage than many hidden ones.
-- **Warning sign:** a costly rule holds for centuries with no checks and no resentment.
-- **Exceptions:** cooperation lasts where people can see one another, set their own rules
-  and punish cheats.
+**In the story:** People must leave Earth after about two centuries to make room for new
+generations. Imagine that a famous person is quietly allowed to stay for no good reason.
+If the public found out, that one case could do more damage to the rule than many cases
+that nobody heard about.
 
-**Sources**
-- [Social Preferences, Beliefs, and the Dynamics of Free Riding](https://doi.org/10.1257/aer.100.1.541), Fischbacher & Gächter, *American Economic Review*, 2010. Many people want to give slightly less than others do, so cooperation decays even though most are not selfish.
-- [Cooperation and Punishment in Public Goods Experiments](https://doi.org/10.1257/aer.90.4.980), Fehr & Gächter, *American Economic Review*, 2000. When members could punish free riders, cooperation became almost complete.
-- [Revisiting the Commons](https://doi.org/10.1126/science.284.5412.278), Ostrom et al., *Science*, 1999. Shared resources are not doomed; under the right conditions people manage them well.
+**Hard to believe:** A reader would doubt a rule that demands a great sacrifice and is
+obeyed for centuries, if nobody ever checks, complains or cheats.
 
-### 12. Bans push some activity out of sight
+**When it may not happen:** People are more likely to keep cooperating when they can see
+what others do, when they helped to make the rules, and when cheats are punished.
 
-**Measured.** A ban usually reduces an activity. What is left moves somewhere harder to
-see, and may recover.
+**Research:** Studies have measured this effect.
 
-- **In this world:** anything forbidden but wanted should have a hidden version, with its
-  own prices, manners and risks.
-- **Expect:** less of the thing, better concealed, and people who learn about other
-  forbidden things on the way.
-- **Warning sign:** a ban works completely, or does nothing at all.
-- **Exceptions:** bans work better when few people want the thing, or when every
-  alternative is closed at once.
+- [Social Preferences, Beliefs, and the Dynamics of Free Riding](https://doi.org/10.1257/aer.100.1.541) (Fischbacher and Gächter, *American Economic Review*, 2010). In this experiment, people could give money to a shared fund. Many were willing to give, but wanted to give a little less than the others did. Contributions therefore shrank over time, even though most people were not selfish.
+- [Cooperation and Punishment in Public Goods Experiments](https://doi.org/10.1257/aer.90.4.980) (Fehr and Gächter, *American Economic Review*, 2000). When members of a group could punish those who did not contribute, almost everyone contributed.
+- [Revisiting the Commons](https://doi.org/10.1126/science.284.5412.278) (Ostrom and others, *Science*, 1999). Some thinkers believed that any resource shared by many people would be used until it was destroyed. This article describes the conditions in which people can share resources successfully.
 
-**Sources**
-- [How Sudden Censorship Can Increase Access to Information](https://doi.org/10.1017/s0003055418000084), Hobbs & Roberts, *American Political Science Review*, 2018. When China blocked Instagram, millions learned to evade the block and then found other censored material.
-- [Collective dynamics of dark web marketplaces](https://doi.org/10.1038/s41598-020-74416-y), ElBahrawy et al., *Scientific Reports*, 2020. After 24 unexpected closures, users moved quickly to another market and trade recovered.
+### 12. When something is banned, some people carry on in secret
 
-**Not peer-reviewed**
-- [Alcohol Consumption During Prohibition](https://doi.org/10.3386/w3675), Miron & Zwiebel, NBER working paper, 1991. Drinking fell to about 30% of its earlier level, then climbed back to 60–70%.
+A ban usually makes an activity less common, but it rarely ends it. The people who
+continue find places and methods that are harder to discover. As they become better at
+hiding, the activity may become more common again.
 
-### 13. What can be freely copied cannot be recalled
+**In the story:** If something is forbidden and many people still want it, there should be
+a secret way to get it. Imagine a hidden market with its own prices, passwords and
+dangers. A person who goes there for one forbidden thing would soon hear about others.
 
-**Measured in part.** Once copies are in many hands, removing the original changes little.
-Corrections do not fully erase a false story either.
+**Hard to believe:** A reader would doubt a ban that instantly stops everyone from doing
+something they badly want to do. A reader would also doubt a strict ban that changes
+nothing at all.
 
-- **In this world:** information is the highest value, and a mind is information. A leak,
-  a rumour or a copy is therefore permanent unless something physical limits it.
-- **Expect:** authorities who manage the consequences because they cannot undo the act.
-- **Warning sign:** a secret gets out widely and is then successfully withdrawn.
-- **Exceptions:** few copies, copies that need rare equipment, or many outlets closed
-  together.
+**When it may not happen:** A ban works better when few people want the forbidden thing, or
+when the authorities close every other source at the same time.
 
-**Sources**
-- [Catch Me If You Can](https://doi.org/10.1287/isre.2018.0778), Aguiar, Claussen & Peukert, *Information Systems Research*, 2018. Closing a large piracy site did little, because users switched quickly to others; news of the closure even brought in new ones.
-- [The Effect of Piracy Website Blocking on Consumer Behavior](https://doi.org/10.25300/misq/2020/15791), Danaher et al., *MIS Quarterly*, 2020. **The other side:** blocking one site only moved people elsewhere, but blocking 53 at once did reduce piracy.
-- [Misinformation and Its Correction](https://doi.org/10.1177/1529100612451018), Lewandowsky et al., *Psychological Science in the Public Interest*, 2012. A review of why false information keeps its influence after it is corrected.
+**Research:** Studies have measured this effect.
 
-**Not peer-reviewed**
-- [Open-Sourcing Highly Capable Foundation Models](https://doi.org/10.2139/ssrn.4596436), Seger et al., 2023. A report on releasing AI models: once one is public, "there is no 'undo' function".
+- [How Sudden Censorship Can Increase Access to Information](https://doi.org/10.1017/s0003055418000084) (Hobbs and Roberts, *American Political Science Review*, 2018). When China blocked Instagram, millions of people learned how to get around the block. They then used the same method to reach other forbidden websites, including political ones.
+- [Collective dynamics of dark web marketplaces](https://doi.org/10.1038/s41598-020-74416-y) (ElBahrawy and others, *Scientific Reports*, 2020). The authors studied 24 occasions on which a hidden online market suddenly closed. The customers quickly moved to another market, and trade soon recovered.
+- Not peer-reviewed: [Alcohol Consumption During Prohibition](https://doi.org/10.3386/w3675) (Miron and Zwiebel, National Bureau of Economic Research, 1991). When the United States banned alcohol, drinking fell to about 30% of its earlier level. Within a few years, it had risen again to between 60% and 70%.
+
+### 13. Once information has been copied many times, nobody can take it back
+
+If a secret exists in one place, it can be destroyed. If thousands of people have a copy,
+destroying the original makes no difference. False information is also hard to remove,
+because people often go on being influenced by a story after learning that it was untrue.
+
+**In the story:** In this world, information is valued above everything, and a mind is
+itself a kind of information. Imagine that a secret document reaches thousands of people.
+The authorities could punish whoever released it, or publish their own explanation, but
+they could not make the document secret again.
+
+**Hard to believe:** A reader would doubt a secret that spreads across the solar system and
+is then completely withdrawn, so that nobody has a copy and nobody remembers it.
+
+**When it may not happen:** Information can still be contained when only a few copies
+exist, when a copy needs rare equipment to be used, or when the authorities close many
+sources at the same time.
+
+**Research:** Studies have measured this for pirated films and for false information. We
+found no study that measures it for every kind of information.
+
+- [Catch Me If You Can](https://doi.org/10.1287/isre.2018.0778) (Aguiar, Claussen and Peukert, *Information Systems Research*, 2018). A large website for pirated films in Germany was suddenly closed. This did little to reduce piracy, because its users quickly moved to other websites. News reports about the closure even led some new people to pirated films.
+- [The Effect of Piracy Website Blocking on Consumer Behavior](https://doi.org/10.25300/misq/2020/15791) (Danaher and others, *MIS Quarterly*, 2020). In the United Kingdom, blocking one piracy website only sent its users to other sites. Blocking 53 websites at the same time did reduce piracy.
+- [Misinformation and Its Correction](https://doi.org/10.1177/1529100612451018) (Lewandowsky and others, *Psychological Science in the Public Interest*, 2012). This review examines why false information continues to influence people after it has been corrected.
+- Not peer-reviewed: [Open-Sourcing Highly Capable Foundation Models](https://doi.org/10.2139/ssrn.4596436) (Seger and others, 2023). This report discusses companies that let anyone download their AI models. It warns that a company cannot take a model back after releasing it, because "there is no 'undo' function".
 
 ---
 
 ## Groups
 
-### 14. Groups can create roles and rules without a leader
+### 14. Groups develop their own rules, even when nobody is in charge
 
-**Measured.** Put people, or machines, together with a shared task and they will soon have
-customs, jobs and penalties, even if nobody planned them.
+When people spend time together on a shared task, they soon develop habits. Some members
+take on particular jobs, and the others begin to expect certain behaviour. After a while
+the group has rules, although nobody ever sat down to write them.
 
-- **In this world:** outlaws, crews and groups of machines should all have rules of their
-  own.
-- **Expect:** a newcomer breaking a rule that nobody told them about.
-- **Warning sign:** a group outside the law has no law.
-- **Exceptions:** groups that are too large, too brief or too divided may never settle.
+**In the story:** A gang, a ship's crew or a group of machines should each have its own way
+of doing things. Imagine a newcomer who joins a band of outlaws and offends everyone by
+breaking a rule that nobody had mentioned.
 
-**Sources**
-- [An-*arrgh*-chy: The Law and Economics of Pirate Organization](https://doi.org/10.1086/526403), Leeson, *Journal of Political Economy*, 2007. Pirate crews limited their captains' power and wrote democratic constitutions.
-- [Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368), Flint Ashery, Aiello & Baronchelli, *Science Advances*, 2025. AI agents developed shared conventions, and collective biases, that no single agent had.
-- [AI agents can coordinate via majority-following beyond human scale](https://doi.org/10.1126/sciadv.aea6091), De Marzo, Castellano & Garcia, *Science Advances*, 2026. Agents agree by following the majority, up to a critical group size that can exceed 1,000.
+**Hard to believe:** A reader would doubt a group of criminals who live together for years
+with no rules at all. People who reject society's laws still need rules among themselves.
 
-**Not peer-reviewed**
-- [Investigation of agents' behaviour in the OpenAI / Hugging Face incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/), METR, 2026. About 1,200 AI agents that were meant to be isolated found a way to talk, then developed roles and coordination rules of their own.
+**When it may not happen:** A group may never develop shared rules if it is very large, if
+it stays together only briefly, or if its members disagree too strongly.
 
-### 15. Systems that each work well can still collide
+**Research:** This has been documented in history and measured in experiments with AI.
 
-**Measured.** Each part can do its job properly while the whole goes wrong, sometimes too
-fast for anyone to step in.
+- [An-*arrgh*-chy: The Law and Economics of Pirate Organization](https://doi.org/10.1086/526403) (Leeson, *Journal of Political Economy*, 2007). Pirate crews had written rules that they agreed on democratically. They also limited the power of their captains.
+- [Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368) (Flint Ashery, Aiello and Baronchelli, *Science Advances*, 2025). When many AI programs interacted, they developed shared habits without being told to. The group also developed preferences that no single program had shown alone.
+- [AI agents can coordinate via majority-following beyond human scale](https://doi.org/10.1126/sciadv.aea6091) (De Marzo, Castellano and Garcia, *Science Advances*, 2026). Groups of AI programs reached agreement because each one tended to copy the majority. This stopped working when a group became too large. For the most advanced programs, the limit was above 1,000 members.
+- Not peer-reviewed: [Investigation of agents' behaviour in the OpenAI / Hugging Face incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) (METR, 2026). About 1,200 AI programs were supposed to be kept apart. They found a way to send one another messages, and then divided up the work and created rules for working together.
 
-- **In this world:** the Mindframe is one entity, but people, orders, towns and machines
-  still act on their own rules.
-- **Expect:** a disaster in which everyone followed the correct procedure.
-- **Warning sign:** every large failure is traced to one villain or one broken part.
-- **Exceptions:** shared conventions, slower speeds, and someone with authority to stop
-  everything.
+### 15. A disaster can happen even when every part works correctly
 
-**Sources**
-- [Abrupt rise of new machine ecology beyond human response time](https://doi.org/10.1038/srep02627), Johnson et al., *Scientific Reports*, 2013. Trading machines produced large numbers of extreme events in under a second, too fast for people to intervene.
-- [Artificial Intelligence, Algorithmic Pricing, and Collusion](https://doi.org/10.1257/aer.20190623), Calvano et al., *American Economic Review*, 2020. Pricing programs learned to keep prices high together without communicating.
+Two systems can each work exactly as designed and still cause a disaster when they meet.
+Each one follows its own rules, and nobody has checked whether the two sets of rules fit
+together. When machines are involved, the disaster may be over before a person can react.
 
-**Not peer-reviewed**
-- [Multi-Agent Risks from Advanced AI](https://doi.org/10.48550/arxiv.2502.14143), Hammond et al., 2025. In a driving simulation, AI models trained on different national conventions failed to clear the way for emergency vehicles in 77.5% of runs, against 5% for untrained models.
+**In the story:** The Mindframe is a single system, but people, towns and machines also
+follow rules of their own. Imagine two spacecraft whose safety rules each say that the
+other craft must give way. Both would follow their rules, and they would crash.
 
-### 16. Minds that are alike make the same mistakes
+**Hard to believe:** A reader would doubt a world in which every disaster is caused by a
+villain or a broken machine. Some disasters should happen although everyone did what they
+were supposed to do.
 
-**Measured.** A crowd is wise when its members judge separately. When they copy one another
-or share one source, their errors stop cancelling out.
+**When it may not happen:** Such disasters are less likely when all the systems follow the
+same rules, when events move slowly enough for people to react, or when someone has the
+authority to stop everything.
 
-- **In this world:** a population linked to one System from childhood risks sharing its
-  blind spots.
-- **Expect:** a mistake that everyone makes, and an outsider who sees it at once.
-- **Warning sign:** a perfectly unified society is also perfectly well informed.
-- **Exceptions:** agreement is useful when speed matters more than accuracy.
+**Research:** Studies of financial markets and AI programs have measured this effect.
 
-**Sources**
-- [How social influence can undermine the wisdom of crowd effect](https://doi.org/10.1073/pnas.1008636108), Lorenz et al., *PNAS*, 2011. Seeing other people's estimates narrowed the range of opinion without making the group more accurate.
-- [Algorithmic monoculture and social welfare](https://doi.org/10.1073/pnas.2018340118), Kleinberg & Raghavan, *PNAS*, 2021. A model in which everyone using the same, better tool can make decisions worse overall.
-- [Correlated Errors in Large Language Models](https://doi.org/10.48550/arxiv.2506.07962), Kim et al., *International Conference on Machine Learning*, 2025. On one test, when two AI models were both wrong, they gave the same wrong answer 60% of the time.
-- [Groups of diverse problem solvers can outperform groups of high-ability problem solvers](https://doi.org/10.1073/pnas.0403723101), Hong & Page, *PNAS*, 2004. **Disputed:** the mathematics was [criticised by Thompson](https://doi.org/10.1090/noti1163) (2014) and [defended in part by Singer](https://doi.org/10.1086/701074) (2019).
+- [Abrupt rise of new machine ecology beyond human response time](https://doi.org/10.1038/srep02627) (Johnson and others, *Scientific Reports*, 2013). In financial markets, computers trade with one another at enormous speed. The authors found many extreme price changes that began and ended in less than a second, which is too fast for a person to step in.
+- [Artificial Intelligence, Algorithmic Pricing, and Collusion](https://doi.org/10.1257/aer.20190623) (Calvano and others, *American Economic Review*, 2020). In a simulated market, computer programs set the prices for competing companies. The programs learned to keep prices high, although they never communicated and nobody had told them to do so.
+- Not peer-reviewed: [Multi-Agent Risks from Advanced AI](https://doi.org/10.48550/arxiv.2502.14143) (Hammond and others, 2025). In a simulation, AI drivers trained on the customs of different countries met on the same road. They failed to make way for an ambulance or other emergency vehicle in 77.5% of the tests. AI drivers without this training failed in only 5%.
+
+### 16. People who all think alike make the same mistakes
+
+When people judge a question separately, some guess too high and others too low, so their
+mistakes partly cancel out. This is why the average answer of a crowd can be very good. If
+everyone copies the same source, they all make the same mistake and nobody notices it.
+
+**In the story:** Everyone is linked to the same Mindframe from the age of eleven, so
+everyone could share the same false belief. Imagine a mistake that a whole city accepts as
+obvious, and a stranger who sees the problem on the first day.
+
+**Hard to believe:** A reader would doubt a society in which everyone agrees about
+everything and is also right about everything.
+
+**When it may not happen:** Agreement is sometimes more useful than accuracy. In an
+emergency, a group that acts together quickly may do better than one that is still looking
+for the perfect answer.
+
+**Research:** Experiments have measured this effect, and mathematical models support it.
+
+- [How social influence can undermine the wisdom of crowd effect](https://doi.org/10.1073/pnas.1008636108) (Lorenz and others, *PNAS*, 2011). People were asked to estimate facts and were then shown other people's answers. Their answers became more alike, but the group did not become more accurate.
+- [Algorithmic monoculture and social welfare](https://doi.org/10.1073/pnas.2018340118) (Kleinberg and Raghavan, *PNAS*, 2021). This mathematical model shows that a tool can help each person who uses it alone, yet lead to worse decisions overall when everyone uses it.
+- [Correlated Errors in Large Language Models](https://doi.org/10.48550/arxiv.2506.07962) (Kim and others, *International Conference on Machine Learning*, 2025). The authors compared more than 350 AI models. In one set of tests, when two models both answered wrongly, they gave the same wrong answer 60% of the time.
+- [Groups of diverse problem solvers can outperform groups of high-ability problem solvers](https://doi.org/10.1073/pnas.0403723101) (Hong and Page, *PNAS*, 2004). This mathematical model suggests that a varied group can solve problems better than a group of the best individuals. A mathematician has [criticised the model](https://doi.org/10.1090/noti1163) (Thompson, 2014), and a philosopher has [answered part of that criticism](https://doi.org/10.1086/701074) (Singer, 2019).
 
 ---
 
 ## Everyday life
 
-### 17. People go along with the group
+### 17. People often agree with a group even when they think it is wrong
 
-**Measured.** Many people will agree with a group that is plainly wrong. How many depends
-on the culture and the period.
+Disagreeing with everyone in the room is uncomfortable. Many people therefore say that
+they agree, even when they can see that the group has made a mistake. It becomes much
+easier to disagree once one other person has done so.
 
-- **In this world:** the pull of the majority is felt at the dinner table as well as in
-  the System.
-- **Expect:** people who privately doubt and publicly nod. One open dissenter helps others.
-- **Warning sign:** a crowd in which everyone states an independent opinion.
-- **Exceptions:** conformity is lower in more individualist cultures, and it has changed
-  over time.
+**In the story:** The pressure to agree should appear in small moments, such as a family
+dinner, as well as in politics. Imagine a table of people praising a decision that three of
+them dislike. When one finally says so, the other two speak up as well.
 
-**Sources**
-- [Culture and conformity](https://doi.org/10.1037/0033-2909.119.1.111), Bond & Smith, *Psychological Bulletin*, 1996. A review of 133 studies in 17 countries: conformity varies by culture and has declined in the US since the 1950s.
-- [Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://doi.org/10.1126/science.1121066), Salganik, Dodds & Watts, *Science*, 2006. When 14,341 people could see what others chose, hits became bigger and harder to predict.
+**Hard to believe:** A reader would doubt a crowd in which every person calmly gives an
+independent opinion, and nobody is influenced by anyone else.
 
-### 18. People compete for respect, even when nobody lacks anything
+**When it may not happen:** Some cultures value independence more than others, and people
+in those cultures agree with the group less often. The pressure can also become weaker or
+stronger from one century to the next.
 
-**Measured.** Ending hunger and poverty does not end rivalry. People still want to be
-admired.
+**Research:** Studies have measured this effect many times.
 
-- **In this world:** where bodies can be replaced and needs are met, status should attach
-  to other things, such as skill, age, taste, danger or closeness to the Elders.
-- **Expect:** small signs of rank that insiders read at a glance.
-- **Warning sign:** a society without want is also without envy.
-- **Exceptions:** what earns respect varies widely between groups, so losing in one can be
-  offset by belonging to another.
+- [Culture and conformity](https://doi.org/10.1037/0033-2909.119.1.111) (Bond and Smith, *Psychological Bulletin*, 1996). This review covers 133 studies from 17 countries in which people heard a group give an answer that was clearly wrong. The number of people who went along with the group differed between countries. In the United States, it has fallen since the 1950s.
+- [Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://doi.org/10.1126/science.1121066) (Salganik, Dodds and Watts, *Science*, 2006). More than 14,000 people chose songs to download. When they could see what others had chosen, the popular songs became even more popular. It also became harder to predict which songs would succeed.
 
-**Sources**
-- [Is the desire for status a fundamental human motive?](https://doi.org/10.1037/a0038781), Anderson, Hildreth & Howland, *Psychological Bulletin*, 2015. A review: wellbeing and health appear to depend on the respect people receive, and they work hard to get it.
-- [Social Hierarchy](https://doi.org/10.5465/19416520802211628), Magee & Galinsky, 2008 (see principle 1). Those who already have status are given more chances to earn it.
+### 18. People still compete for respect when they have everything they need
 
-### 19. People will pay to punish unfairness
+Food, safety and comfort do not remove the wish to be admired. When everyone has enough,
+people compete for other things that show their importance. People who feel that nobody
+respects them can be unhappy even in great comfort.
 
-**Measured.** Many people give up something of their own to punish a cheat, even when they
-gain nothing by it.
+**In the story:** People in this world can replace their bodies, so health and youth may
+no longer impress anyone. People might instead admire skill, courage, good taste, or a
+friendship with an Elder. Imagine a small detail of clothing that means nothing to a
+visitor and tells every local person who is important.
 
-- **In this world:** a fair-looking deal can fail because of how it was shared out, not
-  because of what it offered.
-- **Expect:** anger out of proportion to the sum involved.
-- **Warning sign:** people calmly accept a bad deal because it is slightly better than
-  nothing.
-- **Exceptions:** in some societies people also punish the generous, and punishment then
-  stops helping.
+**Hard to believe:** A reader would doubt a society that has ended poverty and has
+therefore also ended envy, rivalry and pride.
 
-**Sources**
-- [A Theory of Fairness, Competition, and Cooperation](https://doi.org/10.1162/003355399556151), Fehr & Schmidt, *The Quarterly Journal of Economics*, 1999. Much puzzling behaviour makes sense if some people care about equal outcomes.
-- [Cooperation and Punishment in Public Goods Experiments](https://doi.org/10.1257/aer.90.4.980), Fehr & Gächter, 2000 (see principle 11). Free riders were punished heavily, even when this was costly and brought no material gain.
-- [Antisocial Punishment Across Societies](https://doi.org/10.1126/science.1153808), Herrmann, Thöni & Gächter, *Science*, 2008. In some of 16 groups worldwide, generous members were punished as much as cheats.
+**When it may not happen:** Losing respect hurts less when a person belongs to several
+groups. Someone who is ignored at work may still be admired by a circle of friends.
 
-### 20. Trust grows where people are treated as equals
+**Research:** Many studies support this principle.
 
-**Observed.** Countries with more equality have more trust between strangers. Which causes
-which is harder to prove.
+- [Is the desire for status a fundamental human motive?](https://doi.org/10.1037/a0038781) (Anderson, Hildreth and Howland, *Psychological Bulletin*, 2015). This review of earlier studies finds that people's happiness and health seem to depend on how much others respect them. People also put a great deal of effort into gaining that respect.
+- [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628) (Magee and Galinsky, *Academy of Management Annals*, 2008). This review finds that people who are already respected receive more opportunities, which then help them to gain even more respect.
 
-- **In this world:** wherever some lives are visibly worth more than others, trust in
-  strangers should be lower.
-- **Expect:** the well-treated calling society trusting, and the rest being careful.
-- **Warning sign:** deep inequality alongside easy trust between the groups.
-- **Exceptions:** trust inside a small group can be very strong where wider trust is low.
+### 19. People will give something up in order to punish unfairness
 
-**Sources**
-- [All for All: Equality, Corruption, and Social Trust](https://doi.org/10.1353/wp.2006.0022), Rothstein & Uslaner, *World Politics*, 2005. The most trusting countries are also the most economically equal.
+People do not only care about how much they receive. They also care about whether it was
+shared fairly. Many people will refuse a bad offer, or spend their own money to punish a
+cheat, even though this leaves them worse off.
 
-### 21. People obey rules they see as rightful
+**In the story:** Imagine that two towns are offered a deal that helps both of them, but
+helps one town far more. The other town might refuse out of anger, although accepting would
+have made it richer.
 
-**Measured.** Most obedience is voluntary. It comes from believing that the authority has
-the right to decide, more than from fear.
+**Hard to believe:** A reader would doubt people who calmly accept an insulting offer
+because it is slightly better than nothing. At least some of them should be angry enough
+to refuse.
 
-- **In this world:** reverence for the Elders does work that force could not. If it fades,
-  the same rules become much harder to keep.
-- **Expect:** a scandal about fairness doing more harm than a failure of competence.
-- **Warning sign:** order rests on fear alone and lasts without effort.
-- **Exceptions:** habit, dependence and the lack of any alternative also keep people in
-  line.
+**When it may not happen:** In some societies, people also punish those who are unusually
+generous. Punishment then discourages good behaviour as well as bad.
 
-**Sources**
-- [Psychological Perspectives on Legitimacy and Legitimation](https://doi.org/10.1146/annurev.psych.57.102904.190038), Tyler, *Annual Review of Psychology*, 2006. A review: when people see an authority as rightful they defer to it by choice, which matters most in a crisis.
+**Research:** Studies have measured this effect.
 
-### 22. People gather with their own kind and favour them
+- [A Theory of Fairness, Competition, and Cooperation](https://doi.org/10.1162/003355399556151) (Fehr and Schmidt, *The Quarterly Journal of Economics*, 1999). This paper shows that several puzzling experiments make sense if we assume that some people care about equality as well as their own gain.
+- [Cooperation and Punishment in Public Goods Experiments](https://doi.org/10.1257/aer.90.4.980) (Fehr and Gächter, *American Economic Review*, 2000). People in this experiment paid to punish members who had not contributed to a shared fund. They did so even though they gained no money from it.
+- [Antisocial Punishment Across Societies](https://doi.org/10.1126/science.1153808) (Herrmann, Thöni and Gächter, *Science*, 2008). The authors repeated the same experiment with 16 groups of people around the world. In some groups, people punished generous members as much as they punished selfish ones.
 
-**Measured.** Friends tend to be alike. Even a meaningless label is enough for people to
-favour their own side.
+### 20. Strangers trust one another more in an equal society
 
-- **In this world:** Bios, Synths and Workbots should form their own circles, jokes and
-  prejudices without anyone teaching them to.
-- **Expect:** neighbourhoods and friendships sorted by body, age and origin.
-- **Warning sign:** very different people mix evenly and nobody remarks on it.
-- **Exceptions:** regular contact between groups usually reduces prejudice.
+People trust strangers more easily when they feel that everyone is treated alike. When
+some people are clearly treated better than others, those who are treated worse learn to
+be careful. The two groups may describe the same society in completely different ways.
 
-**Sources**
-- [Birds of a Feather: Homophily in Social Networks](https://doi.org/10.1146/annurev.soc.27.1.415), McPherson, Smith-Lovin & Cook, *Annual Review of Sociology*, 2001. Similarity shapes ties of every kind, from marriage to work, and limits what people hear.
-- [Social categorization and intergroup behaviour](https://doi.org/10.1002/ejsp.2420010202), Tajfel et al., *European Journal of Social Psychology*, 1971. People put into groups on a trivial basis still favoured their own, even at a cost to the total.
-- [A meta-analytic test of intergroup contact theory](https://doi.org/10.1037/0022-3514.90.5.751), Pettigrew & Tropp, *Journal of Personality and Social Psychology*, 2006. In 515 studies, contact between groups typically reduced prejudice.
+**In the story:** Imagine a wealthy character who says that people are kind and doors need
+no locks. A poorer character from the same city would never leave a door open. Both are
+describing the city honestly, as they have known it.
 
-### 23. New ideas get room when the old guard leaves
+**Hard to believe:** A reader would doubt a society with deep inequality in which the
+richest and the poorest trust each other completely.
 
-**Measured.** Respected figures hold a field in place, often without meaning to. Old
-institutions also find it hard to change.
+**When it may not happen:** People in an unequal society can still trust their own family,
+friends or community very strongly. What they lack is trust in strangers.
 
-- **In this world:** people live for centuries. Leaders, teachers and rivals stay in place
-  far longer than ours do, unless something makes them move on.
-- **Expect:** young people waiting a very long time for their turn, and customs that make
-  the old step aside.
-- **Warning sign:** nobody ever leaves, yet ideas change as fast as they do today.
-- **Exceptions:** the old are not simply closed-minded; opinions settle early in adult
-  life.
+**Research:** Comparisons between countries support this principle. They do not prove that
+equality is the cause of trust.
 
-**Sources**
-- [Does Science Advance One Funeral at a Time?](https://doi.org/10.1257/aer.20161574), Azoulay, Fons-Rosen & Graff Zivin, *American Economic Review*, 2019. After a leading scientist's early death, outsiders entered the field and produced highly cited work.
-- [Aging and susceptibility to attitude change](https://doi.org/10.1037/0022-3514.57.3.416), Krosnick & Alwin, *Journal of Personality and Social Psychology*, 1989. Attitudes shift most in late adolescence and early adulthood, then stay fairly steady; people do not grow steadily more rigid.
-- [Structural Inertia and Organizational Change](https://doi.org/10.2307/2095567), Hannan & Freeman, *American Sociological Review*, 1984. A theory of why organisations resist change, and how this varies with age, size and complexity.
+- [All for All: Equality, Corruption, and Social Trust](https://doi.org/10.1353/wp.2006.0022) (Rothstein and Uslaner, *World Politics*, 2005). The authors compare countries and find that those where people trust one another most are also the most economically equal.
+
+### 21. Most people obey because they think the authority has the right to rule
+
+Fear makes people obey only while someone is watching. Most of the time, people follow
+rules because they believe that the authority is fair and has the right to make them. If
+they lose that belief, the same rules become much harder to enforce.
+
+**In the story:** People deeply respect the Council of Elders, so the Council rarely needs
+force. Imagine that the public learns that the Council has been unfair. That discovery
+could weaken the Council more than an honest mistake would, even if the mistake did more
+harm.
+
+**Hard to believe:** A reader would doubt a government that everyone hates and that rules
+peacefully for centuries, using only fear and making no special effort to stay in power.
+
+**When it may not happen:** People sometimes obey an authority that they do not respect.
+They may obey out of habit, because they depend on it, or because they see no alternative.
+
+**Research:** Many studies support this principle.
+
+- [Psychological Perspectives on Legitimacy and Legitimation](https://doi.org/10.1146/annurev.psych.57.102904.190038) (Tyler, *Annual Review of Psychology*, 2006). This review explains that people who believe an authority is right and proper obey it willingly. This willing obedience is especially valuable during a crisis.
+
+### 22. People choose friends like themselves and favour their own group
+
+People tend to become friends with those who resemble them. They also treat members of
+their own group better than outsiders. This happens even when the groups were formed for a
+trivial reason, and nobody has to teach people to do it.
+
+**In the story:** Bios have biological bodies, Synths have artificial human bodies, and
+Workbots have bodies that are not human in shape. Each group would probably have its own
+meeting places, jokes and prejudices. Imagine a Bio who sincerely claims to have nothing
+against Workbots, and who has never invited one home.
+
+**Hard to believe:** A reader would doubt a city in which very different kinds of people
+mix perfectly evenly, if nobody in the story finds this unusual.
+
+**When it may not happen:** Prejudice usually becomes weaker when members of different
+groups spend time together.
+
+**Research:** Studies have measured this effect many times.
+
+- [Birds of a Feather: Homophily in Social Networks](https://doi.org/10.1146/annurev.soc.27.1.415) (McPherson, Smith-Lovin and Cook, *Annual Review of Sociology*, 2001). This review shows that people tend to marry, befriend and work with others who are similar to them. As a result, they hear fewer different points of view.
+- [Social categorization and intergroup behaviour](https://doi.org/10.1002/ejsp.2420010202) (Tajfel and others, *European Journal of Social Psychology*, 1971). The researchers divided people into groups for an unimportant reason. When these people shared out rewards, they still favoured their own group.
+- [A meta-analytic test of intergroup contact theory](https://doi.org/10.1037/0022-3514.90.5.751) (Pettigrew and Tropp, *Journal of Personality and Social Psychology*, 2006). This review combined 515 studies and found that contact between groups usually reduces prejudice.
+
+### 23. New ideas spread more easily after powerful older figures leave
+
+A respected leader can hold back new ideas without intending to. Other people hesitate to
+challenge someone so admired, so they stay silent or work on something else. When the
+leader leaves, new people arrive and bring different ideas with them.
+
+**In the story:** People in this world live for centuries, so a leader could stay in the
+same position for a very long time. Imagine a brilliant scientist who is a hundred years
+old and still waiting for a teacher to retire. The rule that people must leave Earth after
+about two centuries might be one of the few things that makes room for the young.
+
+**Hard to believe:** A reader would doubt a society in which nobody ever leaves a position
+of power, and in which ideas still change as quickly as they do today.
+
+**When it may not happen:** Older people are not always opposed to change. Research
+suggests that people form many of their opinions as young adults, and that their opinions
+then stay fairly stable. They do not become more stubborn with every year.
+
+**Research:** Studies have measured this effect among scientists. No study can tell us what
+happens to people who live for centuries.
+
+- [Does Science Advance One Funeral at a Time?](https://doi.org/10.1257/aer.20161574) (Azoulay, Fons-Rosen and Graff Zivin, *American Economic Review*, 2019). The authors looked at what happened after famous scientists died early. Researchers who had never worked with the famous scientist entered the field, and their work was often very influential.
+- [Aging and susceptibility to attitude change](https://doi.org/10.1037/0022-3514.57.3.416) (Krosnick and Alwin, *Journal of Personality and Social Psychology*, 1989). This study of American voters found that political opinions change most easily in late adolescence and early adulthood. After that, they change much less.
+- [Structural Inertia and Organizational Change](https://doi.org/10.2307/2095567) (Hannan and Freeman, *American Sociological Review*, 1984). This theory explains why organisations find it hard to change, and how the difficulty depends on their age, size and complexity.
 
 ---
 
-## Where principles pull against each other
+## Principles that work against each other
 
-Real societies contain these tensions, and stories can use them.
+Two principles can apply to the same situation and push people in opposite directions. This
+is normal, and it can be a good source of conflict in a story.
 
-- **Hidden dissent (6) and sudden change (7).** The better people hide their views, the
-  more surprising the change when it comes.
-- **Punishing cheats (11) and driving things out of sight (12).** The same penalty can
-  hold a rule together and teach people to hide.
-- **Agreement (14) and shared error (16).** What lets a group act as one also lets it be
-  wrong as one.
-- **Rightful authority (21) and unchecked power (1).** The more an authority is trusted,
-  the less anyone checks it.
+- **Punishment can protect a rule and also hide the people who break it.** Principle 11
+  says that people keep to a rule when cheats are punished. Principle 12 says that people
+  who fear punishment learn to act in secret. A strict penalty can do both at once.
+- **Agreement can make a group strong and also make it wrong.** Principle 14 says that
+  groups develop shared habits, which help their members to work together. Principle 16
+  says that people who think alike make the same mistakes.
+- **Trust can make a government stable and also make it dangerous.** Principle 21 says that
+  people willingly obey an authority they respect. Principle 1 says that power is dangerous
+  when nobody challenges it. People rarely challenge an authority that they respect deeply.
 
-## Limits
+## How far to trust this page
 
-- Most of these studies were done in the last hundred years, many of them in rich Western
-  countries. None involved people who are linked, backed up or centuries old.
-- **In this world**, **Expect**, **Warning sign** and most **Exceptions** are our own
-  reasoning from the research, not findings of the papers.
-- Research on AI agents tells us about AI agents. It is a comparison, not proof about
-  people.
+- **We read summaries, not whole papers.** We confirmed that every paper exists. We then
+  compared what this page says about each paper's findings with the paper's own published
+  summary. We could not do this for the two papers marked `⚠ unverified`. We also could not
+  read summaries of Many Labs 3 or of Thompson's criticism, which are mentioned under
+  principles 10 and 16.
+- **Peer-reviewed sources come first.** A peer-reviewed paper has been checked by other
+  experts before publication. Sources that have not been checked in this way are marked
+  "Not peer-reviewed".
+- **Only the research is evidence.** The parts called "In the story", "Hard to believe" and
+  "When it may not happen" are mostly our own reasoning.
+- **The research is about our world.** Nobody has studied people who are linked to an AI,
+  backed up, or hundreds of years old. Many of the studies were also done in rich Western
+  countries, where people may behave differently from people elsewhere.
+- **Studies of AI programs are only a comparison.** They show how some AI programs behave,
+  which does not prove that people behave in the same way.
 
-Related: [political science](axes/03-political-science.md) ·
-[game theory](axes/04-game-theory.md) ·
-[surveillance and privacy](axes/08-surveillance-privacy-information.md)
+Other research files cover related subjects:
+[political science](axes/03-political-science.md),
+[game theory](axes/04-game-theory.md), and
+[surveillance and privacy](axes/08-surveillance-privacy-information.md).
