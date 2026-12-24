@@ -65,7 +65,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 **Information**
 
 8. [When people are rewarded for a score, the score stops being honest](#8-when-people-are-rewarded-for-a-score-the-score-stops-being-honest)
-9. [People change their behaviour when they know they are being watched](#9-people-change-their-behaviour-when-they-know-they-are-being-watched)
+9. [People who are always watched may become careful, or may stop caring](#9-people-who-are-always-watched-may-become-careful-or-may-stop-caring)
 10. [People who share a secret can lose touch with everyone else](#10-people-who-share-a-secret-can-lose-touch-with-everyone-else)
 
 **Rules**
@@ -312,28 +312,48 @@ or when nobody gains or loses anything because of it.
 - Not peer-reviewed: [Categorizing Variants of Goodhart's Law](https://doi.org/10.48550/arxiv.1803.04585) (Manheim and Garrabrant, 2018). This paper describes several different ways in which a useful measurement can become misleading.
 - Not peer-reviewed: [What failure looks like](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like) (Alignment Forum). This essay imagines a society run by AI that slowly begins to pursue what is easy to measure instead of what people really want.
 
-### 9. People change their behaviour when they know they are being watched
+### 9. People who are always watched may become careful, or may stop caring
 
-People who know that they are being watched become more careful. They avoid certain
-subjects even when no rule forbids them and nobody has been punished. After many years,
-this caution can become such a habit that people no longer notice it.
+When people first learn that they are being watched, many of them become more careful. They
+avoid certain subjects even when no rule forbids them. If the watching never stops, people
+can slowly get used to it, even when they dislike it. From the outside, it is hard to tell
+whether they feel safe, have given up, or have simply stopped noticing.
 
-**In the story:** People have been linked to the Mindframe since they were eleven. Imagine
-a character who changes the subject whenever a conversation becomes dangerous, and who is
-surprised when a friend points it out. People would also have jokes, polite phrases and
-favourite places that help them to speak more freely.
+People in every culture that has been studied also find ways to be left alone when they
+need to be. The ways differ greatly. One society builds walls, and another relies on good
+manners, such as pretending not to have heard something.
 
-**Hard to believe:** A reader would doubt people who are watched all their lives and yet
-speak exactly as freely as people who have never been watched.
+**In the story:** Everyone has been linked to the Mindframe since the age of eleven, so
+being known by it may feel as ordinary as the weather. Being known by a neighbour is a
+different matter, because neighbours cannot read one another's thoughts. Imagine two old
+friends. One says that hiding is pointless, because everybody is equally exposed. The other
+answers that only the Elders may look into the Mindframe, so the exposure is not equal at
+all. Imagine also a polite custom of never asking what a person did while they were
+disconnected.
 
-**When it may not happen:** People worry less about being watched when they trust whoever
-is watching. Some people also learn how to hide what they think.
+**Hard to believe:** A reader would doubt a society in which everyone reacts to being
+watched in the same way, whether everyone is afraid or nobody minds. A reader would also
+doubt a society that has been watched for generations and has no customs, places or rules
+that protect a private moment.
 
-**Research:** Studies have measured this effect.
+**When it may not happen:** People accept being watched more easily when they trust whoever
+is watching and believe that they benefit from it. That acceptance can disappear quickly
+when they learn that the information may be used against them.
+
+**Research:** Studies have measured the caution that follows when people learn about, or are
+reminded of, being watched. The evidence that people get used to it is much weaker, because
+it comes from one small study. Attitudes differ between countries, but a wish for privacy is
+not only Western. We did not find a study that shows what most people in the world think.
 
 - [Privacy and the Panopticon](https://doi.org/10.1177/1461444818801317) (Stoycheff and others, *New Media & Society*, 2018). When people were reminded that the government might be watching them online, they became less willing to take part in politics there. The reminder did not make them any less willing to protect their own privacy.
 - [Chilling Effects: Online Surveillance and Wikipedia Use](https://doi.org/10.15779/z38ss13) (Penney, *Berkeley Technology Law Journal*, 2016). In 2013, the public learned that the United States government was watching internet use on a huge scale. Afterwards, fewer people read Wikipedia articles on sensitive subjects.
 - [Lying in the scanner](https://doi.org/10.1016/j.neuroimage.2010.11.025) (Ganis and others, *NeuroImage*, 2011). Researchers used brain scans to detect lies. The scans were right about every participant at first. After the participants were taught ways to mislead the scanner, the scans were right only 33% of the time.
+- [Long-term effects of ubiquitous surveillance in the home](https://doi.org/10.1145/2370216.2370224) (Oulasvirta and others, *UbiComp conference*, 2012). Ten households in Finland volunteered to live for six months with cameras, microphones and recorded computer use. The study describes how people can gradually get used to being watched even when they are against it.
+- [The corporate cultivation of digital resignation](https://doi.org/10.1177/1461444819833331) (Draper and Turow, *New Media & Society*, 2019). This paper argues that many people who seem not to care about their privacy do want control over their information. They have stopped trying because they feel that they cannot have it.
+- [Under big brother's watchful eye](https://doi.org/10.1016/j.giq.2022.101761) (Kostka, Steinacker and Meckel, *Government Information Quarterly*, 2022). This survey asked people whether governments should use cameras that recognise faces. Approval was highest in China, lowest in Germany and the United States, and in between in the United Kingdom. People who trusted their government accepted it more easily. Worries about privacy had the strongest influence on opinions in all four countries.
+- [Information Control and Public Support for Social Credit Systems in China](https://doi.org/10.1086/718358) (Xu, Kostka and Cao, *The Journal of Politics*, 2022). China has systems that record and score people's conduct, and surveys show that many citizens support them. In this experiment with 750 Chinese students, support fell clearly after they learned that such a system could be used for repression.
+- [Privacy Regulation: Culturally Universal or Culturally Specific?](https://doi.org/10.1111/j.1540-4560.1977.tb01883.x) (Altman, *Journal of Social Issues*, 1977). The author compared descriptions of many cultures, including some that seem to have almost no privacy. The paper concludes that people everywhere control how open they are to others, but that each culture does so in its own way.
+- [The Transparency Paradox](https://doi.org/10.1177/0001839212453028) (Bernstein, *Administrative Science Quarterly*, 2012). Workers in a large Chinese phone factory were watched closely, and they hid some of what they did by using codes and other tricks. When groups of workers were given a little more privacy, they worked better.
 
 ### 10. People who share a secret can lose touch with everyone else
 
@@ -852,6 +872,10 @@ is normal, and it can be a good source of conflict in a story.
   prejudice usually becomes weaker when groups spend time together. Principle 25 says that
   hearing the opinions of opponents online can make people more hostile. Meeting a person
   and being shown a stranger's opinions are very different experiences.
+- **A person can be open with the Mindframe and still hide from the neighbours.** Principle 9
+  says that people may stop caring about a watcher who is always there. Principle 6 says
+  that people hide unpopular opinions from those around them. Someone may accept that the
+  Mindframe knows everything, and still be terrified that a friend will find out.
 - **A close community can cure loneliness and can also cut people off.** Principle 26 says
   that rejected people need a group that accepts them. Principle 24 says that people who
   hear mostly from their own group may lose touch with everyone else.
