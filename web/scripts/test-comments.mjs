@@ -198,8 +198,17 @@ try {
   ok("an old or altered author cookie doesn't work", (await call("POST", "/api/moderate", { action: "keep", id: rep.d.id }, { cookie: stale })).s === 403);
 
   // credit, author replies, board, limits
-  await mod({ action: "status", id: a.d.id, status: "accepted" });
-  ok("accepted reader is credited", (await call("GET", `/api/credits?page=${page}&x=${run}`)).d.names?.includes("Ana"));
+  let look = 0;
+  const credited = async (name) => (await call("GET", `/api/credits?page=${page}&x=${run}${++look}`)).d.names?.includes(name);
+  const mark = async (id, status) => (await mod({ action: "status", id, status })).s;
+  const kit = `Kit ${run}`, idea = await post({ body: "Use a tether.", name: kit, credit: true, parentId: a.d.id });
+  ok("under consideration shows on the comment, without credit", (await mark(idea.d.id, "considering")) === 200 && (await find(idea.d.id))?.status === "considering" && !(await credited(kit)));
+  ok("accepted reader is credited, for a reply too", (await mark(idea.d.id, "accepted")) === 200 && (await credited(kit)));
+  ok("so is one whose idea is in the book", (await mark(idea.d.id, "fixed")) === 200 && (await credited(kit)));
+  ok("not one told it's intentional", (await mark(idea.d.id, "intentional")) === 200 && !(await credited(kit)));
+  ok("unknown status refused", (await mark(idea.d.id, "nope")) === 400);
+  const desk = await (await fetch(`${site}/moderate`, { headers: { cookie } })).text();
+  ok("credit list is for the author only", desk.includes("On the Credits page") && !(await (await fetch(`${site}/moderate`)).text()).includes("On the Credits page"));
   ok("author's reply is marked", (await find((await post({ body: "Good catch.", parentId: a.d.id }, { cookie })).d.id))?.isAuthor);
   const bd = await post({ page: "board", topic: "world", body: "Who built it?", spoiler: true });
   ok("board post with spoiler", (await find(bd.d.id, "board"))?.spoiler && (await find(bd.d.id, "board")).topic === "world");

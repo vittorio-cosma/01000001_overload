@@ -1,7 +1,7 @@
 "use client";
 import { useState } from "react";
 import Link from "next/link";
-import { STATUSES, topicLabel, type PublicComment } from "@/lib/comments/shared";
+import { statusLabel, topicLabel, type PublicComment } from "@/lib/comments/shared";
 import { story } from "@/story.config";
 import { call, says, tokenFor } from "./api";
 
@@ -61,7 +61,7 @@ function Item({ c, a, reply }: { c: PublicComment; a: Actions; reply?: boolean }
         {c.isAuthor && <span className="cmt-tag">Author</span>}
         <span>{when(c.createdAt)}{c.edited ? ", edited" : ""}</span>
         {!reply && c.topic !== "other" && <span>{topicLabel(c.topic)}</span>}
-        {c.status !== "open" && <span className="cmt-tag">{STATUSES.find((s) => s.v === c.status)?.label}</span>}
+        {c.status !== "open" && <span className="cmt-tag">{statusLabel(c.status)}</span>}
       </p>
       {!reply && c.quote && c.quote !== a.quoteAbove && (
         a.onPassage && c.anchor && a.passageExists?.(c.anchor) ? (

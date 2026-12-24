@@ -46,7 +46,7 @@ create table public.comments (
   held_reason    text,
   ad_text        text check (char_length(ad_text) <= 4000),
   -- what the author did with it
-  status         text not null default 'open' check (status in ('open', 'accepted', 'fixed', 'intentional')),
+  status         text not null default 'open' check (status in ('open', 'considering', 'accepted', 'fixed', 'intentional')),
   reports        integer not null default 0,
   -- reports stop counting once the author has looked and kept the comment
   reviewed_at    timestamptz,

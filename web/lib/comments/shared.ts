@@ -14,13 +14,19 @@ export type Topic = (typeof TOPICS)[number]["v"];
 export const CHAPTER_TOPICS = TOPICS.filter((t) => t.v !== "world");
 export const topicLabel = (v: string) => TOPICS.find((t) => t.v === v)?.label ?? "";
 
+/** `credits`: the reader's name goes on the Credits page, if they asked for it. */
 export const STATUSES = [
-  { v: "open", label: "Open" },
-  { v: "accepted", label: "Accepted" },
-  { v: "fixed", label: "Fixed" },
-  { v: "intentional", label: "Intentional" },
+  { v: "open", label: "Open", credits: false },
+  { v: "considering", label: "Under consideration", credits: false },
+  { v: "accepted", label: "Accepted - Working on it", credits: true },
+  { v: "fixed", label: "In the book", credits: true },
+  { v: "intentional", label: "Intentional", credits: false },
 ] as const;
 export type Status = (typeof STATUSES)[number]["v"];
+export const statusLabel = (v: Status) => STATUSES.find((s) => s.v === v)?.label ?? "";
+export const CREDITED: readonly Status[] = STATUSES.filter((s) => s.credits).map((s) => s.v);
+/** Whether this comment puts its writer on the Credits page now. */
+export const isCredited = (c: { state: string; wantsCredit: boolean; status: Status }) => c.state === "live" && c.wantsCredit && CREDITED.includes(c.status);
 
 export const LIMITS = { body: 4000, name: 40, email: 254, quote: 300 } as const;
 

@@ -17,7 +17,7 @@ export default function PrivacyPage() {
       <h2>Your comments and the book</h2>
       <p><b>Thank you for helping to make this book better.</b></p>
       <p>When you post, you allow the author, {story.author}, to show your comment on this site and to use it, and any idea or correction in it, in the book and anything based on it. This is free of charge, worldwide and permanent. It covers commercial editions, and the publishers, translators and others the author works with.</p>
-      <p>If you ask to be credited and your suggestion is used, your name goes on the <Link href="/credits">Credits page</Link> and may appear in the book.</p>
+      <p>If you ask to be credited and your suggestion is accepted, your name goes on the <Link href="/credits">Credits page</Link> and may appear in the book.</p>
       <p>You can ask for your comment to be deleted at any time. Ideas already used will stay in the book, and all rights in the book remain with the author.</p>
 
       <h2>What is kept</h2>

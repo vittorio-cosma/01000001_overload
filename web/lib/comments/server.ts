@@ -5,7 +5,7 @@ import { attachDatabasePool } from "@vercel/functions";
 import { Pool, types } from "pg";
 import { checkBotId } from "botid/server";
 import { getChapter, getChapterSlugs } from "@/lib/chapters";
-import { BOARD, type ModeratedComment, type PublicComment, type Status, type Topic } from "./shared";
+import { BOARD, CREDITED, type ModeratedComment, type PublicComment, type Status, type Topic } from "./shared";
 
 /**
  * The comment store. Everything runs on the server over one connection
@@ -234,16 +234,22 @@ export async function getRow(q: Db, id: string): Promise<Row | null> {
 export async function creditedNames(q: Db, page?: string): Promise<string[]> {
   const rows = await q<{ name: string }>(
     `select name from comments
-     where state = 'live' and wants_credit and not is_author and status in ('accepted', 'fixed')
+     where state = 'live' and wants_credit and not is_author and status = any($2)
        and name is not null and ($1::text is null or page = $1)
      order by created_at`,
-    [page ?? null],
+    [page ?? null, CREDITED],
   );
   const names = new Map<string, string>();
   for (const { name } of rows) {
     if (!names.has(name.toLowerCase())) names.set(name.toLowerCase(), name);
   }
   return [...names.values()];
+}
+
+/** Every comment whose writer asked for credit, for the author's own list. */
+export async function creditRequests(q: Db): Promise<ModeratedComment[]> {
+  const rows = await q<Row>("select * from comments where wants_credit and not is_author and state in ('live', 'held') order by created_at");
+  return rows.map(toModerated);
 }
 
 /** Deletes a comment's words and every link to its writer; an empty shell keeps replies in place. */
