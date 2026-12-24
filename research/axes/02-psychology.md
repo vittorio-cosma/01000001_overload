@@ -78,6 +78,10 @@ beside deep autobiographical amnesia**.
 - **Divergence from canon:** real illusions are fragile and partial; the book grants durable, total embodiment in synthetic bodies.
 - Also: [First Person Experience of Body Transfer in Virtual Reality](https://doi.org/10.1371/journal.pone.0010564) — Slater, Spanlang & Sanchez-Vives · *PLoS ONE* · 2010 ✅ — the seminal demonstration that people can feel a virtual body is their own.
 
+## Related principles of behaviour
+
+- [`Social physics`](../social-physics.md): principles 6, 14, 22 and 24 to 28 (hidden opinions, groups, loneliness and isolation).
+
 ## Related canon
 
 - Canon: [`03 World & Society`](../../canon/03-world-and-society.md) (the divided self;

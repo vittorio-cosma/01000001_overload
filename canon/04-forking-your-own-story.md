@@ -32,6 +32,10 @@ You can invent new words and name new places, on a single condition: write each 
 
 If there's a single habit that keeps a story feeling like *this* world instead of some neighbouring one it's this: keeping the limits when they cost you a scene you wanted, because those are exactly the moments the walls and limitations of this world make it special.
 
+## Checking that your society is believable
+
+If your story invents a law, a custom, a community or a conflict, compare it with [`../research/social-physics.md`](../research/social-physics.md). That page lists what people, crowds and institutions usually do, with the research behind each point. It isn't canon, and your characters may behave differently as long as the reader can understand why.
+
 ## Publishing it in the engine
 
 The reader engine will carry a completely different story without a line of code changing. Three steps:

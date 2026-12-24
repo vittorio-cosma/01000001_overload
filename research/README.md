@@ -27,6 +27,7 @@ book stays anchored to plausible science rather than hand-waving.
 |------|---------------|
 | [`consensus-search-playbook.md`](consensus-search-playbook.md) | **The search areas.** Ready-to-paste [consensus.ai](https://consensus.app) queries, grouped by the eight axes, each tied to the exact story mechanic it informs. Start here when you want to *find* papers. |
 | [`axes/`](axes/) | **The store.** One file per research axis. Found papers are filed here as short notes. Start here when you want to *read* what's been gathered. |
+| [`social-physics.md`](social-physics.md) | **How people behave.** General principles about people, crowds and institutions, each with its sources. Start here to check whether a society in the story would really act that way. |
 | [`_templates/paper-note.md`](_templates/paper-note.md) | Copy this to capture one paper consistently. |
 | [`_templates/axis-bibliography.md`](_templates/axis-bibliography.md) | The shape every `axes/*.md` file follows. |
 
@@ -41,6 +42,18 @@ book stays anchored to plausible science rather than hand-waving.
 7. [Neuroscience of memory & consciousness](axes/07-neuroscience-memory-consciousness.md)
 8. [Surveillance, privacy & information theory](axes/08-surveillance-privacy-information.md)
 
+## When to open the social physics page
+
+Writers and agents should read the relevant principles in
+[`social-physics.md`](social-physics.md) before they:
+
+- invent or change a law, a custom, an institution, a community or a historical event;
+- plan or write a scene in which a crowd, a group or the Council makes a decision;
+- check whether an existing chapter shows people behaving in a believable way.
+
+The principles describe what people usually do. A scene that breaks one is not an error,
+but the reader should be able to understand why.
+
 ## Workflow
 
 1. Open [`consensus-search-playbook.md`](consensus-search-playbook.md), pick an axis, and
@@ -52,7 +65,12 @@ book stays anchored to plausible science rather than hand-waving.
 3. **Verify before you store.** Record only papers that actually exist — real title,
    authors, venue, year, and a working link (DOI preferred). An unverifiable citation is
    worse than none; mark anything unconfirmed as `⚠ unverified`.
-4. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
+4. If a paper is about how people, groups or institutions behave, also add it to the
+   matching principle in [`social-physics.md`](social-physics.md), in the plain style of
+   that page. That page is stricter than the rest of this folder: add a paper only if it
+   passes the four tests under "How far to trust this page", which include reading the
+   whole paper. Never add a paper marked `⚠ unverified`.
+5. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
    it against the [canon](../canon/README.md) rather than editing prose directly.
 
 ### Two ways to add a paper

@@ -45,8 +45,10 @@ mind to health in a fresh body when the flesh fails.
 
 People are still recognisably human, but far more varied: **Bios** (still in a biological
 body), **Cyborgs / Synths** (transitioned to a human-form synthetic body), and **Workbots**
-(transitioned to a non-human form — robot, vehicle, even a spacecraft). The transition is
-**the Welding**. Full definitions are in
+(transitioned to a non-human form — robot, vehicle, even a spacecraft). A non-human form
+is rare on Earth and more common off-world, where it is often more practical; the longer
+someone lives as a synthetic, the less they feel tied to human identity and shape. The
+transition is **the Welding**. Full definitions are in
 [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
 ## The order: Monks → Elders → Council

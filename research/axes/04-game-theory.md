@@ -51,6 +51,10 @@ without a centre.
 - **Divergence from canon:** real agents coordinate on simple signals; the book's agents would each carry a full personality and history.
 - Also: [Coordination of groups of mobile autonomous agents using nearest neighbor rules](https://doi.org/10.1109/cdc.2002.1184304) — Jadbabaie, Lin & Morse · *IEEE CDC* · 2003 ✅ — the seminal proof that purely local rules drive a whole population into alignment, no centre required.
 
+## Related principles of behaviour
+
+- [`Social physics`](../social-physics.md): principles 8, 11, 12 and 15 (scores, shared rules, bans and clashing systems).
+
 ## Related canon
 
 - Canon: [`03 World & Society`](../../canon/03-world-and-society.md) (the Mindframe; the
