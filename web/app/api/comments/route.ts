@@ -113,7 +113,7 @@ export async function POST(req: Request) {
     // address counts as theirs: typing someone else's must not silence that person.
     const people = await q<{ subscriber_id: string }>(
       `select distinct r.subscriber_id from comments c join readers r on r.id = c.reader_id
-       where c.notify and (c.id = $1 or c.parent_id = $1)
+       where c.notify and (c.id = $1 or c.parent_id = $1) and r.browser is distinct from $2
          and r.subscriber_id not in (select subscriber_id from readers where confirmed_at is not null and (browser = $2 or id = $3))`,
       [parent, browser, reader?.id ?? null],
     );

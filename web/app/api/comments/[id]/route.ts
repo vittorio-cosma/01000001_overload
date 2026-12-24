@@ -33,7 +33,7 @@ export async function PATCH(req: Request, ctx: Ctx) {
   // New words get the full wait again, and the author hears about them, before they are emailed to anyone.
   const waiting = held || o.row.is_author ? [] : await o.q(
     `update outbox set send_after = now() + make_interval(mins => $2)
-     where comment_id = $1 and kind = 'reply' and sent_at is null and dropped is null and attempts = 0 returning id`,
+     where comment_id = $1 and kind = 'reply' and sent_at is null and dropped is null returning id`,
     [o.row.id, story.comments.replyEmailDelayMinutes],
   );
   await updateComment(o.q, o.row.id, { body, edited_at: new Date().toISOString(), ...(held && { state: "held", held_reason: "links" }) });

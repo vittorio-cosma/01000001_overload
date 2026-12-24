@@ -133,7 +133,10 @@ try {
 
   // a reply edited while its email waits; a reply kept long after it was held
   const bo = `bo-${run}@example.test`;
-  const b1 = await post({ body: "Bo asks", email: bo });
+  const bosBrowser = `bo-browser-${run}-0123456789`;
+  const b1 = await post({ body: "Bo asks", email: bo, reader: bosBrowser });
+  const b0 = await post({ body: "Bo adds", email: bo, reader: bosBrowser, parentId: b1.d.id });
+  ok("no email about your own reply before confirming either", b0.s === 200 && !(await q("select 1 from outbox where comment_id = $1 and kind = 'reply'", b0.d.id)).length);
   await wait(() => to(bo).length === 1);
   await call("POST", "/api/subscription", { action: "confirm", t: /\/confirm\?t=([0-9a-f-]+)/.exec(to(bo)[0])?.[1] });
   const b2 = await post({ body: "harmless", parentId: b1.d.id });
