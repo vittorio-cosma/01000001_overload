@@ -863,10 +863,10 @@ cut off from the rest of the world tend to sleep worse and to become more irrita
 sad as the months pass. People who are socially isolated are also more likely to die
 early.
 
-**In the story:** People who are always connected may find silence especially hard. In the
-Temple, visitors disconnect from the net and are left alone with their own minds. Imagine
-a visitor who enjoys the first hour, grows restless in the third, and by evening is
-talking to the furniture.
+**In the story:** People who are always connected are rarely left without company. A
+person who feels alone can find other people online, or can talk with an AI whose only job
+is to keep people company. Imagine a character who has not met another person face to face
+for a month, and who has never spent a whole hour with nobody to talk to.
 
 **Hard to believe:** A reader would doubt a character who spends years completely alone and
 returns with the same mood, habits and social skills as before.
