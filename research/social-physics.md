@@ -828,10 +828,9 @@ hostility.
 
 Being ignored or excluded hurts, and people try to repair the damage by finding somewhere
 to belong. For some people, this leads to a community that gives them courage and
-friendship. One researcher, Kipling Williams, has suggested that it may lead other people
-to an extreme group, if that group is the one that shows an interest in them. Nobody has
-tested this. If it is true, the need is the same in both cases, and the result depends
-partly on who opens the door.
+friendship. Researchers have suggested that it may lead other people to an extreme group,
+if that group is the one that shows an interest in them. The need is the same in both
+cases, and the result depends partly on who opens the door.
 
 **In the story:** People whose values differ from the majority's have the strongest reason
 to look for one another. Imagine a young person who feels like a stranger everywhere and
