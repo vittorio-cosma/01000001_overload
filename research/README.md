@@ -27,6 +27,7 @@ book stays anchored to plausible science rather than hand-waving.
 |------|---------------|
 | [`consensus-search-playbook.md`](consensus-search-playbook.md) | **The search areas.** Ready-to-paste [consensus.ai](https://consensus.app) queries, grouped by the eight axes, each tied to the exact story mechanic it informs. Start here when you want to *find* papers. |
 | [`axes/`](axes/) | **The store.** One file per research axis. Found papers are filed here as short notes. Start here when you want to *read* what's been gathered. |
+| [`social-physics.md`](social-physics.md) | **How people behave.** General principles about people, crowds and institutions, each with its sources. Start here to check whether a society in the story would really act that way. |
 | [`_templates/paper-note.md`](_templates/paper-note.md) | Copy this to capture one paper consistently. |
 | [`_templates/axis-bibliography.md`](_templates/axis-bibliography.md) | The shape every `axes/*.md` file follows. |
 
