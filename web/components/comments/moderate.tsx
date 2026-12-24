@@ -1,8 +1,9 @@
 "use client";
+import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import { bar, pieces } from "@/lib/comments/censor";
-import { BOARD, STATUSES, topicLabel, type ModeratedComment } from "@/lib/comments/shared";
+import { BOARD, STATUSES, isCredited, statusLabel, topicLabel, type ModeratedComment } from "@/lib/comments/shared";
 import { call, says } from "./api";
 
 export function SignIn() {
@@ -70,6 +71,35 @@ export function ModerateList({ comments, titles, token, signedIn }: { comments: 
   );
 }
 
+/** Who asked for credit, for what, and where it stands. */
+export function CreditList({ comments, titles }: { comments: ModeratedComment[]; titles: Record<string, string> }) {
+  const groups = [
+    { title: "Waiting for your decision", items: comments.filter((c) => c.status === "open" || c.status === "considering") },
+    { title: "On the Credits page", items: comments.filter(isCredited) },
+    { title: "Not credited", items: comments.filter((c) => c.status !== "open" && c.status !== "considering" && !isCredited(c)) },
+  ].filter((g) => g.items.length);
+  if (!groups.length) return <p>Nobody has asked for credit yet.</p>;
+  return groups.map((g) => (
+    <section key={g.title}>
+      <h3>{g.title}</h3>
+      <ul className="mod-list">
+        {g.items.map((c) => (
+          <li key={c.id} className="mod-card">
+            <p className="cmt-by">
+              <b>{c.name}</b>
+              <span>{c.page === BOARD ? "Discussion board" : (titles[c.page] ?? c.page)}</span>
+              <span className="cmt-tag">{statusLabel(c.status)}</span>
+              {c.state === "held" && <span className="cmt-tag">Hidden</span>}
+            </p>
+            <p className="cmt-body">{c.body.length > 140 ? `${c.body.slice(0, 140).trimEnd()}…` : c.body}</p>
+            <Link className="cmt-text" href={`/moderate?id=${c.id}`}>Manage</Link>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ));
+}
+
 function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: string; token?: string; signedIn: boolean }) {
   const router = useRouter();
   const [view, setView] = useState<"ad" | "delete" | "reply" | null>(null);
@@ -83,7 +113,7 @@ function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: strin
       setNote(done);
       setView(null);
       if (body.action === "delete") setGone(true);
-      else router.refresh();
+      router.refresh();
     } catch (e) {
       setNote(says(e));
     }
@@ -109,7 +139,7 @@ function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: strin
         <AdPreview c={c} onCancel={() => setView(null)} onUse={(hidden) => act({ action: "ad", hidden, seen: c.body }, "It’s an ad now. Any reply email that hadn’t gone out is cancelled.")} />
       ) : view === "delete" ? (
         <p className="mod-acts">
-          <span>Delete this for good?</span>
+          <span>Delete this for good?{isCredited(c) && ` ${c.name} loses the credit for it too.`}</span>
           <button type="button" className="cmt-text" onClick={() => act({ action: "delete" }, "")}>Delete</button>
           <button type="button" className="cmt-text" onClick={() => setView(null)}>Cancel</button>
         </p>
@@ -141,10 +171,10 @@ function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: strin
             {c.state === "live" && <button type="button" className="cmt-text" onClick={() => act({ action: "hold" }, "Hidden until you decide.")}>Hide for now</button>}
             <button type="button" className="cmt-text" onClick={() => setView("delete")}>Delete</button>
           </p>
-          {c.state === "live" && !c.isAuthor && !c.parentId && (
+          {c.state === "live" && !c.isAuthor && (
             <div className="board-topics" role="group" aria-label="What you did with it">
               {STATUSES.map((s) => (
-                <button key={s.v} type="button" aria-pressed={c.status === s.v} onClick={() => act({ action: "status", status: s.v }, `Marked ${s.label.toLowerCase()}.`)}>{s.label}</button>
+                <button key={s.v} type="button" aria-pressed={c.status === s.v} onClick={() => act({ action: "status", status: s.v }, `Marked “${s.label}”.`)}>{s.label}</button>
               ))}
             </div>
           )}

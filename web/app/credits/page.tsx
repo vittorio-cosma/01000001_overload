@@ -31,7 +31,7 @@ export default async function CreditsPage() {
       <h1>Credits</h1>
       {list.length ? (
         <>
-          <p>These readers suggested something that is now in the book. Thank you.</p>
+          <p>These readers suggested something that is in the book, or on its way into it. Thank you.</p>
           <ul className="credit-names">{list.map((n) => <li key={n}>{n}</li>)}</ul>
         </>
       ) : (

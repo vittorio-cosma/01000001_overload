@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ModerateList, SignIn } from "@/components/comments/moderate";
+import { CreditList, ModerateList, SignIn } from "@/components/comments/moderate";
 import { getChapters } from "@/lib/chapters";
 import { commentPath } from "@/lib/comments/mail";
-import { db, getRow, isAuthor, isId, moderationToken, same, toModerated, type Row } from "@/lib/comments/server";
+import { creditRequests, db, getRow, isAuthor, isId, moderationToken, same, toModerated, type Row } from "@/lib/comments/server";
 
 export const metadata: Metadata = { title: "Moderate", robots: { index: false, follow: false }, referrer: "no-referrer" };
 
@@ -37,6 +37,7 @@ export default async function ModeratePage({ searchParams }: { searchParams: Pro
     );
   } else {
     const rows = await q<Row>("select * from comments where state <> 'deleted' order by created_at desc limit 200");
+    const credits = await creditRequests(q);
     const all = rows.map(toModerated);
     const held = all.filter((c) => c.state === "held");
     const rest = all.filter((c) => c.state !== "held");
@@ -44,6 +45,8 @@ export default async function ModeratePage({ searchParams }: { searchParams: Pro
       <>
         <h2>Waiting for you</h2>
         {held.length ? <ModerateList comments={held} titles={titles} signedIn={signedIn} /> : <p>Nothing.</p>}
+        <h2>Credits</h2>
+        <CreditList comments={credits} titles={titles} />
         <h2>Everything else</h2>
         {rest.length ? <ModerateList comments={rest} titles={titles} signedIn={signedIn} /> : <p>No comments yet.</p>}
       </>
