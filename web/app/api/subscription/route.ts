@@ -1,4 +1,6 @@
 import { redirect } from "next/navigation";
+import { after } from "next/server";
+import { drainOutbox } from "@/lib/comments/mail";
 import { db, fail, isId, json, offline } from "@/lib/comments/server";
 
 /** Where a mail app's own unsubscribe link lands if it is opened as a page. */
@@ -21,6 +23,8 @@ export async function POST(req: Request) {
     const [r] = await q<{ subscriber_id: string }>("update readers set confirmed_at = now(), asked_at = null where token = $1 returning subscriber_id", [b.t]);
     if (!r) return gone();
     await q("update subscribers set unsubscribed_at = null where id = $1", [r.subscriber_id]);
+    // Replies that came in before this go out now.
+    after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
     return json({ ok: true });
   }
 

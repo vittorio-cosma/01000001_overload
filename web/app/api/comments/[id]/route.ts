@@ -30,17 +30,15 @@ export async function PATCH(req: Request, ctx: Ctx) {
   // The author kept the old words, not these: readers can report it afresh.
   await o.q("delete from comment_reports r using comments c where c.id = $1 and r.comment_id = c.id and c.reviewed_at is not null", [o.row.id]);
   await o.q("update comments set reports = 0, reviewed_at = null where id = $1 and reviewed_at is not null", [o.row.id]);
-  // New words get the full wait again, and the author hears about them, before they are emailed to anyone.
-  const waiting = held || o.row.is_author ? [] : await o.q(
-    `update outbox set send_after = now() + make_interval(mins => $2)
-     where comment_id = $1 and kind = 'reply' and sent_at is null and dropped is null returning id`,
-    [o.row.id, story.comments.replyEmailDelayMinutes],
+  // A reply that was emailed, or is about to be: the author hears about the new words.
+  const emailed = held || o.row.is_author ? [] : await o.q(
+    "select id from outbox where comment_id = $1 and kind = 'reply' and dropped is null limit 1",
+    [o.row.id],
   );
   await updateComment(o.q, o.row.id, { body, edited_at: new Date().toISOString(), ...(held && { state: "held", held_reason: "links" }) });
   if (held) {
     await o.q("insert into outbox (kind, comment_id) values ('author', $1)", [o.row.id]);
-    after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
-  } else if (waiting.length) {
+  } else if (emailed.length) {
     await o.q(
       `insert into outbox (kind, comment_id, send_after)
        select 'author', $1, greatest(now(), (select max(sent_at) from outbox where kind = 'author') + make_interval(mins => $2))
@@ -48,6 +46,7 @@ export async function PATCH(req: Request, ctx: Ctx) {
       [o.row.id, story.comments.authorEmailGapMinutes],
     );
   }
+  if (held || emailed.length) after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
   return json({ ok: true, held });
 }
 

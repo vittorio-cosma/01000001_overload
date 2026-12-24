@@ -99,14 +99,14 @@ export async function POST(req: Request) {
   const reader = email ? await subscribe(q, req, email, browser ?? sha(newToken())) : null;
   const held = !author && countLinks(`${name ?? ""} ${body}`) >= 2;
   const token = newToken();
-  const queue: { kind: "author" | "reply"; to: string | null; at: number }[] = [];
+  const queue: { kind: "author" | "reply"; to: string | null; at?: number }[] = [];
   if (!author) {
     // Straight away for the first, then gathered up so a burst is one email.
     const last = await q<{ sent_at: string }>(
       "select sent_at from outbox where kind = 'author' and sent_at is not null order by sent_at desc limit 1",
     );
     const next = last[0] ? Date.parse(last[0].sent_at) + story.comments.authorEmailGapMinutes * 6e4 : 0;
-    queue.push({ kind: "author", to: null, at: Math.max(Date.now(), next) });
+    queue.push({ kind: "author", to: null, at: next > Date.now() ? next : undefined });
   }
   if (parent) {
     // Everyone in the conversation who asked, except the person writing. Only a confirmed
@@ -117,10 +117,9 @@ export async function POST(req: Request) {
          and r.subscriber_id not in (select subscriber_id from readers where confirmed_at is not null and (browser = $2 or id = $3))`,
       [parent, browser, reader?.id ?? null],
     );
-    // The author's own replies can't be spam, so they don't wait.
-    const wait = author ? 0 : story.comments.replyEmailDelayMinutes * 6e4;
-    for (const { subscriber_id: to } of people) queue.push({ kind: "reply", to, at: Date.now() + wait });
+    for (const { subscriber_id: to } of people) queue.push({ kind: "reply", to });
   }
+  // No time means now by the database's clock, so the send right after this finds it due.
   // One statement, so a comment is never saved without its emails, or posted twice by a retry.
   const [row] = await q<{ id: string }>(
     `with c as (
@@ -129,11 +128,11 @@ export async function POST(req: Request) {
        values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) returning id),
      m as (
        insert into outbox (kind, subscriber_id, comment_id, send_after)
-       select w.kind, w.who, c.id, w.due from c, unnest($16::text[], $17::uuid[], $18::timestamptz[]) as w(kind, who, due))
+       select w.kind, w.who, c.id, coalesce(w.due, now()) from c, unnest($16::text[], $17::uuid[], $18::timestamptz[]) as w(kind, who, due))
      select id from c`,
     [page, parent, topic, anchor, quote, name, body, b.spoiler === true, author, wantsCredit,
       held ? "held" : "live", held ? "links" : null, reader?.id ?? null, !!reader, sha(token),
-      queue.map((m) => m.kind), queue.map((m) => m.to), queue.map((m) => new Date(m.at).toISOString())],
+      queue.map((m) => m.kind), queue.map((m) => m.to), queue.map((m) => (m.at ? new Date(m.at).toISOString() : null))],
   );
   after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
 
