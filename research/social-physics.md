@@ -520,19 +520,24 @@ Two systems can each work exactly as designed and still cause a disaster when th
 Each one follows its own rules, and nobody has checked whether the two sets of rules fit
 together. When machines are involved, the disaster may be over before a person can react.
 
-**In the story:** The Mindframe is a single system, but people, towns and machines also
-follow rules of their own. Imagine two Workbots carrying heavy loads, whose safety rules
-each say that the other must give way. Both would follow their rules, and they would
-collide.
+**In the story:** Every society adds a shared rule wherever two sets of rules are known to
+clash, as a traffic light does at a crossing. This world would have many such rules. The
+disasters that remain come from meetings that nobody foresaw. Imagine one system that
+saves energy by switching off idle machines, and another that keeps machines idle so that
+they are ready for an emergency. Both would do their job correctly, and on the day of the
+emergency the spare machines would be switched off.
 
 **Hard to believe:** A reader would doubt a world in which every disaster is caused by a
 villain or a broken machine. Some disasters should happen although everyone did what they
-were supposed to do.
+were supposed to do. A reader would also doubt an advanced society that had never thought
+of an obvious clash, such as two vehicles meeting at a crossing.
 
-**When it may not happen:** Such disasters are less likely when the systems are not all
-built in the same way, and when the links between them can be cut quickly, so that a
-failure in one does not spread to the others. Slowness alone is no protection, and neither
-is a single authority that tries to control everything.
+**When it may not happen:** A clash that people have foreseen can be prevented by a shared
+rule that both sides obey, as a traffic light does. Disasters from clashes that nobody
+foresaw are less likely when the systems are not all built in the same way, and when the
+links between them can be cut quickly, so that a failure in one does not spread to the
+others. Slowness alone is no protection, and neither is a single authority that tries to
+control everything.
 
 **Research:** One study has measured sudden failures in financial markets where computers
 trade with one another. Another has measured unplanned behaviour by programs in a
