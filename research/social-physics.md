@@ -866,15 +866,14 @@ early.
 **In the story:** People who are always connected are rarely left without company. A
 person who feels alone can find other people online, or can talk with an AI whose only job
 is to keep people company. Imagine a character who has not met another person face to face
-for a month, and who has never spent a whole hour with nobody to talk to.
+for months, and who has never spent a few hours with nobody to talk to.
 
 **Hard to believe:** A reader would doubt a character who spends years completely alone and
 returns with the same mood, habits and social skills as before.
 
 **When it may not happen:** Isolation seems easier to bear when it is short, and when
 people are told clearly why it is needed. Not everyone suffers more as time passes, and
-some people feel better later than they did at the start. A trained Monk would probably
-cope far better than a person who had been locked away.
+some people feel better later than they did at the start.
 
 **Research:** A review of 70 studies supports the link between isolation and early death,
 but it cannot prove that isolation is the cause. One experiment has measured the wish for
@@ -896,8 +895,8 @@ more alert to signs of rejection, so they may see an insult where none was inten
 then protect themselves by keeping their distance, which makes them lonelier still.
 
 **In the story:** Everybody is linked to the Mindframe, yet a link to a System is not a
-friendship. Imagine a character who receives hundreds of greetings every day and cannot
-name one person who would notice their sadness. A friend finally asks what is wrong, and
+friendship. Imagine a character who chats with dozens of people every day, and who cannot
+name one of them who would notice their sadness. A friend finally asks what is wrong, and
 the character suspects a trick.
 
 **Hard to believe:** A reader would doubt a society that has ended loneliness simply by
