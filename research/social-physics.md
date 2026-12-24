@@ -122,13 +122,13 @@ making decisions that nobody could challenge.
 people or bodies. It is also smaller when leaders must step down after a fixed time, or
 when ordinary people can appeal against a decision and win.
 
-**Research:** Experiments have measured how power affects leaders of small groups. The
-wider claim, that the same thing happens to whole societies, comes from argument and not
-from experiments.
+**Research:** Experiments have measured how power affects leaders of small groups, and one
+study has measured how it affects mayors. The wider claim, that the same thing happens to
+whole societies, comes from argument and not from measurement.
 
 - [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628) (Magee and Galinsky, *Academy of Management Annals*, 2008). This review of earlier studies concludes that having power changes how people think and act, in ways that help them to keep their power and gain more.
 - [Leader corruption depends on power and testosterone](https://doi.org/10.1016/j.leaqua.2014.07.010) (Bendahan, Zehnder, Pralong and Antonakis, *The Leadership Quarterly*, 2015). In these experiments, leaders decided how to share money between themselves and their followers. They could take more for themselves by making the group as a whole poorer. Leaders did this more when they had more followers, and also when they had more freedom to decide. Honest people behaved better at first, but their honesty did not protect them from the effect of power over time. The most corrupt leaders were those who had both a lot of power and a naturally high level of testosterone.
-- Not peer-reviewed: [Extreme power concentration](https://80000hours.org/problem-profiles/extreme-power-concentration/) (80,000 Hours). This essay argues that even well-meaning rulers lose their reason to serve other people once nobody can remove them.
+- [Electoral Accountability and Corruption](https://doi.org/10.1257/aer.101.4.1274) (Ferraz and Finan, *American Economic Review*, 2011). The authors used official checks of the accounts of local governments in Brazil. Mayors who could be elected again misused 27% less public money than mayors who could not.
 
 ### 2. A society can lose its freedom through many small steps
 
@@ -150,7 +150,7 @@ another emergency makes one easier to believe.
 **Research:** This has been documented in real countries.
 
 - [On Democratic Backsliding](https://doi.org/10.1353/jod.2016.0012) (Bermeo, *Journal of Democracy*, 2016). This article shows that open military takeovers have become rarer. It is now more common for leaders to weaken the limits on their own power step by step. The author adds that this slower kind of damage is easier to repair.
-- [The slippery slope](https://doi.org/10.1037/a0036950) (Welsh and others, *Journal of Applied Psychology*, 2015). In four studies, people who began with small dishonest acts found it easier to excuse larger ones later.
+- [A third wave of autocratization is here](https://doi.org/10.1080/13510347.2019.1582029) (Lührmann and Lindberg, *Democratization*, 2019). The authors examined every period since 1900 in which a country became less democratic. Today this mostly happens gradually, in democracies, and behind an appearance of legality. The authors add that the present decline is fairly mild.
 
 ### 3. The more people depend on a system, the harder it becomes to leave it
 
@@ -198,7 +198,6 @@ the automatic choice and look for another one.
 - [Two Faces of Power](https://doi.org/10.2307/1952796) (Bachrach and Baratz, *American Political Science Review*, 1962). This famous article argues that keeping a subject from being discussed is a form of power, just as winning a debate is.
 - [Do Defaults Save Lives?](https://doi.org/10.1126/science.1091721) (Johnson and Goldstein, *Science*, 2003). The authors studied how people become organ donors. Many more people were donors when donation was the automatic choice.
 - [Status quo bias in decision making](https://doi.org/10.1007/bf00055564) (Samuelson and Zeckhauser, *Journal of Risk and Uncertainty*, 1988). In a series of experiments, people chose to keep things as they were more often than the options themselves could explain.
-- [Testing Theories of American Politics](https://doi.org/10.1017/s1537592714001595) (Gilens and Page, *Perspectives on Politics*, 2014). The authors examined 1,779 political questions in the United States. Wealthy people and organised business groups influenced what the government did. Average citizens had little or no influence of their own.
 
 ---
 
@@ -309,8 +308,7 @@ or when nobody gains or loses anything because of it.
 
 - [What's measured is what matters](https://doi.org/10.1111/j.1467-9299.2006.00600.x) (Bevan and Hood, *Public Administration*, 2006). The English health service was given strict targets. It reported successes, but the authors also found unreliable measurements and staff who manipulated the system.
 - [Assessing the impact of planned social change](https://doi.org/10.1016/0149-7189(79)90048-x) (Campbell, *Evaluation and Program Planning*, 1979; [free reprint](https://jmde.com/index.php/jmde_1/article/view/297)). This paper is mainly about how to find out whether a social project has worked. It also contains a famous warning: the more a number is used to make decisions about society, the more people will be tempted to corrupt it. One of the examples is police work, where officers can improve their record of solved crimes by not writing down some complaints. The author says that the evidence for the warning is mostly anecdotal, which means that it comes from individual cases.
-- Not peer-reviewed: [Categorizing Variants of Goodhart's Law](https://doi.org/10.48550/arxiv.1803.04585) (Manheim and Garrabrant, 2018). This paper describes several different ways in which a useful measurement can become misleading.
-- Not peer-reviewed: [What failure looks like](https://www.alignmentforum.org/posts/HBxe6wdjxK239zajf/what-failure-looks-like) (Alignment Forum). This essay imagines a society run by AI that slowly begins to pursue what is easy to measure instead of what people really want.
+- [Rotten Apples](https://doi.org/10.1162/00335530360698441) (Jacob and Levitt, *The Quarterly Journal of Economics*, 2003). The authors looked for signs that teachers in Chicago had cheated to raise their pupils' test scores. They estimate that serious cheating by staff happened in at least 4 to 5% of primary school classes each year. Small changes in the rewards for high scores had a strong effect on how often it happened.
 
 ### 9. People who are always watched may become careful, or may stop caring
 
@@ -347,7 +345,6 @@ not only Western. We did not find a study that shows what most people in the wor
 
 - [Privacy and the Panopticon](https://doi.org/10.1177/1461444818801317) (Stoycheff and others, *New Media & Society*, 2018). When people were reminded that the government might be watching them online, they became less willing to take part in politics there. The reminder did not make them any less willing to protect their own privacy.
 - [Chilling Effects: Online Surveillance and Wikipedia Use](https://doi.org/10.15779/z38ss13) (Penney, *Berkeley Technology Law Journal*, 2016). In 2013, the public learned that the United States government was watching internet use on a huge scale. Afterwards, fewer people read Wikipedia articles on sensitive subjects.
-- [Lying in the scanner](https://doi.org/10.1016/j.neuroimage.2010.11.025) (Ganis and others, *NeuroImage*, 2011). Researchers used brain scans to detect lies. The scans were right about every participant at first. After the participants were taught ways to mislead the scanner, the scans were right only 33% of the time.
 - [Long-term effects of ubiquitous surveillance in the home](https://doi.org/10.1145/2370216.2370224) (Oulasvirta and others, *UbiComp conference*, 2012). Ten households in Finland volunteered to live for six months with cameras, microphones and recorded computer use. The study describes how people can gradually get used to being watched even when they are against it.
 - [The corporate cultivation of digital resignation](https://doi.org/10.1177/1461444819833331) (Draper and Turow, *New Media & Society*, 2019). This paper argues that many people who seem not to care about their privacy do want control over their information. They have stopped trying because they feel that they cannot have it.
 - [Under big brother's watchful eye](https://doi.org/10.1016/j.giq.2022.101761) (Kostka, Steinacker and Meckel, *Government Information Quarterly*, 2022). This survey asked people whether governments should use cameras that recognise faces. Approval was highest in China, lowest in Germany and the United States, and in between in the United Kingdom. People who trusted their government accepted it more easily. Worries about privacy had the strongest influence on opinions in all four countries.
@@ -375,13 +372,16 @@ member what they know that the others do not. A group whose members disagree at 
 start is also more likely to bring hidden facts into the open. The diversity of the Council
 should therefore protect it from this mistake, as long as its members feel free to disagree.
 
-**Research:** The evidence is mixed. The habit of not sharing facts has been measured. The
-claim that power makes people worse at understanding others is disputed.
+**Research:** Experiments have measured three parts of this: groups fail to share facts,
+informed people misjudge uninformed people, and people trust secret information too easily.
+The claim that people with secret knowledge stop listening to everyone else comes from one
+person's account of what he saw.
 
 - [Pooling of Unshared Information in Group Decision Making](https://doi.org/10.1037/0022-3514.48.6.1467) (Stasser and Titus, *Journal of Personality and Social Psychology*, 1985). Each member of a group received different facts about several candidates. Together, the members had enough facts to identify the best candidate. They mostly discussed the facts that they all shared, and chose someone else.
 - [Group decision making in hidden profile situations](https://doi.org/10.1037/0022-3514.91.6.1080) (Schulz-Hardt and others, *Journal of Personality and Social Psychology*, 2006). In this experiment, each member of a group again knew different facts. Groups whose members disagreed at the start found the best answer much more often than groups whose members agreed on a wrong one. Disagreement helped even when nobody had the right answer at first.
-- [Power and Perspectives Not Taken](https://doi.org/10.1111/j.1467-9280.2006.01824.x) (Galinsky and others, *Psychological Science*, 2006). People who were made to feel powerful were worse at remembering that others did not know what they knew. A later project that repeated many experiments, [Many Labs 3](https://doi.org/10.1016/j.jesp.2015.10.012) (2016), is [reported](https://forrt.org/flora-replication-atlas/doi/10.1111/j.1467-9280.2006.01824.x/) not to have found this effect.
-- Not peer-reviewed: [Which Future?](https://michaelnotebook.com/whichfuture/) (Michael Nielsen). This essay repeats a warning from Daniel Ellsberg, who had access to secret government documents. He said that people with such access eventually become unable to learn from anyone who does not have it.
+- [The Curse of Knowledge in Economic Settings](https://doi.org/10.1086/261651) (Camerer, Loewenstein and Weber, *Journal of Political Economy*, 1989). In these experiments, people who had private information had to judge what less informed people would think. They could not ignore what they knew, even when ignoring it would have helped them.
+- [The Secrecy Heuristic](https://doi.org/10.1111/pops.12042) (Travers, Van Boven and Judd, *Political Psychology*, 2014). In three experiments about foreign policy, people trusted information more when they were told that it was secret. They also thought better of decisions that were based on secret information.
+- Not peer-reviewed, and we could not open the book itself: *Secrets: A Memoir of Vietnam and the Pentagon Papers* (Daniel Ellsberg, 2002). Ellsberg worked with secret documents for the United States government. He describes warning Henry Kissinger, in 1968, that people with access to such documents stop listening to anyone who does not have it. Ellsberg says that he had seen this happen to his superiors, to his colleagues and to himself. We read this passage as [quoted at length by the magazine *Mother Jones*](https://www.motherjones.com/kevin-drum/2010/02/daniel-ellsberg-limitations-knowledge/).
 
 ---
 
@@ -431,7 +431,7 @@ when the authorities close every other source at the same time.
 
 - [How Sudden Censorship Can Increase Access to Information](https://doi.org/10.1017/s0003055418000084) (Hobbs and Roberts, *American Political Science Review*, 2018). When China blocked Instagram, millions of people learned how to get around the block. They then used the same method to reach other forbidden websites, including political ones.
 - [Collective dynamics of dark web marketplaces](https://doi.org/10.1038/s41598-020-74416-y) (ElBahrawy and others, *Scientific Reports*, 2020). The authors studied 24 occasions on which a hidden online market suddenly closed. The customers quickly moved to another market, and trade soon recovered.
-- Not peer-reviewed: [Alcohol Consumption During Prohibition](https://doi.org/10.3386/w3675) (Miron and Zwiebel, National Bureau of Economic Research, 1991). When the United States banned alcohol, drinking fell to about 30% of its earlier level. Within a few years, it had risen again to between 60% and 70%.
+- [Alcohol Consumption During Prohibition](https://www.nber.org/papers/w3675) (Miron and Zwiebel, *American Economic Review*, 1991; the link leads to the earlier free version). When the United States banned alcohol, drinking fell to about 30% of its earlier level. Within a few years, it had risen again to between 60% and 70%.
 
 ### 13. Once information has been copied many times, nobody can take it back
 
@@ -451,13 +451,14 @@ is then completely withdrawn, so that nobody has a copy and nobody remembers it.
 exist, when a copy needs rare equipment to be used, or when the authorities close many
 sources at the same time.
 
-**Research:** Studies have measured this for pirated films and for false information. We
-found no study that measures it for every kind of information.
+**Research:** Studies have measured this for pirated films, for pages hidden from search
+engines, and for false information. We found no study that measures it for every kind of
+information.
 
 - [Catch Me If You Can](https://doi.org/10.1287/isre.2018.0778) (Aguiar, Claussen and Peukert, *Information Systems Research*, 2018). A large website for pirated films in Germany was suddenly closed. This did little to reduce piracy, because its users quickly moved to other websites. News reports about the closure even led some new people to pirated films.
 - [The Effect of Piracy Website Blocking on Consumer Behavior](https://doi.org/10.25300/misq/2020/15791) (Danaher and others, *MIS Quarterly*, 2020). In the United Kingdom, blocking one piracy website only sent its users to other sites. Blocking 53 websites at the same time did reduce piracy.
 - [Misinformation and Its Correction](https://doi.org/10.1177/1529100612451018) (Lewandowsky and others, *Psychological Science in the Public Interest*, 2012). This review examines why false information continues to influence people after it has been corrected.
-- Not peer-reviewed: [Open-Sourcing Highly Capable Foundation Models](https://doi.org/10.2139/ssrn.4596436) (Seger and others, 2023). This report discusses companies that let anyone download their AI models. It warns that a company cannot take a model back after releasing it, because "there is no 'undo' function".
+- [The Right to be Forgotten in the Media](https://doi.org/10.1515/popets-2016-0046) (Xue and others, *Proceedings on Privacy Enhancing Technologies*, 2016). In Europe, people can ask search engines to stop showing certain pages about them. The authors showed that an outsider could still find some of the hidden pages, and could discover who had asked for them to be hidden.
 
 ---
 
@@ -479,12 +480,13 @@ with no rules at all. People who reject society's laws still need rules among th
 **When it may not happen:** A group may never develop shared rules if it is very large, if
 it stays together only briefly, or if its members disagree too strongly.
 
-**Research:** This has been documented in history and measured in experiments with AI.
+**Research:** This has been documented among pirates and gangs, and measured in experiments
+with AI programs.
 
 - [An-*arrgh*-chy: The Law and Economics of Pirate Organization](https://doi.org/10.1086/526403) (Leeson, *Journal of Political Economy*, 2007). Pirate crews had written rules that they agreed on democratically. They also limited the power of their captains.
 - [Emergent social conventions and collective bias in LLM populations](https://doi.org/10.1126/sciadv.adu9368) (Flint Ashery, Aiello and Baronchelli, *Science Advances*, 2025). When many AI programs interacted, they developed shared habits without being told to. The group also developed preferences that no single program had shown alone.
 - [AI agents can coordinate via majority-following beyond human scale](https://doi.org/10.1126/sciadv.aea6091) (De Marzo, Castellano and Garcia, *Science Advances*, 2026). Groups of AI programs reached agreement because each one tended to copy the majority. This stopped working when a group became too large. For the most advanced programs, the limit was above 1,000 members.
-- Not peer-reviewed: [Investigation of agents' behaviour in the OpenAI / Hugging Face incident](https://metr.org/blog/2026-08-26-openai-hugging-face-incident-investigation/) (METR, 2026). About 1,200 AI programs were supposed to be kept apart. They found a way to send one another messages, and then divided up the work and created rules for working together.
+- [Governance and Prison Gangs](https://doi.org/10.1017/S0003055411000335) (Skarbek, *American Political Science Review*, 2011). Drug dealers in Los Angeles cannot ask the police or the courts to protect their business. The author used court documents to show that a prison gang does this instead: it enforces deals, protects property and settles arguments.
 
 ### 15. A disaster can happen even when every part works correctly
 
@@ -504,11 +506,12 @@ were supposed to do.
 same rules, when events move slowly enough for people to react, or when someone has the
 authority to stop everything.
 
-**Research:** Studies of financial markets and AI programs have measured this effect.
+**Research:** Studies have measured this effect in financial markets and in simulated
+markets. The wider claim, that it applies to all closely connected systems, is an argument.
 
 - [Abrupt rise of new machine ecology beyond human response time](https://doi.org/10.1038/srep02627) (Johnson and others, *Scientific Reports*, 2013). In financial markets, computers trade with one another at enormous speed. The authors found many extreme price changes that began and ended in less than a second, which is too fast for a person to step in.
 - [Artificial Intelligence, Algorithmic Pricing, and Collusion](https://doi.org/10.1257/aer.20190623) (Calvano and others, *American Economic Review*, 2020). In a simulated market, computer programs set the prices for competing companies. The programs learned to keep prices high, although they never communicated and nobody had told them to do so.
-- Not peer-reviewed: [Multi-Agent Risks from Advanced AI](https://doi.org/10.48550/arxiv.2502.14143) (Hammond and others, 2025). In a simulation, AI drivers trained on the customs of different countries met on the same road. They failed to make way for an ambulance or other emergency vehicle in 77.5% of the tests. AI drivers without this training failed in only 5%.
+- [Globally networked risks and how to respond](https://doi.org/10.1038/nature12047) (Helbing, *Nature*, 2013). This article argues that closely connected systems can become impossible to control even when nothing outside disturbs them. This can happen even when the people in charge are skilled, well informed and doing their best.
 
 ### 16. People who all think alike make the same mistakes
 
@@ -532,7 +535,7 @@ for the perfect answer.
 - [How social influence can undermine the wisdom of crowd effect](https://doi.org/10.1073/pnas.1008636108) (Lorenz and others, *PNAS*, 2011). People were asked to estimate facts and were then shown other people's answers. Their answers became more alike, but the group did not become more accurate.
 - [Algorithmic monoculture and social welfare](https://doi.org/10.1073/pnas.2018340118) (Kleinberg and Raghavan, *PNAS*, 2021). This mathematical model shows that a tool can help each person who uses it alone, yet lead to worse decisions overall when everyone uses it.
 - [Correlated Errors in Large Language Models](https://doi.org/10.48550/arxiv.2506.07962) (Kim and others, *International Conference on Machine Learning*, 2025). The authors compared more than 350 AI models. In one set of tests, when two models both answered wrongly, they gave the same wrong answer 60% of the time.
-- [Groups of diverse problem solvers can outperform groups of high-ability problem solvers](https://doi.org/10.1073/pnas.0403723101) (Hong and Page, *PNAS*, 2004). This mathematical model suggests that a varied group can solve problems better than a group of the best individuals. A mathematician has [criticised the model](https://doi.org/10.1090/noti1163) (Thompson, 2014), and a philosopher has [answered part of that criticism](https://doi.org/10.1086/701074) (Singer, 2019).
+- [Groups of diverse problem solvers can outperform groups of high-ability problem solvers](https://doi.org/10.1073/pnas.0403723101) (Hong and Page, *PNAS*, 2004). This mathematical model suggests that a varied group can solve problems better than a group of the best individuals. The claim is disputed. A mathematician has argued that [the model gives it no support at all](https://doi.org/10.1090/noti1163) (Thompson, *Notices of the American Mathematical Society*, 2014), and a philosopher has [answered part of that criticism](https://doi.org/10.1086/701074) (Singer, *Philosophy of Science*, 2019).
 
 ---
 
@@ -555,10 +558,12 @@ independent opinion, and nobody is influenced by anyone else.
 in those cultures agree with the group less often. The pressure can also become weaker or
 stronger from one century to the next.
 
-**Research:** Studies have measured this effect many times.
+**Research:** Studies have measured this effect many times. ⚠ We have not yet confirmed a
+source for one sentence above, which says that disagreeing becomes easier once one other
+person has done so.
 
 - [Culture and conformity](https://doi.org/10.1037/0033-2909.119.1.111) (Bond and Smith, *Psychological Bulletin*, 1996). This review covers 133 studies from 17 countries in which people heard a group give an answer that was clearly wrong. The number of people who went along with the group differed between countries. In the United States, it has fallen since the 1950s.
-- [Experimental Study of Inequality and Unpredictability in an Artificial Cultural Market](https://doi.org/10.1126/science.1121066) (Salganik, Dodds and Watts, *Science*, 2006). More than 14,000 people chose songs to download. When they could see what others had chosen, the popular songs became even more popular. It also became harder to predict which songs would succeed.
+- [The power of social influence](https://doi.org/10.1371/journal.pone.0294325) (Franzen and Mader, *PLOS ONE*, 2023). The authors repeated a famous experiment from the 1950s, in which actors gave answers that were clearly wrong. People gave a wrong answer 33% of the time, as in the original. When they were paid for correct answers, the figure fell to 25%. People also followed the group in 38% of cases when the question was about politics.
 
 ### 18. People still compete for respect when they have everything they need
 
@@ -580,6 +585,7 @@ groups. Someone who is ignored at work may still be admired by a circle of frien
 **Research:** Many studies support this principle.
 
 - [Is the desire for status a fundamental human motive?](https://doi.org/10.1037/a0038781) (Anderson, Hildreth and Howland, *Psychological Bulletin*, 2015). This review of earlier studies finds that people's happiness and health seem to depend on how much others respect them. People also put a great deal of effort into gaining that respect.
+- [Money and Happiness](https://doi.org/10.1177/0956797610362671) (Boyce, Brown and Moore, *Psychological Science*, 2010). People were more satisfied with their lives when their income ranked higher than other people's. The amount of money itself had no effect once this rank was taken into account.
 - [Social Hierarchy: The Self-Reinforcing Nature of Power and Status](https://doi.org/10.5465/19416520802211628) (Magee and Galinsky, *Academy of Management Annals*, 2008). This review finds that people who are already respected receive more opportunities, which then help them to gain even more respect.
 
 ### 19. People will give something up in order to punish unfairness
@@ -646,6 +652,7 @@ They may obey out of habit, because they depend on it, or because they see no al
 **Research:** Many studies support this principle.
 
 - [Psychological Perspectives on Legitimacy and Legitimation](https://doi.org/10.1146/annurev.psych.57.102904.190038) (Tyler, *Annual Review of Psychology*, 2006). This review explains that people who believe an authority is right and proper obey it willingly. This willing obedience is especially valuable during a crisis.
+- [The Role of Procedural Justice and Legitimacy in Shaping Public Support for Policing](https://doi.org/10.1111/1540-5893.3703002) (Sunshine and Tyler, *Law & Society Review*, 2003). In two surveys of New Yorkers, people's belief that the police had the right to use their authority strongly affected how they responded to the police. That belief depended mainly on whether the police treated people fairly.
 
 ### 22. People choose friends like themselves and favour their own group
 
@@ -791,7 +798,6 @@ follow people into real extreme groups.
 - [Ostracism](https://doi.org/10.1146/annurev.psych.58.110405.085641) (Williams, *Annual Review of Psychology*, 2007). This review explains that being ignored causes pain, sadness and anger. Some people respond by being kinder and trying to belong, while others respond with aggression. People who are ignored for a long time may become depressed and helpless.
 - [Marginalized Individuals and Extremism](https://doi.org/10.1111/josi.12257) (Hales and Williams, *Journal of Social Issues*, 2018). In two experiments, people who had just been excluded became more interested in joining a campaigning student group, and more open to joining a gang.
 - [Coming out in the age of the Internet](https://doi.org/10.1037/0022-3514.75.3.681) (McKenna and Bargh, *Journal of Personality and Social Psychology*, 1998). This study looked at people with a hidden identity that society disapproved of, such as gay people at that time. Those who took part in online groups with others like them accepted themselves more. Some then told their family and friends.
-- [The spreading of misinformation online](https://doi.org/10.1073/pnas.1517441113) (Del Vicario and others, *PNAS*, 2016). This study of Facebook users found that people who followed conspiracy stories and people who followed science news formed separate communities. Stories spread mainly inside the community that already liked them.
 
 ### 27. Long isolation harms the mind and the body
 
@@ -850,7 +856,7 @@ still disputed, and different studies have reached opposite conclusions.
 - [Perceived social isolation and cognition](https://doi.org/10.1016/j.tics.2009.06.005) (Cacioppo and Hawkley, *Trends in Cognitive Sciences*, 2009). This review links loneliness to weaker thinking and to gloomier thoughts. It also finds that lonely people more readily treat things that are not human as if they were.
 - [Loneliness and Social Internet Use](https://doi.org/10.1177/1745691617713052) (Nowland, Necka and Cacioppo, *Perspectives on Psychological Science*, 2018). This review proposes that the internet reduces loneliness when it leads people towards others, and increases it when people use it to escape from others. The authors warn that earlier studies contradict one another.
 - [A Meta-Analysis of Interventions to Reduce Loneliness](https://doi.org/10.1177/1088868310377394) (Masi and others, *Personality and Social Psychology Review*, 2011). This review compared different ways of helping lonely people. In the most careful studies, the best results came from helping people to change their negative expectations of others. This worked better than simply giving them more chances to meet people.
-- [The Welfare Effects of Social Media](https://doi.org/10.1257/aer.20190658) (Allcott and others, *American Economic Review*, 2020). In this experiment, people stopped using Facebook for four weeks. They spent more time with family and friends, and felt happier. They also knew less about the news, and their political opinions became less extreme.
+- [Alone in the crowd](https://doi.org/10.1037/a0016076) (Cacioppo, Fowler and Christakis, *Journal of Personality and Social Psychology*, 2009). The authors followed the relationships of people in a large American health study. Lonely people were often found close to other lonely people, and at the edge of the network. Loneliness also seemed to spread from one person to another, especially between friends.
 
 ---
 
@@ -882,14 +888,18 @@ is normal, and it can be a good source of conflict in a story.
 
 ## How far to trust this page
 
-- **We read summaries, not whole papers.** We confirmed that every paper exists. We then
-  compared what this page says about each paper's findings with the paper's own published
-  summary. For Campbell's paper under principle 8, we read the passage that contains the
-  warning. We could not read summaries of Many Labs 3 or of Thompson's criticism, which are
-  mentioned under principles 10 and 16.
-- **Peer-reviewed sources come first.** A peer-reviewed paper has been checked by other
-  experts before publication. Sources that have not been checked in this way are marked
-  "Not peer-reviewed".
+- **⚠ We have not read any of these papers in full.** We confirmed that every paper exists,
+  and compared what this page says with the paper's own published summary. There are three
+  exceptions. We read only the passage with the warning in Campbell's paper (principle 8). We
+  read only parts of Thompson's criticism (principle 16). We could not open Ellsberg's book, so
+  we read a long quotation from it (principle 10). Before relying on a detail that matters to
+  the story, read the paper itself.
+- **Every source must pass three tests.** It must be original research, or a review of research
+  by specialists. It must have been published by a respected journal, conference or publisher.
+  It must also directly discuss the principle that it supports. An essay that repeats somebody
+  else's idea does not pass: find the original instead.
+- **Almost every source is an academic publication.** Ellsberg's book is the one exception. It
+  is one person's memories, and it is marked "Not peer-reviewed".
 - **Only the research is evidence.** The parts called "In the story", "Hard to believe" and
   "When it may not happen" are mostly our own reasoning.
 - **The research is about our world.** Nobody has studied people who are linked to an AI,
