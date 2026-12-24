@@ -43,10 +43,12 @@ a synthetic neural system and become fully fledged Borgs.
 ### Workbots
 *Also: Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot, Armybot.*
 People who transitioned to an artificial body of a **non-human** kind — anything from
-a robot to a spaceship. A rare choice, usually made by those who dedicate all their
-mind, body and resources to a single passion. Everyone is given one synthetic body at
-transition and becomes a Borg; building a custom body from scratch takes enormous
-time, planning and money.
+a robot to a spaceship. On Earth it is a rare choice, usually made by those who
+dedicate all their mind, body and resources to a single passion. Off-world a non-human
+body is often more practical, and the choice is more common there. The longer someone
+lives as a synthetic, the less they feel tied to human identity and to the human
+shape. Everyone is given one synthetic body at transition and becomes a Borg; building
+a custom body from scratch takes enormous time, planning and money.
 
 ### The Welding
 The solemn transition from a biological body to a synthetic one — literally the
