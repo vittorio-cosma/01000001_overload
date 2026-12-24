@@ -1103,6 +1103,133 @@ html[data-chrome="hidden"] nav.dock{transform:translateY(104%)}
   .prose p{hyphens:auto;-webkit-hyphens:auto}
 }
 
+/* ============================================================
+   COMMENTS — components/comments. html[data-comments] is set while the comment
+   view is open and holds the reader's chosen mode; data-mode reads "faraday"
+   meanwhile. The panel is fixed and scrolls inside itself: nothing in it can
+   move the page. The text column keeps its width and only moves over, once.
+   ============================================================ */
+.cmt{--ff:var(--sans);position:fixed;z-index:43;left:0;right:0;bottom:0;height:62dvh;display:flex;flex-direction:column;
+  background:var(--bg);border-top:1px solid var(--rule);font-family:var(--sans);font-size:15px;line-height:1.5}
+.cmt:focus{outline:none}
+.cmt [hidden]{display:none}
+.cmt-head{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 20px;border-bottom:1px solid var(--rule);flex:none}
+.cmt-head h2{font-size:15px;font-weight:600;margin:0 auto 0 0}
+.cmt-close{width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:24px;line-height:1;cursor:pointer}
+.cmt-close:hover{color:var(--ink)}
+.cmt-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 20px;scrollbar-gutter:stable}
+.cmt-foot{flex:none;padding:8px 20px calc(14px + env(safe-area-inset-bottom));border-top:1px solid var(--rule)}
+.cmt-foot .cmt-small{min-height:1.4em;margin:0 0 8px}
+.cmt-foot .cmt-primary{width:100%}
+.cmt-empty{color:var(--soft);margin:0}
+.cmt-small{font-size:13px;line-height:1.4;color:var(--soft);margin:0}
+.cmt-error{font-size:14px;color:var(--alert);margin:0}
+.cmt-primary{min-height:44px;padding:0 20px;border:0;border-radius:9px;background:var(--ink);color:var(--bg);font:500 15px var(--sans);cursor:pointer}
+.cmt-primary:hover{opacity:.88}
+.cmt-primary:disabled{opacity:.4;cursor:default}
+.cmt-text{display:inline-flex;align-items:center;min-height:32px;padding:0;border:0;background:none;color:var(--soft);font:400 13px var(--sans);cursor:pointer;
+  text-decoration:underline;text-decoration-color:var(--rule);text-underline-offset:3px}
+.cmt-text:hover{color:var(--ink);text-decoration-color:currentColor}
+
+.cmt-list,.cmt-list ol{list-style:none;margin:0;padding:0}
+.cmt-list > li + li{border-top:1px solid var(--rule);margin-top:14px;padding-top:14px}
+.cmt-list li[data-reply]{margin:12px 0 0 18px}
+.cmt-list li[data-new] .cmt-body{background:var(--accent-wash);box-shadow:0 0 0 5px var(--accent-wash);border-radius:2px}
+.cmt-by{display:flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin:0 0 4px;font-size:13px;color:var(--soft)}
+.cmt-by b{color:var(--ink);font-weight:600;font-size:14px;overflow-wrap:anywhere}
+.cmt-tag{color:var(--accent);font-weight:500}
+.cmt-body{margin:0;white-space:pre-line;overflow-wrap:anywhere}
+.cmt-acts{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;margin:2px 0 0;font-size:13px;color:var(--soft)}
+.cmt-gone{color:var(--soft);font-size:14px}
+.cmt-quote{display:block;width:100%;margin:0 0 10px;padding:0;border:0;background:none;text-align:left;
+  font:italic 400 15px/1.5 var(--serif);color:var(--soft);overflow-wrap:anywhere}
+.cmt-quote small{display:block;font:400 12px var(--sans)}
+button.cmt-quote{cursor:pointer}
+button.cmt-quote:hover{color:var(--ink)}
+.cmt-cover{width:100%;min-height:44px;padding:10px 14px;border:1px solid var(--rule);border-radius:9px;background:var(--bg2);color:var(--soft);font:400 14px var(--sans);text-align:left;cursor:pointer}
+.cmt-ad button{min-height:32px;padding:0;border:0;background:none;color:var(--soft);font:400 12px/1.4 var(--term);text-align:left;cursor:pointer}
+.cmt-ad button:hover{color:var(--ink)}
+.cmt-ad p{margin:4px 0 0;font:400 13px/1.5 var(--term);color:var(--soft);white-space:pre-line;overflow-wrap:anywhere}
+
+.cmt-form{display:flex;flex-direction:column;gap:14px}
+.cmt-form-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.cmt-form-head h3{font-size:15px;font-weight:600;margin:0}
+.cmt-field{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--soft)}
+/* 16px keeps iPhones from zooming the page when a field is tapped */
+.cmt-field input,.cmt-field textarea,.cmt-edit textarea{width:100%;padding:10px 12px;border:1px solid var(--rule);border-radius:9px;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans)}
+.cmt-field textarea,.cmt-edit textarea{resize:none}
+.cmt-field input::placeholder{color:var(--soft)}
+.cmt-topics{border:0;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:2px 16px;font-size:14px}
+.cmt-topics legend{font-size:13px;color:var(--soft);padding:0;margin-bottom:2px}
+.cmt-topics label,.cmt-tick{display:flex;align-items:center;gap:8px;min-height:36px;cursor:pointer;font-size:14px}
+.cmt-topics input,.cmt-tick input{accent-color:var(--accent);width:16px;height:16px;margin:0;flex:none}
+.cmt-tick[data-off]{color:var(--soft);cursor:default}
+.cmt-trap{position:absolute;left:-9999px}
+.cmt-send{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.cmt-edit{display:flex;flex-wrap:wrap;gap:4px 16px}
+
+/* the text while the view is open */
+html[data-comments] body{padding-bottom:62dvh}
+html[data-comments] .prose [data-p]{position:relative;cursor:pointer;border-radius:3px}
+html[data-comments] .prose [data-p]:hover{background:color-mix(in srgb,var(--ink) 4%,transparent)}
+html[data-comments] .prose [data-picked],html[data-comments] .prose [data-picked]:hover{background:var(--accent-wash)}
+html[data-comments] .prose [data-count]::after{content:attr(data-count);position:absolute;top:.35em;left:calc(100% + 6px);
+  font:500 12px/1.6 var(--sans);color:var(--accent);text-indent:0}
+html[data-comments] .ctl.mode,html[data-comments] nav.dock .mode{visibility:hidden}
+html[data-comments] .resume{display:none}
+
+.chapter-end{max-width:var(--measure);margin:0 auto;padding:0 var(--gutter) calc(10vh + env(safe-area-inset-bottom));text-align:center}
+.chapter-end p{font-size:var(--fs);margin:0 0 18px;text-wrap:balance}
+.chapter-end .by{min-height:1.6em;margin:18px 0 0;font:400 13px/1.6 var(--sans);color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+html[data-mode="faraday"]:not([data-comments="immersive"]) .chapter-end{display:none}
+
+@media (min-width:1100px){
+  .cmt{left:auto;top:0;height:auto;width:400px;border-top:0;border-left:1px solid var(--rule);z-index:39;padding-top:58px}
+  html[data-comments] body{padding-bottom:0}
+  main.reader,nav.pager,.chapter-end{transition:margin-left .22s ease}
+  html[data-comments] :is(main.reader,nav.pager,.chapter-end){margin-left:max(0px,calc((100vw - 400px - var(--measure)) / 2))}
+  html[data-comments] header.bar{background:none}
+}
+@media (max-width:640px){
+  nav.dock button,nav.dock .dock-link{min-width:0}
+  .chapter-end{padding-bottom:calc(8vh + 78px + env(safe-area-inset-bottom))}
+  html[data-comments] .prose [data-count]::after{left:calc(100% + 3px)}
+}
+@media (orientation:landscape) and (max-height:500px){
+  .cmt{left:auto;top:0;height:auto;width:min(400px,52vw);border-top:0;border-left:1px solid var(--rule);padding-right:env(safe-area-inset-right)}
+  html[data-comments] body{padding-bottom:0}
+}
+
+/* plain pages: board, credits, privacy, moderation */
+.page{max-width:42rem;margin:0 auto;padding:6vh var(--gutter) 14vh;min-height:100dvh}
+.page h1{font-weight:400;font-size:clamp(30px,7vw,44px);line-height:1.1;letter-spacing:-.015em;margin:.6em 0 .5em}
+.page h2{font-weight:500;font-size:1.25rem;margin:2em 0 .5em}
+.page p,.page li{line-height:1.65}
+.page > ul:not([class]){list-style:disc;padding-left:1.2em}
+.page > ul:not([class]) li + li{margin-top:.6em}
+.page > p{margin:0 0 1em}
+.page .back{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);text-decoration:none;font:400 14px var(--sans)}
+.page .back:hover{color:var(--ink)}
+.credit-names{list-style:none;margin:2em 0;padding:0;columns:2;font-size:1.15rem}
+.board,.mod-list,.page .cmt-form{font-family:var(--sans);font-size:15px}
+.board{margin-top:2em;min-height:60dvh}
+.board-bar{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px}
+.board-topics{display:flex;flex-wrap:wrap;gap:0 18px;margin:14px 0 22px}
+.board-topics button{min-height:40px;padding:0;border:0;border-bottom:2px solid transparent;background:none;color:var(--soft);font:400 14px var(--sans);cursor:pointer}
+.board-topics button:hover{color:var(--ink)}
+.board-topics button[aria-pressed="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.mod-list{list-style:none;margin:0;padding:0}
+.mod-card{border-top:1px solid var(--rule);padding:18px 0}
+.mod-card .board-topics{margin:0}
+.mod-acts{display:flex;flex-wrap:wrap;align-items:center;gap:0 18px;margin:8px 0 0}
+.mod-ad{margin-top:12px;padding:14px 16px;border:1px solid var(--rule);border-radius:9px}
+.mod-words{margin:10px 0;font-family:var(--term);white-space:pre-line;overflow-wrap:anywhere}
+.mod-words button{padding:2px 0;border:0;background:none;color:inherit;font:inherit;cursor:pointer}
+.mod-words button:hover{background:var(--accent-wash)}
+.landing .more{display:flex;flex-wrap:wrap;justify-content:center;gap:0 24px;margin-top:2rem}
+.landing .more a{display:inline-flex;align-items:center;min-height:44px;color:var(--soft);font:400 14px var(--sans);text-decoration:none}
+.landing .more a:hover{color:var(--ink);text-decoration:underline}
+
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{transition:none !important;animation:none !important}
 }

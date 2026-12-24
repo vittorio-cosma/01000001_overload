@@ -1,0 +1,118 @@
+// End-to-end check of the comment API against the LOCAL database and dev server.
+//   supabase start && npm run dev -- -p 3210
+//   node --env-file=.env.local scripts/test-comments.mjs
+import { readdirSync, readFileSync, existsSync } from "node:fs";
+import { createClient } from "@supabase/supabase-js";
+
+const site = process.env.COMMENTS_SITE_URL ?? "http://localhost:3210";
+for (const u of [site, process.env.SUPABASE_URL ?? ""]) {
+  if (!["localhost", "127.0.0.1"].includes(new URL(u).hostname)) throw new Error("Local only: this test writes and deletes comments.");
+}
+const d = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
+const page = "01000001-a-monotonous-life";
+const run = Date.now().toString(36);
+const ids = [];
+let ip = 0, bad = 0, cookie = "";
+const ok = (name, pass, info = "") => { if (!pass) bad++; console.log(`${pass ? "ok  " : "FAIL"} ${name}${pass ? "" : ` ${JSON.stringify(info)}`}`); };
+const call = async (method, path, body, headers = {}) => {
+  const r = await fetch(site + path, { method, headers: { "content-type": "application/json", "x-forwarded-for": `10.9.${run.length}.${++ip}`, ...headers }, body: body && JSON.stringify(body) });
+  const text = await r.text();
+  let data; try { data = JSON.parse(text); } catch { data = text.slice(0, 200); }
+  return { s: r.status, d: data, r };
+};
+const post = async (b, h) => { const r = await call("POST", "/api/comments", { page, topic: "science", ...b }, h); if (r.d.id) ids.push(r.d.id); return r; };
+const list = async (p = page) => (await call("GET", `/api/comments?page=${p}`)).d.comments;
+const find = async (id, p) => (await list(p)).find((c) => c.id === id);
+const mail = () => (existsSync(".outbox") ? readdirSync(".outbox").map((f) => readFileSync(`.outbox/${f}`, "utf8")) : []);
+const to = (addr) => mail().filter((m) => m.startsWith(`<!-- To: ${addr} `));
+const cron = () => call("GET", "/api/cron/mail", null, { authorization: `Bearer ${process.env.CRON_SECRET}` });
+const due = (id) => d.from("outbox").update({ send_after: new Date(Date.now() - 1000).toISOString() }).eq("comment_id", id);
+const mod = (b) => call("POST", "/api/moderate", b, { cookie });
+const wait = async (f) => { for (let i = 0; i < 40; i++) { if (await f()) return true; await new Promise((r) => setTimeout(r, 100)); } return false; };
+
+try {
+  // posting
+  const ana = `ana-${run}@example.test`, tom = `tom-${run}@example.test`;
+  const a = await post({ body: "Would the ice survive re-entry?", name: "Ana", email: ana, credit: true });
+  ok("post goes live at once", a.s === 200 && !a.d.held && (await find(a.d.id))?.name === "Ana", a);
+  const raw = JSON.stringify(await list());
+  ok("no email, token or internals in the public list", !raw.includes(ana) && !/hash|subscriber|sender|reports|held/i.test(raw));
+  ok("empty, over-long, unknown page, bad email refused", (await post({ body: " " })).s === 400 && (await post({ body: "x".repeat(4001) })).s === 400 && (await post({ body: "x", page: "nope" })).s === 404 && (await post({ body: "x", email: "nope" })).s === 400);
+  ok("author's name can't be borrowed", (await post({ body: "x", name: "Vittorio  Cosma" })).s === 400);
+  ok("made-up quotes are dropped", (await find((await post({ body: "q", anchor: "0123456789ab", quote: "zxqv not in the book" })).d.id))?.quote === null);
+  ok("hidden field stops scripts", !(await post({ body: "x", website: "y" })).d.id);
+
+  // confirmation, replies and the 90 minutes
+  ok("confirmation email written", await wait(() => to(ana).length === 1), to(ana).length);
+  const token = /\/confirm\?t=([0-9a-f-]+)/.exec(to(ana)[0])?.[1];
+  ok("opening the link changes nothing by itself", (await fetch(`${site}/confirm?t=${token}`)).status === 200 && !(await d.from("subscribers").select().eq("email", ana).single()).data.confirmed_at);
+  ok("confirming works", (await call("POST", "/api/subscription", { action: "confirm", t: token })).s === 200);
+  const r1 = await post({ body: "SECRETWORDS yes, briefly.", parentId: a.d.id, name: "Tom_K", email: tom });
+  const q = (await d.from("outbox").select().eq("comment_id", r1.d.id).eq("kind", "reply")).data;
+  const mins = (Date.parse(q?.[0]?.send_after) - Date.now()) / 6e4;
+  ok("reply email waits 90 minutes", q.length === 1 && mins > 88 && mins <= 90.1, { q, mins });
+  await cron();
+  ok("not sent early", to(ana).length === 1);
+  await due(r1.d.id); await cron();
+  const m = to(ana).find((x) => x.includes("Someone replied"));
+  ok("sent when due, without the reply's words", !!m && !m.includes("SECRETWORDS"), to(ana).length);
+  ok("both unsubscribe buttons and one-click header", !!m && m.includes("Unsubscribe from this conversation") && m.includes("Unsubscribe from everything") && m.includes("List-Unsubscribe=One-Click"));
+  const r2 = await post({ body: "buy pills", parentId: a.d.id });
+  ok("wrong key can't sign in", (await call("POST", "/api/moderate", { action: "sign-in", key: "nope" })).s === 403);
+  ok("moderation needs the author", (await call("POST", "/api/moderate", { action: "delete", id: r2.d.id })).s === 403);
+  const s = await call("POST", "/api/moderate", { action: "sign-in", key: process.env.COMMENTS_AUTHOR_KEY });
+  cookie = s.r.headers.get("set-cookie")?.split(";")[0] ?? "";
+  ok("author signs in", s.s === 200 && !!cookie);
+  await mod({ action: "delete", id: r2.d.id }); await due(r2.d.id); const n = to(ana).length; await cron();
+  ok("flagged reply never emails anyone", to(ana).length === n);
+  const r3 = await post({ body: "another", parentId: r1.d.id });
+  ok("reply to a reply joins the same conversation", (await find(r3.d.id))?.parentId === a.d.id);
+  await call("POST", "/api/subscription", { action: "stop-thread", t: token, c: a.d.id }); await due(r3.d.id); await cron();
+  ok("unsubscribe from one conversation", to(ana).length === n);
+  const f = await fetch(`${site}/api/subscription?t=${token}`, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: "List-Unsubscribe=One-Click" });
+  ok("one-click unsubscribe from everything", f.status === 200 && !!(await d.from("subscribers").select().eq("email", ana).single()).data.unsubscribed_at);
+  ok("cron needs its secret", (await call("GET", "/api/cron/mail")).s === 401);
+
+  // editing and deleting your own
+  const e = await post({ body: "tpyo" });
+  ok("only the writer can edit", (await call("PATCH", `/api/comments/${e.d.id}`, { token: "x", body: "no" })).s === 403);
+  await call("PATCH", `/api/comments/${e.d.id}`, { token: e.d.token, body: "typo" });
+  ok("writer edits", (await find(e.d.id))?.body === "typo" && (await find(e.d.id)).edited);
+  await d.from("comments").update({ created_at: new Date(Date.now() - 61 * 6e4).toISOString() }).eq("id", e.d.id);
+  ok("no edits after an hour", (await call("PATCH", `/api/comments/${e.d.id}`, { token: e.d.token, body: "late" })).s === 409);
+  await call("DELETE", `/api/comments/${e.d.id}`, { token: e.d.token });
+  ok("writer deletes, and the words are gone from the database", !(await find(e.d.id)) && (await d.from("comments").select("body").eq("id", e.d.id).single()).data.body === "[deleted]");
+
+  // spam
+  const spam = await post({ body: "Hello! Call Marcus Reed on +44 7700 900123 or mail win@casino.example. See https://a.example/x and www.b.example now", name: "Marcus" });
+  ok("several links wait for the author", spam.d.held && !(await find(spam.d.id)));
+  ok("ad needs the text that was previewed", (await mod({ action: "ad", id: spam.d.id, seen: "other" })).s === 409);
+  const row = (await d.from("comments").select().eq("id", spam.d.id).single()).data;
+  await mod({ action: "ad", id: spam.d.id, seen: row.body, hidden: [] });
+  const ad = await find(spam.d.id), adRaw = JSON.stringify(ad) + JSON.stringify((await call("GET", "/api/ads")).d);
+  ok("ad is live with every contact detail blacked out, even if unticked", ad?.kind === "ad" && ad.name === null && !/900123|casino|a\.example|b\.example/.test(adRaw), ad);
+  const rep = await post({ body: "fine really" });
+  for (let i = 0; i < 2; i++) await call("POST", `/api/comments/${rep.d.id}`);
+  ok("two reports leave it up", !!(await find(rep.d.id)));
+  const same = { "x-forwarded-for": "10.8.8.8" };
+  await call("POST", `/api/comments/${rep.d.id}`, null, same); 
+  ok("third report hides it", !(await find(rep.d.id)));
+  await mod({ action: "keep", id: rep.d.id });
+  ok("author can bring it back", !!(await find(rep.d.id)));
+  await call("POST", `/api/comments/${rep.d.id}`, null, same); await call("POST", `/api/comments/${rep.d.id}`, null, { "x-forwarded-for": "10.8.8.9" });
+  ok("a kept comment isn't hidden again by the next report", !!(await find(rep.d.id)));
+
+  // credit, author replies, board, limits
+  await mod({ action: "status", id: a.d.id, status: "accepted" });
+  ok("accepted reader is credited", (await call("GET", `/api/credits?page=${page}&x=${run}`)).d.names?.includes("Ana"));
+  ok("author's reply is marked", (await find((await post({ body: "Good catch.", parentId: a.d.id }, { cookie })).d.id))?.isAuthor);
+  const bd = await post({ page: "board", topic: "world", body: "Who built it?", spoiler: true });
+  ok("board post with spoiler", (await find(bd.d.id, "board"))?.spoiler && (await find(bd.d.id, "board")).topic === "world");
+  let last; for (let i = 0; i < 7; i++) last = await post({ body: `flood ${i}` }, { "x-forwarded-for": `10.7.7.${run}` });
+  ok("flood is stopped", last.s === 429, last);
+} finally {
+  if (ids.length) await d.from("comments").delete().in("id", ids);
+  await d.from("subscribers").delete().like("email", `%-${run}@example.test`);
+}
+console.log(bad ? `\n${bad} failed` : "\nall passed");
+process.exit(bad ? 1 : 0);
