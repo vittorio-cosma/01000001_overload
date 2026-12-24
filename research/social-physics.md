@@ -769,7 +769,7 @@ this. Most people still meet other opinions from time to time. They know that ot
 exist, even if they dislike them.
 
 **In the story:** People can spend much of their lives in virtual worlds of their own
-choosing. Imagine two sisters who live in the same street on Mars and spend every evening
+choosing. Imagine two sisters who live in the same house and spend every evening
 in different worlds. When they discuss the same event, they disagree about its meaning, and
 also about what took place.
 
@@ -828,13 +828,14 @@ hostility.
 
 Being ignored or excluded hurts, and people try to repair the damage by finding somewhere
 to belong. For some people, this leads to a community that gives them courage and
-friendship. Researchers have suggested that it may lead other people to an extreme group,
-if that group is the one that shows an interest in them. The need is the same in both
-cases, and the result depends partly on who opens the door.
+friendship. One researcher, Kipling Williams, has suggested that it may lead other people
+to an extreme group, if that group is the one that shows an interest in them. Nobody has
+tested this. If it is true, the need is the same in both cases, and the result depends
+partly on who opens the door.
 
 **In the story:** People whose values differ from the majority's have the strongest reason
 to look for one another. Imagine a young person who feels like a stranger everywhere and
-finds a hidden virtual world full of people who feel the same. The first visit brings
+finds a virtual world full of people who feel the same. The first visit brings
 enormous relief. Only much later does the young person ask what the group expects in return.
 
 **Hard to believe:** A reader would doubt an extreme group whose members all joined because
