@@ -702,10 +702,11 @@ People tend to become friends with those who resemble them. They also treat memb
 their own group somewhat better than outsiders. This happens even when researchers have
 created the groups only for an experiment.
 
-**In the story:** Bios have biological bodies, Synths have artificial human bodies, and
-Workbots have bodies that are not human in shape. Each group would probably have its own
-meeting places, jokes and prejudices. Imagine a Bio who sincerely claims to have nothing
-against Workbots, and who has never invited one home.
+**In the story:** Bios, Synths and Workbots are all people, and the form of a synthetic
+body is a choice. The lines between groups are therefore more likely to follow age, shared
+interests and shared virtual worlds than bodies. Imagine an old person who sincerely
+claims to enjoy the company of the young, and whose friends all made the transition in the
+same decade.
 
 **Hard to believe:** A reader would doubt a city in which very different kinds of people
 mix perfectly evenly, if nobody in the story finds this unusual.
