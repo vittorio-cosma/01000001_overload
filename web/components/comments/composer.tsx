@@ -46,7 +46,7 @@ export function Composer({
     setBusy(true);
     setError(null);
     try {
-      const r = await call<{ id?: string; token?: string; held: boolean; replies?: boolean }>("/api/comments", "POST", {
+      const r = await call<{ id?: string; token?: string; held: boolean; replies?: boolean; asked?: boolean }>("/api/comments", "POST", {
         page, body, topic, name, email, credit: credit && !!name.trim(), spoiler, website,
         reader: readerSecret(!!email.trim()),
         parentId: replyTo?.id, anchor: replyTo ? undefined : anchor, quote: replyTo ? undefined : quote,
@@ -63,7 +63,9 @@ export function Composer({
           : email
             ? r.replies
               ? "Posted. You’ll get an email when someone replies."
-              : "Posted. To get replies, press the button in the email we’ve sent you. You only do this once in each browser."
+              : r.asked
+                ? "Posted. To get replies, press the button in the email we’ve sent you. You only do this once in each browser."
+                : "Posted. We couldn’t send a confirmation email to that address, so replies won’t reach you by email this time."
             : "Posted. Thank you.",
       );
     } catch (err) {

@@ -16,10 +16,12 @@ const q = async (text, ...values) => (await pool.query(text, values)).rows;
 const page = "01000001-a-monotonous-life";
 const run = Date.now().toString(36);
 const ids = [];
+// New sender addresses each run, or the daily limits of earlier runs still count.
+const net = `10.${Math.floor(Math.random() * 256)}.${Math.floor(Math.random() * 256)}`;
 let ip = 0, bad = 0, cookie = "";
 const ok = (name, pass, info = "") => { if (!pass) bad++; console.log(`${pass ? "ok  " : "FAIL"} ${name}${pass ? "" : ` ${JSON.stringify(info)}`}`); };
 const call = async (method, path, body, headers = {}) => {
-  const r = await fetch(site + path, { method, headers: { "content-type": "application/json", "x-forwarded-for": `10.9.${run.length}.${++ip}`, ...headers }, body: body && JSON.stringify(body) });
+  const r = await fetch(site + path, { method, headers: { "content-type": "application/json", "x-forwarded-for": `${net}.${++ip}`, ...headers }, body: body && JSON.stringify(body) });
   const text = await r.text();
   let data; try { data = JSON.parse(text); } catch { data = text.slice(0, 200); }
   return { s: r.status, d: data, r };
@@ -29,8 +31,13 @@ const list = async (p = page) => (await call("GET", `/api/comments?page=${p}`)).
 const find = async (id, p) => (await list(p)).find((c) => c.id === id);
 const mail = () => (existsSync(".outbox") ? readdirSync(".outbox").map((f) => readFileSync(`.outbox/${f}`, "utf8")) : []);
 const to = (addr) => mail().filter((m) => m.startsWith(`<!-- To: ${addr} `));
-const cron = () => call("GET", "/api/cron/mail", null, { authorization: `Bearer ${process.env.CRON_SECRET}` });
-const due = (id) => q("update outbox set send_after = now() - interval '1 second' where comment_id = $1", id);
+const cron = async () => {
+  const r = await call("GET", "/api/cron/mail", null, { authorization: `Bearer ${process.env.CRON_SECRET}` });
+  // A post's own background send may have picked the email up first: let it finish.
+  await wait(async () => !(await q("select 1 from outbox where claimed_at > now() - interval '5 seconds' and sent_at is null and dropped is null")).length);
+  return r;
+};
+const due = (...ids) => q("update outbox set send_after = now() - interval '1 second' where comment_id = any($1::uuid[])", ids);
 const sub = async (email) => (await q("select * from subscribers where email = $1", email))[0];
 const reader = async (email) => (await q("select r.*, s.token as stop from readers r join subscribers s on s.id = r.subscriber_id where s.email = $1 order by r.confirmed_at nulls last", email));
 const mod = (b) => call("POST", "/api/moderate", b, { cookie });
@@ -41,6 +48,9 @@ try {
   const [probe] = await q("insert into comments (page, body, edit_hash) values ($1, 'probe', '-') returning id", page);
   ids.push(probe.id);
   if (!(await find(probe.id))) throw new Error("The dev server is using a different database. Nothing was posted.");
+
+  // The site-wide limit on requests to confirm counts every run: start it afresh.
+  await q("delete from post_log where sender = 'confirm:all'");
 
   // posting
   const ana = `ana-${run}@example.test`, tom = `tom-${run}@example.test`, eve = `eve-${run}@example.test`;
@@ -76,6 +86,9 @@ try {
   const bait = await post({ body: "BAIT", parentId: fake.d.id });
   await due(bait.d.id); await cron();
   ok("another browser using your address sends you no replies", fake.d.replies === false && !to(ana).some((x) => x.includes("BAIT") || x.includes("NOTANA")));
+  const quiet = await post({ body: "still heard", parentId: a.d.id, email: ana, reader: `eve-browser-${run}-0123456789` });
+  ok("typing your address in a reply doesn't stop that reply reaching you", (await q("select 1 from outbox where comment_id = $1 and kind = 'reply'", quiet.d.id)).length === 1);
+  await call("DELETE", `/api/comments/${quiet.d.id}`, { token: quiet.d.token });
   ok("it can only make the site ask you once", to(ana).filter((x) => x.includes("Yes, email me replies")).length === 2);
   for (let i = 0; i < 4; i++) await post({ body: `flood ${i}`, email: eve.replace("@", `+${i}@`) });
   await cron();
@@ -93,7 +106,7 @@ try {
   ok("sent when due: your comment, then the reply", at("Your comment &gt;&gt;") > 0 && at("Would the ice") > at("Your comment &gt;&gt;") && at("Reply &gt;&gt;") > at("Would the ice") && at("FIRSTREPLY") > at("Reply &gt;&gt;") && m.includes("Continue the conversation"), m);
   ok("links in an emailed reply can't be clicked", !!m && !m.includes("evil.example") && !m.includes("https://evil"));
   const two = [await post({ body: "SECONDREPLY", parentId: a.d.id }), await post({ body: "COVERED", parentId: a.d.id, spoiler: true })];
-  for (const x of two) await due(x.d.id);
+  await due(...two.map((x) => x.d.id));
   await cron();
   const m2 = to(ana).find((x) => x.includes("SECONDREPLY"));
   ok("several replies share one email, spoilers stay covered", !!m2 && m2.includes("2 new replies") && m2.split("Reply &gt;&gt;").length === 3 && m2.includes("has spoilers") && !m2.includes("COVERED"), m2);
@@ -114,9 +127,26 @@ try {
   ok("one-click unsubscribe from everything", f.status === 200 && !!(await sub(ana)).unsubscribed_at);
   const asks = () => to(ana).filter((x) => x.includes("Yes, email me replies")).length;
   const had = asks();
-  await post({ body: "stranger", email: ana, reader: `new-browser-${run}-0123456789` }); await cron();
-  ok("after unsubscribing, a stranger can't make the site write to you", asks() === had);
+  const stranger = await post({ body: "stranger", email: ana, reader: `new-browser-${run}-0123456789` }); await cron();
+  ok("after unsubscribing, a stranger can't make the site write to you, and no email is promised", asks() === had && stranger.d.asked === false && fake.d.asked === true);
   ok("cron needs its secret", (await call("GET", "/api/cron/mail")).s === 401);
+
+  // a reply edited while its email waits; a reply kept long after it was held
+  const bo = `bo-${run}@example.test`;
+  const b1 = await post({ body: "Bo asks", email: bo });
+  await wait(() => to(bo).length === 1);
+  await call("POST", "/api/subscription", { action: "confirm", t: /\/confirm\?t=([0-9a-f-]+)/.exec(to(bo)[0])?.[1] });
+  const b2 = await post({ body: "harmless", parentId: b1.d.id });
+  await q("update outbox set sent_at = now() where comment_id = $1 and kind = 'author' and sent_at is null", b2.d.id);
+  await q("update outbox set send_after = now() + interval '1 minute' where comment_id = $1 and kind = 'reply'", b2.d.id);
+  await call("PATCH", `/api/comments/${b2.d.id}`, { token: b2.d.token, body: "CHANGEDWORDS" });
+  const [moved] = await q("select send_after from outbox where comment_id = $1 and kind = 'reply'", b2.d.id);
+  ok("editing restarts the 90 minutes and tells the author", (Date.parse(moved.send_after) - Date.now()) / 6e4 > 88 && (await q("select 1 from outbox where comment_id = $1 and kind = 'author' and sent_at is null", b2.d.id)).length === 1);
+  await mod({ action: "hold", id: b2.d.id }); await due(b2.d.id); await cron();
+  await q("update outbox set send_after = now() - interval '8 days' where comment_id = $1 and kind = 'reply'", b2.d.id);
+  await mod({ action: "keep", id: b2.d.id }); await cron();
+  ok("a reply kept after more than a week still goes out", to(bo).some((x) => x.includes("CHANGEDWORDS")));
+  ok("two addresses in one are refused", (await post({ body: "x", email: `x,${bo}` })).s === 400);
 
   // editing and deleting your own
   const e = await post({ body: "tpyo" });
@@ -141,12 +171,12 @@ try {
   const rep = await post({ body: "fine really" });
   for (let i = 0; i < 2; i++) await call("POST", `/api/comments/${rep.d.id}`);
   ok("two reports leave it up", !!(await find(rep.d.id)));
-  const same = { "x-forwarded-for": "10.8.8.8" };
+  const same = { "x-forwarded-for": `${net}.254` };
   await call("POST", `/api/comments/${rep.d.id}`, null, same); 
   ok("third report hides it", !(await find(rep.d.id)));
   await mod({ action: "keep", id: rep.d.id });
   ok("author can bring it back", !!(await find(rep.d.id)));
-  await call("POST", `/api/comments/${rep.d.id}`, null, same); await call("POST", `/api/comments/${rep.d.id}`, null, { "x-forwarded-for": "10.8.8.9" });
+  await call("POST", `/api/comments/${rep.d.id}`, null, same); await call("POST", `/api/comments/${rep.d.id}`, null, { "x-forwarded-for": `${net}.253` });
   ok("a kept comment isn't hidden again by the next report", !!(await find(rep.d.id)));
   await call("PATCH", `/api/comments/${rep.d.id}`, { token: rep.d.token, body: "changed after you kept it" });
   for (let i = 0; i < 3; i++) await call("POST", `/api/comments/${rep.d.id}`);

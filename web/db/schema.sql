@@ -119,8 +119,8 @@ returns setof public.outbox language sql set search_path = '' as $$
   update public.outbox o set claimed_at = now(), attempts = o.attempts + 1
   where o.id in (
     select w.id from public.outbox w
-    where w.sent_at is null and w.dropped is null and w.send_after <= now() and w.attempts < 5
-      and (w.claimed_at is null or w.claimed_at < now() - interval '10 minutes')
+    where w.sent_at is null and w.dropped is null and w.send_after <= now() and w.attempts < 9
+      and (w.claimed_at is null or w.claimed_at < now() - interval '10 minutes' * 2 ^ w.attempts)
       and (w.kind <> 'reply' or exists (
         select 1 from public.comments reply
           join public.comments mine on coalesce(mine.parent_id, mine.id) = coalesce(reply.parent_id, reply.id)

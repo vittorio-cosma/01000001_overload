@@ -43,7 +43,7 @@ export async function POST(req: Request) {
     case "keep":
       await update({ state: "live", ad_text: null, held_reason: null, reviewed_at });
       // Replies that were due while it was on hold or an ad go out now.
-      await q("update outbox set dropped = null, claimed_at = null, attempts = 0 where comment_id = $1 and kind = 'reply' and dropped in ('held', 'removed')", [row.id]);
+      await q("update outbox set dropped = null, claimed_at = null, attempts = 0, send_after = greatest(send_after, now()) where comment_id = $1 and kind = 'reply' and dropped in ('held', 'removed')", [row.id]);
       break;
     case "status":
       if (!STATUSES.some((s) => s.v === b.status)) return fail("Unknown status.");

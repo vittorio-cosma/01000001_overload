@@ -98,7 +98,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
     try {
       await send(mail, ids);
     } catch (e) {
-      out.failed++; // still claimed: tried again in ten minutes, five times at most
+      out.failed++; // still claimed: tried again after 20 minutes, then 40, and so on for about three days
       console.error("comment email failed:", e instanceof Error ? e.message : e);
       return;
     }

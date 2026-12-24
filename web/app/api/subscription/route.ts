@@ -31,7 +31,7 @@ export async function POST(req: Request) {
   // Leaving also cancels what is waiting, so joining again later never brings it back.
   await q(
     `update outbox set dropped = 'left the conversation'
-     where subscriber_id = $1 and kind = 'reply' and sent_at is null and dropped is null
+     where subscriber_id = $1 and kind = 'reply' and sent_at is null and (dropped is null or dropped in ('held', 'removed'))
        and ($2::uuid is null or comment_id in (select id from comments where id = $2 or parent_id = $2))`,
     [found.id, thread],
   );
