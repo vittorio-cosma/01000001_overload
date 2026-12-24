@@ -22,11 +22,13 @@ Everything else is meant to be a believable extension of real science.
 
 | Path | What it holds |
 |------|---------------|
-| [`papers/`](papers/) | The papers we have collected. There is one file for each of the eight subjects below, and each paper is a short note with a link. Start here when you want to read what we already have. |
+| [`all-papers.md`](all-papers.md) | A list of every paper that this folder cites, with a link to the place where each one is used. Start here when you want to know whether we already have a paper. |
+| [`papers/`](papers/) | Notes on the papers about the technology, the mind and the ideas of the story. There is one file for each of the eight subjects below, and each paper is a short note with a link. |
 | [`finding-new-science.md`](finding-new-science.md) | A guide for an agent or a person who needs to find a new scientific fact or paper. It explains where to search, how to decide whether a source is good enough, and what to do with the result. It also lists searches to start from, grouped by the same eight subjects. Start here when you want to find new papers. |
 | [`social-physics.md`](social-physics.md) | General principles about how people, crowds and institutions behave, each with its sources. Start here to check whether a society in the story would really act that way. |
 | [`_templates/paper-note.md`](_templates/paper-note.md) | The form to copy when you add one paper. |
 | [`_templates/subject-file.md`](_templates/subject-file.md) | The layout that every file in `papers/` follows. |
+| [`build-index.py`](build-index.py) | A small program that rebuilds `all-papers.md` from the other files. Run it after you add, move or remove a paper. |
 
 ## The eight subjects
 
@@ -38,6 +40,25 @@ Everything else is meant to be a believable extension of real science.
 6. [AI alignment and value learning](papers/06-ai-alignment-value-learning.md)
 7. [Neuroscience of memory and consciousness](papers/07-neuroscience-memory-consciousness.md)
 8. [Surveillance, privacy and information theory](papers/08-surveillance-privacy-information.md)
+
+## Where a paper is kept
+
+Every paper is kept in one place, which depends on what the paper is about:
+
+- **A paper about how people, groups or institutions behave** is kept under the principle
+  that it supports, in [`social-physics.md`](social-physics.md). It is written there as a
+  link followed by a few sentences on what the study did and what it found.
+- **A paper about the technology, the mind or the ideas of the story** is kept as a note
+  in the file for its subject, in [`papers/`](papers/).
+
+Four of the subjects also concern behaviour: psychology, political science, game theory,
+and surveillance and privacy. The files for those subjects name the principles that go
+with them, under "Related principles of behaviour".
+
+Do not describe one paper in both places. If a paper belongs in both, describe it in one
+and link to it from the other. A few papers are still described in both places for
+historical reasons. The list in [`all-papers.md`](all-papers.md) covers both places, so
+it is the way to find any paper.
 
 ## When to open the social physics page
 
@@ -60,12 +81,12 @@ but the reader should be able to understand why.
    papers. Take the real title, authors, journal and year, and the permanent
    `https://doi.org/…` link. A citation that cannot be checked is worse than no citation,
    so do not store a paper that you cannot confirm.
-3. Write one note for the paper, using the form in
-   [`_templates/paper-note.md`](_templates/paper-note.md), and put it in the matching file
-   in [`papers/`](papers/). The title of the paper is the link, so a reader can open the
-   paper with one click.
-4. If the paper is about how people, groups or institutions behave, also add it to the
-   matching principle in [`social-physics.md`](social-physics.md).
+3. Store the paper in the right place (see "Where a paper is kept" above). A paper about
+   behaviour goes under its principle in [`social-physics.md`](social-physics.md). Any
+   other paper becomes a note in the matching file in [`papers/`](papers/), written with
+   the form in [`_templates/paper-note.md`](_templates/paper-note.md). In both places the
+   title of the paper is the link, so a reader can open the paper with one click.
+4. Rebuild the list of all papers by running `python3 research/build-index.py`.
 5. If the paper changes how something in the world should work, write down what follows
    from it. If it touches the canon, raise the question against the
    [canon](../canon/README.md). Do not edit the story to fit the paper.

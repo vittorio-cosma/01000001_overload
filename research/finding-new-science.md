@@ -36,9 +36,9 @@ decide that. A search can only say how the real world behaves.
    short period after it is recalled."
 2. **Decide what kind of answer you need.** It can be a yes or a no, a number with its
    unit, an explanation of how something works, or a named position in a debate.
-3. **Look at what we already have.** Search the files in [`papers/`](papers/) and
-   [`social-physics.md`](social-physics.md) for the main words of the claim. A paper that
-   is already stored may answer the question.
+3. **Look at what we already have.** Search [`all-papers.md`](all-papers.md), which lists
+   every paper in this folder, for the main words of the claim and the names of the
+   researchers. A paper that is already stored may answer the question.
 4. **Keep the manuscript private.** Never paste text from a chapter, or details of the
    plot, into a search engine or any other outside service. Search for the science in
    general words.
@@ -114,7 +114,8 @@ author that the claim has no source yet.
 
 The older notes in [`papers/`](papers/) were stored under a weaker rule. "Verified ✅" on
 those notes means only that the paper exists and that its link opens. Before you rely on
-one of them for a new claim, read it in full.
+one of them for a new claim, read it in full. The list in [`all-papers.md`](all-papers.md)
+says which papers have been read in full.
 
 ## How to say how strong the evidence is
 
@@ -134,11 +135,13 @@ Two good sources can differ greatly in what they prove. Record these points in y
 
 ## What to do with the result
 
-- **The science supports the story.** Write a note with the
+- **The science supports the story.** Store the paper in one place. If it is about how
+  people, groups or institutions behave, add it under the principle that it supports in
+  [`social-physics.md`](social-physics.md), as a link followed by a few sentences on what
+  the study did and found. Otherwise write a note with the
   [paper form](_templates/paper-note.md) and put it in the matching file in
-  [`papers/`](papers/). Put the paper that the story depends on most at the top. If the
-  paper is about how people, groups or institutions behave, also add it to the matching
-  principle in [`social-physics.md`](social-physics.md).
+  [`papers/`](papers/), with the paper that the story depends on most at the top. Then
+  run `python3 research/build-index.py` to rebuild the list of all papers.
 - **The story goes further than the science.** This is allowed, and it must be written
   down. Store the paper and describe the gap under "Where the book departs from the
   science".
