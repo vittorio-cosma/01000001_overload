@@ -3,13 +3,14 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Resend } from "resend";
 import { story } from "@/story.config";
+import { unlink } from "./censor";
 import { db, moderationToken, type Row } from "./server";
 
 /**
  * The email queue. Mail waits in `outbox` until it is due and is checked again
  * just before it goes, so a reply flagged as spam, a deleted comment or an
- * unsubscribe in the meantime stops it. No email ever carries a reader's words
- * to another reader.
+ * unsubscribe in the meantime stops it. Reply emails quote both comments, with
+ * links made unclickable and spoilers left on the site.
  *
  * On a development machine without a Resend key, emails are written to
  * web/.outbox/ as HTML files instead of being sent.
@@ -17,10 +18,12 @@ import { db, moderationToken, type Row } from "./server";
 
 type Outbox = { id: string; kind: "confirm" | "reply" | "author"; subscriber_id: string | null; comment_id: string | null };
 type Subscriber = { id: string; email: string; token: string; confirmed_at: string | null; unsubscribed_at: string | null };
-type Mail = { to: string; subject: string; lines: string[]; button: { label: string; url: string }; unsubscribe?: { token: string; thread?: string } };
+type Mail = { to: string; subject: string; lines: string[]; quotes?: { label: string; text: string }[]; button: { label: string; url: string }; unsubscribe?: { token: string; thread?: string } };
 
 const site = () => (process.env.COMMENTS_SITE_URL ?? story.url).replace(/\/$/, "");
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+const excerpt = (s: string) => unlink(s.length > 1000 ? `${s.slice(0, 1000).trimEnd()}…` : s);
 
 export const commentPath = (r: Pick<Row, "id" | "page">) =>
   r.page === "board" ? `/board#c-${r.id}` : `/read/${r.page}#c-${r.id}`;
@@ -39,10 +42,12 @@ function render(m: Mail) {
   const html = `<!doctype html><html lang="en"><body style="margin:0;background:#f4f0e8;color:#211d18"><div style="max-width:520px;margin:0 auto;padding:36px 24px">
 <p style="font:400 13px system-ui,sans-serif;color:#6b6557;margin:0 0 24px">${esc(story.title)}</p>
 ${m.lines.map((l) => `<p style="font:400 17px/1.6 Georgia,serif;margin:0 0 16px;white-space:pre-line">${esc(l)}</p>`).join("\n")}
+${(m.quotes ?? []).map((x) => `<p style="font:600 13px system-ui,sans-serif;color:#6b6557;margin:24px 0 6px">${esc(x.label)} &gt;&gt;</p>
+<p style="font:400 17px/1.6 Georgia,serif;margin:0 0 16px;white-space:pre-line;overflow-wrap:anywhere">${esc(x.text)}</p>`).join("\n")}
 <p style="margin:26px 0 34px">${btn(m.button, true)}</p>
 ${stop.length ? `<div style="border-top:1px solid #ddd4c3;padding-top:18px">${stop.map((b) => btn(b, false)).join("")}</div>` : ""}
 </div></body></html>`;
-  const text = [...m.lines, `${m.button.label}: ${m.button.url}`, ...stop.map((b) => `${b.label}: ${b.url}`)].join("\n\n");
+  const text = [...m.lines, ...(m.quotes ?? []).map((x) => `${x.label} >>\n${x.text}`), `${m.button.label}: ${m.button.url}`, ...stop.map((b) => `${b.label}: ${b.url}`)].join("\n\n");
   const headers = m.unsubscribe && {
     "List-Unsubscribe": `<${base}/api/subscription?t=${m.unsubscribe.token}>`,
     "List-Unsubscribe-Post": "List-Unsubscribe=One-Click",
@@ -144,7 +149,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
   }
 
   // To readers: one email per person per conversation, however many replies.
-  const groups = new Map<string, { ids: string[]; s: Subscriber; c: Row; root: string }>();
+  const groups = new Map<string, { ids: string[]; s: Subscriber; replies: Row[]; root: string }>();
   for (const r of due.filter((x) => x.kind === "reply")) {
     const s = subs.get(r.subscriber_id ?? "");
     const c = comments.get(r.comment_id ?? "");
@@ -164,15 +169,32 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
     }
     const k = `${s.id}/${root}`;
     const g = groups.get(k);
-    if (g) g.ids.push(r.id);
-    else groups.set(k, { ids: [r.id], s, c, root });
+    if (g) {
+      g.ids.push(r.id);
+      g.replies.push(c);
+    } else groups.set(k, { ids: [r.id], s, replies: [c], root });
   }
-  for (const { ids, s, c, root } of groups.values()) {
+  for (const { ids, s, replies, root } of groups.values()) {
+    replies.sort((a, b) => Date.parse(a.created_at) - Date.parse(b.created_at));
+    const first = replies[0];
+    // What they last wrote before the first of these replies.
+    const [own] = await q<Row>(
+      `select * from comments where subscriber_id = $1 and state = 'live' and (id = $2 or parent_id = $2)
+       and created_at < (select created_at from comments where id = $3) order by created_at desc limit 1`,
+      [s.id, root, first.id],
+    );
     await deliver(ids, {
       to: s.email,
       subject: ids.length === 1 ? "Someone replied to you" : `${ids.length} new replies for you`,
       lines: [`There is ${ids.length === 1 ? "a new reply" : "more"} in a conversation you joined on ${story.title}.`],
-      button: { label: "Read it here", url: site() + commentPath(c) },
+      quotes: [
+        ...(own ? [{ label: "Your comment", text: excerpt(own.body) }] : []),
+        ...replies.slice(0, 20).map((c) => ({
+          label: "Reply",
+          text: c.spoiler ? "This reply has spoilers, so it stays covered until you open it on the site." : excerpt(c.body),
+        })),
+      ],
+      button: { label: "Continue the conversation", url: site() + commentPath(first) },
       unsubscribe: { token: s.token, thread: root },
     });
   }

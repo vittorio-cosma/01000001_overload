@@ -75,6 +75,9 @@ export function censor(text: string, senderName?: string | null, hidden?: number
     .slice(0, 4000);
 }
 
+/** Keeps mail apps from turning links and addresses into something to click. */
+export const unlink = (text: string) => text.replace(CONTACT, (m) => m.replace(/[.:@]/g, "$&\u200b"));
+
 /** How many links a text carries. Two or more hold it for the author. */
 export function countLinks(text: string): number {
   return [...text.matchAll(CONTACT)].filter((m) => !m[0].includes("@") && /\p{L}/u.test(m[0])).length;

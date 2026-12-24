@@ -22,7 +22,7 @@ export default function PrivacyPage() {
 
       <h2>What is kept</h2>
       <ul>
-        <li><b>Your comment and the name you give.</b> Both are public. You can leave the name empty.</li>
+        <li><b>Your comment and the name you give.</b> Both are public, and a reply is also emailed to people in that conversation who asked to hear about replies. You can leave the name empty.</li>
         <li><b>Your email address, if you give one.</b> It is used only to tell you about replies. It is never shown, sold or used for a newsletter, and you get nothing until you press the button in the first email.</li>
         <li><b>A scrambled code made from your internet address.</b> It is used to stop floods of spam and repeat reports. The one for posting is deleted after about a day; the one for a report stays with the reported comment. The address itself is not stored.</li>
         <li><b>In your own browser:</b> your name, your reading settings, and a private code that lets you edit or delete what you posted.</li>
@@ -34,7 +34,7 @@ export default function PrivacyPage() {
 
       <h2>Stopping and deleting</h2>
       <p>Every email has a button to unsubscribe. To delete a comment, use Delete under it in the browser you posted from. If you can’t, or want your email address removed, write on the <Link href="/board">discussion board</Link> which comment is yours, without posting your address.</p>
-      <p>Backup copies are kept for about eight weeks, so something you delete can stay in a private backup until then.</p>
+      <p>Backup copies are kept for about eight weeks, so something you delete can stay in a private backup until then. A reply that has already been emailed can’t be taken back from someone’s inbox.</p>
     </main>
   );
 }

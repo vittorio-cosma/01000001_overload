@@ -57,7 +57,7 @@ try {
   const token = /\/confirm\?t=([0-9a-f-]+)/.exec(to(ana)[0])?.[1];
   ok("opening the link changes nothing by itself", (await fetch(`${site}/confirm?t=${token}`)).status === 200 && !(await sub(ana)).confirmed_at);
   ok("confirming works", (await call("POST", "/api/subscription", { action: "confirm", t: token })).s === 200);
-  const r1 = await post({ body: "SECRETWORDS yes, briefly.", parentId: a.d.id, name: "Tom_K", email: tom });
+  const r1 = await post({ body: "FIRSTREPLY yes, see https://evil.example/x", parentId: a.d.id, name: "Tom_K", email: tom });
   const waiting = await q("select * from outbox where comment_id = $1 and kind = 'reply'", r1.d.id);
   const mins = (Date.parse(waiting[0]?.send_after) - Date.now()) / 6e4;
   ok("reply email waits 90 minutes", waiting.length === 1 && mins > 88 && mins <= 90.1, { waiting, mins });
@@ -65,7 +65,14 @@ try {
   ok("not sent early", to(ana).length === 1);
   await due(r1.d.id); await cron();
   const m = to(ana).find((x) => x.includes("Someone replied"));
-  ok("sent when due, without the reply's words", !!m && !m.includes("SECRETWORDS"), to(ana).length);
+  const at = (w) => m?.indexOf(w) ?? -1;
+  ok("sent when due: your comment, then the reply", at("Your comment &gt;&gt;") > 0 && at("Would the ice") > at("Your comment &gt;&gt;") && at("Reply &gt;&gt;") > at("Would the ice") && at("FIRSTREPLY") > at("Reply &gt;&gt;") && m.includes("Continue the conversation"), m);
+  ok("links in an emailed reply can't be clicked", !!m && !m.includes("evil.example") && !m.includes("https://evil"));
+  const two = [await post({ body: "SECONDREPLY", parentId: a.d.id }), await post({ body: "COVERED", parentId: a.d.id, spoiler: true })];
+  for (const x of two) await due(x.d.id);
+  await cron();
+  const m2 = to(ana).find((x) => x.includes("SECONDREPLY"));
+  ok("several replies share one email, spoilers stay covered", !!m2 && m2.includes("2 new replies") && m2.split("Reply &gt;&gt;").length === 3 && m2.includes("has spoilers") && !m2.includes("COVERED"), m2);
   ok("both unsubscribe buttons and one-click header", !!m && m.includes("Unsubscribe from this conversation") && m.includes("Unsubscribe from everything") && m.includes("List-Unsubscribe=One-Click"));
   const r2 = await post({ body: "buy pills", parentId: a.d.id });
   ok("wrong key can't sign in", (await call("POST", "/api/moderate", { action: "sign-in", key: "nope" })).s === 403);
