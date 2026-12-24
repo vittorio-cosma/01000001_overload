@@ -24,9 +24,9 @@ export function useCommentsOpen(): boolean {
   );
 }
 
-function holdPlace(change: () => void) {
+function holdPlace(change: () => void, pressed?: HTMLElement) {
   const marks = [...document.querySelectorAll<HTMLElement>("#main [data-p], nav.pager, .chapter-end")];
-  const mark = marks.find((e) => e.offsetParent && e.getBoundingClientRect().bottom > 80);
+  const mark = pressed ?? marks.find((e) => e.offsetParent && e.getBoundingClientRect().bottom > 80);
   if (!mark) return change();
   const H = root();
   const top = mark.getBoundingClientRect().top;
@@ -49,27 +49,28 @@ function holdPlace(change: () => void) {
   correct();
 }
 
-export function openComments() {
+/** `pressed`: a button in the text itself, which then stays under the finger. */
+export function openComments(pressed?: HTMLElement) {
   if (isOpen()) return;
   holdPlace(() => {
     root().dataset.comments = root().dataset.mode ?? "immersive";
     root().dataset.mode = "faraday";
-  });
+  }, pressed);
   tell();
 }
 
-export function closeComments({ hold = true } = {}) {
+export function closeComments({ hold = true, pressed }: { hold?: boolean; pressed?: HTMLElement } = {}) {
   if (!isOpen()) return;
   const change = () => {
     root().dataset.mode = root().dataset.comments;
     delete root().dataset.comments;
   };
-  if (hold) holdPlace(change);
+  if (hold) holdPlace(change, pressed);
   else change();
   tell();
 }
 
-export const toggleComments = () => (isOpen() ? closeComments() : openComments());
+export const toggleComments = (pressed?: HTMLElement) => (isOpen() ? closeComments({ pressed }) : openComments(pressed));
 
 /** Set the reader's chosen mode without disturbing an open comment view. */
 export function paintMode(mode: string) {

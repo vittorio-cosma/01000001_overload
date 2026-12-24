@@ -700,7 +700,7 @@ export function ReaderChrome({
             <span className="ico">◎</span>
             <span className="state">{modeLabel}</span>
           </button>
-          <button className="ctl" aria-pressed={commentsOpen} aria-label="Comments" title="Comments" onClick={toggleComments}>
+          <button className="ctl" aria-pressed={commentsOpen} aria-label="Comments" title="Comments" onClick={() => toggleComments()}>
             <span className="ico">{BUBBLE}</span>
           </button>
         </div>
@@ -847,7 +847,7 @@ export function ReaderChrome({
             <span className="ico">◎</span>
             <span className="lbl">{modeLabel}</span>
           </button>
-          <button aria-pressed={commentsOpen} onClick={toggleComments}>
+          <button aria-pressed={commentsOpen} onClick={() => toggleComments()}>
             <span className="ico">{BUBBLE}</span>
             <span className="lbl">Comments</span>
           </button>

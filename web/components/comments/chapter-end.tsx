@@ -26,7 +26,7 @@ export function ChapterEnd({ slug }: { slug: string }) {
   return (
     <section className="chapter-end" ref={box} aria-label="Comment on this chapter">
       <p>Found a hole in the physics? Or in the plot?</p>
-      <button type="button" className="cmt-primary" aria-pressed={open} onClick={toggleComments}>Point it out</button>
+      <button type="button" className="cmt-primary" aria-pressed={open} onClick={(e) => toggleComments(e.currentTarget)}>Point it out</button>
       {/* always takes its line, so the names arriving never moves the page */}
       <p className="by">
         {names.length > 0 && <Link href="/credits">Improved by {names.slice(0, 5).join(", ")}{names.length > 5 ? ` and ${names.length - 5} more` : ""}</Link>}

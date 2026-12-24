@@ -16,6 +16,8 @@ export type Actions = {
   onPassage?: (anchor: string) => void;
   /** false when the paragraph a comment points at is no longer in the text */
   passageExists?: (anchor: string) => boolean;
+  /** the quote already shown above the list, so comments don't repeat it */
+  quoteAbove?: string;
 };
 
 function Ad({ c }: { c: PublicComment }) {
@@ -61,7 +63,7 @@ function Item({ c, a, reply }: { c: PublicComment; a: Actions; reply?: boolean }
         {!reply && c.topic !== "other" && <span>{topicLabel(c.topic)}</span>}
         {c.status !== "open" && <span className="cmt-tag">{STATUSES.find((s) => s.v === c.status)?.label}</span>}
       </p>
-      {!reply && c.quote && (
+      {!reply && c.quote && c.quote !== a.quoteAbove && (
         a.onPassage && c.anchor && a.passageExists?.(c.anchor) ? (
           <button type="button" className="cmt-quote" onClick={() => a.onPassage!(c.anchor!)}>{c.quote}</button>
         ) : (

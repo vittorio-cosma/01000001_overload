@@ -163,6 +163,7 @@ export function CommentView({ slug }: { slug: string }) {
               show={(c) => !passage || c.anchor === passage.anchor}
               actions={{
                 author,
+                quoteAbove: passage?.quote,
                 onReply: (c) => { setReplyTo(c); setWriting(true); },
                 onChanged: (text) => { setNote(text ?? null); void reload(); },
                 passageExists: (anchor) => !!find(anchor),
