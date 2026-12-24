@@ -1,46 +1,43 @@
-# Research — scientific grounding for *01000001 · Overload*
+# Research: the real science behind *01000001 · Overload*
 
-A standing library of **real, citable science** that grounds the novel's speculative
-world. It exists so three audiences can keep the fiction anchored:
+This folder is a library of published research. It keeps the invented world of the novel
+close to what science actually says. Three kinds of reader use it:
 
-- **the repo** — writers reaching for the real paper behind a mechanic (the one
-  technological grant and its consequences, set out in
-  [`../canon/00-prime-axiom.md`](../canon/00-prime-axiom.md));
-- **fans** — people writing fan fiction, art, or translations in this universe
-  (welcomed under the [licence](../LICENSE) / [CONTRIBUTING](../.github/CONTRIBUTING.md))
-  who want the same factual spine;
-- **agents** — automated helpers that need a vetted source list rather than inventing
-  citations.
+- **Writers** who want the real paper behind something in the story. The story allows
+  itself one impossible technology, which is set out in
+  [`../canon/00-prime-axiom.md`](../canon/00-prime-axiom.md).
+- **Fans** who write fan fiction, make art or translate in this universe, and who want the
+  same factual base. They are welcome under the [licence](../LICENSE) and the
+  [contribution guide](../.github/CONTRIBUTING.md).
+- **AI agents** that help with the book. They need a checked list of sources, so that they
+  do not invent citations.
 
-Pair each piece of worldbuilding with the actual research it extrapolates from, so the
-book stays anchored to plausible science rather than hand-waving.
+**Nothing in this folder is canon.** Science informs the story, but it never overrules the
+[canon](../canon/README.md). Where a paper and the canon disagree, the canon wins, and we
+record the disagreement next to the paper. The book allows itself exactly one
+impossibility, which is nanodust that reads and writes the whole brain at full fidelity.
+Everything else is meant to be a believable extension of real science.
 
-> **Canon rule.** Nothing here is canon. Science *informs* the story; it never overrides
-> the [canon](../canon/README.md). Where a paper and the canon disagree, the canon
-> wins and the paper is noted as a divergence (the book grants exactly **one**
-> impossibility — the full-fidelity nanodust BMI — and everything else is meant to be a
-> plausible extrapolation).
-
-## How this folder is organised
+## What is in this folder
 
 | Path | What it holds |
 |------|---------------|
-| [`consensus-search-playbook.md`](consensus-search-playbook.md) | **The search areas.** Ready-to-paste [consensus.ai](https://consensus.app) queries, grouped by the eight axes, each tied to the exact story mechanic it informs. Start here when you want to *find* papers. |
-| [`axes/`](axes/) | **The store.** One file per research axis. Found papers are filed here as short notes. Start here when you want to *read* what's been gathered. |
-| [`social-physics.md`](social-physics.md) | **How people behave.** General principles about people, crowds and institutions, each with its sources. Start here to check whether a society in the story would really act that way. |
-| [`_templates/paper-note.md`](_templates/paper-note.md) | Copy this to capture one paper consistently. |
-| [`_templates/axis-bibliography.md`](_templates/axis-bibliography.md) | The shape every `axes/*.md` file follows. |
+| [`papers/`](papers/) | The papers we have collected. There is one file for each of the eight subjects below, and each paper is a short note with a link. Start here when you want to read what we already have. |
+| [`search-questions.md`](search-questions.md) | Questions to paste into [consensus.ai](https://consensus.app), a search engine for scientific papers. They are grouped by the same eight subjects. Start here when you want to find new papers. |
+| [`social-physics.md`](social-physics.md) | General principles about how people, crowds and institutions behave, each with its sources. Start here to check whether a society in the story would really act that way. |
+| [`_templates/paper-note.md`](_templates/paper-note.md) | The form to copy when you add one paper. |
+| [`_templates/subject-file.md`](_templates/subject-file.md) | The layout that every file in `papers/` follows. |
 
-## The eight axes
+## The eight subjects
 
-1. [Technology — BMI, uploading, synths, comms](axes/01-tech-bmi-uploading.md)
-2. [Psychology](axes/02-psychology.md)
-3. [Political science](axes/03-political-science.md)
-4. [Game theory](axes/04-game-theory.md)
-5. [Philosophy of personal identity](axes/05-philosophy-personal-identity.md)
-6. [AI alignment & value learning](axes/06-ai-alignment-value-learning.md)
-7. [Neuroscience of memory & consciousness](axes/07-neuroscience-memory-consciousness.md)
-8. [Surveillance, privacy & information theory](axes/08-surveillance-privacy-information.md)
+1. [Technology: brain-machine interfaces, uploading, Synths and communication](papers/01-tech-bmi-uploading.md)
+2. [Psychology](papers/02-psychology.md)
+3. [Political science](papers/03-political-science.md)
+4. [Game theory](papers/04-game-theory.md)
+5. [Philosophy of personal identity](papers/05-philosophy-personal-identity.md)
+6. [AI alignment and value learning](papers/06-ai-alignment-value-learning.md)
+7. [Neuroscience of memory and consciousness](papers/07-neuroscience-memory-consciousness.md)
+8. [Surveillance, privacy and information theory](papers/08-surveillance-privacy-information.md)
 
 ## When to open the social physics page
 
@@ -54,34 +51,37 @@ Writers and agents should read the relevant principles in
 The principles describe what people usually do. A scene that breaks one is not an error,
 but the reader should be able to understand why.
 
-## Workflow
+## How to add a paper
 
-1. Open [`consensus-search-playbook.md`](consensus-search-playbook.md), pick an axis, and
-   paste its queries into consensus.ai (or another scholarly search tool).
-2. Keep the papers worth keeping. Every stored paper is **one entry led by a clickable
-   linked title** — the title *is* the link, so a reader opens the paper in one click. Use
-   the [`_templates/paper-note.md`](_templates/paper-note.md) shape and file it into the
-   relevant `axes/*.md`.
-3. **Verify before you store.** Record only papers that actually exist — real title,
-   authors, venue, year, and a working link (DOI preferred). An unverifiable citation is
-   worse than none; mark anything unconfirmed as `⚠ unverified`.
+1. Open [`search-questions.md`](search-questions.md), choose a subject, and paste its
+   questions into consensus.ai or another search engine for scientific papers.
+2. Keep the papers that are worth keeping. Write one note for each paper, using the form
+   in [`_templates/paper-note.md`](_templates/paper-note.md), and put it in the matching
+   file in [`papers/`](papers/). The title of the paper is the link, so a reader can open
+   the paper with one click.
+3. Check each paper before you store it. Store only papers that really exist, with the
+   real title, authors, journal and year, and a link that works. A DOI link is best. A
+   citation that cannot be checked is worse than no citation. If you cannot confirm a
+   paper, mark it `⚠ unverified`.
 4. If a paper is about how people, groups or institutions behave, also add it to the
-   matching principle in [`social-physics.md`](social-physics.md), in the plain style of
-   that page. That page is stricter than the rest of this folder: add a paper only if it
-   passes the four tests under "How far to trust this page", which include reading the
-   whole paper. Never add a paper marked `⚠ unverified`.
-5. If a paper reshapes a mechanic, note the implication and, where it touches canon, raise
-   it against the [canon](../canon/README.md) rather than editing prose directly.
+   matching principle in [`social-physics.md`](social-physics.md). That page is stricter
+   than the rest of this folder: add a paper only if it passes the four tests under "How
+   far to trust this page", which include reading the whole paper. Never add a paper
+   marked `⚠ unverified`.
+5. If a paper changes how something in the world should work, write down what follows from
+   it. If it touches the canon, raise the question against the
+   [canon](../canon/README.md). Do not edit the story to fit the paper.
 
-### Two ways to add a paper
+There are two ways to write the note:
 
-- **By hand** — copy [`_templates/paper-note.md`](_templates/paper-note.md) into the axis
-  file and fill it in. Put the DOI in the title's link so the heading opens the paper.
-- **Hand it to Claude Code** — from the Consensus results panel, copy the paper's **DOI**,
-  its **reference block** (title + authors + year), or a **Consensus share link**, paste it
-  into the session, and ask it to file them. It resolves each against a free metadata source
-  (Crossref / OpenAlex), confirms the paper is real, grabs a canonical `https://doi.org/…`
-  link, and writes the link-first note into the correct `axes/*.md` for you. One paper or a
-  whole batch.
+- **By hand.** Copy [`_templates/paper-note.md`](_templates/paper-note.md) into the file
+  for the subject and fill it in. Put the DOI link in the title.
+- **With Claude Code.** Copy one of three things from the Consensus results: the paper's
+  DOI, its reference (title, authors and year), or a Consensus share link. Paste it into
+  a Claude Code session and ask it to file the paper. Claude Code looks the paper up in
+  Crossref or OpenAlex, which are free catalogues of published papers. It confirms that
+  the paper is real, takes the permanent `https://doi.org/…` link, and writes the note
+  into the right file in `papers/`. This works for one paper or for many at once.
 
-> British English throughout. Source of truth is the Markdown here.
+This folder is written in British English. The Markdown files here are the source of
+truth.

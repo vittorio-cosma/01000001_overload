@@ -1,0 +1,33 @@
+<!-- The layout that every file in papers/ follows. This is a reference, not a live file. -->
+
+# <Subject>
+
+This file holds the papers on <subject> that support the world of *01000001 · Overload*.
+It is subject <N> of the eight in the [research folder](../README.md). The questions used
+to find these papers are in section <N> of the
+[search questions](../search-questions.md#<anchor>).
+
+## What these papers support
+
+<Two to four full sentences. Say which parts of the world, which canon pages and which
+glossary terms these papers are about, and link to them. Do not reveal the plot.>
+
+## Questions these papers should answer
+
+- [ ] <A question about one concrete part of the world. Do not reveal the plot.>
+
+## Papers
+
+**Verified ✅** means that we confirmed the paper exists with this title, these authors
+and this year, and that the link opens it.
+
+<!-- Add each paper with the form in _templates/paper-note.md. Put the paper that the
+     story depends on most at the top. -->
+
+No papers are stored yet. Use the [search questions](../search-questions.md#<anchor>) to
+find some.
+
+## Related canon
+
+- Canon: <links to pages in ../../canon/>
+- Glossary and worldbuilding: <links>

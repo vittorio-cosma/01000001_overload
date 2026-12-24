@@ -964,7 +964,7 @@ is normal, and it can be a good source of conflict in a story.
   which does not prove that people behave in the same way.
 
 Other research files cover related subjects:
-[psychology](axes/02-psychology.md),
-[political science](axes/03-political-science.md),
-[game theory](axes/04-game-theory.md), and
-[surveillance and privacy](axes/08-surveillance-privacy-information.md).
+[psychology](papers/02-psychology.md),
+[political science](papers/03-political-science.md),
+[game theory](papers/04-game-theory.md), and
+[surveillance and privacy](papers/08-surveillance-privacy-information.md).
