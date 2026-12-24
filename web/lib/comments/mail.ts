@@ -20,7 +20,12 @@ type Outbox = { id: string; kind: "confirm" | "reply" | "author"; subscriber_id:
 type Subscriber = { id: string; email: string; token: string; confirmed_at: string | null; unsubscribed_at: string | null };
 type Mail = { to: string; subject: string; lines: string[]; quotes?: { label: string; text: string }[]; button: { label: string; url: string }; unsubscribe?: { token: string; thread?: string } };
 
-const site = () => (process.env.COMMENTS_SITE_URL ?? story.url).replace(/\/$/, "");
+// A preview's emails link back to that preview, never to the live site.
+const preview = () => {
+  const host = process.env.VERCEL_ENV === "preview" && (process.env.VERCEL_BRANCH_URL || process.env.VERCEL_URL);
+  return host ? `https://${host}` : undefined;
+};
+const site = () => (process.env.COMMENTS_SITE_URL || preview() || story.url).replace(/\/$/, "");
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 const excerpt = (s: string) => unlink(s.length > 1000 ? `${s.slice(0, 1000).trimEnd()}…` : s);
