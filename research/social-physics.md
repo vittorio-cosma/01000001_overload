@@ -924,8 +924,9 @@ Two principles can apply to the same situation and push people in opposite direc
 is normal, and it can be a good source of conflict in a story.
 
 - **Punishment can protect a rule and also hide the people who break it.** Principle 11
-  says that people keep to a rule when cheats are punished. Principle 12 says that people
-  who fear punishment learn to act in secret. A strict penalty can do both at once.
+  says that people keep to a rule when cheats are punished. Principle 12 says that some
+  people carry on in secret when something is banned. A strict penalty can do both at
+  once.
 - **Agreement can make a group strong and also make it wrong.** Principle 14 says that
   groups develop shared habits, which help their members to work together. Principle 16
   says that people who think alike make the same mistakes.
@@ -941,21 +942,11 @@ is normal, and it can be a good source of conflict in a story.
   that people hide unpopular opinions from those around them. Someone may accept that the
   Mindframe knows everything, and still be terrified that a friend will find out.
 - **A close community can cure loneliness and can also cut people off.** Principle 26 says
-  that rejected people need a group that accepts them. Principle 24 says that people who
-  hear mostly from their own group may lose touch with everyone else.
+  that rejected people need a group that accepts them. Principle 24 says that people can
+  come to hear mostly from those who already agree with them.
 
 ## How far to trust this page
 
-- **We read every source on this page from beginning to end.** We then checked each
-  statement about a paper against the paper's own text. When we could not obtain the
-  complete text of a paper, we removed the paper, and we removed or narrowed any statement
-  that rested on it. Some papers have separate online supplements, and we did not read
-  those.
-- **Some papers were read in an earlier version.** For about twenty papers we read the
-  authors' accepted manuscript. This is the text that the journal approved, before the
-  journal set it in type. For five papers we read a working paper, which the authors
-  released before the journal article and which may differ from it in details. Those five
-  are marked in their entries.
 - **Every source must pass four tests.** It must be original research, or a review of
   research by specialists. It must have been published by a respected journal, conference
   or publisher. It must directly discuss the principle that it supports. We must also have
