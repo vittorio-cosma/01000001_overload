@@ -332,9 +332,10 @@ They avoid certain subjects even when no rule forbids them. If the watching neve
 people can slowly get used to it, even when they dislike it. From the outside, it is hard
 to tell whether they feel safe, have given up, or have simply stopped noticing.
 
-People who are watched closely also find ways to keep some things to themselves. In one
-large factory, workers who were watched all day hid their quicker ways of working from
-their managers.
+People in many very different cultures, past and present, also look for ways to be left
+alone, although their rules about privacy differ greatly. People who are watched closely
+find ways to keep some things to themselves. In one large factory, workers who were
+watched all day hid their quicker ways of working from their managers.
 
 **In the story:** Everyone has been linked to the Mindframe since the age of eleven, so
 being known by it may feel as ordinary as the weather. Being known by a neighbour is a
@@ -357,9 +358,10 @@ they learn that the information may be used against them.
 that it was being watched, by counting visits to Wikipedia articles. The evidence that
 people get used to being watched is much weaker, because it comes from one study of twelve
 people. Attitudes differ between countries, and in one survey people in China accepted
-cameras that recognise faces more often than people in three Western countries did. We did
-not find a study that shows what most people in the world think, or one that compares how
-different cultures protect privacy.
+cameras that recognise faces more often than people in three Western countries did. A
+review argues that the need for privacy seems to be shared by all people, but it rests on
+chosen examples and not on a systematic comparison of cultures. We did not find a study
+that shows what most people in the world think.
 
 - [Chilling Effects: Online Surveillance and Wikipedia Use](https://doi.org/10.15779/z38ss13) (Penney, *Berkeley Technology Law Journal*, 2016). The study counted views of English Wikipedia articles on subjects linked to terrorism, from 2012 to 2014. The views fell sharply in June 2013, when the public learned that the United States government was watching internet use on a huge scale. Articles about popular subjects showed no clear fall of the same kind. The pattern suggests that some readers became more careful, although view counts cannot show why anyone stayed away.
 - [Long-term effects of ubiquitous surveillance in the home](https://doi.org/10.1145/2370216.2370224) (Oulasvirta and others, *UbiComp conference*, 2012). Ten households in Finland were paid to live with cameras, microphones and recorded computer use, and the researchers reported on the first six months. Ten of the twelve people studied got used to being watched, although it could still annoy and worry them. Most changed some of their habits at home, and one person left because the watching became more and more disturbing.
@@ -367,6 +369,7 @@ different cultures protect privacy.
 - [Under big brother's watchful eye](https://doi.org/10.1016/j.giq.2022.101761) (Kostka, Steinacker and Meckel, *Government Information Quarterly*, 2022). In 2019 an online survey asked people in China, Germany, the United Kingdom and the United States whether they accepted cameras and other systems that recognise faces in public places. About half of the people in China who had heard of this technology accepted it, compared with about four in ten in the other three countries. Trust in government went with more acceptance everywhere except Germany. In all four countries, worries about privacy were strongly linked with less acceptance.
 - [Information Control and Public Support for Social Credit Systems in China](https://doi.org/10.1086/718358) (Xu, Kostka and Cao, *The Journal of Politics*, 2022). China has been trying out local systems that record and judge people's conduct, and surveys show that many citizens support them. In a 2019 experiment with about 750 students at three Chinese universities, telling them that such a system could be used for repression lowered their support by about an eighth. Support fell but did not disappear, and the study did not measure how long the change lasted.
 - [The Transparency Paradox](https://doi.org/10.1177/0001839212453028) (Bernstein, *Administrative Science Quarterly*, 2012). Researchers posing as workers in a very large phone factory in China saw that closely watched staff hid quicker ways of doing their tasks and followed the official method when managers came near. The author then hung curtains around two production lines. Those lines made up to 10 to 15% more faultless items each hour than the other lines, and stayed ahead for five months.
+- [Privacy and human behavior in the age of information](https://doi.org/10.1126/science.aaa1465) (Acquisti, Brandimarte and Loewenstein, *Science*, 2015). This review brought together research and historical records about privacy. The authors say that rules about privacy differ greatly between cultures, but that the need for privacy seems to be shared by all people. As signs of this, they point to people seeking privacy in ancient Rome and Greece, and among the Javanese, Balinese and Tuareg peoples before industry arrived.
 
 ### 10. People who share a secret can lose touch with everyone else
 
@@ -846,8 +849,10 @@ The review presents that link as a possibility and not as a finding.
 
 People need contact with other people, much as they need food. After only a few hours
 alone, many people begin to long for company. People who are kept apart from others for
-days or weeks often become confused, angry or distressed. People who are socially isolated
-are also more likely to die early.
+days or weeks often become confused, angry or distressed. Small crews that spend months
+cut off from the rest of the world tend to sleep worse and to become more irritable and
+sad as the months pass. People who are socially isolated are also more likely to die
+early.
 
 **In the story:** People who are always connected may find silence especially hard. In the
 Temple, visitors disconnect from the net and are left alone with their own minds. Imagine a
@@ -859,17 +864,20 @@ its members would also grow tired of one another.
 returns with the same mood, habits and social skills as before.
 
 **When it may not happen:** Isolation seems easier to bear when it is short, and when
-people are told clearly why it is needed. A trained Monk would probably cope far better
-than a person who had been locked away.
+people are told clearly why it is needed. Not everyone suffers more as time passes, and
+some people feel better later than they did at the start. A trained Monk would probably
+cope far better than a person who had been locked away.
 
 **Research:** A review of 70 studies supports the link between isolation and early death,
 but it cannot prove that isolation is the cause. One experiment has measured the wish for
 company after ten hours alone. The effects of quarantine come from studies of uneven
-quality. Nobody has studied isolation in people whose minds are backed up or whose bodies
-are artificial.
+quality. The evidence about long isolation comes from carefully selected crews who were
+isolated together, and not from people who were completely alone. Nobody has studied
+isolation in people whose minds are backed up or whose bodies are artificial.
 
 - [Loneliness and Social Isolation as Risk Factors for Mortality](https://doi.org/10.1177/1745691614568352) (Holt-Lunstad and others, *Perspectives on Psychological Science*, 2015). This review combined 70 earlier studies that followed more than three million people for about seven years on average. After allowing for other differences between the people, socially isolated people were 29% more likely to die during that time, lonely people 26% more likely, and people living alone 32% more likely. The studies show a link but cannot prove that isolation causes earlier death.
 - [Acute social isolation evokes midbrain craving responses similar to hunger](https://doi.org/10.1038/s41593-020-00742-z) (Tomova and others, *Nature Neuroscience*, 2020). Forty healthy young adults with active social lives spent ten hours alone, and on another day ten hours without food. After being alone, they felt lonelier and wanted company. In one small area deep in the brain that is involved in wanting things, the response to pictures of people together resembled a hungry person's response to pictures of food, although only some of the researchers' measurements showed this.
+- [Behavior and performance on long-duration spaceflights](https://pubmed.ncbi.nlm.nih.gov/10993306/) (Palinkas and others, *Aviation, Space, and Environmental Medicine*, 2000). The authors studied people who spent the winter at research stations in Antarctica. Among 657 men, complaints such as low mood, irritability and trouble sleeping increased on average between early and late winter, although more than a quarter of the men had fewer complaints later on. Crews that had split into separate groups felt more tense, low and angry than crews that held together around one main group. We read the authors' manuscript, which is kept in the archive of the United States space agency.
 - [The psychological impact of quarantine and how to reduce it](https://doi.org/10.1016/s0140-6736(20)30460-8) (Brooks and others, *The Lancet*, 2020). This review of 24 studies looked at people who were kept in quarantine during outbreaks of disease. Most studies reported harm to the mind, including confusion, anger and signs of trauma, and long periods, boredom and poor information were linked to more distress. The authors advise telling people clearly why they are being kept apart, but they did not judge how reliable each study was.
 
 ### 28. A person can be lonely while surrounded by other people
