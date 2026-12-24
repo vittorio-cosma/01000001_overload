@@ -113,7 +113,7 @@ function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: strin
       setNote(done);
       setView(null);
       if (body.action === "delete") setGone(true);
-      else router.refresh();
+      router.refresh();
     } catch (e) {
       setNote(says(e));
     }
@@ -139,7 +139,7 @@ function Card({ c, title, token, signedIn }: { c: ModeratedComment; title: strin
         <AdPreview c={c} onCancel={() => setView(null)} onUse={(hidden) => act({ action: "ad", hidden, seen: c.body }, "It’s an ad now. Any reply email that hadn’t gone out is cancelled.")} />
       ) : view === "delete" ? (
         <p className="mod-acts">
-          <span>Delete this for good?{isCredited(c) && ` The credit it gives ${c.name} goes too.`}</span>
+          <span>Delete this for good?{isCredited(c) && ` ${c.name} loses the credit for it too.`}</span>
           <button type="button" className="cmt-text" onClick={() => act({ action: "delete" }, "")}>Delete</button>
           <button type="button" className="cmt-text" onClick={() => setView(null)}>Cancel</button>
         </p>

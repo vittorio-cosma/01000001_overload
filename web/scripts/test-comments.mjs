@@ -207,8 +207,16 @@ try {
   ok("so is one whose idea is in the book", (await mark(idea.d.id, "fixed")) === 200 && (await credited(kit)));
   ok("not one told it's intentional", (await mark(idea.d.id, "intentional")) === 200 && !(await credited(kit)));
   ok("unknown status refused", (await mark(idea.d.id, "nope")) === 400);
-  const desk = await (await fetch(`${site}/moderate`, { headers: { cookie } })).text();
-  ok("credit list is for the author only", desk.includes("On the Credits page") && !(await (await fetch(`${site}/moderate`)).text()).includes("On the Credits page"));
+  // the comment sits under "Credits" only for the author, and its credit follows it
+  await mark(idea.d.id, "accepted");
+  const creditList = async (headers) => (await (await fetch(`${site}/moderate`, { headers })).text()).split("On the Credits page")[1]?.split("Everything else")[0] ?? "";
+  ok("credit list is for the author only", (await creditList({ cookie })).includes(kit) && !(await creditList({})).includes(kit));
+  await mod({ action: "hold", id: idea.d.id });
+  ok("hiding a comment pauses its credit", !(await credited(kit)));
+  await mod({ action: "keep", id: idea.d.id });
+  ok("keeping it brings the credit back", await credited(kit));
+  await mod({ action: "delete", id: idea.d.id });
+  ok("deleting it removes the credit", !(await credited(kit)));
   ok("author's reply is marked", (await find((await post({ body: "Good catch.", parentId: a.d.id }, { cookie })).d.id))?.isAuthor);
   const bd = await post({ page: "board", topic: "world", body: "Who built it?", spoiler: true });
   ok("board post with spoiler", (await find(bd.d.id, "board"))?.spoiler && (await find(bd.d.id, "board")).topic === "world");
