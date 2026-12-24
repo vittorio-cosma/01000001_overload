@@ -325,9 +325,11 @@ manners, such as pretending not to have heard something.
 
 **In the story:** Everyone has been linked to the Mindframe since the age of eleven, so
 being known by it may feel as ordinary as the weather. Being known by a neighbour is a
-different matter, because neighbours cannot read one another's thoughts. This may also 
-manifest around faraday cages and how they are used, not just to prevent solar flares and 
-other electro-magnetic phenomena damage electronic components.
+different matter, because neighbours cannot read one another's thoughts. The way people use
+Faraday cages may show this difference. A Faraday cage protects electronic equipment from
+electromagnetic interference, including the kind caused by solar flares. It also cuts the
+link to the Mindframe, so some people may step inside one simply to be alone with their
+thoughts.
 
 **Hard to believe:** A reader would doubt a society in which everyone reacts to being
 watched in the same way, whether everyone is afraid or nobody minds. A reader would also
