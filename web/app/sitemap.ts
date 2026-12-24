@@ -14,5 +14,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     changeFrequency: "monthly" as const,
     priority: 0.8,
   }));
-  return [home, ...chapters];
+  const pages = ["board", "credits"].map((p) => ({ url: `${base}/${p}`, changeFrequency: "weekly" as const, priority: 0.4 }));
+  return [home, ...chapters, ...pages];
 }

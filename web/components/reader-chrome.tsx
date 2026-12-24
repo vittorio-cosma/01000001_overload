@@ -1,5 +1,6 @@
 "use client";
 
+import { closeComments, paintMode, toggleComments, useCommentsOpen } from "@/components/comments/view";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
@@ -102,6 +103,12 @@ function migrate(raw: Record<string, unknown>): Record<string, unknown> {
   return raw;
 }
 
+const BUBBLE = (
+  <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round">
+    <path d="M2 3h12v8.2H7.6L4.4 14v-2.8H2z" />
+  </svg>
+);
+
 export function ReaderChrome({
   slug,
   chapters,
@@ -117,6 +124,8 @@ export function ReaderChrome({
   const [panelOpen, setPanelOpen] = useState(false);
   const [sheetOpen, setSheetOpen] = useState(false);
   const [resume, setResume] = useState<number | null>(null);
+  const commentsOpen = useCommentsOpen();
+  const [scraps, setScraps] = useState<string[]>([]);
 
   const resumeRef = useRef<number | null>(null);
   const ticking = useRef(false);
@@ -173,7 +182,7 @@ export function ReaderChrome({
         const next = { ...prev, ...patch };
         const H = document.documentElement;
         H.dataset.theme = resolvedTheme(next.themeMode);
-        H.dataset.mode = next.mode;
+        paintMode(next.mode);
         H.dataset.palette = next.palette;
         H.dataset.font = next.font;
         H.dataset.width = next.width;
@@ -211,7 +220,7 @@ export function ReaderChrome({
       setS(next);
       const H = document.documentElement;
       H.dataset.theme = resolvedTheme(next.themeMode);
-      H.dataset.mode = next.mode;
+      paintMode(next.mode);
       H.dataset.palette = next.palette;
       H.dataset.font = next.font;
       H.dataset.width = next.width;
@@ -537,13 +546,15 @@ export function ReaderChrome({
       if (e.key !== "Escape") return;
       if (sheetOpen) setSheetOpen(false);
       else if (panelOpen) closePanel();
+      else closeComments();
     };
     const onClick = (e: MouseEvent) => {
       const t = e.target as HTMLElement;
-      if (t.closest("a,button,.panel,.sheet,.dock,header.bar,.ann")) return;
+      if (t.closest("a,button,.panel,.sheet,.dock,header.bar,.ann,.cmt")) return;
       if (window.getSelection && String(window.getSelection())) return;
       if (panelOpen) return setPanelOpen(false);
       if (sheetOpen) return setSheetOpen(false);
+      if (document.documentElement.dataset.comments) return; // a tap picks a passage
       const show = !chromeShown.current;
       setChrome(show);
       if (show && phone()) {
@@ -608,6 +619,19 @@ export function ReaderChrome({
     };
   }, []);
 
+  // Caught spam, blacked out, drifts by in the ticker (shown on wide screens only).
+  useEffect(() => {
+    if (s.mode !== "immersive" || !window.matchMedia("(min-width:1100px)").matches) return;
+    let on = true;
+    fetch("/api/ads")
+      .then((r) => (r.ok ? r.json() : null))
+      .then((r) => on && Array.isArray(r?.scraps) && setScraps(r.scraps))
+      .catch(() => {});
+    return () => {
+      on = false;
+    };
+  }, [s.mode]);
+
   const toggleMode = () => apply({ mode: s.mode === "immersive" ? "faraday" : "immersive" });
 
   const doResume = () => {
@@ -668,13 +692,16 @@ export function ReaderChrome({
             Aa
           </button>
           <button
-            className="ctl"
+            className="ctl mode"
             aria-pressed={s.mode === "immersive"}
             aria-label="Toggle Faraday or Immersive mode"
             onClick={toggleMode}
           >
             <span className="ico">◎</span>
             <span className="state">{modeLabel}</span>
+          </button>
+          <button className="ctl" aria-pressed={commentsOpen} aria-label="Comments" title="Comments" onClick={() => toggleComments()}>
+            <span className="ico">{BUBBLE}</span>
           </button>
         </div>
       </header>
@@ -759,7 +786,7 @@ export function ReaderChrome({
         <div className="ticker">
           <div className="track">
             {[0, 1].map((pass) =>
-              THOUGHTS.map((t, i) => (
+              [...THOUGHTS, ...scraps].map((t, i) => (
                 <span key={`${pass}-${i}`} className={HOT.test(t) ? "hot" : undefined}>
                   {t}
                 </span>
@@ -816,9 +843,13 @@ export function ReaderChrome({
             <span className="ico aa">Aa</span>
             <span className="lbl">Reading</span>
           </button>
-          <button aria-pressed={s.mode === "immersive"} onClick={toggleMode}>
+          <button className="mode" aria-pressed={s.mode === "immersive"} onClick={toggleMode}>
             <span className="ico">◎</span>
             <span className="lbl">{modeLabel}</span>
+          </button>
+          <button aria-pressed={commentsOpen} onClick={() => toggleComments()}>
+            <span className="ico">{BUBBLE}</span>
+            <span className="lbl">Comments</span>
           </button>
         </div>
       </nav>
@@ -855,6 +886,14 @@ export function ReaderChrome({
                   </li>
                 );
               })}
+              {[["/board", "Discussion"], ["/credits", "Credits"]].map(([href, label]) => (
+                <li key={href}>
+                  <Link className="home" href={href} onClick={() => setSheetOpen(false)}>
+                    <span className="n">·</span>
+                    <span className="t">{label}</span>
+                  </Link>
+                </li>
+              ))}
             </ul>
           </div>
         </div>

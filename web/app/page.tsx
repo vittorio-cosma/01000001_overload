@@ -53,6 +53,11 @@ export default function Home() {
         ))}
       </nav>
       <TocProgress />
+      <nav className="more" aria-label="More">
+        <Link href="/board">Discussion</Link>
+        <Link href="/credits">Credits</Link>
+        <Link href="/privacy">Comments and privacy</Link>
+      </nav>
     </main>
   );
 }

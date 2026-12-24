@@ -3,6 +3,7 @@ import remarkGfm from "remark-gfm";
 import rehypeRaw from "rehype-raw";
 import type { ComponentPropsWithoutRef, ReactNode } from "react";
 import { rehypeAnnotate } from "@/lib/annotations";
+import { rehypeParagraphKeys } from "@/lib/paragraph-keys";
 import { InlinePlate } from "@/components/scenes/inline-plate";
 import { FloatingPlate } from "@/components/scenes/floating/floating-plate";
 import { FeedReveal } from "@/components/scenes/feed/feed-reveal";
@@ -194,7 +195,7 @@ export function Manuscript({
   // AR annotation is additive decoration applied to the parsed tree (never the
   // source). rehype-raw must run first so the in-world tags exist as elements
   // the annotator can recognise and skip. Off by default (e.g. the epigraph).
-  const rehypePlugins = annotate ? [rehypeRaw, rehypeAnnotate] : [rehypeRaw];
+  const rehypePlugins = annotate ? [rehypeRaw, rehypeParagraphKeys, rehypeAnnotate] : [rehypeRaw];
   const hasPlates =
     (plates?.length ?? 0) + (floats?.length ?? 0) + (reveals?.length ?? 0) + (strikes?.length ?? 0) > 0;
   const components =

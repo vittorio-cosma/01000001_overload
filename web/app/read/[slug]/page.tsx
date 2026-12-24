@@ -14,6 +14,8 @@ import { floatingPlatesFor } from "@/lib/scenes/floating";
 import { feedRevealsFor } from "@/lib/scenes/reveals";
 import { strikesFor } from "@/lib/scenes/strikes";
 import { botPlateFor } from "@/lib/scenes/bots";
+import { ChapterEnd } from "@/components/comments/chapter-end";
+import { CommentView } from "@/components/comments/comment-view";
 import { BotReveal } from "@/components/scenes/bot/bot-reveal";
 
 export function generateStaticParams() {
@@ -119,6 +121,8 @@ export default async function ChapterPage({
           <span className="end">The end ·</span>
         )}
       </nav>
+      <ChapterEnd slug={slug} />
+      <CommentView slug={slug} />
     </>
   );
 }
