@@ -896,8 +896,7 @@ then protect themselves by keeping their distance, which makes them lonelier sti
 
 **In the story:** Everybody is linked to the Mindframe, yet a link to a System is not a
 friendship. Imagine a character who chats with dozens of people every day, and who cannot
-name one of them who would notice their sadness. A friend finally asks what is wrong, and
-the character suspects a trick.
+name one of them who would notice their sadness. A friend would instead ask what is wrong.
 
 **Hard to believe:** A reader would doubt a society that has ended loneliness simply by
 connecting everyone. A reader would also doubt a very lonely character who is cured by one
