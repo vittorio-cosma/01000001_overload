@@ -33,7 +33,8 @@ export default function PrivacyPage() {
       <p>Neon stores the comments, Resend sends the emails, and Vercel runs the site, checks for bots and counts visits.</p>
 
       <h2>Stopping and deleting</h2>
-      <p>Every email has a button to unsubscribe. To delete a comment, use Delete under it in the browser you posted from. If you can’t, or want your email address removed, write on the <Link href="/board">discussion board</Link> which comment is yours, without posting your address, or reply to any email from the site.</p>
+      <p>Every email has a button to unsubscribe. To delete a comment, use Delete under it in the browser you posted from. If you can’t, or want your email address removed, write on the <Link href="/board">discussion board</Link> which comment is yours, without posting your address.</p>
+      <p>Backup copies are kept for about eight weeks, so something you delete can stay in a private backup until then.</p>
     </main>
   );
 }
