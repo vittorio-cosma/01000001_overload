@@ -30,7 +30,7 @@ export type Row = {
   ad_text: string | null;
   status: Status;
   reports: number;
-  subscriber_id: string | null;
+  reader_id: string | null;
   notify: boolean;
   edit_hash: string;
   created_at: string;
@@ -68,7 +68,7 @@ export function db(): Db | null {
 }
 
 /** Changes some columns of one comment. Column names come from the code, never from a request. */
-export async function updateComment(q: Db, id: string, patch: Partial<Row> & { reviewed_at?: string }) {
+export async function updateComment(q: Db, id: string, patch: Partial<Row> & { reviewed_at?: string | null }) {
   const cols = Object.keys(patch);
   await q(`update comments set ${cols.map((c, i) => `${c} = $${i + 2}`).join(", ")} where id = $1`, [id, ...Object.values(patch)]);
 }
@@ -112,31 +112,53 @@ export function same(a: string, b: string): boolean {
 }
 export const newToken = () => randomBytes(24).toString("base64url");
 
+/** One home or phone has a whole IPv6 /64 to itself, so that counts as one address. */
+function network(ip: string): string {
+  if (!ip.includes(":")) return ip;
+  if (ip.includes(".")) return ip.slice(ip.lastIndexOf(":") + 1); // IPv4 written as IPv6
+  const [head, tail] = ip.toLowerCase().split("::");
+  const start = head ? head.split(":") : [];
+  const end = tail ? tail.split(":") : [];
+  const all = tail === undefined ? start : [...start, ...Array(Math.max(0, 8 - start.length - end.length)).fill("0"), ...end];
+  return all.slice(0, 4).map((g) => parseInt(g, 16).toString(16)).join(":");
+}
+
 /** Stands in for the visitor's address, which is never stored. */
 export function senderOf(req: Request): string {
   const ip = req.headers.get("x-real-ip") ?? req.headers.get("x-forwarded-for")?.split(",")[0].trim() ?? "local";
-  return mac("sender", ip).slice(0, 24);
+  return mac("sender", network(ip)).slice(0, 24);
+}
+
+/** Stands in for an inbox when counting emails to it. Aliases of one inbox count as one. */
+export function inboxOf(email: string): string {
+  const at = email.lastIndexOf("@");
+  const domain = email.slice(at + 1);
+  const user = email.slice(0, at).split("+")[0];
+  return mac("inbox", `${/^(gmail|googlemail)\.com$/.test(domain) ? user.replaceAll(".", "") : user}@${domain}`).slice(0, 24);
 }
 
 /** Opens one comment's moderation page, from the author's email. */
 export const moderationToken = (id: string) => mac("moderate", id);
 
 const COOKIE = "overload_author";
-const sessionValue = () => mac("session", process.env.COMMENTS_AUTHOR_KEY ?? "");
+const SESSION_SECONDS = 60 * 60 * 24 * 90;
+/** "<when it ends>.<signature>", so a copied cookie stops working too. */
+const sessionValue = (ends: string) => `${ends}.${mac("session", `${ends}:${process.env.COMMENTS_AUTHOR_KEY}`)}`;
 export async function isAuthor(): Promise<boolean> {
   if (!process.env.COMMENTS_AUTHOR_KEY || !process.env.COMMENTS_SECRET) return false;
   const c = (await cookies()).get(COOKIE)?.value;
-  return !!c && same(c, sessionValue());
+  const ends = c?.split(".")[0] ?? "";
+  return !!c && Number(ends) > Date.now() && same(c, sessionValue(ends));
 }
 export async function signIn(key: string): Promise<boolean> {
   const real = process.env.COMMENTS_AUTHOR_KEY;
   if (!real || !same(key, real)) return false;
-  (await cookies()).set(COOKIE, sessionValue(), {
+  (await cookies()).set(COOKIE, sessionValue(String(Date.now() + SESSION_SECONDS * 1000)), {
     httpOnly: true,
-    sameSite: "strict",
+    sameSite: "lax", // strict would sign the author out on every link opened from webmail
     secure: process.env.NODE_ENV === "production",
     path: "/",
-    maxAge: 60 * 60 * 24 * 90,
+    maxAge: SESSION_SECONDS,
   });
   return true;
 }
@@ -228,7 +250,7 @@ export async function creditedNames(q: Db, page?: string): Promise<string[]> {
 export async function erase(q: Db, id: string) {
   await updateComment(q, id, {
     state: "deleted", body: "[deleted]", name: null, quote: null, ad_text: null,
-    subscriber_id: null, notify: false, wants_credit: false, held_reason: null,
+    reader_id: null, notify: false, wants_credit: false, held_reason: null,
   });
 }
 

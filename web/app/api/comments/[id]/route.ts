@@ -27,6 +27,9 @@ export async function PATCH(req: Request, ctx: Ctx) {
   const body = clean(o.b.body, LIMITS.body + 1);
   if (!body || body.length > LIMITS.body) return fail("Comments need 1 to 4,000 characters.");
   const held = !o.row.is_author && countLinks(`${o.row.name ?? ""} ${body}`) >= 2;
+  // The author kept the old words, not these: readers can report it afresh.
+  await o.q("delete from comment_reports r using comments c where c.id = $1 and r.comment_id = c.id and c.reviewed_at is not null", [o.row.id]);
+  await o.q("update comments set reports = 0, reviewed_at = null where id = $1 and reviewed_at is not null", [o.row.id]);
   await updateComment(o.q, o.row.id, { body, edited_at: new Date().toISOString(), ...(held && { state: "held", held_reason: "links" }) });
   if (held) await o.q("insert into outbox (kind, comment_id) values ('author', $1)", [o.row.id]);
   return json({ ok: true, held });

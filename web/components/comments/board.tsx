@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { BOARD, TOPICS, type PublicComment, type Topic } from "@/lib/comments/shared";
 import { useComments } from "./api";
 import { Composer } from "./composer";
@@ -14,11 +14,13 @@ export function Board() {
   const [target, setTarget] = useState<string | null>(null);
 
   const ready = !!comments;
+  const arrived = useRef<string | null>(null); // the comment already scrolled to
   useEffect(() => {
     if (!ready || writing) return;
     const id = target ?? /^#c-([0-9a-f-]{36})$/i.exec(location.hash)?.[1];
     const el = id && document.getElementById(`c-${id}`);
-    if (!el) return;
+    if (!id || !el || arrived.current === id) return;
+    arrived.current = id;
     el.setAttribute("data-new", "");
     el.scrollIntoView({ block: "center", behavior: "instant" });
   }, [ready, writing, target]);

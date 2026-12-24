@@ -80,5 +80,7 @@ export const unlink = (text: string) => text.replace(CONTACT, (m) => m.replace(/
 
 /** How many links a text carries. Two or more hold it for the author. */
 export function countLinks(text: string): number {
-  return [...text.matchAll(CONTACT)].filter((m) => !m[0].includes("@") && /\p{L}/u.test(m[0])).length;
+  // Links run together with commas or brackets are still several links.
+  const apart = text.replace(/https?:\/\//gi, " $&").replace(/[,;|<>()[\]"]/g, " ");
+  return [...apart.matchAll(CONTACT)].filter((m) => !/^[^/]*@/.test(m[0]) && /\p{L}/u.test(m[0])).length;
 }

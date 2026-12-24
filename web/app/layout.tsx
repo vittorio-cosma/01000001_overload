@@ -11,7 +11,7 @@ import {
   Playfair_Display,
   Cormorant_SC,
 } from "next/font/google";
-import { Analytics } from "@vercel/analytics/next";
+import { Visits } from "@/components/visits";
 import "./globals.css";
 import { story } from "@/story.config";
 
@@ -115,7 +115,7 @@ export default function RootLayout({
           Skip to text
         </a>
         {children}
-        <Analytics />
+        <Visits />
       </body>
     </html>
   );

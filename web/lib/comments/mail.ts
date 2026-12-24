@@ -1,4 +1,5 @@
 import "server-only";
+import { createHash } from "node:crypto";
 import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Resend } from "resend";
@@ -16,8 +17,9 @@ import { db, moderationToken, type Row } from "./server";
  * web/.outbox/ as HTML files instead of being sent.
  */
 
-type Outbox = { id: string; kind: "confirm" | "reply" | "author"; subscriber_id: string | null; comment_id: string | null };
-type Subscriber = { id: string; email: string; token: string; confirmed_at: string | null; unsubscribed_at: string | null };
+type Outbox = { id: string; kind: "confirm" | "reply" | "author"; subscriber_id: string | null; comment_id: string | null; reader_id: string | null; attempts: number };
+type Subscriber = { id: string; email: string; token: string; unsubscribed_at: string | null };
+type Reader = { id: string; token: string; confirmed_at: string | null };
 type Mail = { to: string; subject: string; lines: string[]; quotes?: { label: string; text: string }[]; button: { label: string; url: string }; unsubscribe?: { token: string; thread?: string } };
 
 // A preview's emails link back to that preview, never to the live site.
@@ -60,8 +62,10 @@ ${stop.length ? `<div style="border-top:1px solid #ddd4c3;padding-top:18px">${st
   return { html, text, headers };
 }
 
-async function send(m: Mail, key: string): Promise<void> {
+async function send(m: Mail, ids: string[]): Promise<void> {
   const { html, text, headers } = render(m);
+  // The same email for the same rows is only ever sent once, even if it is retried after a crash.
+  const key = `outbox/${createHash("sha256").update([...ids].sort().join() + html).digest("hex")}`;
   const apiKey = process.env.RESEND_API_KEY;
   if (!apiKey) {
     if (process.env.NODE_ENV === "production") throw new Error("RESEND_API_KEY is not set");
@@ -81,6 +85,8 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
   const out = { sent: 0, dropped: 0, failed: 0 };
   const q = db();
   if (!q) return out;
+  // Replies wait a week for their reader to confirm the address (claim_outbox skips them until then).
+  await q("update outbox set dropped = 'never confirmed' where kind = 'reply' and sent_at is null and dropped is null and attempts = 0 and send_after < now() - interval '7 days'");
   const due = await q<Outbox>("select * from claim_outbox(50)");
   if (!due.length) return out;
 
@@ -90,8 +96,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
   };
   const deliver = async (ids: string[], mail: Mail) => {
     try {
-      // Keyed on the first row, so a retry after a crash can't send it twice.
-      await send(mail, `outbox/${[...ids].sort()[0]}`);
+      await send(mail, ids);
     } catch (e) {
       out.failed++; // still claimed: tried again in ten minutes, five times at most
       console.error("comment email failed:", e instanceof Error ? e.message : e);
@@ -104,6 +109,8 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
   const commentIds = due.flatMap((r) => r.comment_id ?? []);
   const subIds = due.flatMap((r) => r.subscriber_id ?? []);
   const comments = new Map((await q<Row>("select * from comments where id = any($1::uuid[])", [commentIds])).map((r) => [r.id, r]));
+  const readerIds = due.flatMap((r) => r.reader_id ?? []);
+  const readers = new Map((await q<Reader>("select * from readers where id = any($1::uuid[])", [readerIds])).map((r) => [r.id, r]));
   const subs = new Map((await q<Subscriber>("select * from subscribers where id = any($1::uuid[])", [subIds])).map((s) => [s.id, s]));
 
   // To the author: everything new in one email.
@@ -113,20 +120,21 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
     return c && c.state !== "deleted" ? [{ r, c }] : [];
   });
   for (const r of author) if (!fresh.some((f) => f.r.id === r.id)) await drop(r, "deleted");
-  if (fresh.length) {
+  for (const n of new Set(fresh.map((f) => f.r.attempts))) {
+    const batch = fresh.filter((f) => f.r.attempts === n);
     const to = process.env.COMMENTS_AUTHOR_EMAIL;
     if (!to && process.env.NODE_ENV === "production") {
       out.failed++;
       console.error("comment email failed: COMMENTS_AUTHOR_EMAIL is not set");
     } else {
-      const one = fresh.length === 1 ? fresh[0].c : null;
-      const lines = fresh.slice(0, 20).map(({ c }) => {
+      const one = batch.length === 1 ? batch[0].c : null;
+      const lines = batch.slice(0, 20).map(({ c }) => {
         const why = c.state === "held" ? (c.held_reason === "links" ? " [on hold: several links]" : " [on hold: reported by readers]") : "";
-        return `${c.name ?? "Anonymous"}, ${c.page === "board" ? "discussion board" : c.page}${why}:\n${c.body.slice(0, 600)}`;
+        return `${unlink(c.name ?? "Anonymous")}, ${c.page === "board" ? "discussion board" : c.page}${why}:\n${unlink(c.body.slice(0, 600))}`;
       });
-      await deliver(fresh.map((f) => f.r.id), {
+      await deliver(batch.map((f) => f.r.id), {
         to: to ?? "author@example.test",
-        subject: one ? `New comment from ${one.name ?? "Anonymous"}` : `${fresh.length} new comments`,
+        subject: one ? `New comment from ${unlink(one.name ?? "Anonymous")}` : `${batch.length} new comments`,
         lines,
         button: one
           ? { label: "Reply, mark or remove", url: `${site()}/moderate?id=${one.id}&t=${moderationToken(one.id)}` }
@@ -137,7 +145,8 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
 
   for (const r of due.filter((x) => x.kind === "confirm")) {
     const s = subs.get(r.subscriber_id ?? "");
-    if (!s || s.confirmed_at || s.unsubscribed_at) {
+    const reader = readers.get(r.reader_id ?? "");
+    if (!s || !reader || !reader.confirmed_at !== !s.unsubscribed_at) {
       await drop(r, "not needed");
       continue;
     }
@@ -148,7 +157,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
         `Someone, hopefully you, left a comment on ${story.title} and asked for replies to be sent to this address.`,
         "If it was you, press the button. If it wasn't, ignore this and you won't hear from the site again.",
       ],
-      button: { label: "Yes, email me replies", url: `${site()}/confirm?t=${s.token}` },
+      button: { label: "Yes, email me replies", url: `${site()}/confirm?t=${reader.token}` },
       unsubscribe: { token: s.token },
     });
   }
@@ -158,7 +167,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
   for (const r of due.filter((x) => x.kind === "reply")) {
     const s = subs.get(r.subscriber_id ?? "");
     const c = comments.get(r.comment_id ?? "");
-    if (!s || !s.confirmed_at || s.unsubscribed_at) {
+    if (!s) {
       await drop(r, "not subscribed");
       continue;
     }
@@ -167,12 +176,8 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
       continue;
     }
     const root = c.parent_id ?? c.id;
-    const wants = await q("select id from comments where subscriber_id = $1 and notify and (id = $2 or parent_id = $2) limit 1", [s.id, root]);
-    if (!wants.length) {
-      await drop(r, "left the conversation");
-      continue;
-    }
-    const k = `${s.id}/${root}`;
+    // A retry keeps to itself, so it is the same email as the first time.
+    const k = `${s.id}/${root}/${r.attempts}`;
     const g = groups.get(k);
     if (g) {
       g.ids.push(r.id);
@@ -184,8 +189,9 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
     const first = replies[0];
     // What they last wrote before the first of these replies.
     const [own] = await q<Row>(
-      `select * from comments where subscriber_id = $1 and state = 'live' and (id = $2 or parent_id = $2)
-       and created_at < (select created_at from comments where id = $3) order by created_at desc limit 1`,
+      `select c.* from comments c join readers r on r.id = c.reader_id
+       where r.subscriber_id = $1 and r.confirmed_at is not null and c.state = 'live' and (c.id = $2 or c.parent_id = $2)
+         and c.created_at < (select created_at from comments where id = $3) order by c.created_at desc limit 1`,
       [s.id, root, first.id],
     );
     await deliver(ids, {

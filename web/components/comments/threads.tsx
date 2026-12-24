@@ -75,10 +75,13 @@ function Item({ c, a, reply }: { c: PublicComment; a: Actions; reply?: boolean }
           className="cmt-edit"
           onSubmit={async (e) => {
             e.preventDefault();
-            const r = await run(() => call(`/api/comments/${c.id}`, "PATCH", { token, body: editing }), "Saved.");
+            let held = false;
+            const r = await run(async () => {
+              held = (await call<{ held: boolean }>(`/api/comments/${c.id}`, "PATCH", { token, body: editing })).held;
+            }, "Saved.");
             if (r) {
               setEditing(null);
-              a.onChanged(r);
+              a.onChanged(held ? "Saved. Comments with several links wait for the author to look at them first." : r);
             }
           }}
         >

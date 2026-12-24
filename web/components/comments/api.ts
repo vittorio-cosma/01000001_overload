@@ -34,6 +34,18 @@ export function keepToken(id: string, token: string) {
   } catch {}
 }
 
+/** Tells the site that an address was confirmed from this browser. Made when an address is first given. */
+const READER = "overload:reader";
+export function readerSecret(make: boolean): string | undefined {
+  try {
+    let s = localStorage.getItem(READER);
+    if (!s && make) localStorage.setItem(READER, (s = crypto.randomUUID()));
+    return s ?? undefined;
+  } catch {
+    return undefined;
+  }
+}
+
 export type Store = {
   comments: PublicComment[] | null;
   author: boolean;

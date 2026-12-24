@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { useState, type FormEvent } from "react";
 import { BOARD, CHAPTER_TOPICS, LIMITS, TOPICS, type PublicComment, type Topic } from "@/lib/comments/shared";
-import { call, keepToken, says } from "./api";
+import { call, keepToken, readerSecret, says } from "./api";
 
 const NAME = "overload:name";
 const savedName = () => {
@@ -46,8 +46,9 @@ export function Composer({
     setBusy(true);
     setError(null);
     try {
-      const r = await call<{ id?: string; token?: string; held: boolean }>("/api/comments", "POST", {
+      const r = await call<{ id?: string; token?: string; held: boolean; replies?: boolean }>("/api/comments", "POST", {
         page, body, topic, name, email, credit: credit && !!name.trim(), spoiler, website,
+        reader: readerSecret(!!email.trim()),
         parentId: replyTo?.id, anchor: replyTo ? undefined : anchor, quote: replyTo ? undefined : quote,
       });
       if (r.id && r.token) keepToken(r.id, r.token);
@@ -60,7 +61,9 @@ export function Composer({
         r.held
           ? "Thanks. Comments with several links wait for the author to look at them first."
           : email
-            ? "Posted. If this is your first time, check your email and press the button to get replies."
+            ? r.replies
+              ? "Posted. You’ll get an email when someone replies."
+              : "Posted. To get replies, press the button in the email we’ve sent you. You only do this once in each browser."
             : "Posted. Thank you.",
       );
     } catch (err) {

@@ -7,13 +7,25 @@
 create table public.subscribers (
   id               uuid primary key default gen_random_uuid(),
   email            text not null unique check (email = lower(email) and char_length(email) <= 254),
-  -- one private token per address: confirms it, and unsubscribes it
+  -- private: unsubscribes the address
   token            uuid not null unique default gen_random_uuid(),
-  confirmed_at     timestamptz,
   unsubscribed_at  timestamptz,
-  confirm_sent_at  timestamptz,
   created_at       timestamptz not null default now()
 );
+
+-- An address used from one browser. Each browser is confirmed from the inbox
+-- before its comments bring any email, so nobody can post as someone else's address.
+create table public.readers (
+  id             uuid primary key default gen_random_uuid(),
+  subscriber_id  uuid not null references public.subscribers (id) on delete cascade,
+  browser        text not null,
+  -- private: confirms this browser
+  token          uuid not null unique default gen_random_uuid(),
+  asked_at       timestamptz,
+  confirmed_at   timestamptz,
+  unique (subscriber_id, browser)
+);
+create index readers_browser_idx on public.readers (browser);
 
 create table public.comments (
   id             uuid primary key default gen_random_uuid(),
@@ -38,7 +50,7 @@ create table public.comments (
   reports        integer not null default 0,
   -- reports stop counting once the author has looked and kept the comment
   reviewed_at    timestamptz,
-  subscriber_id  uuid references public.subscribers (id) on delete set null,
+  reader_id      uuid references public.readers (id) on delete set null,
   notify         boolean not null default false,
   edit_hash      text not null,
   created_at     timestamptz not null default now(),
@@ -46,7 +58,7 @@ create table public.comments (
 );
 create index comments_page_idx on public.comments (page, created_at);
 create index comments_parent_idx on public.comments (parent_id);
-create index comments_subscriber_idx on public.comments (subscriber_id);
+create index comments_reader_idx on public.comments (reader_id);
 create index comments_state_idx on public.comments (state, created_at desc);
 
 create table public.comment_reports (
@@ -62,6 +74,8 @@ create table public.outbox (
   kind           text not null check (kind in ('confirm', 'reply', 'author')),
   -- null for 'author', whose address comes from the environment
   subscriber_id  uuid references public.subscribers (id) on delete cascade,
+  -- only for 'confirm'
+  reader_id      uuid references public.readers (id) on delete cascade,
   comment_id     uuid references public.comments (id) on delete cascade,
   send_after     timestamptz not null default now(),
   claimed_at     timestamptz,
@@ -99,13 +113,21 @@ begin
 end $$;
 
 -- Claim due emails so two overlapping runs never send the same one twice.
+-- A reply waits until the address was confirmed from a browser that wrote in that conversation.
 create function public.claim_outbox(p_limit integer)
 returns setof public.outbox language sql set search_path = '' as $$
   update public.outbox o set claimed_at = now(), attempts = o.attempts + 1
   where o.id in (
-    select id from public.outbox
-    where sent_at is null and dropped is null and send_after <= now() and attempts < 5
-      and (claimed_at is null or claimed_at < now() - interval '10 minutes')
-    order by send_after limit p_limit for update skip locked)
+    select w.id from public.outbox w
+    where w.sent_at is null and w.dropped is null and w.send_after <= now() and w.attempts < 5
+      and (w.claimed_at is null or w.claimed_at < now() - interval '10 minutes')
+      and (w.kind <> 'reply' or exists (
+        select 1 from public.comments reply
+          join public.comments mine on coalesce(mine.parent_id, mine.id) = coalesce(reply.parent_id, reply.id)
+          join public.readers r on r.id = mine.reader_id
+          join public.subscribers s on s.id = r.subscriber_id
+        where reply.id = w.comment_id and s.id = w.subscriber_id
+          and mine.notify and r.confirmed_at is not null and s.unsubscribed_at is null))
+    order by w.send_after limit p_limit for update skip locked)
   returning o.*;
 $$;

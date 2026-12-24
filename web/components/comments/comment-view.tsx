@@ -32,6 +32,7 @@ export function CommentView({ slug }: { slug: string }) {
   const [target, setTarget] = useState<string | null>(null);
   const panel = useRef<HTMLElement>(null);
   const body = useRef<HTMLDivElement>(null);
+  const arrived = useRef<string | null>(null); // the target already scrolled to
 
   // Leaving the chapter puts the reader's own mode back before the next one paints.
   useLayoutEffect(() => () => closeComments({ hold: false }), []);
@@ -67,12 +68,13 @@ export function CommentView({ slug }: { slug: string }) {
     return true;
   }, []);
   useEffect(() => {
-    if (!target || !comments || writing) return;
+    if (!open || !target || !comments || writing || arrived.current === target) return;
     if (!show(target)) return;
+    arrived.current = target;
     const c = comments.find((x) => x.id === target);
     const root = c?.parentId ? comments.find((x) => x.id === c.parentId) : c;
     if (root?.anchor && location.hash === `#c-${target}`) find(root.anchor)?.scrollIntoView({ block: "center", behavior: "instant" });
-  }, [target, comments, writing, show]);
+  }, [open, target, comments, writing, show]);
 
   // Paragraphs become pickable, with a count where people have commented.
   useEffect(() => {
@@ -100,12 +102,13 @@ export function CommentView({ slug }: { slug: string }) {
   useEffect(() => {
     if (!open) return;
     const pick = (p: HTMLElement) => {
+      if (writing) return; // what is being written stays about what it was about
       const chosen = String(window.getSelection() ?? "").replace(/\s+/g, " ").trim();
       const inside = chosen && window.getSelection()!.anchorNode && p.contains(window.getSelection()!.anchorNode) && p.contains(window.getSelection()!.focusNode);
       setPassage({ anchor: p.dataset.p!, quote: inside ? chosen.slice(0, LIMITS.quote) : wordsOf(p) });
       setReplyTo(null);
       setNote(null);
-      if (body.current && !writing) body.current.scrollTop = 0;
+      if (body.current) body.current.scrollTop = 0;
     };
     const click = (e: MouseEvent) => {
       const p = (e.target as HTMLElement).closest<HTMLElement>("#main .prose [data-p]");
@@ -125,9 +128,9 @@ export function CommentView({ slug }: { slug: string }) {
 
   const here = useMemo(() => (comments ?? []).filter((c) => !c.parentId && (!passage || c.anchor === passage.anchor)), [comments, passage]);
 
-  if (!open) return null;
+  // Hidden rather than removed, so closing it never loses something half written.
   return (
-    <aside className="cmt" ref={panel} tabIndex={-1} aria-label="Comments">
+    <aside className="cmt" hidden={!open} ref={panel} tabIndex={-1} aria-label="Comments">
       <div className="cmt-head">
         <h2>{passage ? "This passage" : "Whole chapter"}</h2>
         {passage && <button type="button" className="cmt-text" onClick={() => { setPassage(null); setNote(null); }}>Show whole chapter</button>}
