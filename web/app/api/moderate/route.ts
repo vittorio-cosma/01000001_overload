@@ -1,5 +1,7 @@
 import { cookies } from "next/headers";
+import { after } from "next/server";
 import { censor } from "@/lib/comments/censor";
+import { drainOutbox } from "@/lib/comments/mail";
 import { db, erase, fail, getRow, isAuthor, isId, json, moderationToken, offline, same, senderOf, signIn, tooMany, updateComment, type Row } from "@/lib/comments/server";
 import { STATUSES } from "@/lib/comments/shared";
 
@@ -44,6 +46,7 @@ export async function POST(req: Request) {
       await update({ state: "live", ad_text: null, held_reason: null, reviewed_at });
       // Replies that were due while it was on hold or an ad go out now.
       await q("update outbox set dropped = null, claimed_at = null, attempts = 0, send_after = greatest(send_after, now()) where comment_id = $1 and kind = 'reply' and dropped in ('held', 'removed')", [row.id]);
+      after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
       break;
     case "status":
       if (!STATUSES.some((s) => s.v === b.status)) return fail("Unknown status.");

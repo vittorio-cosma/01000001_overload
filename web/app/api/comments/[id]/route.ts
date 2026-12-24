@@ -30,11 +30,10 @@ export async function PATCH(req: Request, ctx: Ctx) {
   // The author kept the old words, not these: readers can report it afresh.
   await o.q("delete from comment_reports r using comments c where c.id = $1 and r.comment_id = c.id and c.reviewed_at is not null", [o.row.id]);
   await o.q("update comments set reports = 0, reviewed_at = null where id = $1 and reviewed_at is not null", [o.row.id]);
-  // New words get the full wait again, and the author hears about them, before they are emailed to anyone.
+  // If its email is still waiting for someone to confirm their address, the author hears about the new words.
   const waiting = held || o.row.is_author ? [] : await o.q(
-    `update outbox set send_after = now() + make_interval(mins => $2)
-     where comment_id = $1 and kind = 'reply' and sent_at is null and dropped is null returning id`,
-    [o.row.id, story.comments.replyEmailDelayMinutes],
+    "select id from outbox where comment_id = $1 and kind = 'reply' and sent_at is null and dropped is null",
+    [o.row.id],
   );
   await updateComment(o.q, o.row.id, { body, edited_at: new Date().toISOString(), ...(held && { state: "held", held_reason: "links" }) });
   if (held) {

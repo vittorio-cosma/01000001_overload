@@ -8,9 +8,10 @@ import { unlink } from "./censor";
 import { db, moderationToken, type Row } from "./server";
 
 /**
- * The email queue. Mail waits in `outbox` until it is due and is checked again
- * just before it goes, so a reply flagged as spam, a deleted comment or an
- * unsubscribe in the meantime stops it. Reply emails quote both comments, with
+ * The email queue. Reply emails go as soon as the reply is posted. What can't go
+ * yet waits in `outbox` (a reply on hold, an address not confirmed, a failed send)
+ * and is checked again just before it goes, so a deleted comment or an unsubscribe
+ * in the meantime stops it. Reply emails quote both comments, with
  * links made unclickable and spoilers left on the site.
  *
  * On a development machine without a Resend key, emails are written to

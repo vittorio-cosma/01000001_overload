@@ -29,9 +29,6 @@ export const story = {
   /** Reader comments. They need the settings listed in .env.example; without
    *  them the comment view says it is offline and the book works as before. */
   comments: {
-    /** How long a reply waits before its email goes out: the time you have to
-     *  flag it as spam and stop the email. */
-    replyEmailDelayMinutes: 90,
     /** After one "new comment" email to you, gather the next ones for this long. */
     authorEmailGapMinutes: 10,
     /** How long a reader can edit a comment. Deleting is always possible. */
