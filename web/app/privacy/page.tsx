@@ -30,7 +30,7 @@ export default function PrivacyPage() {
       <p>Spam may be shown as a blacked-out advert, without the sender’s name or contact details.</p>
 
       <h2>Who handles it</h2>
-      <p>Supabase stores the comments, Resend sends the emails, and Vercel runs the site, checks for bots and counts visits.</p>
+      <p>Neon stores the comments, Resend sends the emails, and Vercel runs the site, checks for bots and counts visits.</p>
 
       <h2>Stopping and deleting</h2>
       <p>Every email has a button to unsubscribe. To delete a comment, use Delete under it in the browser you posted from. If you can’t, or want your email address removed, write on the <Link href="/board">discussion board</Link> which comment is yours, without posting your address, or reply to any email from the site.</p>

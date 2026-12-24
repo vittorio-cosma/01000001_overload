@@ -1,14 +1,18 @@
-// End-to-end check of the comment API against the LOCAL database and dev server.
-//   supabase start && npm run dev -- -p 3210
-//   node --env-file=.env.local scripts/test-comments.mjs
+// End-to-end check of the comment API against the dev server and its database.
+// Refuses to touch the live one.
+//   npm run dev -- -p 3210
+//   npm run test:comments
 import { readdirSync, readFileSync, existsSync } from "node:fs";
-import { createClient } from "@supabase/supabase-js";
+import { parseEnv } from "node:util";
+import pg from "pg";
 
 const site = process.env.COMMENTS_SITE_URL ?? "http://localhost:3210";
-for (const u of [site, process.env.SUPABASE_URL ?? ""]) {
-  if (!["localhost", "127.0.0.1"].includes(new URL(u).hostname)) throw new Error("Local only: this test writes and deletes comments.");
-}
-const d = createClient(process.env.SUPABASE_URL, process.env.SUPABASE_SECRET_KEY, { auth: { persistSession: false } });
+const host = (u) => new URL(u).hostname.replace("-pooler", "");
+const live = parseEnv(readFileSync(".env.local", "utf8")).DATABASE_URL;
+if (!["localhost", "127.0.0.1"].includes(host(site)) || (live && host(process.env.DATABASE_URL) === host(live)))
+  throw new Error("Not against the live site or database: this test writes and deletes comments.");
+const pool = new pg.Pool({ connectionString: process.env.DATABASE_URL.replace("sslmode=require", "sslmode=verify-full"), max: 2 });
+const q = async (text, ...values) => (await pool.query(text, values)).rows;
 const page = "01000001-a-monotonous-life";
 const run = Date.now().toString(36);
 const ids = [];
@@ -26,11 +30,17 @@ const find = async (id, p) => (await list(p)).find((c) => c.id === id);
 const mail = () => (existsSync(".outbox") ? readdirSync(".outbox").map((f) => readFileSync(`.outbox/${f}`, "utf8")) : []);
 const to = (addr) => mail().filter((m) => m.startsWith(`<!-- To: ${addr} `));
 const cron = () => call("GET", "/api/cron/mail", null, { authorization: `Bearer ${process.env.CRON_SECRET}` });
-const due = (id) => d.from("outbox").update({ send_after: new Date(Date.now() - 1000).toISOString() }).eq("comment_id", id);
+const due = (id) => q("update outbox set send_after = now() - interval '1 second' where comment_id = $1", id);
+const sub = async (email) => (await q("select * from subscribers where email = $1", email))[0];
 const mod = (b) => call("POST", "/api/moderate", b, { cookie });
 const wait = async (f) => { for (let i = 0; i < 40; i++) { if (await f()) return true; await new Promise((r) => setTimeout(r, 100)); } return false; };
 
 try {
+  // The server must be on the same database as this script, or its posts could land anywhere.
+  const [probe] = await q("insert into comments (page, body, edit_hash) values ($1, 'probe', '-') returning id", page);
+  ids.push(probe.id);
+  if (!(await find(probe.id))) throw new Error("The dev server is using a different database. Nothing was posted.");
+
   // posting
   const ana = `ana-${run}@example.test`, tom = `tom-${run}@example.test`;
   const a = await post({ body: "Would the ice survive re-entry?", name: "Ana", email: ana, credit: true });
@@ -45,12 +55,12 @@ try {
   // confirmation, replies and the 90 minutes
   ok("confirmation email written", await wait(() => to(ana).length === 1), to(ana).length);
   const token = /\/confirm\?t=([0-9a-f-]+)/.exec(to(ana)[0])?.[1];
-  ok("opening the link changes nothing by itself", (await fetch(`${site}/confirm?t=${token}`)).status === 200 && !(await d.from("subscribers").select().eq("email", ana).single()).data.confirmed_at);
+  ok("opening the link changes nothing by itself", (await fetch(`${site}/confirm?t=${token}`)).status === 200 && !(await sub(ana)).confirmed_at);
   ok("confirming works", (await call("POST", "/api/subscription", { action: "confirm", t: token })).s === 200);
   const r1 = await post({ body: "SECRETWORDS yes, briefly.", parentId: a.d.id, name: "Tom_K", email: tom });
-  const q = (await d.from("outbox").select().eq("comment_id", r1.d.id).eq("kind", "reply")).data;
-  const mins = (Date.parse(q?.[0]?.send_after) - Date.now()) / 6e4;
-  ok("reply email waits 90 minutes", q.length === 1 && mins > 88 && mins <= 90.1, { q, mins });
+  const waiting = await q("select * from outbox where comment_id = $1 and kind = 'reply'", r1.d.id);
+  const mins = (Date.parse(waiting[0]?.send_after) - Date.now()) / 6e4;
+  ok("reply email waits 90 minutes", waiting.length === 1 && mins > 88 && mins <= 90.1, { waiting, mins });
   await cron();
   ok("not sent early", to(ana).length === 1);
   await due(r1.d.id); await cron();
@@ -70,7 +80,7 @@ try {
   await call("POST", "/api/subscription", { action: "stop-thread", t: token, c: a.d.id }); await due(r3.d.id); await cron();
   ok("unsubscribe from one conversation", to(ana).length === n);
   const f = await fetch(`${site}/api/subscription?t=${token}`, { method: "POST", headers: { "content-type": "application/x-www-form-urlencoded" }, body: "List-Unsubscribe=One-Click" });
-  ok("one-click unsubscribe from everything", f.status === 200 && !!(await d.from("subscribers").select().eq("email", ana).single()).data.unsubscribed_at);
+  ok("one-click unsubscribe from everything", f.status === 200 && !!(await sub(ana)).unsubscribed_at);
   ok("cron needs its secret", (await call("GET", "/api/cron/mail")).s === 401);
 
   // editing and deleting your own
@@ -78,16 +88,16 @@ try {
   ok("only the writer can edit", (await call("PATCH", `/api/comments/${e.d.id}`, { token: "x", body: "no" })).s === 403);
   await call("PATCH", `/api/comments/${e.d.id}`, { token: e.d.token, body: "typo" });
   ok("writer edits", (await find(e.d.id))?.body === "typo" && (await find(e.d.id)).edited);
-  await d.from("comments").update({ created_at: new Date(Date.now() - 61 * 6e4).toISOString() }).eq("id", e.d.id);
+  await q("update comments set created_at = now() - interval '61 minutes' where id = $1", e.d.id);
   ok("no edits after an hour", (await call("PATCH", `/api/comments/${e.d.id}`, { token: e.d.token, body: "late" })).s === 409);
   await call("DELETE", `/api/comments/${e.d.id}`, { token: e.d.token });
-  ok("writer deletes, and the words are gone from the database", !(await find(e.d.id)) && (await d.from("comments").select("body").eq("id", e.d.id).single()).data.body === "[deleted]");
+  ok("writer deletes, and the words are gone from the database", !(await find(e.d.id)) && (await q("select body from comments where id = $1", e.d.id))[0].body === "[deleted]");
 
   // spam
   const spam = await post({ body: "Hello! Call Marcus Reed on +44 7700 900123 or mail win@casino.example. See https://a.example/x and www.b.example now", name: "Marcus" });
   ok("several links wait for the author", spam.d.held && !(await find(spam.d.id)));
   ok("ad needs the text that was previewed", (await mod({ action: "ad", id: spam.d.id, seen: "other" })).s === 409);
-  const row = (await d.from("comments").select().eq("id", spam.d.id).single()).data;
+  const [row] = await q("select * from comments where id = $1", spam.d.id);
   await mod({ action: "ad", id: spam.d.id, seen: row.body, hidden: [] });
   const ad = await find(spam.d.id), adRaw = JSON.stringify(ad) + JSON.stringify((await call("GET", "/api/ads")).d);
   ok("ad is live with every contact detail blacked out, even if unticked", ad?.kind === "ad" && ad.name === null && !/900123|casino|a\.example|b\.example/.test(adRaw), ad);
@@ -111,8 +121,9 @@ try {
   let last; for (let i = 0; i < 7; i++) last = await post({ body: `flood ${i}` }, { "x-forwarded-for": `10.7.7.${run}` });
   ok("flood is stopped", last.s === 429, last);
 } finally {
-  if (ids.length) await d.from("comments").delete().in("id", ids);
-  await d.from("subscribers").delete().like("email", `%-${run}@example.test`);
+  if (ids.length) await q("delete from comments where id = any($1::uuid[])", ids);
+  await q("delete from subscribers where email like $1", `%-${run}@example.test`);
+  await pool.end();
 }
 console.log(bad ? `\n${bad} failed` : "\nall passed");
 process.exit(bad ? 1 : 0);

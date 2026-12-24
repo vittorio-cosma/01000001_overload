@@ -1,16 +1,16 @@
 import { cookies } from "next/headers";
 import { censor } from "@/lib/comments/censor";
-import { db, erase, fail, getRow, isAuthor, isId, json, moderationToken, must, offline, same, senderOf, signIn, tooMany } from "@/lib/comments/server";
+import { db, erase, fail, getRow, isAuthor, isId, json, moderationToken, offline, same, senderOf, signIn, tooMany, updateComment, type Row } from "@/lib/comments/server";
 import { STATUSES } from "@/lib/comments/shared";
 
 /** The author's actions. Allowed by the author's session, or by the link in the email about that comment. */
 export async function POST(req: Request) {
-  const d = db();
-  if (!d) return offline();
+  const q = db();
+  if (!q) return offline();
   const b = (await req.json().catch(() => ({}))) as Record<string, unknown>;
 
   if (b.action === "sign-in") {
-    if (await tooMany(d, `key:${senderOf(req)}`, 5, 20)) return fail("Too many tries. Wait ten minutes.", 429);
+    if (await tooMany(q, `key:${senderOf(req)}`, 5, 20)) return fail("Too many tries. Wait ten minutes.", 429);
     return typeof b.key === "string" && (await signIn(b.key)) ? json({ ok: true }) : fail("That's not the key.", 403);
   }
   if (b.action === "sign-out") {
@@ -21,16 +21,14 @@ export async function POST(req: Request) {
   if (!isId(b.id)) return fail("No such comment.", 404);
   const byLink = typeof b.t === "string" && same(b.t, moderationToken(b.id));
   if (!byLink && !(await isAuthor())) return fail("Sign in first.", 403);
-  const row = await getRow(d, b.id);
+  const row = await getRow(q, b.id);
   if (!row || row.state === "deleted") return fail("That comment has gone.", 404);
-  const update = async (patch: Record<string, unknown>) => {
-    must(await d.from("comments").update(patch).eq("id", row.id));
-  };
+  const update = (patch: Parameters<typeof updateComment>[2]) => updateComment(q, row.id, patch);
   const reviewed_at = new Date().toISOString();
 
   switch (b.action) {
     case "delete":
-      await erase(d, row.id);
+      await erase(q, row.id);
       break;
     case "ad": {
       // The choices are word positions, so they only fit the text that was previewed.
@@ -45,11 +43,11 @@ export async function POST(req: Request) {
     case "keep":
       await update({ state: "live", ad_text: null, held_reason: null, reviewed_at });
       // Replies that were due while it was on hold go out now.
-      must(await d.from("outbox").update({ dropped: null, claimed_at: null, attempts: 0 }).eq("comment_id", row.id).eq("kind", "reply").eq("dropped", "held"));
+      await q("update outbox set dropped = null, claimed_at = null, attempts = 0 where comment_id = $1 and kind = 'reply' and dropped = 'held'", [row.id]);
       break;
     case "status":
       if (!STATUSES.some((s) => s.v === b.status)) return fail("Unknown status.");
-      await update({ status: b.status });
+      await update({ status: b.status as Row["status"] });
       break;
     default:
       return fail("Unknown action.");

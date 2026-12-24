@@ -1,38 +1,39 @@
 import { after } from "next/server";
-import type { SupabaseClient } from "@supabase/supabase-js";
 import { story } from "@/story.config";
 import { countLinks } from "@/lib/comments/censor";
 import { drainOutbox } from "@/lib/comments/mail";
-import { clean, db, fail, getRow, isAuthor, isBot, isId, isPage, json, listComments, must, newToken, offline, quoteIsReal, senderOf, sha, tooMany } from "@/lib/comments/server";
+import { clean, db, fail, getRow, isAuthor, isBot, isId, isPage, json, listComments, newToken, offline, quoteIsReal, senderOf, sha, tooMany, type Db } from "@/lib/comments/server";
 import { BOARD, CHAPTER_TOPICS, LIMITS, TOPICS } from "@/lib/comments/shared";
 
 export async function GET(req: Request) {
-  const d = db();
-  if (!d) return offline();
+  const q = db();
+  if (!q) return offline();
   const page = new URL(req.url).searchParams.get("page");
   if (!isPage(page)) return fail("No such page.", 404);
-  return json({ comments: await listComments(d, page), author: await isAuthor() });
+  return json({ comments: await listComments(q, page), author: await isAuthor() });
 }
 
 const plainName = (s: string) => s.normalize("NFKD").replace(/[^\p{L}\p{N}]/gu, "").toLowerCase();
 
 /** Remember the address, and ask it to confirm (at most once a day) before any other email. */
-async function subscribe(d: SupabaseClient, email: string): Promise<string> {
-  must(await d.from("subscribers").upsert({ email }, { onConflict: "email", ignoreDuplicates: true }));
-  const s = must(await d.from("subscribers").select("*").eq("email", email).single()) as {
-    id: string; confirmed_at: string | null; unsubscribed_at: string | null; confirm_sent_at: string | null;
-  };
-  const recent = s.confirm_sent_at && Date.parse(s.confirm_sent_at) > Date.now() - 864e5;
-  if (!s.confirmed_at && !s.unsubscribed_at && !recent) {
-    must(await d.from("subscribers").update({ confirm_sent_at: new Date().toISOString() }).eq("id", s.id));
-    must(await d.from("outbox").insert({ kind: "confirm", subscriber_id: s.id }));
-  }
+async function subscribe(q: Db, email: string): Promise<string> {
+  await q("insert into subscribers (email) values ($1) on conflict (email) do nothing", [email]);
+  const [s] = await q<{ id: string }>("select id from subscribers where email = $1", [email]);
+  await q(
+    `with asked as (
+       update subscribers set confirm_sent_at = now()
+       where id = $1 and confirmed_at is null and unsubscribed_at is null
+         and (confirm_sent_at is null or confirm_sent_at < now() - interval '1 day')
+       returning id)
+     insert into outbox (kind, subscriber_id) select 'confirm', id from asked`,
+    [s.id],
+  );
   return s.id;
 }
 
 export async function POST(req: Request) {
-  const d = db();
-  if (!d) return offline();
+  const q = db();
+  if (!q) return offline();
   if (await isBot()) return fail("That looked automated, so it wasn't posted.", 403);
 
   const b = (await req.json().catch(() => null)) as Record<string, unknown> | null;
@@ -57,7 +58,7 @@ export async function POST(req: Request) {
 
   let parent: string | null = null;
   if (b.parentId) {
-    const p = isId(b.parentId) ? await getRow(d, b.parentId) : null;
+    const p = isId(b.parentId) ? await getRow(q, b.parentId) : null;
     if (!p || p.page !== page || p.state === "deleted" || p.state === "held") return fail("The comment you're replying to has gone.", 409);
     parent = p.parent_id ?? p.id; // conversations are one level deep
   }
@@ -65,40 +66,42 @@ export async function POST(req: Request) {
   const said = anchor ? clean(b.quote, LIMITS.quote) : "";
   const quote = said && quoteIsReal(page, said) ? said : null;
 
-  if (!author && (await tooMany(d, senderOf(req), 6, 40))) return fail("That's a lot of comments in a short time. Try again in ten minutes.", 429);
+  if (!author && (await tooMany(q, senderOf(req), 6, 40))) return fail("That's a lot of comments in a short time. Try again in ten minutes.", 429);
 
-  const subscriber = email ? await subscribe(d, email) : null;
+  const subscriber = email ? await subscribe(q, email) : null;
   const held = !author && countLinks(`${name ?? ""} ${body}`) >= 2;
   const token = newToken();
-  const row = must(
-    await d.from("comments").insert({
-      page, parent_id: parent, topic, anchor, quote, name, body,
-      spoiler: b.spoiler === true, is_author: author, wants_credit: wantsCredit,
-      state: held ? "held" : "live", held_reason: held ? "links" : null,
-      subscriber_id: subscriber, notify: !!subscriber, edit_hash: sha(token),
-    }).select("id").single(),
-  ) as { id: string };
+  const [row] = await q<{ id: string }>(
+    `insert into comments (page, parent_id, topic, anchor, quote, name, body, spoiler, is_author, wants_credit,
+       state, held_reason, subscriber_id, notify, edit_hash)
+     values ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15) returning id`,
+    [page, parent, topic, anchor, quote, name, body, b.spoiler === true, author, wantsCredit,
+      held ? "held" : "live", held ? "links" : null, subscriber, !!subscriber, sha(token)],
+  );
 
-  const queue: Record<string, unknown>[] = [];
+  const queue: { kind: "author" | "reply"; to: string | null; at: number }[] = [];
   if (!author) {
     // Straight away for the first, then gathered up so a burst is one email.
-    const last = must(
-      await d.from("outbox").select("sent_at").eq("kind", "author").not("sent_at", "is", null).order("sent_at", { ascending: false }).limit(1),
-    ) as { sent_at: string }[];
+    const last = await q<{ sent_at: string }>(
+      "select sent_at from outbox where kind = 'author' and sent_at is not null order by sent_at desc limit 1",
+    );
     const next = last[0] ? Date.parse(last[0].sent_at) + story.comments.authorEmailGapMinutes * 6e4 : 0;
-    queue.push({ kind: "author", comment_id: row.id, send_after: new Date(Math.max(Date.now(), next)).toISOString() });
+    queue.push({ kind: "author", to: null, at: Math.max(Date.now(), next) });
   }
   if (parent) {
-    const people = must(
-      await d.from("comments").select("subscriber_id").eq("notify", true).not("subscriber_id", "is", null).or(`id.eq.${parent},parent_id.eq.${parent}`),
-    ) as { subscriber_id: string }[];
+    const people = await q<{ subscriber_id: string }>(
+      "select distinct subscriber_id from comments where notify and subscriber_id is not null and (id = $1 or parent_id = $1)",
+      [parent],
+    );
     // The author's own replies can't be spam, so they don't wait.
     const wait = author ? 0 : story.comments.replyEmailDelayMinutes * 6e4;
-    for (const id of new Set(people.map((p) => p.subscriber_id))) {
-      if (id !== subscriber) queue.push({ kind: "reply", subscriber_id: id, comment_id: row.id, send_after: new Date(Date.now() + wait).toISOString() });
+    for (const { subscriber_id: to } of people) {
+      if (to !== subscriber) queue.push({ kind: "reply", to, at: Date.now() + wait });
     }
   }
-  for (const q of queue) must(await d.from("outbox").insert(q));
+  for (const m of queue) {
+    await q("insert into outbox (kind, subscriber_id, comment_id, send_after) values ($1, $2, $3, $4)", [m.kind, m.to, row.id, new Date(m.at).toISOString()]);
+  }
   after(() => drainOutbox().catch((e) => console.error("outbox:", e)));
 
   return json({ ok: true, id: row.id, token, held });

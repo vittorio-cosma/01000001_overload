@@ -1,8 +1,8 @@
--- Reader comments.
+-- Reader comments: the whole database, for a new empty Postgres.
+--   npm run db:setup          (local)
+--   npm run db:setup -- live  (Neon)
 --
--- Only the site's server touches these tables, with the secret key. Row Level
--- Security is on with no policies, and the public roles get no grants, so the
--- anon key can read nothing: emails and the original text of spam stay private.
+-- Only the site's server connects. The browser never does.
 
 create table public.subscribers (
   id               uuid primary key default gen_random_uuid(),
@@ -109,16 +109,3 @@ returns setof public.outbox language sql set search_path = '' as $$
     order by send_after limit p_limit for update skip locked)
   returning o.*;
 $$;
-
-alter table public.subscribers     enable row level security;
-alter table public.comments        enable row level security;
-alter table public.comment_reports enable row level security;
-alter table public.outbox          enable row level security;
-alter table public.post_log        enable row level security;
-
-revoke all on public.subscribers, public.comments, public.comment_reports, public.outbox, public.post_log from anon, authenticated;
-grant all on public.subscribers, public.comments, public.comment_reports, public.outbox, public.post_log to service_role;
-revoke all on function public.report_comment(uuid, text) from public, anon, authenticated;
-revoke all on function public.claim_outbox(integer) from public, anon, authenticated;
-grant execute on function public.report_comment(uuid, text) to service_role;
-grant execute on function public.claim_outbox(integer) to service_role;

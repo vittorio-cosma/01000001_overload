@@ -1,14 +1,15 @@
 import "server-only";
 import { createHash, createHmac, randomBytes, timingSafeEqual } from "node:crypto";
 import { cookies } from "next/headers";
-import { createClient, type SupabaseClient } from "@supabase/supabase-js";
+import { attachDatabasePool } from "@vercel/functions";
+import { Pool, types } from "pg";
 import { checkBotId } from "botid/server";
 import { getChapter, getChapterSlugs } from "@/lib/chapters";
 import { BOARD, type ModeratedComment, type PublicComment, type Status, type Topic } from "./shared";
 
 /**
- * The comment store. Everything runs on the server with the secret key; the
- * browser never talks to the database. If the settings are missing, comments
+ * The comment store. Everything runs on the server over one connection
+ * string; the browser never talks to the database. If the settings are missing, comments
  * are simply off and the book is unaffected.
  */
 
@@ -36,25 +37,46 @@ export type Row = {
   edited_at: string | null;
 };
 
-let client: SupabaseClient | null = null;
-export function db(): SupabaseClient | null {
-  const url = process.env.SUPABASE_URL;
-  const key = process.env.SUPABASE_SECRET_KEY;
-  if (!url || !key || !process.env.COMMENTS_SECRET) return null;
-  client ??= createClient(url, key, { auth: { persistSession: false, autoRefreshToken: false } });
-  return client;
+/** Runs one statement. Values go in as $1, $2…, never into the text. Throws if
+ *  it fails, so a failed write is never reported as a success. */
+export type Db = <T = unknown>(text: string, values?: unknown[]) => Promise<T[]>;
+
+const TIMESTAMPTZ = 1184;
+let query: Db | null = null;
+export function db(): Db | null {
+  // The same strict certificate check as "require" gives today, kept if pg relaxes that word.
+  const connectionString = process.env.DATABASE_URL?.replace("sslmode=require", "sslmode=verify-full");
+  if (!connectionString || !process.env.COMMENTS_SECRET) return null;
+  if (!query) {
+    // The first query after a quiet spell waits for Neon to wake up.
+    const pool = new Pool({
+      connectionString,
+      max: 5,
+      idleTimeoutMillis: 5000,
+      connectionTimeoutMillis: 15000,
+      types: {
+        getTypeParser: ((oid: number, format?: "text") =>
+          oid === TIMESTAMPTZ ? (v: string) => new Date(v).toISOString() : types.getTypeParser(oid, format)) as typeof types.getTypeParser,
+      },
+    });
+    // An idle connection dropped by the database must not take the site down.
+    pool.on("error", (e) => console.error("comments db, idle connection:", e.message));
+    attachDatabasePool(pool);
+    query = async <T>(text: string, values?: unknown[]) => (await pool.query(text, values)).rows as T[];
+  }
+  return query;
+}
+
+/** Changes some columns of one comment. Column names come from the code, never from a request. */
+export async function updateComment(q: Db, id: string, patch: Partial<Row> & { reviewed_at?: string }) {
+  const cols = Object.keys(patch);
+  await q(`update comments set ${cols.map((c, i) => `${c} = $${i + 2}`).join(", ")} where id = $1`, [id, ...Object.values(patch)]);
 }
 
 export const json = (data: unknown, status = 200, headers?: HeadersInit) =>
   Response.json(data, { status, headers: { "Cache-Control": "no-store", ...headers } });
 export const fail = (message: string, status = 400) => json({ error: message }, status);
 export const offline = () => fail("Comments are offline for the moment. The book isn't.", 503);
-
-/** Throws on a database error, so a failed write is never reported as a success. */
-export function must<T>(res: { data: T; error: { message: string } | null }): T {
-  if (res.error) throw new Error(`comments db: ${res.error.message}`);
-  return res.data;
-}
 
 export const isPage = (p: unknown): p is string =>
   typeof p === "string" && (p === BOARD || getChapterSlugs().includes(p));
@@ -120,15 +142,15 @@ export async function signIn(key: string): Promise<boolean> {
 }
 
 /** True when this sender is over the limit. Counts the attempt either way. */
-export async function tooMany(d: SupabaseClient, sender: string, perTenMinutes: number, perDay: number) {
-  const day = new Date(Date.now() - 864e5).toISOString();
-  const ten = Date.now() - 6e5;
-  must(await d.from("post_log").delete().lt("created_at", day));
-  must(await d.from("post_log").insert({ sender }));
-  const rows = must(
-    await d.from("post_log").select("created_at").eq("sender", sender).order("created_at", { ascending: false }).limit(perDay + 1),
-  ) as { created_at: string }[];
-  return rows.length > perDay || rows.filter((r) => Date.parse(r.created_at) > ten).length > perTenMinutes;
+export async function tooMany(q: Db, sender: string, perTenMinutes: number, perDay: number) {
+  await q("delete from post_log where created_at < now() - interval '1 day'");
+  await q("insert into post_log (sender) values ($1)", [sender]);
+  const [n] = await q<{ day: number; ten: number }>(
+    `select count(*)::int as day, count(*) filter (where created_at > now() - interval '10 minutes')::int as ten
+     from post_log where sender = $1`,
+    [sender],
+  );
+  return n.day > perDay || n.ten > perTenMinutes;
 }
 
 /* ---- reading ---- */
@@ -152,10 +174,8 @@ function toPublic(r: Row, kind: PublicComment["kind"]): PublicComment {
   };
 }
 
-export async function listComments(d: SupabaseClient, page: string): Promise<PublicComment[]> {
-  const rows = (must(
-    await d.from("comments").select("*").eq("page", page).order("created_at", { ascending: false }).limit(1000),
-  ) as Row[]).reverse();
+export async function listComments(q: Db, page: string): Promise<PublicComment[]> {
+  const rows = (await q<Row>("select * from comments where page = $1 order by created_at desc limit 1000", [page])).reverse();
   const hasReplies = new Set(rows.filter((r) => r.state === "live" && r.parent_id).map((r) => r.parent_id));
   return rows.flatMap((r) => {
     if (r.state === "live") return [toPublic(r, "comment")];
@@ -184,30 +204,32 @@ export function toModerated(r: Row): ModeratedComment {
   };
 }
 
-export async function getRow(d: SupabaseClient, id: string): Promise<Row | null> {
-  return must(await d.from("comments").select("*").eq("id", id).maybeSingle()) as Row | null;
+export async function getRow(q: Db, id: string): Promise<Row | null> {
+  return (await q<Row>("select * from comments where id = $1", [id]))[0] ?? null;
 }
 
 /** Readers who asked for credit and whose idea was used, once each, first come first. */
-export async function creditedNames(d: SupabaseClient, page?: string): Promise<string[]> {
-  let q = d.from("comments").select("name").eq("state", "live").eq("wants_credit", true).eq("is_author", false)
-    .in("status", ["accepted", "fixed"]).not("name", "is", null).order("created_at");
-  if (page) q = q.eq("page", page);
+export async function creditedNames(q: Db, page?: string): Promise<string[]> {
+  const rows = await q<{ name: string }>(
+    `select name from comments
+     where state = 'live' and wants_credit and not is_author and status in ('accepted', 'fixed')
+       and name is not null and ($1::text is null or page = $1)
+     order by created_at`,
+    [page ?? null],
+  );
   const names = new Map<string, string>();
-  for (const { name } of must(await q) as { name: string }[]) {
+  for (const { name } of rows) {
     if (!names.has(name.toLowerCase())) names.set(name.toLowerCase(), name);
   }
   return [...names.values()];
 }
 
 /** Deletes a comment's words and every link to its writer; an empty shell keeps replies in place. */
-export async function erase(d: SupabaseClient, id: string) {
-  must(
-    await d.from("comments").update({
-      state: "deleted", body: "[deleted]", name: null, quote: null, ad_text: null,
-      subscriber_id: null, notify: false, wants_credit: false, held_reason: null,
-    }).eq("id", id),
-  );
+export async function erase(q: Db, id: string) {
+  await updateComment(q, id, {
+    state: "deleted", body: "[deleted]", name: null, quote: null, ad_text: null,
+    subscriber_id: null, notify: false, wants_credit: false, held_reason: null,
+  });
 }
 
 /** Text from a reader, without control characters or invisible direction marks. */

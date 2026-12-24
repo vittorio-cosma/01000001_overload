@@ -3,7 +3,7 @@ import { mkdir, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { Resend } from "resend";
 import { story } from "@/story.config";
-import { db, moderationToken, must, type Row } from "./server";
+import { db, moderationToken, type Row } from "./server";
 
 /**
  * The email queue. Mail waits in `outbox` until it is due and is checked again
@@ -69,17 +69,14 @@ async function send(m: Mail, key: string): Promise<void> {
 /** Send everything that is due. Safe to run at any time, and more than once. */
 export async function drainOutbox(): Promise<{ sent: number; dropped: number; failed: number }> {
   const out = { sent: 0, dropped: 0, failed: 0 };
-  const d = db();
-  if (!d) return out;
-  const due = must(await d.rpc("claim_outbox", { p_limit: 50 })) as Outbox[];
+  const q = db();
+  if (!q) return out;
+  const due = await q<Outbox>("select * from claim_outbox(50)");
   if (!due.length) return out;
 
-  const finish = async (ids: string[], patch: Record<string, unknown>) => {
-    must(await d.from("outbox").update(patch).in("id", ids));
-  };
   const drop = async (row: Outbox, why: string) => {
     out.dropped++;
-    await finish([row.id], { dropped: why });
+    await q("update outbox set dropped = $2 where id = $1", [row.id, why]);
   };
   const deliver = async (ids: string[], mail: Mail) => {
     try {
@@ -90,14 +87,14 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
       console.error("comment email failed:", e instanceof Error ? e.message : e);
       return;
     }
-    await finish(ids, { sent_at: new Date().toISOString() });
+    await q("update outbox set sent_at = now() where id = any($1::uuid[])", [ids]);
     out.sent++;
   };
 
   const commentIds = due.flatMap((r) => r.comment_id ?? []);
   const subIds = due.flatMap((r) => r.subscriber_id ?? []);
-  const comments = new Map((must(await d.from("comments").select("*").in("id", commentIds)) as Row[]).map((r) => [r.id, r]));
-  const subs = new Map((must(await d.from("subscribers").select("*").in("id", subIds)) as Subscriber[]).map((s) => [s.id, s]));
+  const comments = new Map((await q<Row>("select * from comments where id = any($1::uuid[])", [commentIds])).map((r) => [r.id, r]));
+  const subs = new Map((await q<Subscriber>("select * from subscribers where id = any($1::uuid[])", [subIds])).map((s) => [s.id, s]));
 
   // To the author: everything new in one email.
   const author = due.filter((r) => r.kind === "author");
@@ -160,9 +157,7 @@ export async function drainOutbox(): Promise<{ sent: number; dropped: number; fa
       continue;
     }
     const root = c.parent_id ?? c.id;
-    const wants = must(
-      await d.from("comments").select("id").eq("subscriber_id", s.id).eq("notify", true).or(`id.eq.${root},parent_id.eq.${root}`).limit(1),
-    ) as unknown[];
+    const wants = await q("select id from comments where subscriber_id = $1 and notify and (id = $2 or parent_id = $2) limit 1", [s.id, root]);
     if (!wants.length) {
       await drop(r, "left the conversation");
       continue;
