@@ -494,9 +494,9 @@ take on particular jobs, and the others begin to expect certain behaviour. After
 the group has rules. Some groups write their rules down and vote on them, and others never
 state them at all.
 
-**In the story:** A gang, a ship's crew or a group of machines should each have its own way
-of doing things. Imagine a newcomer who joins a band of outlaws and offends everyone by
-breaking a rule that nobody had mentioned.
+**In the story:** A gang, a group of neighbours or a group of machines should each have
+its own way of doing things. Imagine a newcomer who joins a band of outlaws and offends
+everyone by breaking a rule that nobody had mentioned.
 
 **Hard to believe:** A reader would doubt a group of criminals who live together for years
 with no rules at all. People who reject society's laws still need rules among themselves.
@@ -521,8 +521,9 @@ Each one follows its own rules, and nobody has checked whether the two sets of r
 together. When machines are involved, the disaster may be over before a person can react.
 
 **In the story:** The Mindframe is a single system, but people, towns and machines also
-follow rules of their own. Imagine two spacecraft whose safety rules each say that the
-other craft must give way. Both would follow their rules, and they would crash.
+follow rules of their own. Imagine two Workbots carrying heavy loads, whose safety rules
+each say that the other must give way. Both would follow their rules, and they would
+collide.
 
 **Hard to believe:** A reader would doubt a world in which every disaster is caused by a
 villain or a broken machine. Some disasters should happen although everyone did what they
@@ -550,9 +551,9 @@ mistakes partly cancel out. This is why the combined answer of a crowd can be ve
 If everyone copies the same source, they tend to make the same mistakes. They can also
 become more confident without becoming more accurate.
 
-**In the story:** Everyone is linked to the same Mindframe from the age of eleven, so
-everyone could share the same false belief. Imagine a mistake that a whole city accepts as
-obvious, and a stranger who sees the problem on the first day.
+**In the story:** The Collective Mind is the sum of what people think and value, so a
+false belief that most people hold would become part of it. Imagine a mistake that a whole
+city accepts as obvious, and a stranger who sees the problem on the first day.
 
 **Hard to believe:** A reader would doubt a society in which everyone agrees about
 everything and is also right about everything.
@@ -655,9 +656,10 @@ People trust strangers more easily when they feel that everyone is treated alike
 some people are clearly treated better than others, those who are treated worse learn to
 be careful. The two groups may describe the same society in completely different ways.
 
-**In the story:** Imagine a wealthy character who says that people are kind and doors need
-no locks. A poorer character from the same city would never leave a door open. Both are
-describing the city honestly, as they have known it.
+**In the story:** Imagine a character who trusts companions from a virtual world
+completely, although they have never met in person, because everyone in that world is
+treated alike. The same character is wary of strangers in their own street, where some
+people are plainly treated better than others.
 
 **Hard to believe:** A reader would doubt a society with deep inequality in which the
 richest and the poorest trust each other completely.
@@ -790,18 +792,20 @@ politics, the same friends and the same enemies. An argument about one subject t
 like an attack on the whole group. Messages about the other side are also shared more
 widely than other messages, which rewards the people who write them.
 
-**In the story:** Imagine that a small dispute begins between Bios and Synths about who may
-use a public garden. Within a month, people who have never seen the garden have taken a
-side. A person who tries to be fair to both groups is called a traitor by each of them.
+**In the story:** People spend their first century in a biological body and their second
+in a synthetic one, so most Synths are old and most Bios are young. Imagine that a small
+dispute begins about whether an old Synth should give up a post to a young Bio. Within a
+month, people who have never met either of them have taken a side. A person who tries to
+be fair to both generations is called a traitor by each of them.
 
 **Hard to believe:** A reader would doubt two groups that hate each other fiercely, if
 nobody in the story gains attention, power or friends from the quarrel. A reader would also
 doubt a quarrel that ends as soon as someone explains the facts.
 
 **When it may not happen:** Hostility may stay lower when people belong to several groups
-that overlap. A Bio and a Synth who sing in the same choir have a reason to remain
-friends. Showing people the views of their opponents is not a reliable cure, and it can
-push their opinions further apart.
+that overlap. A young person and an old person who sing in the same choir have a reason to
+remain friends. Showing people the views of their opponents is not a reliable cure, and it
+can push their opinions further apart.
 
 **Research:** Studies have measured how messages about the other side spread. The idea
 that overlapping groups keep hostility low comes from a computer simulation and has not
@@ -855,10 +859,9 @@ sad as the months pass. People who are socially isolated are also more likely to
 early.
 
 **In the story:** People who are always connected may find silence especially hard. In the
-Temple, visitors disconnect from the net and are left alone with their own minds. Imagine a
-visitor who enjoys the first hour, grows restless in the third, and by evening is talking
-to the furniture. A crew on a slow cargo ship would face the same problem for months, and
-its members would also grow tired of one another.
+Temple, visitors disconnect from the net and are left alone with their own minds. Imagine
+a visitor who enjoys the first hour, grows restless in the third, and by evening is
+talking to the furniture.
 
 **Hard to believe:** A reader would doubt a character who spends years completely alone and
 returns with the same mood, habits and social skills as before.
