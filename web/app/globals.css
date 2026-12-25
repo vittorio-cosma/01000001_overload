@@ -1166,7 +1166,7 @@ main.landing{padding:10vh 0 14vh;text-align:center}
 .cmt:focus{outline:none}
 .cmt[hidden],.cmt [hidden]{display:none}
 .cmt-head{display:flex;align-items:center;gap:14px;padding:10px 12px 10px 20px;border-bottom:1px solid var(--rule);flex:none}
-.cmt-head h2{font-size:15px;font-weight:600;margin:0 auto 0 0}
+.cmt-head h2{min-width:0;overflow-wrap:anywhere;font-size:15px;font-weight:600;margin:0 auto 0 0}
 .cmt-close{width:44px;height:44px;border:0;background:none;color:var(--soft);font-size:24px;line-height:1;cursor:pointer}
 .cmt-close:hover{color:var(--ink)}
 .cmt-scroll{flex:1;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:16px 20px;scrollbar-gutter:stable}
@@ -1204,8 +1204,7 @@ button.cmt-quote:hover{color:var(--ink)}
 .cmt-ad p{margin:4px 0 0;font:400 13px/1.5 var(--term);color:var(--soft);white-space:pre-line;overflow-wrap:anywhere}
 
 .cmt-form{display:flex;flex-direction:column;gap:14px}
-.cmt-form-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
-.cmt-form-head h3{font-size:15px;font-weight:600;margin:0}
+.cmt-form h3{font-size:15px;font-weight:600;margin:0}
 .cmt-field{display:flex;flex-direction:column;gap:5px;font-size:13px;color:var(--soft)}
 /* 16px keeps iPhones from zooming the page when a field is tapped */
 .cmt-field input,.cmt-field textarea,.cmt-edit textarea{width:100%;padding:10px 12px;border:1px solid var(--rule);border-radius:9px;background:var(--bg);color:var(--ink);font:400 16px/1.5 var(--sans)}
@@ -1218,6 +1217,9 @@ button.cmt-quote:hover{color:var(--ink)}
 .cmt-tick[data-off]{color:var(--soft);cursor:default}
 .cmt-trap{position:absolute;left:-9999px}
 .cmt-send{display:flex;flex-direction:column;gap:10px;align-items:flex-start}
+.cmt-send-row{display:flex;align-items:center;gap:10px}
+.cmt-cancel{min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:9px;background:none;color:var(--ink);font:500 15px var(--sans);cursor:pointer}
+.cmt-cancel:hover{border-color:var(--soft)}
 .cmt-edit{display:flex;flex-wrap:wrap;gap:4px 16px}
 
 /* the text while the view is open */
