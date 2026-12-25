@@ -497,7 +497,9 @@ majority, and a supervising body shows the majority what it does not know. The s
 also covers how many systems a world is likely to have, what the press does, how religion
 changes over generations, and what happens when great powers race to build a technology.
 It also covers how a government is divided into levels, and how quickly the opinions of
-a person and of a society change.
+a person and of a society change. It covers who informs the majority when news comes
+from individuals and platforms, whether wealth steers the law, and how religion changes
+in groups that hold it as part of their ancestry.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -536,6 +538,35 @@ a person and of a society change.
 - What happens to a minority inside a small unit that governs itself?
 - Do people feel that they have more say in a small unit than in a large one?
 - How do very large online communities, such as Wikipedia, govern themselves?
+- How accurate are people who report news on their own, and how much original reporting
+  do they do? The two studies we hold measure only how much young people use and trust
+  them.
+- Do corrections written by a platform's users change what people on the platform
+  believe? Do users from opposed camps agree on corrections under the rule that the
+  platform X now uses?
+- Does a broadcaster paid for by the public make people better informed, more trusting
+  or less hostile to other camps? Studies that compare countries exist (Curran and
+  colleagues, 2009; Soroka and colleagues, 2013), but we could not read them in full.
+- What keeps a public broadcaster independent of the government? A study exists
+  (Hanretty, *British Journal of Political Science*, 2010), but the copy we could read
+  lacked its tables of results.
+- Does a media system split into many partisan sources make political camps more
+  hostile to each other? No study we could read tests this directly.
+- Do rules that force political donors to be named change anything? Does public money
+  for campaigns change the laws that are passed?
+- Do average citizens influence the law independently of the rich? The best-known study
+  (Gilens and Page, *Perspectives on Politics*, 2014) is one that we could not read in
+  full.
+- How does religion change over generations in groups whose religion is also their
+  ancestry, such as Jews, Sikhs, Druze or Armenians? We found no study that we could
+  read in full.
+- Do people keep belonging to a religion after they stop believing in it? How many
+  generations does a religious minority take to resemble the majority around it?
+- Do people who call themselves spiritual and not religious form lasting communities,
+  and do they pass their outlook to their children?
+- Do people trust religious leaders more or less than religious organisations?
+- How many people without a religion believe in luck, fate or a life after death? Studies
+  exist, but we found no copy that we could read in full.
 
 **Yes-or-no questions**
 
@@ -553,6 +584,12 @@ a person and of a society change.
 - Do courts favour the central government in disputes between levels of government?
 - Does a single conversation change an opinion for months?
 - Does public support for a change fall after the change is made?
+- Do corrections written by users reduce the sharing of false posts?
+- Has hostility between political camps risen in every democracy?
+- Do policy outcomes follow the wishes of the rich more than those of the middle?
+- Does a news outlet owned by a wealthy person change votes?
+- Are the children of immigrants less religious than their parents' generation?
+- Do people leave a church after a scandal without losing their belief?
 
 **Keywords**
 

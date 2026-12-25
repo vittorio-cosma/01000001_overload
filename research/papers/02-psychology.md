@@ -90,7 +90,7 @@ Maselli & Slater. *Frontiers in Human Neuroscience*, 2013. Verified ✅
 
 ## Related principles of behaviour
 
-- [Social physics](../social-physics.md): principles 6, 14, 22, 24 to 28 and 67 to 71 (hidden opinions, groups, loneliness, isolation, and how opinions form and change).
+- [Social physics](../social-physics.md): principles 6, 14, 22, 24 to 28, 67 to 71 and 83 to 87 (hidden opinions, groups, loneliness, isolation, how opinions form and change, and religion, ancestry and spirituality).
 
 ## Related canon
 

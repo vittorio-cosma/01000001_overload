@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 71 general principles about human behaviour, each built on published
+It contains 87 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 71 principles
+## The 87 principles
 
 **Power**
 
@@ -164,6 +164,31 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 69. [A statement that people have heard before seems more true to them, and the effect weakens within weeks](#69-a-statement-that-people-have-heard-before-seems-more-true-to-them-and-the-effect-weakens-within-weeks)
 70. [Terrorism goes with only small differences in political opinion, and approval given during a crisis can fall within months](#70-terrorism-goes-with-only-small-differences-in-political-opinion-and-approval-given-during-a-crisis-can-fall-within-months)
 71. [Public opinion can move against a change that has just been made](#71-public-opinion-can-move-against-a-change-that-has-just-been-made)
+
+**Who informs the majority**
+
+72. [In a small German study young people formed political opinions from established media, and in an Austrian survey they used social media personalities least for news about a war](#72-in-a-small-german-study-young-people-formed-political-opinions-from-established-media-and-in-an-austrian-survey-they-used-social-media-personalities-least-for-news-about-a-war)
+73. [Corrections written by a platform's users can be followed by less sharing, and in one American experiment they were trusted more than a plain warning label](#73-corrections-written-by-a-platforms-users-can-be-followed-by-less-sharing-and-in-one-american-experiment-they-were-trusted-more-than-a-plain-warning-label)
+74. [In the first months of one programme, users who wrote corrections mostly chose posts from the other political side](#74-in-the-first-months-of-one-programme-users-who-wrote-corrections-mostly-chose-posts-from-the-other-political-side)
+75. [In one country, the public broadcaster's news reached most people every week, including those who followed little other news](#75-in-one-country-the-public-broadcasters-news-reached-most-people-every-week-including-those-who-followed-little-other-news)
+76. [Some comparisons of countries link a freer press with less corruption, but they cannot show that the press is the cause](#76-some-comparisons-of-countries-link-a-freer-press-with-less-corruption-but-they-cannot-show-that-the-press-is-the-cause)
+77. [In three Nordic countries, public subsidies to newspapers went with very different results](#77-in-three-nordic-countries-public-subsidies-to-newspapers-went-with-very-different-results)
+78. [Hostility between political camps has risen in some countries and fallen in others, and one comparison found no sign that faster growth of internet use explains the difference](#78-hostility-between-political-camps-has-risen-in-some-countries-and-fallen-in-others-and-one-comparison-found-no-sign-that-faster-growth-of-internet-use-explains-the-difference)
+79. [In an American experiment, a short message lowered hostility between political camps, but most of the effect had faded about two weeks later](#79-in-an-american-experiment-a-short-message-lowered-hostility-between-political-camps-but-most-of-the-effect-had-faded-about-two-weeks-later)
+
+**Wealth and political influence**
+
+80. [In the United States, the rich and the middle want much the same on most questions, and studies disagree about who wins when they differ](#80-in-the-united-states-the-rich-and-the-middle-want-much-the-same-on-most-questions-and-studies-disagree-about-who-wins-when-they-differ)
+81. [In one country, areas that read a new free newspaper more moved a few points further towards the parties of the right](#81-in-one-country-areas-that-read-a-new-free-newspaper-more-moved-a-few-points-further-towards-the-parties-of-the-right)
+82. [In one city, public vouchers for campaign donations went with more donors and more candidates](#82-in-one-city-public-vouchers-for-campaign-donations-went-with-more-donors-and-more-candidates)
+
+**Religion, ancestry and spirituality**
+
+83. [Countries are at very different stages of losing religion, and in some of them religion has recently grown](#83-countries-are-at-very-different-stages-of-losing-religion-and-in-some-of-them-religion-has-recently-grown)
+84. [In European surveys, the second generation of immigrants is often a little less religious than the generation that arrived](#84-in-european-surveys-the-second-generation-of-immigrants-is-often-a-little-less-religious-than-the-generation-that-arrived)
+85. [In northern Europe, many people call themselves spiritual but not religious, and more call themselves neither](#85-in-northern-europe-many-people-call-themselves-spiritual-but-not-religious-and-more-call-themselves-neither)
+86. [After local abuse scandals, fewer Americans raised Catholic called themselves Catholic, and no change in belief in God was detected](#86-after-local-abuse-scandals-fewer-americans-raised-catholic-called-themselves-catholic-and-no-change-in-belief-in-god-was-detected)
+87. [Non-believers who answered an online survey held definite views about the world and named science most often](#87-non-believers-who-answered-an-online-survey-held-definite-views-about-the-world-and-named-science-most-often)
 
 ---
 
@@ -2236,6 +2261,526 @@ is weak.
 - [In the Mood for Democracy? Democratic Support as Thermostatic Opinion](https://doi.org/10.1017/S0003055419000558) (Claassen, *American Political Science Review*, 2020). Across 135 countries, a rise in liberal democracy was associated with an immediate fall in public support for democracy. A simulation from the author's models implies that support takes 10 or 27 years to return, depending on the model.
 - [Assessing the impact of the Dobbs v. Jackson decision on abortion attitudes by abortion identity labels: a mixed-methods longitudinal study](https://doi.org/10.1080/26410397.2025.2518669) (Bueno, Mena-Meléndez, Crawford, Turner, Lo and Jozkowski, *Sexual and Reproductive Health Matters*, 2025). The authors asked the same Americans about abortion before a court ruling that removed a national right to it, and again about four months afterwards. Of all the people asked, 19 per cent moved towards greater support for legal abortion and 13 per cent moved towards less. The study had no comparison group.
 
+## Who informs the majority
+
+These eight principles concern a society in which news comes from many individuals and
+from the platforms that carry them, and not only from news organisations. They cover what
+young people use and trust, corrections written by ordinary users, a broadcaster paid for
+by the public, the link between a free press and corruption, and hostility between
+political camps. The evidence has large gaps. We found no study that we could read in full
+on how accurate individual news creators are, on what the law that protects journalists
+does, or on whether a public broadcaster makes people better informed.
+
+### 72. In a small German study young people formed political opinions from established media, and in an Austrian survey they used social media personalities least for news about a war
+
+People who present news on their own, on a video channel or a social media account, now
+reach large audiences. In the two studies that we read, social media personalities were
+not the only source, or the most used source, for the young people who took part. Young
+Germans who were interviewed said that they formed their political opinions from
+established media, because that information is checked. Young Austrians who were surveyed
+about a war used social media personalities for news less than they used established media
+or the posts of ordinary users.
+
+**In the story:** A world in which most reporting is done by individuals would still have
+sources that people treat as checked. Imagine a character who follows one independent
+investigator every day and enjoys her, and who still looks for a second, established
+source before he decides what to believe about a serious matter.
+
+**Hard to believe:** A reader would doubt a society in which everyone believes whichever
+single presenter they like, and nobody looks anywhere else before forming a view.
+
+**When it may not happen:** The German study is twelve interviews with people who came
+forward through personal contacts, most of them in higher education, and one person alone
+sorted their answers, so it shows that something happens and not how often. The one
+interviewee who relied heavily on a video presenter when voting had chosen a presenter who
+works for a public broadcaster, so this case says little about independent creators. The
+Austrian study is one survey about one war, it relies on what people said about
+themselves, and it cannot show any cause. Its authors say that the crisis may have raised
+trust in established media. Neither study measures whether individual creators report
+accurately, and neither covers older people or other parts of the world.
+
+**Research:** Both studies are small and cover one country and one period each. The second
+article has no DOI, so the link goes to the journal's own page.
+
+- [Social Media Influencers' Role in Shaping Political Opinions and Actions of Young Audiences](https://doi.org/10.17645/mac.v11i3.6750) (Peter and Muth, *Media and Communication*, 2023). The authors interviewed 12 people aged 16 to 22 in Germany in October and November 2020. All of them reported forming political opinions from established media, because the information there is verified and controlled. Three said that they used influencers on purpose for political content, and meetings with such content by chance happened mainly around major events. All of them judged that influencers had the strongest effect on an age group other than their own.
+- [Hostile Legacy Media, Friendly Social Media? Exploring Young People's Use, Trust, and Bias Perception of Different News Sources About the Middle Eastern Conflict](https://ijoc.org/index.php/ijoc/article/view/24598) (Wölfle and Schmuck, *International Journal of Communication*, 2025). In a survey of 569 people aged 16 to 25 in Austria in December 2023, average use of news about the war, on a scale from 1 to 6, was 2.80 for mainstream media, 2.58 for social media personalities and 2.84 for ordinary users. Personalities were used significantly less than either of the others. Average trust, on a scale from -2 to 2, was -0.08 for mainstream media, -0.26 for personalities and -0.02 for ordinary users.
+
+### 73. Corrections written by a platform's users can be followed by less sharing, and in one American experiment they were trusted more than a plain warning label
+
+Some platforms let ordinary users attach a written correction to a misleading post. In one
+study of the platform X, posts were shared and liked less after such a note appeared, and
+the fall was larger when the note came early. An earlier study of the same programme found
+no clear fall. In an experiment, American adults trusted a written note more than a plain
+label that said a post was false.
+
+**In the story:** If part of the supervising function is done by ordinary people who
+attach corrections to what others publish, the corrections would matter most in the first
+hours. Imagine a false report about an accident. A correction that arrives within the hour
+might stop many people from passing the report on. A correction that arrives two days
+later might change very little.
+
+**Hard to believe:** A reader would doubt a correction that arrives days after a false
+report and still undoes all of its effect.
+
+**When it may not happen:** Both studies of the live platform compare posts without
+changing anything in an experiment, and they cover one platform in two different periods
+with two different results. In the first, the link between an early note and a larger fall
+is an association and not a tested cause, and only about one in six of the posts for which
+a note was proposed ever showed one. Two of its authors had ties to large platforms, which
+a later correction disclosed. The experiment used an online sample that was probably more
+educated than the population, showed people only correct notes, and measured what people
+said and not what they did. None of the three studies measures whether a note changes what
+people on the live platform believe.
+
+**Research:** The first two sources study the same programme, called Community Notes, in
+different periods. We read the first together with its published correction. The third is
+an online experiment.
+
+- [Community notes reduce engagement with and diffusion of false information online](https://doi.org/10.1073/pnas.2503413122) (Slaughter, Peytavin, Ugander and Saveski, *Proceedings of the National Academy of Sciences*, 2025). The authors studied 40,078 posts on X for which notes were proposed between March and June 2023. A note was displayed on 6,757 of them. In the 48 hours after a note appeared, the growth in reposts fell by 46.1 per cent and the growth in views by 13.5 per cent, compared with similar posts. Over the whole life of a post, reposts fell by 11.6 per cent. They fell by 24.9 per cent when the note came within about 12 hours and by 0.1 per cent when it came after 47 hours.
+- [Did the Roll-Out of Community Notes Reduce Engagement With Misinformation on X/Twitter?](https://doi.org/10.1145/3686967) (Chuai, Tian, Pröllochs and Lenzini, *Proceedings of the ACM on Human-Computer Interaction*, 2024). In 30,267 posts from July 2021 to April 2023, this study found no significant additional fall in retweets or likes that could be attributed to the worldwide introduction of the programme. Posts that showed a note had fewer retweets, but a comparison that should have shown no effect showed a similar fall, so the authors do not attribute it to the notes. The average time before a note was displayed was more than two days.
+- [Community notes increase trust in fact-checking on social media](https://doi.org/10.1093/pnasnexus/pgae217) (Drolsbach, Solovev and Pröllochs, *PNAS Nexus*, 2024). In an online experiment with 1,810 adults in the United States in 2023, written notes from users were trusted more than a simple label that marked a post as misinformation, by 4.8 percentage points. Notes did not significantly improve people's ability to tell true posts from false ones compared with the label. Compared with no check at all, people more often rated misleading posts as misleading when they saw an expert label, a community label or a written note.
+
+### 74. In the first months of one programme, users who wrote corrections mostly chose posts from the other political side
+
+In the first months of one programme that invited ordinary users to correct misleading
+posts, the users did not pick posts evenly. They more often wrote about posts from the
+political side opposed to their own, and knowing the party of the writer and of the target
+made the verdict much easier to predict than knowing the content of the post alone.
+
+**In the story:** A system of corrections written by volunteers would be driven partly by
+rivalry. Imagine two camps in a dispute. Each camp checks the other's statements with
+great care and seldom checks its own. Every statement gets checked, but nobody is checked
+by a friend.
+
+**Hard to believe:** A reader would doubt volunteers who correct the statements of their
+own side as eagerly as those of their opponents.
+
+**When it may not happen:** The study covers an early trial of one programme in 2021, with
+volunteers who were not typical of the public, and about four of them were men for every
+woman. The party of each user was estimated from the accounts that the user followed. The
+study cannot tell whether writers were biased or honestly believed that the other side
+misleads more often. We found no study that we could read in full on how far people from
+different camps agree about these corrections after the early trial.
+
+**Research:** One study of one programme in its first five months.
+
+- [Birds of a feather don't fact-check each other: Partisanship and the evaluation of news in Twitter's Birdwatch crowdsourced fact-checking program](https://doi.org/10.1145/3491102.3502040) (Allen, Martel and Rand, *CHI Conference on Human Factors in Computing Systems*, 2022). The authors studied 4,910 notes by 1,092 writers and 28,276 ratings by 2,359 raters, from January to June 2021. Users more often wrote about tweets from the other political side, about 3 times as often for one side and 1.5 times for the other. Of all notes, 89.6 per cent classed the tweet as misleading. A model that also knew the party of the writer and of the target predicted that verdict much better than a model that knew only the content. We read the complete preprint that the authors released, and not the printed version.
+
+### 75. In one country, the public broadcaster's news reached most people every week, including those who followed little other news
+
+When people can choose among many sources, they may choose very different ones, and some
+follow very little news. In the Netherlands, the news of the public broadcaster still
+reached about three quarters of adults every week. It was the most important source for
+the group that followed the least news. Supporters of one populist party used it less than
+supporters of the social democrats.
+
+**In the story:** A society whose people live in separate virtual communities could still
+have one source that most of them meet every week. Imagine a daily summary that almost
+everyone glances at, whatever else they follow. It would not make them agree. It would
+give them the same list of events to disagree about.
+
+**Hard to believe:** A reader would doubt a society in which no two groups ever hear of
+the same event, and which still holds together and votes on shared laws without strain.
+
+**When it may not happen:** This is one survey in one country in one month, and people
+reported their own habits. It shows that the broadcaster reached people. It does not show
+that the broadcaster made them better informed, more trusting or less hostile to other
+camps. None of the studies that we read shows that a public broadcaster has any of those
+effects.
+
+**Research:** One survey. Principle 43 gives the evidence that many people stop following
+the news when they can choose something else.
+
+- [Nation Binding: How Public Service Broadcasting Mitigates Political Selective Exposure](https://doi.org/10.1371/journal.pone.0155112) (Bos, Kruikemeier and de Vreese, *PLOS ONE*, 2016). In a survey of 2,833 people in the Netherlands in December 2013, 74.7 per cent used the public broadcaster's news at least once a week. The authors sorted people into four groups by the news that they followed. Weekly use of the public broadcaster ranged from 66.0 to 97.2 per cent across the groups, and it was the most important source for the group that followed the least news. Supporters of the right-wing populist party watched it on fewer days than supporters of the social democrats.
+
+### 76. Some comparisons of countries link a freer press with less corruption, but they cannot show that the press is the cause
+
+In one comparison of many countries, firms reported more requests for bribes where the
+press was less free. In another, democracy went with less perceived corruption only where
+the media were freer. These links appear when countries are compared with each other.
+Neither link was significant when each country was compared with itself over time. In the
+bribery study, press freedom in a country hardly changed from year to year.
+
+**In the story:** A free flow of reporting would be expected alongside honest officials,
+and the author is free to decide which of the two came first. Imagine a world where
+reporters work without fear and officials rarely take bribes. A historian in that world
+could not easily say whether the reporters keep the officials honest, or whether honest
+officials simply leave reporters alone.
+
+**Hard to believe:** A reader would doubt a society where nobody is free to report on
+officials and where officials are nonetheless known to be honest, with no other check
+given.
+
+**When it may not happen:** Both studies compare countries and cannot show cause. The
+first measures corruption by how experts perceive it, and its result did not hold with
+three other measures of press freedom or corruption. The second relies on what firms
+report about bribes, and its result becomes weaker under a stricter test of how certain it
+is. In both, the link was no longer significant once each country was compared only with
+itself.
+
+**Research:** We read the first source as the working paper that its authors published in
+2012, and every figure here comes from that paper and not from the later journal article.
+
+- [Media freedom and democracy in the fight against corruption](https://doi.org/10.1016/j.ejpoleco.2015.03.004) (Bhattacharyya and Hodler, *European Journal of Political Economy*, 2015). In the 2012 working paper, which covers 126 countries from 1980 to 2008, democracy was associated with less perceived corruption only where the media were freer. The result was not significant once each country was compared with itself over time, so it comes mainly from differences between countries. It was also not significant with three other sets of data on press freedom or corruption.
+- [Press freedom and corruption in business-state interactions](https://doi.org/10.1016/j.ecosys.2021.100922) (Binhadab, Breen and Gillanders, *Economic Systems*, 2021). In surveys of firms in 110 countries from 2006 to 2016, less press freedom was associated with more firms reporting that officials had asked them for bribes. The association disappeared when each country was compared with itself over time. Press freedom in a country hardly changed from one survey to the next.
+
+### 77. In three Nordic countries, public subsidies to newspapers went with very different results
+
+Some governments pay newspapers directly so that they survive. The three Nordic countries
+that were compared do not show one clear result. Norway paid subsidies and kept almost all
+of its newspapers. Sweden paid more and lost about one newspaper in eight, and in 2019
+most of the Swedish newspaper companies in the data made a loss. Finland paid almost
+nothing and lost about one in six.
+
+**In the story:** Public money could keep independent reporting alive in one place and
+fail to do so in another. Imagine two regions that both pay their reporters from public
+funds. In one the reporters thrive. In the other they close one by one, for reasons that
+have little to do with the money.
+
+**Hard to believe:** A reader would doubt a claim that paying reporters from public funds
+is enough, by itself, to keep reporting alive everywhere.
+
+**When it may not happen:** The study describes figures and makes no statistical test. Its
+authors say that other causes could explain the differences. It measures the business of
+newspapers, and not the quality or the freedom of their journalism.
+
+**Research:** One descriptive study of three countries from 2005 to 2019.
+
+- [Press Subsidies and Business Performance of Newspaper Publishing in Three Nordic Media Welfare States](https://doi.org/10.17645/mac.7570) (Grönlund, Villi and Ala-Fossi, *Media and Communication*, 2024). Direct press subsidies in 2019 were 38.1 million euros in Norway, 61.2 million in Sweden and 0.5 million in Finland. From 2005 to 2019 the number of newspaper titles fell by 16 per cent in Finland and 13 per cent in Sweden, and was about unchanged in Norway. In 2019, 68 per cent of the Swedish newspaper companies in the data made a net loss, against 21 per cent in Norway and 23 per cent in Finland.
+
+### 78. Hostility between political camps has risen in some countries and fallen in others, and one comparison found no sign that faster growth of internet use explains the difference
+
+In the United States, the gap between how warmly people feel about their own party and
+about the other party has more than doubled in about forty years. This has not happened
+everywhere. In the countries that were compared, hostility rose in some and fell in
+others, and one comparison of 12 countries found no sign that it rose more where internet
+use grew more. A review of several hundred studies found that most reported links between
+digital media and division or trust were harmful for democracy, that most links with
+participation and information were beneficial, and that few of the studies could show
+cause.
+
+**In the story:** These studies do not settle whether separate information bubbles make
+camps hate each other, so the author is free to decide. Imagine two worlds with the same
+technology. In one, two camps regard each other as enemies. In the other, people disagree
+as sharply and still share meals. The difference would lie in something other than the
+technology, such as how far apart the leaders of the camps stand.
+
+**Hard to believe:** A reader would doubt a claim that every society with personal feeds
+must end in two camps that hate each other, and equally a claim that none can.
+
+**When it may not happen:** Both comparisons between countries fit a straight line to a
+small number of surveys for some countries, which the authors of the first call only a
+convenient summary. The second used ratings of party leaders where ratings of parties were
+missing, and its two measures give different pictures. Both show trends and not causes.
+The review counts how many studies point in each direction, most of those studies are from
+the United States, and its search ended in 2021. None of these sources tests directly
+whether a media system split into many partisan sources causes hostility.
+
+**Research:** The first two sources compare election surveys across countries. The third
+is a systematic review. We read the first in its authors' version of August 2021, and not
+in the printed text.
+
+- [Cross-Country Trends in Affective Polarization](https://doi.org/10.1162/rest_a_01160) (Boxell, Gentzkow and Shapiro, *The Review of Economics and Statistics*, 2024). In 149 surveys from 12 countries of the OECD, the gap between how warmly Americans felt about their own party and about the other party rose from 27.4 points in 1978 to 56.3 in 2020. Some countries rose and others fell, among them Sweden and West Germany. The second study below finds a rise in Germany, which comes from earlier years that it includes and is not clear from 1980 to 2017. Across the countries, the gap did not grow more where the use of the internet or of online news grew more. It grew more where the positions of the parties' politicians moved further apart.
+- [Affective Polarization in Comparative and Longitudinal Perspective](https://doi.org/10.1093/poq/nfad004) (Garzia, Ferreira da Silva and Maye, *Public Opinion Quarterly*, 2023). The authors used 191 election studies from 18 democracies between 1961 and 2020. Among people who identified with a party, the trend of hostility was reported for 17 countries. It pointed up in 11 and down in 6, and only 7 of these trends were clear enough to be told apart from chance. Among all voters, the authors conclude that rising hostility is, "with some minor exceptions, a genuinely American story". Sweden showed a significant fall.
+- [A systematic review of worldwide causal and correlational evidence on digital media and democracy](https://doi.org/10.1038/s41562-022-01460-1) (Lorenz-Spreen, Oswald, Lewandowsky and Hertwig, *Nature Human Behaviour*, 2023). The authors reviewed 496 articles. Most of the reported links between digital media use and polarisation, populism and trust were harmful for democracy, while most of the reported links with participation and information were beneficial. Only 24 articles could show cause, and the authors call that evidence "still limited". One field experiment of two months found that news from the opposing side on Facebook reduced hostility between camps.
+
+### 79. In an American experiment, a short message lowered hostility between political camps, but most of the effect had faded about two weeks later
+
+Researchers tested 25 short online messages and exercises that were designed to make
+American supporters of one party less hostile to the other. Almost all of them worked a
+little. About a third of the effect on hostility was left two weeks later. The messages
+that lowered hostility most were not reliably the ones that most lowered support for
+breaking democratic rules or for political violence, although they did tend to lower
+willingness to vote for an undemocratic candidate.
+
+**In the story:** A campaign to calm two camps could succeed for a few days and change
+little afterwards. Imagine that every citizen is shown a moving story about a friendship
+across the divide. For a week people speak more kindly of their opponents. They remain
+just as willing as before to see the rules bent in their own side's favour.
+
+**Hard to believe:** A reader would doubt a single message that ends a long hostility
+between two camps for good.
+
+**When it may not happen:** This was one experiment in one country. People saw each
+message once, online, were paid to take part, and reported their own feelings. The authors
+advise caution about other countries. The experiment did not test repeated contact over
+months or years.
+
+**Research:** One very large experiment. We read the authors' accepted manuscript and not
+the printed article.
+
+- [Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity](https://doi.org/10.1126/science.adh4764) (Voelkel and colleagues, *Science*, 2024). In an experiment with 32,059 American supporters of the two parties, the 25 treatments reduced hostility toward the other party by 5.0 points on average on a scale of 100. Of the 25, 23 reduced hostility significantly, 6 reduced support for undemocratic practices and 5 reduced support for political violence. After about two weeks, 32 per cent of the effect on hostility and 7 per cent of the effect on support for undemocratic practices remained, among the treatments that had worked at first. A treatment that lowered hostility more did not reliably lower support for undemocratic practices or for violence more.
+
+## Wealth and political influence
+
+These three principles concern whether the richest people can steer a system that is meant
+to follow the majority. The evidence is narrower than the public debate suggests. We could
+not read in full the best-known study, by Gilens and Page. According to a later article by
+Bashir, it concluded that average citizens in the United States have little or no
+independent influence. This page reports only what later articles say about it. We found
+no study that we could read in full on rules that force donors to be named, or on whether
+public money for campaigns changes the laws that are passed.
+
+### 80. In the United States, the rich and the middle want much the same on most questions, and studies disagree about who wins when they differ
+
+In the United States, people with middle incomes and people with high incomes give nearly
+the same answers to most survey questions about policy. This makes it hard to measure
+whose wishes the law follows. A review of 25 studies found that most published comparisons
+show the rich better represented than the poor, and somewhat fewer show the rich better
+represented than the middle. The same review found results of every kind, and the results
+depend heavily on the method.
+
+**In the story:** In a system that follows the majority, the wealthy would usually get
+what they want simply because they usually want what the majority wants. The questions on
+which they differ would be few, and they would be the ones worth writing about. Imagine
+one question on which the wealthiest tenth disagrees with everyone else. That question
+would show whom the system really follows.
+
+**Hard to believe:** A reader would doubt a society in which the wealthy lose on every
+question, and equally one in which the middle never gets its way on anything.
+
+**When it may not happen:** Almost all of this evidence is from the United States. The
+first source is a calculation on one set of survey questions, and it compares the middle
+with the rich and says nothing about the poor. It appeared in a discussion section of its
+journal, and we could not confirm that it was reviewed in the same way as an ordinary
+article. The second source shows that a method cannot measure the influence of the middle,
+and not that the influence is equal. Its author writes that it would be wrong to conclude
+that the wealthy have no advantage. The review counts published results without combining
+them into one estimate, covers only one way of measuring representation, and shows some
+sign that striking results are published more readily. One of its authors has written
+studies on one side of the dispute.
+
+**Research:** The first source re-examines 1,836 American survey questions collected by
+Gilens. The second re-examines a well-known study by Gilens and Page of 1,779 American
+policy questions from 1981 to 2002. The third is a systematic review.
+
+- [Relative Policy Support and Coincidental Representation](https://doi.org/10.1017/s1537592715002315) (Enns, *Perspectives on Politics*, 2015). On 1,836 American survey questions, support among people at the middle of the income range and people near the top was almost the same, and on 82 per cent of questions the two differed by 10 points or less. The author concludes that "if 'rich people rule,' it rarely appears to be at the expense of those in the middle". He also writes that money certainly matters.
+- [Testing Inferences about American Politics: A Review of the "Oligarchy" Result](https://doi.org/10.1177/2053168015608896) (Bashir, *Research & Politics*, 2015). Bashir reprints a table from the study by Gilens and Page, in which the measured influence of average citizens fell from 0.64 to 0.03 once the wishes of economic elites and of interest groups were added. He then shows by simulation that the method often reports almost no influence for average citizens even when their true influence is substantial, because the groups' wishes are so similar. In the 185 cases where the middle and the affluent took opposite sides, the middle got the outcome that it preferred 47 per cent of the time.
+- [Economic Inequality and Political Responsiveness: A Systematic Review](https://doi.org/10.1017/s1537592721002188) (Elkjær and Klitgaard, *Perspectives on Politics*, 2024). The authors reviewed 1,163 estimates from 25 studies published from 2004 to 2020, most of them on the United States. Where high and low income groups were compared, the rich appeared better represented in about two of three cases and the poor in 12 per cent. Where high and middle income groups were compared, about 60 per cent of models found the rich better represented and about 10 per cent the middle. The authors write that "the entire palette of possible findings is represented in the published literature".
+
+### 81. In one country, areas that read a new free newspaper more moved a few points further towards the parties of the right
+
+A very rich person can buy or found a news outlet and give it a political direction. A
+free daily newspaper that leaned to the right was launched in Israel in 2007, and the
+authors of one study present it as a case of a very rich owner using a newspaper as a
+political investment. Areas where more people read it moved further toward the parties of
+the right, by a few percentage points, and one party gained almost all of the increase.
+The authors found no evidence that the newspaper changed how many people voted.
+
+**In the story:** In a world of many small voices, a person with great resources could
+still pay for a voice that is free to everyone and louder than the rest. Imagine an
+investigator whose work costs nothing to follow, because one wealthy supporter pays for
+all of it. Her audience would shift a little toward the supporter's views, and nobody in
+it would have been forced.
+
+**Hard to believe:** A reader would doubt a wealthy owner whose outlet reverses the
+opinion of a whole population within a season. A reader would equally doubt an outlet that
+is given away for years and changes nothing.
+
+**When it may not happen:** This is one newspaper in one country, measured by area and not
+by person, and Arab citizens were left out of the analysis. The method was weakest for the
+first election after the launch. The authors say that one case cannot show how general the
+effect is. Principle 42 uses a model and one case from Peru to argue that many independent
+outlets are hard for a ruler to silence.
+
+**Research:** We read the working paper that the authors released in 2021, and every
+figure here comes from that paper and not from the later journal article.
+
+- [How the Ultrarich Use Media Ownership as a Political Investment](https://doi.org/10.1086/719415) (Grossman, Margalit and Mitts, *The Journal of Politics*, 2022). In the working paper, areas with more readers of the free daily Israel Hayom moved more toward the bloc of right-wing parties: by about 2 to 3 percentage points between an area with low readership and an area with high readership. By 2015 its front pages leaned to the right over 27 per cent more than those of the newspaper Yediot Ahronot. The authors found no evidence of an effect on turnout, and the Likud party of Benjamin Netanyahu gained almost all of the increase.
+
+### 82. In one city, public vouchers for campaign donations went with more donors and more candidates
+
+Seattle gives its residents vouchers that they can pass to a candidate for city office as
+a campaign donation, paid from public funds. After the programme began, many more
+residents gave to campaigns and more candidates stood in each race. Few residents used
+their vouchers.
+
+**In the story:** Giving every citizen the same small means of support could widen the
+circle of people who take part, without removing the advantage of the wealthy. Imagine
+that every citizen receives the same small allowance each year, which can only be passed
+to an investigator or a candidate. Most people would never use it. The few who did would
+still outnumber the old donors several times over.
+
+**Hard to believe:** A reader would doubt a scheme of public funding that every citizen
+uses, or one that ends the influence of large donors at a stroke.
+
+**When it may not happen:** This is one city, compared with other cities and not chosen at
+random, over two elections. Donations in Seattle were already on a different path before
+the programme. The total amount of money given rose only uncertainly. The study's figures
+also point to a smaller share of the vote for sitting office holders, but that fall could
+easily be due to chance. The study does not measure whether the laws that were passed
+changed.
+
+**Research:** We read the preprint that the authors released in April 2022, and every
+figure here comes from that preprint and not from the later journal article.
+
+- [The effects of public campaign funding: Evidence from Seattle's Democracy Voucher program](https://doi.org/10.1016/j.jpubeco.2022.104676) (Griffith and Noonen, *Journal of Public Economics*, 2022). In the preprint, which compares Seattle with other cities in Washington and California, the programme was associated with about 833 more donors for every 100,000 residents in each race, where the earlier Seattle average had been about 308. The number of candidates in each race rose by about 3.2, which is 86 per cent above the earlier average. Only 2.1 per cent of vouchers were used in 2017 and 5.2 per cent in 2019.
+
+## Religion, ancestry and spirituality
+
+These five principles add to principles 52 to 56. They concern how far different countries
+have moved away from religion, what happens to the religion of a minority with a migrant
+background, people who call themselves spiritual and not religious, and what some people
+who believe in no god say that they believe instead. The evidence has a large gap. We
+found no study that we could read in full on groups whose religion is also their ancestry,
+such as Jews, Sikhs or Druze, so nothing here measures how such a group changes.
+
+### 83. Countries are at very different stages of losing religion, and in some of them religion has recently grown
+
+Surveys of many countries fit a sequence. Attendance at services falls first, then people
+say that religion matters less to them, and last they stop naming a religion as their own.
+The countries studied are at very different points in this sequence. Some former communist
+countries do not follow this sequence. A separate study found that in Orthodox countries
+of eastern Europe, more people named the national church as their own in 2007 than in the
+middle of the 1990s.
+
+**In the story:** A world settled by people from every part of Earth would not hold one
+level of religion. Imagine two neighbouring communities. In the first, nobody has attended
+a service for generations. In the second, almost everybody names the church of their
+ancestors as their own, although few attend. Both are plausible in the same century.
+
+**Hard to believe:** A reader would doubt a future in which every people on every world
+gave up religion in the same generation.
+
+**When it may not happen:** The first study treats each country as one unit and mostly
+reads differences between age groups as differences between generations, which its authors
+say is better supported in Western countries. It found a weaker fit when it followed 17
+countries over time, and it shows a pattern and not a cause. Its authors say that they can
+draw no firm conclusion for countries with a Muslim majority. The second study ends in
+2007, did not measure belief, and its authors say that the rise may be temporary and may
+consist mainly of weak religiosity.
+
+**Research:** The first source uses surveys of 111 countries. The second uses national
+surveys in eastern Europe between 1993 and 2007, and we read the authors' accepted
+manuscript and not the printed article.
+
+- [The three stages of religious decline around the world](https://doi.org/10.1038/s41467-025-62452-z) (Stolz, de Graaf, Hackett and Antonietti, *Nature Communications*, 2025). In surveys collected from 2008 to 2023 in 111 countries, adults under 40 were less religious than older adults in most countries. A sequence in which attendance falls first, then the importance of religion, then affiliation fits these surveys. Former communist countries in the east with Orthodox or Muslim majorities, such as Russia, Serbia, Georgia and Tajikistan, did not follow it. The authors estimate that the whole change takes close to 250 years if its pace is constant.
+- [Secularization versus religious revival in Eastern Europe: Church institutional resilience, state repression and divergent paths](https://doi.org/10.1016/j.ssresearch.2015.11.001) (Northmore-Ball and Evans, *Social Science Research*, 2016). In national surveys, the share of Russians who named the Orthodox Church as their own was 49.63 per cent between 1993 and 1996 and 78.1 per cent in 2007. Among people in Orthodox countries who called themselves Orthodox, the predicted chance of attending at least once a month rose from 13 to 18 per cent. We read the accepted manuscript.
+
+### 84. In European surveys, the second generation of immigrants is often a little less religious than the generation that arrived
+
+A religious minority that lives among a less religious majority does not simply keep its
+religion or lose it. In a survey of 33 European countries, second-generation Christians
+with a migrant background were a little less religious than first-generation ones. In one
+study of young people, Christians became slightly less religious over two years and
+Muslims showed no clear average change. Among Muslims of Turkish and Moroccan origin in
+Dutch cities, religious identity and ethnic identity went together somewhat more closely
+in the second generation than among those who had arrived, although the study did not test
+this difference.
+
+**In the story:** A group that carries its religion to a new world may keep it for longer
+than the people around it, while each generation practises a little less. Imagine a
+granddaughter who keeps the festivals of her grandparents' faith and calls it hers, and
+who rarely prays. The link between faith and descent could grow stronger in her generation
+even as practice weakens. We found no study of groups such as Jews, Sikhs or Druze, so
+this picture for a people whose religion is also its ancestry is our own guess.
+
+**Hard to believe:** A reader would doubt a minority that has lived among non-religious
+neighbours for many generations and practises exactly as its first arrivals did, with no
+reason given.
+
+**When it may not happen:** The three studies compare different people at one time, or
+follow adolescents for only two years. None follows parents and their own children, and
+none says how many generations a minority takes to resemble the majority. In the Dutch
+study, the second generation practised less than those who arrived between 1974 and 2004,
+and after allowing for education, work and stage of life it did not differ clearly from
+those who arrived earlier. The first source mainly covers people who still call themselves
+Christian. The Dutch study is one survey, answered by 45 per cent of those asked, and it
+cannot separate the effect of generation from the effect of age.
+
+**Research:** The first source uses a survey of 33 European countries. The second is one
+survey in Dutch cities. The third followed pupils in four countries for two years.
+
+- [Immigrant generation and religiosity: a study of Christian immigrant groups in 33 European countries](https://doi.org/10.1080/14616696.2022.2044067) (Molteni and van Tubergen, *European Societies*, 2022). Among Christians with a migrant background surveyed from 2002 to 2018, people rated their own religiosity at 6.44 out of 10 in the first generation and 6.01 in the second. The chance of praying daily was 0.43 in the first generation and 0.34 in the second. The difference in self-rated religiosity and in daily prayer was smaller in more religious countries of residence.
+- [Generational differences in ethnic and religious attachment and their interrelation. A study among Muslim minorities in the Netherlands](https://doi.org/10.1080/01419870903318169) (Maliepaard, Lubbers and Gijsberts, *Ethnic and Racial Studies*, 2010). Of 1,861 people of Turkish and Moroccan origin surveyed in the 50 largest Dutch cities in 2004 and 2005, 92 per cent called themselves Muslim. The second generation practised less than migrants who arrived between 1974 and 2004. The link between ethnic identity and religious identity was 0.263 in the second generation and between 0.101 and 0.187 in the four groups of arrivals, on a scale where 0 means no link and 1 a perfect link, and the study did not test this difference. The authors found no evidence that the second generation was returning to a shared ethnic and religious identity more strongly than the first.
+- [Similar or divergent paths? Religious development of Christian and Muslim adolescents in Western Europe](https://doi.org/10.1016/j.ssresearch.2018.09.004) (Simsek, Fleischmann and van Tubergen, *Social Science Research*, 2019). Pupils in England, Germany, the Netherlands and Sweden were asked three times between 2010 and 2013. Native and immigrant Christians showed a slight average decline in religiosity. Muslims showed no clear average change, although individuals changed in both directions: 20.1 per cent prayed less and 21.7 per cent prayed more.
+
+### 85. In northern Europe, many people call themselves spiritual but not religious, and more call themselves neither
+
+In seven northern European countries, a sizeable minority of adults call themselves
+spiritual but not religious. The people who call themselves neither religious nor
+spiritual are the largest group in six of the seven. The author of the study reads this
+spirituality as a sign that religion is declining, and not as a lasting replacement for
+it. In the United States, the use of meditation and yoga has grown over twenty years, but
+the study that shows this treats them as health practices and has no information on
+spiritual meaning.
+
+**In the story:** A mostly non-religious society could contain many people who meditate or
+practise yoga and who attach no belief to it. Imagine a character who meditates every
+morning and who would be puzzled to hear it called a religion.
+
+**Hard to believe:** A reader would doubt a society in which organised religion has almost
+vanished and a single new spiritual movement has taken its whole place, with the same hold
+on daily life.
+
+**When it may not happen:** The first source asked different people at two dates ten years
+apart, and up to about one in six gave no usable answer about being religious or
+spiritual. Its interviews were with 32 highly educated couples in Scotland and Sweden who
+do not represent any country, and its conclusion is the author's own interpretation. The
+second source covers one country. We found no study of whether spiritual people form
+communities that last or pass their outlook to their children.
+
+**Research:** The first source combines national surveys from 2008 and 2018 with
+interviews. The second is a national health survey of the United States.
+
+- [Secularization or Alternative Faith? Trends and Conceptions of Spirituality in Northern Europe](https://doi.org/10.1163/18748929-bja10049) (Kasselstrand, *Journal of Religion in Europe*, 2022). In 2018, between 17 and 28 per cent of adults in each of Denmark, Finland, Germany, Norway, Sweden, Switzerland and Great Britain called themselves spiritual but not religious. "Neither religious nor spiritual" was the largest group in every country except Switzerland. Of those who called themselves spiritual but not religious, 44.0 per cent believed in a higher power and 14.3 per cent did not believe in God. In interviews with 32 couples, none of those who called themselves spiritual said that it influenced their daily lives.
+- [Prevalence and 20-year trends in meditation, yoga, guided imagery and progressive relaxation use among US adults from 2002 to 2022](https://doi.org/10.1038/s41598-024-64562-y) (Davies, Faschinger, Galante and Van Dam, *Scientific Reports*, 2024). In a national survey of the United States in 2022, 18.3 per cent of adults had used meditation in the past year and 16.8 per cent had used yoga. Both rose between 2002 and 2022. The study treats these as health practices and has no information on religion or spiritual meaning.
+
+### 86. After local abuse scandals, fewer Americans raised Catholic called themselves Catholic, and no change in belief in God was detected
+
+A scandal inside a religious organisation can drive people out of the organisation. One
+study of the United States found that people raised Catholic were less likely to call
+themselves Catholic, and later less likely to attend, after an abuse scandal in their
+area. The same study detected no change in belief in God or in an afterlife, although its
+estimates for belief are imprecise.
+
+**In the story:** People may withdraw from an organisation that has disgraced itself and
+still keep what they believe. Imagine a believer who stops attending after a scandal and
+who goes on praying alone. An author might imagine such a person turning to an individual
+teacher instead, but that is our own guess, because no study that we read measures trust
+in religious leaders.
+
+**Hard to believe:** A reader would doubt a religious organisation that is caught in a
+grave scandal and loses no members in the places where it happened.
+
+**When it may not happen:** This is one study of one church in one country. It reads the
+scandals as the cause only on the assumption that their timing was unrelated to other
+local changes. It did not follow individual people, and the people who left may not be
+typical churchgoers. The estimates for belief are so imprecise that a fall cannot be ruled
+out. We did not read the online appendix that holds its further checks.
+
+**Research:** One study compares places in the United States before and after local
+scandals became public.
+
+- [Losing my religion: The effects of religious scandals on religious participation and charitable giving](https://doi.org/10.1016/j.jpubeco.2015.07.008) (Bottan and Perez-Truglia, *Journal of Public Economics*, 2015). Among Americans raised Catholic and surveyed from 1993 to 2010, a local abuse scandal lowered the chance of calling oneself Catholic by 14.2 percentage points in the first three years. Four or more years after a scandal, the chance of attending more than once a month was 12.2 points lower. No significant change in belief in God or in an afterlife was detected, and those estimates are imprecise.
+
+### 87. Non-believers who answered an online survey held definite views about the world and named science most often
+
+Many of the non-believers who answered one online survey held definite convictions. In one
+online survey of non-believers in ten countries, science was the view that they named most
+often, followed by humanism. In one experiment in eight fairly non-religious countries,
+people were more ready to say that a loss of belief in God had been brought about on
+purpose than a gain of belief, though not clearly in every country. The authors read this
+as a remaining preference for belief. That reading is disputed.
+
+**In the story:** A non-religious majority would have its own shared convictions, and they
+could be held with feeling. Imagine a character with no religion who speaks of scientific
+method with the seriousness that another person gives to a creed.
+
+**Hard to believe:** A reader would doubt a non-religious society whose members hold no
+strong convictions about anything.
+
+**When it may not happen:** The survey recruited people online, partly through secular
+organisations, and they were highly educated. Its authors say that non-believers in the
+general public may be more indifferent. The experiment rests on one story and one indirect
+measure, and a published comment that we did not read disputes that measure.
+
+**Research:** The first source is an online survey of 996 people. The second is one
+experiment with 3,804 people.
+
+- [What do nonreligious nonbelievers believe in? Secular worldviews around the world](https://doi.org/10.1037/rel0000480) (van Mulukom and colleagues, *Psychology of Religion and Spirituality*, 2023). In 2018 the authors surveyed, online, 996 people from ten countries who said that they did not believe in God and were not religious. In their own words, 35.1 per cent mentioned science and 25.5 per cent mentioned humanism. Science was the most common theme in eight of the ten national samples. The sample was recruited online and represents no country. We read the accepted manuscript.
+- [Belief in belief: Even atheists in secular countries show intuitive preferences favoring religious belief](https://doi.org/10.1073/pnas.2404720122) (Gervais and colleagues, *Proceedings of the National Academy of Sciences*, 2025). In eight comparatively non-religious countries, 3,804 people read a story in which an action had a side effect. The odds that they called the side effect intentional were 1.42 times as high when it was a loss of belief in God as when it was a gain. The odds are the number who said yes divided by the number who said no. The authors found no evidence that this depended on whether a person was an atheist. The pattern was weak or absent in some countries.
+
 ---
 
 ## Principles that work against each other
@@ -2296,6 +2841,24 @@ is normal, and it can be a good source of conflict in a story.
   directly. Principle 71 says that opinion can move against a change that has just been
   made. Nobody has tested whether this happens to laws that citizens voted for, so the
   link is our own reasoning.
+- **Many independent voices are hard to silence, but they do not by themselves give people
+  a shared source.**
+  Principle 42 says that a ruler who wants silence must buy every outlet. Principle 43
+  says that many people stop following the news when they can choose something else, and
+  principle 75 describes one broadcaster that still reached most of a country.
+- **Corrections from ordinary users can be followed by less sharing of a misleading post,
+  and the users may not choose evenly between political sides.** Principle 73 says that
+  posts were shared less after a note from users appeared. Principle 74 says that, in one
+  early trial, users mostly chose posts from the other political side.
+- **Calming two camps may not make them respect the rules.** Principle 79 says that short
+  messages lowered hostility between camps in an American experiment. The same experiment
+  found that the messages which lowered hostility most were not reliably the ones which
+  most lowered support for undemocratic practices.
+- **A minority can practise its religion less while tying it more closely to its ethnic
+  identity.** Principle 84 says that the second generation of immigrants is often a
+  little less religious than the generation that arrived. In one Dutch study, religious
+  identity and ethnic identity went together somewhat more closely in the second
+  generation.
 
 ## How far to trust this page
 
