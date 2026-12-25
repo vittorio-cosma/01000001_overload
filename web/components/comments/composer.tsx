@@ -15,7 +15,8 @@ const savedName = () => {
 
 // What was being written, by what it was about. Leaving the form keeps it until
 // the page is reloaded, so closing by mistake loses nothing.
-const drafts = new Map<string, { body: string; topic: Topic }>();
+type Draft = { body: string; topic: Topic; spoiler: boolean };
+const drafts = new Map<string, Draft>();
 
 export function Composer({
   page,
@@ -25,6 +26,7 @@ export function Composer({
   quote,
   onPosted,
   onCancel,
+  onBusy,
 }: {
   page: string;
   author: boolean;
@@ -33,21 +35,23 @@ export function Composer({
   quote?: string | null;
   onPosted: (id: string, note: string) => void;
   onCancel: () => void;
+  /** While a comment is being sent the form stays open, so it can't be sent twice or fail unseen. */
+  onBusy?: (busy: boolean) => void;
 }) {
   const about = `${page} ${replyTo?.id ?? anchor ?? ""}`;
-  const [body, setBody] = useState(() => drafts.get(about)?.body ?? "");
-  const [topic, setTopic] = useState<Topic>(() => drafts.get(about)?.topic ?? "other");
+  const [draft, setDraft] = useState<Draft>(() => drafts.get(about) ?? { body: "", topic: "other", spoiler: false });
+  const { body, topic, spoiler } = draft;
   const [name, setName] = useState(savedName);
   const [email, setEmail] = useState("");
   const [credit, setCredit] = useState(false);
-  const [spoiler, setSpoiler] = useState(false);
   const [website, setWebsite] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  const write = (next: { body: string; topic: Topic }) => {
-    setBody(next.body);
-    setTopic(next.topic);
+  const write = (change: Partial<Draft>) => {
+    if (busy) return;
+    const next = { ...draft, ...change };
+    setDraft(next);
     drafts.set(about, next);
   };
 
@@ -55,6 +59,7 @@ export function Composer({
     e.preventDefault();
     if (busy) return;
     setBusy(true);
+    onBusy?.(true);
     setError(null);
     try {
       const r = await call<{ id?: string; token?: string; held: boolean; replies?: boolean; asked?: boolean }>("/api/comments", "POST", {
@@ -83,6 +88,7 @@ export function Composer({
     } catch (err) {
       setError(says(err));
       setBusy(false);
+      onBusy?.(false);
     }
   };
 
@@ -93,14 +99,14 @@ export function Composer({
       {!replyTo && quote && <blockquote className="cmt-quote">{quote}</blockquote>}
       <label className="cmt-field">
         <span>Your comment</span>
-        <textarea value={body} onChange={(e) => write({ body: e.target.value, topic })} maxLength={LIMITS.body} rows={5} required autoFocus />
+        <textarea value={body} onChange={(e) => write({ body: e.target.value })} maxLength={LIMITS.body} rows={5} required autoFocus />
       </label>
       {!replyTo && (
         <fieldset className="cmt-topics">
           <legend>It’s about</legend>
           {(page === BOARD ? TOPICS : CHAPTER_TOPICS).map((t) => (
             <label key={t.v}>
-              <input type="radio" name="topic" checked={topic === t.v} onChange={() => write({ body, topic: t.v })} />
+              <input type="radio" name="topic" checked={topic === t.v} onChange={() => write({ topic: t.v })} />
               <span>{t.label}</span>
             </label>
           ))}
@@ -130,7 +136,7 @@ export function Composer({
       )}
       {page === BOARD && (
         <label className="cmt-tick">
-          <input type="checkbox" checked={spoiler} onChange={(e) => setSpoiler(e.target.checked)} />
+          <input type="checkbox" checked={spoiler} onChange={(e) => write({ spoiler: e.target.checked })} />
           <span>This gives away something in the story</span>
         </label>
       )}
@@ -138,7 +144,7 @@ export function Composer({
       <div className="cmt-send">
         <div className="cmt-send-row">
           <button className="cmt-primary" disabled={busy || !body.trim()}>{busy ? "Posting…" : "Post"}</button>
-          <button type="button" className="cmt-cancel" onClick={onCancel}>Cancel</button>
+          <button type="button" className="cmt-cancel" disabled={busy} onClick={onCancel}>Cancel</button>
         </div>
         {!author && (
           <p className="cmt-small">

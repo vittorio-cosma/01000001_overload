@@ -1220,6 +1220,7 @@ button.cmt-quote:hover{color:var(--ink)}
 .cmt-send-row{display:flex;align-items:center;gap:10px}
 .cmt-cancel{min-height:44px;padding:0 18px;border:1px solid var(--rule);border-radius:9px;background:none;color:var(--ink);font:500 15px var(--sans);cursor:pointer}
 .cmt-cancel:hover{border-color:var(--soft)}
+.cmt-cancel:disabled,.cmt-close:disabled{opacity:.4;cursor:default}
 .cmt-edit{display:flex;flex-wrap:wrap;gap:4px 16px}
 
 /* the text while the view is open */

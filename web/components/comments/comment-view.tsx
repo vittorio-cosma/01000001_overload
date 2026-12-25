@@ -27,6 +27,7 @@ export function CommentView({ slug }: { slug: string }) {
   const { comments, author, error, reload } = useComments(slug, open);
   const [passage, setPassage] = useState<Passage | null>(null);
   const [writing, setWriting] = useState(false);
+  const [posting, setPosting] = useState(false);
   const [replyTo, setReplyTo] = useState<PublicComment | null>(null);
   const [note, setNote] = useState<string | null>(null);
   const [target, setTarget] = useState<string | null>(null);
@@ -142,6 +143,7 @@ export function CommentView({ slug }: { slug: string }) {
         <button
           type="button"
           className="cmt-close"
+          disabled={posting}
           aria-label={writing ? "Back to the comments" : "Close comments"}
           onClick={() => (writing ? setWriting(false) : closeComments())}
         >×</button>
@@ -157,11 +159,13 @@ export function CommentView({ slug }: { slug: string }) {
             anchor={passage?.anchor}
             quote={passage?.quote}
             onCancel={() => setWriting(false)}
+            onBusy={setPosting}
             onPosted={async (id, text) => {
               await reload();
               setNote(text);
               setTarget(id || null);
               setWriting(false);
+              setPosting(false);
               setReplyTo(null);
             }}
           />
