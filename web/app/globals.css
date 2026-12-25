@@ -971,13 +971,14 @@ main.landing{padding:10vh 0 14vh;text-align:center}
 .landing .start{margin:2.2rem 0;text-align:center}
 .landing .more{order:1;margin-top:2.2rem}
 .landing .more a{font-size:1.15rem}
-.view{box-sizing:border-box;position:relative;z-index:12;width:calc(100% - 2*var(--gutter));max-width:19rem;margin:2.6rem auto 0;padding:14px 14px 0;overflow:hidden;text-align:left;
+.view{box-sizing:border-box;position:relative;z-index:12;width:calc(100% - 2*var(--gutter));max-width:19rem;margin:2.6rem auto 0;padding:14px 14px 0;overflow:clip;scroll-margin:14px;text-align:left;
   background:var(--bg);border:1px solid var(--rule);border-radius:14px}
 .view h2{display:flex;justify-content:space-between;margin:0 0 9px;font:400 11px/1 var(--term);letter-spacing:.14em;text-transform:uppercase;color:var(--soft)}
 .view h2 span{letter-spacing:.04em;text-transform:none;color:var(--ink)}
 .view .pair{display:flex;gap:6px}
 .view .pair+h2{margin-top:16px}
-.view .options{margin-top:18px}
+.view .options{margin-top:18px;outline:0}
+:is(.view .unfold,.landing .toc a):focus-visible{outline-offset:-2px}
 .view .seg.pal{padding-inline:8px;gap:4px}
 .view .seg small{display:block;margin-top:5px;font:400 11px/1.2 var(--sans);letter-spacing:0;opacity:.75}
 .view .inks{display:flex;justify-content:space-between;margin-top:6px}
@@ -1016,6 +1017,7 @@ main.landing{padding:10vh 0 14vh;text-align:center}
 .landing .epigraph p{line-height:1.6;margin:0}
 .begin{display:inline-block;padding:15px 30px;background:var(--accent);color:#fff;border-radius:999px;
   font:400 14px var(--term);letter-spacing:.08em;text-decoration:none;text-transform:uppercase}
+.testcard .begin{margin:1rem auto 2.6rem}
 .begin:hover{filter:brightness(1.06)}
 .toc{text-align:left;margin-top:1rem}
 .toc a:first-child{border-top:1px solid var(--rule)}

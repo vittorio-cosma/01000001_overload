@@ -1,5 +1,5 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { ReadingOptions } from "@/components/reading-options";
 import { DEFAULTS, PALETTES, loadSettings, paintSettings, saveSettings, syncThemeColor, systemTheme, type Settings } from "@/components/reading-settings";
 
@@ -11,6 +11,17 @@ const MODES = [
 export function ReadingView() {
   const [s, setS] = useState<Settings>(DEFAULTS);
   const [open, setOpen] = useState(false);
+  const card = useRef<HTMLElement>(null);
+  const options = useRef<HTMLDivElement>(null);
+  const toggled = useRef(false);
+
+  // Opening: the next Tab lands on the first option. Closing: the shorter card
+  // stays on screen, which on a phone it otherwise would not.
+  useEffect(() => {
+    if (!toggled.current) return;
+    if (open) options.current?.focus({ preventScroll: true });
+    else card.current?.scrollIntoView({ block: "nearest" });
+  }, [open]);
 
   useEffect(() => {
     const saved = loadSettings();
@@ -32,14 +43,14 @@ export function ReadingView() {
   }, [s.themeMode]);
 
   const choose = (patch: Partial<Settings>) => {
-    const next = { ...loadSettings(), ...patch };
+    const next = { ...loadSettings(s), ...patch };
     setS(next);
     paintSettings(next);
     saveSettings(next);
   };
 
   return (
-    <section className="view" aria-label="Reading view" data-view>
+    <section ref={card} className="view" aria-label="Reading view" data-view>
       <h2>Reading view</h2>
       <div className="pair">
         {MODES.map((m) => (
@@ -50,7 +61,7 @@ export function ReadingView() {
         ))}
       </div>
       {open ? (
-        <div className="options">
+        <div ref={options} className="options" role="group" aria-label="More options" tabIndex={-1}>
           <ReadingOptions s={s} choose={choose} />
         </div>
       ) : (
@@ -67,7 +78,11 @@ export function ReadingView() {
           </div>
         </>
       )}
-      <button type="button" className="unfold" aria-expanded={open} onClick={() => setOpen(!open)}>
+      <button type="button" className="unfold" aria-expanded={open} onClick={() => {
+          toggled.current = true;
+          setOpen(!open);
+        }}
+      >
         {open ? "Fewer options" : "More options"}
       </button>
     </section>

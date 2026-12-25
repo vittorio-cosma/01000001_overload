@@ -65,11 +65,14 @@ function migrate(raw: Record<string, unknown>): Record<string, unknown> {
 export const systemTheme = () => (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 export const themeOf = (m: Settings["themeMode"]) => (m === "system" ? systemTheme() : m);
 
-export function loadSettings(): Settings {
+/** `fallback` is what to keep when the browser blocks storage. */
+export function loadSettings(fallback: Settings = DEFAULTS): Settings {
   let raw: Record<string, unknown> = {};
   try {
-    raw = JSON.parse(localStorage.getItem(KEY) || "{}");
-  } catch {}
+    raw = JSON.parse(localStorage.getItem(KEY) || "{}") || {};
+  } catch {
+    return fallback;
+  }
   const m = migrate(raw);
   return {
     themeMode: ["system", "light", "dark"].includes(m.themeMode as string) ? (m.themeMode as Settings["themeMode"]) : DEFAULTS.themeMode,
