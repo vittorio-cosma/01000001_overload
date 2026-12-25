@@ -65,13 +65,15 @@ function migrate(raw: Record<string, unknown>): Record<string, unknown> {
 export const systemTheme = () => (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
 export const themeOf = (m: Settings["themeMode"]) => (m === "system" ? systemTheme() : m);
 
-/** `fallback` is what to keep when the browser blocks storage. */
-export function loadSettings(fallback: Settings = DEFAULTS): Settings {
+/** The latest choices, for browsers that block storage: they last until the tab reloads. */
+let last = DEFAULTS;
+
+export function loadSettings(): Settings {
   let raw: Record<string, unknown> = {};
   try {
     raw = JSON.parse(localStorage.getItem(KEY) || "{}") || {};
   } catch {
-    return fallback;
+    return last;
   }
   const m = migrate(raw);
   return {
@@ -86,6 +88,7 @@ export function loadSettings(fallback: Settings = DEFAULTS): Settings {
 }
 
 export function saveSettings(s: Settings) {
+  last = s;
   try {
     localStorage.setItem(KEY, JSON.stringify(s));
   } catch {}

@@ -978,6 +978,7 @@ main.landing{padding:10vh 0 14vh;text-align:center}
 .view .pair{display:flex;gap:6px}
 .view .pair+h2{margin-top:16px}
 .view .options{margin-top:18px;outline:0}
+.view .options button{scroll-margin-bottom:56px}
 :is(.view .unfold,.landing .toc a):focus-visible{outline-offset:-2px}
 .view .seg.pal{padding-inline:8px;gap:4px}
 .view .seg small{display:block;margin-top:5px;font:400 11px/1.2 var(--sans);letter-spacing:0;opacity:.75}

@@ -43,7 +43,7 @@ export function ReadingView() {
   }, [s.themeMode]);
 
   const choose = (patch: Partial<Settings>) => {
-    const next = { ...loadSettings(s), ...patch };
+    const next = { ...loadSettings(), ...patch };
     setS(next);
     paintSettings(next);
     saveSettings(next);
