@@ -496,6 +496,8 @@ This subject covers how the society of the story governs itself. The law follows
 majority, and a supervising body shows the majority what it does not know. The subject
 also covers how many systems a world is likely to have, what the press does, how religion
 changes over generations, and what happens when great powers race to build a technology.
+It also covers how a government is divided into levels, and how quickly the opinions of
+a person and of a society change.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -519,6 +521,21 @@ changes over generations, and what happens when great powers race to build a tec
 - Does an arms race between states make an accident with artificial intelligence more
   likely? The published sources are mathematical models and case histories, and no study
   measures it.
+- How many years does a lasting change in a society's moral opinion take? The studies we
+  hold describe such changes but do not measure how long they took.
+- What happens when the law waits for a fixed time before it follows opinion? No study
+  tests such a rule.
+- Does public opinion move against a policy once the policy has gone far enough? The
+  best-known studies are by Wlezien and by Soroka and Wlezien, and we could not read any
+  of them in full.
+- How quickly does the effect of a political campaign or advertisement fade? We could
+  not read a study of this in full.
+- Are the opinions that a person forms when young the ones that last?
+- Does local government become more corrupt, or fall under the control of local
+  leaders, when it gains power?
+- What happens to a minority inside a small unit that governs itself?
+- Do people feel that they have more say in a small unit than in a large one?
+- How do very large online communities, such as Wikipedia, govern themselves?
 
 **Yes-or-no questions**
 
@@ -532,6 +549,10 @@ changes over generations, and what happens when great powers race to build a tec
 - Does religion decline as societies become richer and safer?
 - Do rivals who race to build a technology spend less on safety?
 - Do states keep agreements that limit a technology with both civil and military uses?
+- Does local control of a public service make it work better?
+- Do courts favour the central government in disputes between levels of government?
+- Does a single conversation change an opinion for months?
+- Does public support for a change fall after the change is made?
 
 **Keywords**
 

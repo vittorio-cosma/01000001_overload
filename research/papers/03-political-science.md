@@ -63,7 +63,7 @@ Valentim. *The Journal of Politics*, 2024. Verified ✅
 
 ## Related principles of behaviour
 
-- [Social physics](../social-physics.md): principles 1 to 7, 21, 25, 29 to 51 and 57 to 61 (power, majorities, legitimate authority, hostile tribes, one system or many, bodies that limit power, the press, direct democracy and races between great powers).
+- [Social physics](../social-physics.md): principles 1 to 7, 21, 25, 29 to 51 and 57 to 66 (power, majorities, legitimate authority, hostile tribes, one system or many, bodies that limit power, the press, direct democracy, races between great powers and several layers of government).
 
 ## Related canon
 

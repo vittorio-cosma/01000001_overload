@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 61 general principles about human behaviour, each built on published
+It contains 71 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 61 principles
+## The 71 principles
 
 **Power**
 
@@ -148,6 +148,22 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 59. [A technology that spreads quickly makes a lead hard to keep](#59-a-technology-that-spreads-quickly-makes-a-lead-hard-to-keep)
 60. [States agree to limit a weapon when its military use can be told apart from its civilian use](#60-states-agree-to-limit-a-weapon-when-its-military-use-can-be-told-apart-from-its-civilian-use)
 61. [One central body carries more weight than many small ones, but it is slower to build and harder to change](#61-one-central-body-carries-more-weight-than-many-small-ones-but-it-is-slower-to-build-and-harder-to-change)
+
+**Several layers of government**
+
+62. [A government may be more willing to let each place decide when local wishes differ](#62-a-government-may-be-more-willing-to-let-each-place-decide-when-local-wishes-differ)
+63. [Government can be divided into a few general levels or into many bodies that each do one task](#63-government-can-be-divided-into-a-few-general-levels-or-into-many-bodies-that-each-do-one-task)
+64. [In a comparison of eleven federations, no highest court clearly took the side of the lower level](#64-in-a-comparison-of-eleven-federations-no-highest-court-clearly-took-the-side-of-the-lower-level)
+65. [Self-government for a minority without its own territory has often brought only modest benefits](#65-self-government-for-a-minority-without-its-own-territory-has-often-brought-only-modest-benefits)
+66. [Larger electoral districts have closer contests, and a small town that merges with others can lose public jobs](#66-larger-electoral-districts-have-closer-contests-and-a-small-town-that-merges-with-others-can-lose-public-jobs)
+
+**How opinions form and change**
+
+67. [Much of the change in a society's opinions comes from new generations replacing old ones](#67-much-of-the-change-in-a-societys-opinions-comes-from-new-generations-replacing-old-ones)
+68. [One short personal conversation can shift an opinion for months, but only slightly](#68-one-short-personal-conversation-can-shift-an-opinion-for-months-but-only-slightly)
+69. [A statement that people have heard before seems more true to them, and the effect weakens within weeks](#69-a-statement-that-people-have-heard-before-seems-more-true-to-them-and-the-effect-weakens-within-weeks)
+70. [Terrorism goes with only small differences in political opinion, and approval given during a crisis can fall within months](#70-terrorism-goes-with-only-small-differences-in-political-opinion-and-approval-given-during-a-crisis-can-fall-within-months)
+71. [Public opinion can move against a change that has just been made](#71-public-opinion-can-move-against-a-change-that-has-just-been-made)
 
 ---
 
@@ -1918,6 +1934,308 @@ is far from the final word.
 
 - [Fragmentation and the Future: Investigating Architectures for International AI Governance](https://doi.org/10.1111/1758-5899.12890) (Cihon, Maas and Kemp, *Global Policy*, 2020). The authors compare one central institution with many separate ones. A central body has more political weight and is easier for poorer states to take part in. It can be slow: inside one trade system, the talks of 1947 took 8 months among 19 countries, and the round that ended in 1994 took 91 months among 125 parties. It also faces a choice between wide membership and strong rules. The authors find a central body particularly promising for very advanced artificial intelligence, but they note that the time needed to build one is a serious weakness if such systems arrive in less than 10 to 15 years. They suggest that a small number of capable states could adopt shared rules first.
 
+## Several layers of government
+
+These five principles concern a society that divides its government into levels, from one
+level for everybody down to towns and to communities that are not tied to a place. The
+evidence is uneven. Some of it is a way of sorting cases and not a test, and several
+studies cover one country or one period. We found no study that we could read in full on
+corruption in local government, on local leaders who take control of it, or on what
+happens to a minority inside a small self-governing unit.
+
+### 62. A government may be more willing to let each place decide when local wishes differ
+
+A central government can let each town or region decide a matter for itself. In one study
+of alcohol control in the United States, states were more likely to do so when people in
+different places wanted different things, and less likely where alcohol sellers had more
+potential to lobby. In a review of health care and schooling in developing countries, the
+better studies indicate that local control makes these services run more efficiently.
+
+**In the story:** Imagine a rule that the people of one world care about deeply and the
+people of another world do not care about at all. A system that follows opinion closely
+would have a reason to let each world settle that rule for itself.
+
+**Hard to believe:** A reader would doubt a single rule on a matter of taste that is kept
+identical everywhere for generations, although people in different places want very
+different things and nobody gains from the uniformity.
+
+**When it may not happen:** The first study covers one policy in one country, and it does
+not measure whether people were better off afterwards. The review covers health and
+education in developing countries only, and it has less evidence on whether local control
+gives people the services that they want.
+
+**Research:** The first source is original research on the control of alcohol in the
+United States. The second is a review of earlier studies. We read the second in the
+version accepted for publication and not in the printed article, so only its general
+conclusions are repeated here.
+
+- [Endogenous Policy Decentralization: Testing the Central Tenet of Economic Federalism](https://doi.org/10.1086/324393) (Strumpf and Oberholzer-Gee, *Journal of Political Economy*, 2002). The authors studied how American states controlled the sale of alcohol between 1934 and 1970. States whose people held more varied views were more likely to let each locality decide. A measure of how strongly alcohol sellers could lobby made that less likely. The study does not measure whether people were better off under local decision.
+- [Decentralization of Health and Education in Developing Countries: A Quality-Adjusted Review of the Empirical Literature](https://doi.org/10.1093/wbro/lkw001) (Channa and Faguet, *The World Bank Research Observer*, 2016). The authors reviewed studies of developing countries and gave more weight to the studies with stronger methods. They conclude that the higher-quality evidence indicates that local control makes a variety of public services more efficient. They also conclude that it brings schooling closer to what local people want, and can do the same for health care under certain conditions, with less evidence for these two findings.
+
+### 63. Government can be divided into a few general levels or into many bodies that each do one task
+
+There are two ways to divide government. In the first, a small number of levels sit inside
+each other, each level handles many subjects, and the arrangement is meant to last. In the
+second, many separate bodies each handle one task, their areas may overlap, and many of
+them can be created and closed more easily. The authors describe the two as kinds that can
+exist side by side. In a sample of international organisations, both regional and
+worldwide, their authority on paper was more limited than is often suggested.
+
+**In the story:** Imagine that a person belongs to a world, a region and a city, and also
+to several bodies that each look after one matter, such as a virtual world with its own
+rules. The second kind of body would multiply quickly, and people would belong to many of
+them at the same time.
+
+**Hard to believe:** A reader would doubt a society in which every public matter fits
+neatly into one tidy ladder of levels, with no body that cuts across the ladder.
+
+**When it may not happen:** The first source describes the two kinds and does not test
+which works better. The second source measures the written rules of international
+organisations and not how they behave.
+
+**Research:** The first source is a way of sorting forms of government, illustrated with
+counts. The second builds a database from more than 1,000 documents about the written
+rules of 34 international organisations.
+
+- [Unraveling the Central State, but How? Types of Multi-level Governance](https://doi.org/10.1017/S0003055403000649) (Hooghe and Marks, *American Political Science Review*, 2003). The authors distinguish a limited number of general-purpose governments, nested in a few levels and meant to last, from task-specific bodies that may overlap, can be numerous and are more flexible. They report that the number of special districts in the United States rose from 12,340 in 1952 to 35,356 in 2002, and that 91 per cent of them had a single function. The article sorts cases into two kinds and does not test them.
+- [The International Authority Database](https://doi.org/10.1111/1758-5899.12971) (Zürn, Tokhi and Binder, *Global Policy*, 2021). The authors measured the formal authority of 34 international organisations on a scale from 0 to 1. In 2010 the average was 0.27 and the middle value was 0.25. The European Union scored 0.70 and the United Nations 0.62. The authors conclude that the authority of these organisations is more limited than is often suggested. The measure describes written rules and not behaviour.
+
+### 64. In a comparison of eleven federations, no highest court clearly took the side of the lower level
+
+A system with several levels needs a way to settle who decides a disputed matter. In
+eleven federations that were compared, the author judged that six highest courts favoured
+the centre and five were balanced or did not favour it, and that none clearly favoured the
+lower level. In the European Union, national parliaments may object to a central proposal.
+In five years their objections forced a formal review once, and that proposal became law
+anyway.
+
+**In the story:** Imagine a community that believes a matter is its own business, and a
+majority of all humanity that believes the matter concerns everyone. The question of which
+level decides is itself a question that somebody must decide. A reader will want to know
+who.
+
+**Hard to believe:** A reader would doubt a layered system in which the highest level
+regularly loses disputes about its own powers and nobody remarks on it.
+
+**When it may not happen:** The first source is a pilot study of eleven federations that
+rests on the author's own appraisal, and it found no conclusive evidence for any of its
+explanations. Five of the eleven courts were balanced or did not favour the centre. The
+author of the second source defends the warning procedure, because it gives each national
+parliament a voice.
+
+**Research:** The first source compares the highest courts of eleven federations. We read
+it in the version accepted for publication, and the summary of the printed article agrees
+with its main conclusions. The second source counts and reads every objection that
+national parliaments sent to the European Union over five years.
+
+- [Federalism Disputes and the Behavior of Courts: Explaining Variation in Federal Courts' Support for Centralization](https://doi.org/10.1093/publius/pjw031) (Popelier, *Publius: The Journal of Federalism*, 2017). In a pilot study of eleven federations, the author classed six highest courts as favouring the centre and five as balanced or not favouring the centre. She found no court with an obviously marked preference for the lower level. She found no conclusive evidence for any of the explanations that she tested.
+- [National Parliaments' Scrutiny of the Principle of Subsidiarity: Reasoned Opinions 2014–2019](https://doi.org/10.1017/S1574019620000048) (Jaroszyński, *European Constitutional Law Review*, 2020). National parliaments may object when they think that a proposed European law deals with a matter better left to the member states. Between 2014 and 2019 they sent 185 such objections on 78 proposals. Enough parliaments objected to force a formal review only once, on a law about workers sent abroad, and that law was later adopted. The parliaments mostly asserted that national action was enough and rarely compared the two levels. The author argues that the procedure still has value because it gives each parliament a voice.
+
+### 65. Self-government for a minority without its own territory has often brought only modest benefits
+
+A community that is spread among other people can be given its own bodies to run its own
+affairs, such as schools and culture. Where this has been tried for national minorities,
+the benefits have often been modest. On amateur game servers, where one administrator
+chooses the rules, larger successful servers relied more on rules that strengthen that
+administrator.
+
+**In the story:** Imagine a community that exists only in a virtual world and governs its
+own affairs. The research suggests two questions that a reader may ask: how much the
+community can really decide, and how much power gathers in the hands of the person who
+runs the place.
+
+**Hard to believe:** A reader would doubt a scattered community that governs itself as
+fully as a city does, with no territory, no budget of its own and no standing in law.
+
+**When it may not happen:** The first source reports that some scholars find limited gains
+in recognition and in access to the state, even in the countries where others find almost
+none. The same review also gives positive examples, from Canada and among the Maori. The
+second source studies servers for one game, run by amateurs, and its data cannot prove
+cause.
+
+**Research:** The first source is a specialist review. The second is original research on
+5,216 game servers run by amateurs.
+
+- [Nonterritorial Autonomy and Minority (Dis)Empowerment: Past, Present, and Future](https://doi.org/10.1017/nps.2019.124) (Prina, *Nationalities Papers*, 2020). This review covers arrangements that give a national minority its own bodies without giving it a territory. It reports that the benefits for minorities are often modest. It also reports that some scholars find limited gains in recognition and access, even in Russia and Estonia. It names legal standing, activity by the community itself and funding as things that matter, and it warns that the state can use such bodies to appear democratic.
+- [Emergence of integrated institutions in a large population of self-governing communities](https://doi.org/10.1371/journal.pone.0216335) (Frey and Sumner, *PLOS ONE*, 2019). The authors studied 5,216 game servers run by amateurs, on each of which an administrator chose the rules. The number of rules went with a larger group of returning players only in combination with the size of the server. Larger successful servers relied more on rules that strengthen the administrator, but those rules had no significant effect on success. The data show what goes together and cannot prove cause.
+
+### 66. Larger electoral districts have closer contests, and a small town that merges with others can lose public jobs
+
+Size cuts both ways. Elections in larger districts are more closely contested. When small
+towns merge into a larger one, the smallest partner has few seats on the new council, and
+public jobs can move away from it.
+
+**In the story:** Imagine a small settlement that is counted together with a large city
+for every decision. The research suggests that public jobs could drift away from such a
+settlement if it had few seats, although it does not show that a vote would be the cause.
+
+**Hard to believe:** A reader would doubt a merger of a small community into a large one
+that saves money and leaves the small community's public offices exactly where they were.
+
+**When it may not happen:** The first source says that close contests are only one part of
+democracy. The second covers voluntary mergers in one country, which came with a subsidy
+and protection for staff, and it measures where jobs were located and not the services
+themselves.
+
+**Research:** The first source compares electoral districts in 88 countries, although more
+than two thirds of its observations come from the United States and the United Kingdom.
+The second studies the Finnish mergers of 2009. We read the second in the version accepted
+for publication, and only findings that also appear in the summary of the printed article
+are repeated here.
+
+- [Demography and Democracy: A Global, District-level Analysis of Electoral Contestation](https://doi.org/10.1017/S0003055415000234) (Gerring, Palmer, Teorell and Zarecki, *American Political Science Review*, 2015). Across 88 countries, larger electoral districts had more closely contested elections. The authors' main estimate amounts to about 7 points, on their measure of how close a contest is, for each tenfold increase in the number of voters. The authors say that contestation is only one part of democracy.
+- [Political representation and effects of municipal mergers](https://doi.org/10.1017/psrm.2019.17) (Harjunen, Saarimaa and Tukiainen, *Political Science Research and Methods*, 2021). The authors studied voluntary mergers of Finnish municipalities in 2009. After eight years the mergers had no effect on total municipal spending. Small municipalities with few seats on the new council lost local public jobs in administration, health and social care, compared with partners that were better represented.
+
+## How opinions form and change
+
+These five principles concern how fast the opinions of a person and of a whole society
+change. They matter for any system in which the law follows opinion. The evidence has a
+large gap. We found no study that measures how long a lasting change in moral opinion
+takes, and no study that tests a rule which makes the law wait before it follows opinion.
+Each study below measures one kind of change over one period.
+
+### 67. Much of the change in a society's opinions comes from new generations replacing old ones
+
+People born in different decades hold different opinions, and many of those differences
+remain visible over decades of surveys. A society's opinion therefore changes partly
+because older people die and younger people take their place. People also change their
+minds during their lives, but in one long American survey that change was the smaller part
+on most questions.
+
+**In the story:** Synths can live for a very long time. If few people die, this slow
+source of change becomes weaker, and a society's opinions would change mainly when living
+people change their minds. That conclusion is our own reasoning, because nobody has
+studied such a society.
+
+**Hard to believe:** A reader would doubt a whole society that reverses a deep moral
+opinion within a few weeks, with every age group moving together and nobody left behind.
+
+**When it may not happen:** People do change during their lives. In one country, prejudice
+against lesbian, gay and bisexual people fell by small amounts over ten years among people
+of almost every birth year. In the first source, support for legal marijuana fell and
+later rose among people of every birth year. All three sources describe what happened and
+cannot fully separate the effect of a person's age from the effect of the year.
+
+**Research:** All three sources are original research on large surveys that were repeated
+for many years. None measures how many years a lasting change takes.
+
+- [America's Liberal Social Climate and Trends](https://doi.org/10.1093/poq/nfab061) (Hout, *Public Opinion Quarterly*, 2021). The author studied 283 questions that an American survey asked between 1972 and 2018. For 195 of them, which is 69 per cent, the differences between people born in different years were larger than the change within those groups over time. Support for making marijuana legal fell among people of every birth year through the 1980s and then rose from 17 per cent in 1987 to 67 per cent in 2018.
+- [Opinions on hard-to-discuss topics change more via cohort replacement](https://doi.org/10.1017/ehs.2024.13) (Restrepo Ochoa and Vaisey, *Evolutionary Human Sciences*, 2024). The authors studied 56 questions asked in eight countries between 1981 and 2020. Most of the opinions did not change much. Opinions on topics that people rated as harder to discuss changed somewhat more through the replacement of generations, and the authors describe that effect as not large.
+- [Sexual prejudice declined across generational cohorts and genders: A cohort sequential latent growth curve model from 2014 to 2024](https://doi.org/10.1111/bjso.70087) (Clarke, Sibley and Osborne, *British Journal of Social Psychology*, 2026). The authors used the answers of 63,558 New Zealanders who were surveyed between 2014 and 2024. People born earlier started with more prejudice against lesbian, gay and bisexual people. Prejudice declined by small amounts in every birth-year group of women and in 11 of the 12 birth-year groups of men.
+
+### 68. One short personal conversation can shift an opinion for months, but only slightly
+
+A stranger who knocks on a door and talks with a person for about ten minutes can change
+that person's view of a disliked group, and the change can still be measured months later.
+The change is small. In one experiment it appeared only when the two people exchanged
+personal stories, and arguments alone did nothing that could be detected.
+
+**In the story:** Imagine a person who is visited by a stranger, and the two tell each
+other about times in their own lives that bear on a rule. The research suggests that the
+listener may shift a little and stay shifted for months, while a list of arguments may
+leave the listener where they were.
+
+**Hard to believe:** A reader would doubt a population whose settled opinion of a disliked
+group is transformed by a single speech made of arguments.
+
+**When it may not happen:** These experiments were run in the United States, on a few
+subjects, with trained visitors. Nobody followed the people for longer than a few months.
+In the study of 2016, the effect on support for a law at three months rests on a weaker
+statistical test, one that looks for a change in only one direction. In the study of 2020,
+the gap between conversations with and without stories was not significant at every
+measurement.
+
+**Research:** Both sources are field experiments in which households were assigned at
+random to different conversations, at the door or, in one experiment of 2020, by
+telephone. We read the second in the version accepted for publication, and the summary of
+the printed article confirms that an effect on a combined measure lasted at least four
+months.
+
+- [Durably reducing transphobia: A field experiment on door-to-door canvassing](https://doi.org/10.1126/science.aad9713) (Broockman and Kalla, *Science*, 2016). Visitors spoke with voters at their doors for about ten minutes and asked them to recall a time when they had been judged for being different. Feelings towards transgender people became warmer by about 10 points on a scale that measures warmth of feeling. The people who had had this conversation were still more accepting three months later than those who had not.
+- [Reducing Exclusionary Attitudes through Interpersonal Conversation: Evidence from Three Field Experiments](https://doi.org/10.1017/S0003055419000923) (Kalla and Broockman, *American Political Science Review*, 2020). In the first of three experiments, a conversation in which the visitor and the voter exchanged personal stories changed views on immigration policy by 0.08 standard deviations, measured about four and a half months later. A standard deviation is a measure of how far people's answers are spread out, and 0.08 of one is a small effect. The same conversation without the exchange of stories had no detectable effect.
+
+### 69. A statement that people have heard before seems more true to them, and the effect weakens within weeks
+
+People rate a statement as more likely to be true when they have met it before. One
+earlier meeting is enough. The effect is strongest at once and becomes weaker over the
+following days and weeks. Further repetitions add less and less. A correction often fails
+to remove the influence of a false statement completely.
+
+**In the story:** Imagine a claim that circulates everywhere for a week. The research
+suggests that it would seem a little more true to people during that week than a claim
+they had never heard, and that much of this extra would fade within a month, even if
+nobody corrected it.
+
+**Hard to believe:** A reader would doubt a society in which a false claim that everyone
+has heard many times is wiped out completely by one correction.
+
+**When it may not happen:** The first two sources used trivia statements and not opinions,
+and the second used only true statements. Neither tested a moral or political opinion. In
+the first, the effect was smaller after a month but had not disappeared.
+
+**Research:** The first two sources are experiments. The third is a review by specialists.
+We read the third in the version accepted for publication, and the publisher's page for
+the printed article could not be loaded, so its wording is not confirmed against the
+printed text.
+
+- [The Trajectory of Truth: A Longitudinal Study of the Illusory Truth Effect](https://doi.org/10.5334/joc.161) (Henderson, Simons and Barr, *Journal of Cognition*, 2021). People saw trivia statements once and later rated how true they were on a scale of seven points. A statement seen before was rated 0.68 points higher immediately afterwards, 0.39 points higher after one day, 0.27 after about a week and 0.14 after about a month.
+- [The effects of repetition frequency on the illusory truth effect](https://doi.org/10.1186/s41235-021-00301-5) (Hassan and Barber, *Cognitive Research: Principles and Implications*, 2021). People saw true trivia statements up to 27 times and rated them one week later. The statements seemed more true with each repetition, in steps that became smaller. Gains beyond nine repetitions were not statistically significant.
+- [The psychological drivers of misinformation belief and its resistance to correction](https://doi.org/10.1038/s44159-021-00006-y) (Ecker, Lewandowsky, Cook, Schmid, Fazio, Brashier, Kendeou, Vraga and Amazeen, *Nature Reviews Psychology*, 2022). This review concludes that corrections often do not remove the influence of misinformation. It also concludes that even well-designed corrections might not have lasting effects.
+
+### 70. Terrorism goes with only small differences in political opinion, and approval given during a crisis can fall within months
+
+Exposure to terrorism goes together with different political opinions, but on average the
+difference is small. Approval of a government during an emergency can also be clearly
+lower five months later. An opinion measured during a crisis may therefore not be the
+opinion that people hold later.
+
+**In the story:** Imagine a law that follows opinion at once. It would follow the mood of
+the week after a disaster. Neither study shows that such a mood passes, but it is our own
+guess that part of it may be gone some months later.
+
+**Hard to believe:** A reader would doubt a society whose opinions after a disaster are
+identical, a year later, to the opinions it held in the first days.
+
+**When it may not happen:** Neither source shows opinion returning to where it began. The
+second has no measurement from before the emergency, so the fall may or may not be a
+return. The first compares different studies with each other and does not follow the same
+people over time. Almost half of the studies of terrorism asked people only once.
+
+**Research:** The first source combines 241 earlier studies. The second follows one group
+of people in one country through five months of one emergency.
+
+- [How Terrorism Does (and Does Not) Affect Citizens' Political Attitudes: A Meta-Analysis](https://doi.org/10.1111/ajps.12692) (Godefroidt, *American Journal of Political Science*, 2023). Across 241 studies, the average link between exposure to terrorism and political attitudes was small, a correlation of about 0.09 to 0.13 on a scale where 0 means no link and 1 means a perfect link. For hostility towards other groups, the link was 0.062 in studies that left at least one day between their two measurements and 0.143 in the others.
+- [When the rally-around-the-flag effect disappears, or: when the COVID-19 pandemic becomes "normalized"](https://doi.org/10.1080/17457289.2021.1924742) (Johansson, Hopmann and Shehata, *Journal of Elections, Public Opinion and Parties*, 2021). The authors asked the same Swedish people about their government several times in 2020. Average approval on a scale of seven points fell from 4.80 in April to 4.05 in September. The study has no measurement from before the pandemic.
+
+### 71. Public opinion can move against a change that has just been made
+
+After some large changes, public opinion has been seen to move the other way. One study of
+many countries links a rise in liberal democracy with an immediate fall in public support
+for democracy, and the author's model implies that support takes ten years or more to
+return.
+
+**In the story:** Imagine that the law changes because the majority wanted it. It is our
+own guess that some people may then want the change less, because the research concerns
+support for democracy and not particular laws, and it cannot show cause. A law that
+follows opinion at once could swing back and forth.
+
+**Hard to believe:** A reader would doubt a society in which every change in the law makes
+the public more content with it, year after year, with no reaction at all.
+
+**When it may not happen:** The first source concerns support for democracy and not
+particular laws, describes what goes together and cannot prove cause, and takes its
+recovery times from a simulation. The same article also reports that, in one version of
+its model, support later rose after elections became more democratic. The second source
+has no comparison group, so it cannot show what the court ruling caused, and most people
+in it did not change their answer.
+
+**Research:** The first source combines surveys from 135 countries over up to thirty
+years. The second asked the same Americans twice, about four months apart, and its design
+is weak.
+
+- [In the Mood for Democracy? Democratic Support as Thermostatic Opinion](https://doi.org/10.1017/S0003055419000558) (Claassen, *American Political Science Review*, 2020). Across 135 countries, a rise in liberal democracy was associated with an immediate fall in public support for democracy. A simulation from the author's models implies that support takes 10 or 27 years to return, depending on the model.
+- [Assessing the impact of the Dobbs v. Jackson decision on abortion attitudes by abortion identity labels: a mixed-methods longitudinal study](https://doi.org/10.1080/26410397.2025.2518669) (Bueno, Mena-Meléndez, Crawford, Turner, Lo and Jozkowski, *Sexual and Reproductive Health Matters*, 2025). The authors asked the same Americans about abortion before a court ruling that removed a national right to it, and again about four months afterwards. Of all the people asked, 19 per cent moved towards greater support for legal abortion and 13 per cent moved towards less. The study had no comparison group.
+
 ---
 
 ## Principles that work against each other
@@ -1963,6 +2281,21 @@ is normal, and it can be a good source of conflict in a story.
   that rivals who race are tempted to spend less on safety. Principle 59 says that a
   technology which spreads quickly makes a lead hard to keep, so the safety that was
   given up may buy very little.
+- **Deciding locally can fit what local people want and can leave a small place outvoted.**
+  Principle 62 says that a government may be more willing to hand a matter down when local
+  wishes differ. Principle 66 says that a small town inside a larger one can lose public
+  jobs, and principle 64 says that, in eleven federations that were compared, no highest
+  court clearly took the side of the lower level.
+- **Waiting might filter out a passing mood and might also delay a change that people have
+  really made.** Principle 70 says that approval given during a crisis can fall within
+  months. Principle 67 says that much change in opinion comes as new generations replace
+  old ones. No study has tested a rule that makes the law wait, so how such a rule would
+  balance the two is our own reasoning.
+- **A change that the majority wanted might make the majority want it less.** Principle 45
+  says that the law follows the majority more closely where citizens vote on laws
+  directly. Principle 71 says that opinion can move against a change that has just been
+  made. Nobody has tested whether this happens to laws that citizens voted for, so the
+  link is our own reasoning.
 
 ## How far to trust this page
 
