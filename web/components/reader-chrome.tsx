@@ -1,6 +1,8 @@
 "use client";
 
-import { closeComments, paintMode, toggleComments, useCommentsOpen } from "@/components/comments/view";
+import { closeComments, toggleComments, useCommentsOpen } from "@/components/comments/view";
+import { ReadingOptions } from "@/components/reading-options";
+import { DEFAULTS, loadSettings, paintSettings, saveSettings, syncThemeColor, systemTheme, type Settings } from "@/components/reading-settings";
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 
@@ -27,63 +29,9 @@ import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react
 type ChapRef = { slug: string; order: number; title: string; code: string | null };
 type NavRef = { slug: string; title: string } | null;
 
-type Settings = {
-  themeMode: "system" | "light" | "dark";
-  mode: "faraday" | "immersive";
-  palette: string;
-  font: string;
-  width: string;
-  fs: number;
-  lh: string;
-};
-
-const DEFAULTS: Settings = {
-  themeMode: "system",
-  mode: "immersive",
-  palette: "neutral",
-  font: "serif",
-  width: "normal",
-  fs: 1.18,
-  lh: "1.8",
-};
-
-const KEY = "faraday";
 const POS = "faraday:pos";
 const LAST = "faraday:last";
 const BOOT_END = "overload:bootend";
-
-const PALETTES = [
-  { v: "neutral", label: "Neutral", a: "#1f6f8f", b: "#b23a2e" },
-  { v: "phosphor", label: "Phosphor", a: "#46f09a", b: "#ff6b5a" },
-  { v: "sepia", label: "Sepia", a: "#9a4a1f", b: "#a8371f" },
-  { v: "contrast", label: "High contrast", a: "#0b4f9c", b: "#c00000" },
-  { v: "cb-deuteran", label: "Deuteran · cb", a: "#0072b2", b: "#d55e00" },
-  { v: "cb-tritan", label: "Tritan · cb", a: "#005ab5", b: "#dc3220" },
-];
-const PAL_VALUES = PALETTES.map((p) => p.v);
-const THEME_MODES = [
-  { v: "system", label: "System" },
-  { v: "light", label: "Light" },
-  { v: "dark", label: "Dark" },
-] as const;
-const LINE_HEIGHTS = [
-  { v: "1.55", label: "Tight" },
-  { v: "1.8", label: "Normal" },
-  { v: "2.1", label: "Loose" },
-];
-const FONTS = [
-  { v: "serif", label: "Serif" },
-  { v: "sans", label: "Sans" },
-  { v: "dys", label: "Dyslexia" },
-];
-const WIDTHS = [
-  { v: "narrow", label: "Narrow" },
-  { v: "normal", label: "Normal" },
-  { v: "wide", label: "Wide" },
-];
-const FS_MIN = 0.92;
-const FS_MAX = 1.7;
-const FS_STEP = 0.06;
 
 const THOUGHTS = [
   "…running late…", "…coffee…", "…did I lock the door…", "is it monday", "NAIADS beta",
@@ -92,16 +40,6 @@ const THOUGHTS = [
   "…just a few thoughts away…", "neural uplink stable", "34 other readers here", "who is watching",
 ];
 const HOT = /NAIADS|eat shit|the stop|the bag|insurance/i;
-
-function migrate(raw: Record<string, unknown>): Record<string, unknown> {
-  // Legacy shape was { theme: light|sepia|dark, font, width, fs, lh }.
-  if (raw.theme && !raw.palette && !raw.themeMode) {
-    if (raw.theme === "dark") return { ...raw, themeMode: "dark" };
-    if (raw.theme === "sepia") return { ...raw, themeMode: "light", palette: "sepia" };
-    return { ...raw, themeMode: "light" };
-  }
-  return raw;
-}
 
 const BUBBLE = (
   <svg viewBox="0 0 16 16" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinejoin="round">
@@ -156,78 +94,30 @@ export function ReaderChrome({
     typeof window !== "undefined" && window.matchMedia("(max-width:640px), (orientation:landscape) and (max-height:500px)").matches;
   const reduced = () =>
     typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion:reduce)").matches;
-  const systemTheme = () =>
-    typeof window !== "undefined" && window.matchMedia("(prefers-color-scheme: dark)").matches
-      ? "dark"
-      : "light";
-  const resolvedTheme = useCallback(
-    (m: Settings["themeMode"]) => (m === "system" ? systemTheme() : m),
-    [],
-  );
-
-  const syncMeta = useCallback(() => {
-    const meta = document.querySelector('meta[name="theme-color"]');
-    if (meta) {
-      try {
-        meta.setAttribute("content", getComputedStyle(document.body).backgroundColor);
-      } catch {}
-    }
-  }, []);
-
   // Apply settings to <html> and persist. Pure DOM + storage; React state is
   // the source of truth for the panel's pressed states + the mode label.
   const apply = useCallback(
     (patch: Partial<Settings>) => {
       setS((prev) => {
         const next = { ...prev, ...patch };
-        const H = document.documentElement;
-        H.dataset.theme = resolvedTheme(next.themeMode);
-        paintMode(next.mode);
-        H.dataset.palette = next.palette;
-        H.dataset.font = next.font;
-        H.dataset.width = next.width;
-        H.style.setProperty("--fs", next.fs.toFixed(2) + "rem");
-        H.style.setProperty("--lh", next.lh);
-        try {
-          localStorage.setItem(KEY, JSON.stringify(next));
-        } catch {}
-        syncMeta();
+        paintSettings(next);
+        saveSettings(next);
         return next;
       });
     },
-    [resolvedTheme, syncMeta],
+    [],
   );
 
   // Hydrate from storage + resume position (client only).
   useEffect(() => {
     try {
-      const raw = JSON.parse(localStorage.getItem(KEY) || "{}");
-      const m = migrate(raw);
-      const next: Settings = {
-        themeMode: ["system", "light", "dark"].includes(m.themeMode as string)
-          ? (m.themeMode as Settings["themeMode"])
-          : DEFAULTS.themeMode,
-        mode: m.mode === "faraday" ? "faraday" : "immersive",
-        palette: PAL_VALUES.includes(m.palette as string) ? (m.palette as string) : DEFAULTS.palette,
-        font: FONTS.some((f) => f.v === m.font) ? (m.font as string) : DEFAULTS.font,
-        width: WIDTHS.some((w) => w.v === m.width) ? (m.width as string) : DEFAULTS.width,
-        fs: Number(m.fs) || DEFAULTS.fs,
-        lh: typeof m.lh === "string" ? (m.lh as string) : DEFAULTS.lh,
-      };
+      const next = loadSettings();
       // Hydrating from localStorage after mount legitimately needs setState in
       // an effect (SSR can't read storage at init without a hydration mismatch).
       // eslint-disable-next-line react-hooks/set-state-in-effect
       setS(next);
-      const H = document.documentElement;
-      H.dataset.theme = resolvedTheme(next.themeMode);
-      paintMode(next.mode);
-      H.dataset.palette = next.palette;
-      H.dataset.font = next.font;
-      H.dataset.width = next.width;
-      H.style.setProperty("--fs", next.fs.toFixed(2) + "rem");
-      H.style.setProperty("--lh", next.lh);
+      paintSettings(next);
     } catch {}
-    syncMeta();
     try {
       const map = JSON.parse(localStorage.getItem(POS) || "{}");
       const r = Number(map[slug]);
@@ -236,7 +126,6 @@ export function ReaderChrome({
         setResume(r);
       }
     } catch {}
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [slug]);
 
   // Live-follow the OS scheme while themeMode is "system".
@@ -244,11 +133,11 @@ export function ReaderChrome({
     const mq = window.matchMedia("(prefers-color-scheme: dark)");
     const onChange = () => {
       if (s.themeMode === "system") document.documentElement.dataset.theme = systemTheme();
-      syncMeta();
+      syncThemeColor();
     };
     mq.addEventListener?.("change", onChange);
     return () => mq.removeEventListener?.("change", onChange);
-  }, [s.themeMode, syncMeta]);
+  }, [s.themeMode]);
 
   const setChrome = useCallback((show: boolean) => {
     chromeShown.current = show;
@@ -708,65 +597,7 @@ export function ReaderChrome({
 
       {panelOpen && (
         <div className="panel" role="dialog" aria-label="Reading settings" tabIndex={-1}>
-          <h3>Theme</h3>
-          <div className="row">
-            {THEME_MODES.map((t) => (
-              <button key={t.v} className="seg" aria-pressed={s.themeMode === t.v} onClick={() => apply({ themeMode: t.v })}>
-                {t.label}
-              </button>
-            ))}
-          </div>
-
-          <h3>Palette</h3>
-          <p className="hint">includes colour-blind-safe sets · default is neutral</p>
-          <div className="row pals">
-            {PALETTES.map((p) => (
-              <button key={p.v} className="seg pal" aria-pressed={s.palette === p.v} onClick={() => apply({ palette: p.v })}>
-                <span className="nm">{p.label}</span>
-                <span className="dots">
-                  <i style={{ background: p.a }} />
-                  <i style={{ background: p.b }} />
-                </span>
-              </button>
-            ))}
-          </div>
-
-          <h3>Text size</h3>
-          <div className="row">
-            <button className="seg" aria-label="Smaller text" onClick={() => apply({ fs: Math.max(FS_MIN, +(s.fs - FS_STEP).toFixed(2)) })}>
-              A−
-            </button>
-            <button className="seg" aria-label="Bigger text" onClick={() => apply({ fs: Math.min(FS_MAX, +(s.fs + FS_STEP).toFixed(2)) })}>
-              A+
-            </button>
-          </div>
-
-          <h3>Line spacing</h3>
-          <div className="row">
-            {LINE_HEIGHTS.map((l) => (
-              <button key={l.v} className="seg" aria-pressed={s.lh === l.v} onClick={() => apply({ lh: l.v })}>
-                {l.label}
-              </button>
-            ))}
-          </div>
-
-          <h3>Font</h3>
-          <div className="row">
-            {FONTS.map((f) => (
-              <button key={f.v} className="seg" aria-pressed={s.font === f.v} onClick={() => apply({ font: f.v })}>
-                {f.label}
-              </button>
-            ))}
-          </div>
-
-          <h3>Width</h3>
-          <div className="row">
-            {WIDTHS.map((w) => (
-              <button key={w.v} className="seg" aria-pressed={s.width === w.v} onClick={() => apply({ width: w.v })}>
-                {w.label}
-              </button>
-            ))}
-          </div>
+          <ReadingOptions s={s} choose={apply} />
         </div>
       )}
 

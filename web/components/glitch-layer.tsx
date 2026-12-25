@@ -137,13 +137,21 @@ const EXIT_MS = 360; // sticker exit animation
 const ENTER_MS = 520; // sticker / tape entrance animation
 const TAPE_EXIT_MS = 300;
 
+/** vh from the top of the screen; the cover shifts it below the reading view (globals.css). */
+const topOf = (top: number) => `calc(var(--gl-from, 0px) + ${top.toFixed(2)} * var(--gl-step, 1vh))`;
+
 function Glyph({ g, i, fixed }: { g: GlyphSpec; i: number; fixed: boolean }) {
   const edge = `calc(50% - var(--measure)/2 - ${Math.round(g.off)}px)`;
   const style: React.CSSProperties = {
-    top: `${g.top.toFixed(2)}${fixed ? "vh" : "%"}`,
+    top: fixed ? topOf(g.top) : `${g.top.toFixed(2)}%`,
     fontSize: g.size,
     transform: g.rot ? `rotate(${g.rot}deg)` : undefined,
-    ...(g.side === "left" ? { left: edge } : { right: edge }),
+    // On the cover (fixed) the mark starts past the column, so a wide one can't reach in.
+    ...(fixed
+      ? { left: `calc(50% + var(--measure)/2 + ${Math.round(g.off)}px)` }
+      : g.side === "left"
+        ? { left: edge }
+        : { right: edge }),
   };
   return (
     <span className={g.accent ? "gl-glyph acc" : "gl-glyph"} style={style} data-gl-glyph={i}>
@@ -170,7 +178,7 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
     Record<"--rot" | "--ax" | "--ay" | "--adur" | "--adel" | "--rw" | "--gx" | "--gf" | "--spot", string> = {
     width: c.size,
     height: c.size * 0.6,
-    top: `${c.top.toFixed(1)}vh`,
+    top: topOf(c.top),
     "--rot": `${c.rot.toFixed(1)}deg`,
     "--ax": `${(c.side === "left" ? c.ampx : -c.ampx).toFixed(1)}px`,
     "--ay": `${c.ampy.toFixed(1)}px`,
@@ -250,7 +258,7 @@ function Cutout({ c, i }: { c: CutoutSpec; i: number }) {
 /** A torn broadcast strip taped at the frame edge. */
 function Tape({ t, i }: { t: TapeSpec; i: number }) {
   const style: React.CSSProperties & Record<"--rot" | "--fdur", string> = {
-    top: `${t.top.toFixed(1)}vh`,
+    top: topOf(t.top),
     fontSize: t.size,
     "--rot": `${t.rot.toFixed(1)}deg`,
     "--fdur": `${t.fdur.toFixed(1)}s`,
@@ -288,10 +296,16 @@ function patchGlyph(p: Scatter | null, idx: number, fn: (g: GlyphSpec) => GlyphS
   return { ...p, glyphs };
 }
 
+function toRightGutter(s: Scatter | null): Scatter | null {
+  if (!s) return s;
+  const right = <T extends { side: "left" | "right" }>(x: T): T => (x.side === "right" ? x : { ...x, side: "right" });
+  return { glyphs: s.glyphs.map(right), cutouts: s.cutouts.map(right), tapes: s.tapes.map(right) };
+}
+
 /** The prose column's box — the wall stickers bump against. Robust to live
     measure changes because it reads the real layout, not a constant. */
 function columnBox(): { left: number; right: number } {
-  const el = document.querySelector("main.reader, .landing, main");
+  const el = document.querySelector("[data-column]") ?? document.querySelector("main");
   if (el) {
     const r = el.getBoundingClientRect();
     if (r.width > 0) return { left: r.left, right: r.right };
@@ -345,7 +359,9 @@ function pinballBounds(spec: CutoutSpec, base: DragBase) {
   if (spec.side === "left") maxX = Math.min(maxX, col.left - 10 - spec.ampx - base.left - base.w);
   else minX = Math.max(minX, col.right + 10 + spec.ampx - base.left);
   if (maxX < minX) maxX = minX;
-  const minY = -(base.top + base.h * 0.75);
+  const view = window.innerWidth >= 1200 ? document.querySelector("[data-view]") : null;
+  // unfolded, the card may fill the gutter: stickers then keep their usual room and pass behind it
+  const minY = view ? Math.min(view.getBoundingClientRect().bottom, vh * 0.06 + 250) + 8 - base.top : -(base.top + base.h * 0.75);
   const maxY = Math.max(minY, vh - base.h * 0.25 - base.top);
   return { minX, maxX, minY, maxY };
 }
@@ -381,7 +397,17 @@ type DragState = {
 type TapePress = { idx: number; el: HTMLElement; sx: number; sy: number; tugged: boolean };
 
 export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; slug?: string }) {
-  const [scatter, setScatter] = useState<Scatter | null>(null);
+  const [scatter, setScatterRaw] = useState<Scatter | null>(null);
+  // The cover's left gutter holds the chapter menu, so everything pasted there
+  // goes to the right one instead. Done here because every roll passes through.
+  const setScatter = useCallback(
+    (next: Scatter | null | ((p: Scatter | null) => Scatter | null)) =>
+      setScatterRaw((p) => {
+        const s = typeof next === "function" ? next(p) : next;
+        return variant === "landing" && s !== p ? toRightGutter(s) : s;
+      }),
+    [variant],
+  );
   // The chapter manifest, when this page is one. Module constant → stable ref.
   const sem: ChapterSemantics | null = (slug && SEMANTICS[slug]) || null;
   const rootRef = useRef<HTMLDivElement>(null);
@@ -458,7 +484,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       });
       after(660, () => el.classList.remove("jolt"));
     },
-    [after, sem, takenCats],
+    [setScatter, after, sem, takenCats],
   );
 
   /** The one ambient integrator. A single rAF loop drives every element in the
@@ -558,7 +584,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       if (m.size) physRef.current = requestAnimationFrame(run);
     };
     physRef.current = requestAnimationFrame(run);
-  }, [after, sem, takenCats]);
+  }, [setScatter, after, sem, takenCats]);
 
   /** Keep the motion map in step with the scatter: register every eligible
       bounce / flyer slot, drop ones that churned out, became still, were dragged
@@ -1398,7 +1424,7 @@ export function GlitchLayer({ variant = "reader", slug }: { variant?: Variant; s
       flickEl?.classList.remove("gl-flick");
       cleanBase();
     };
-  }, [variant, sem, joltSwap, after, reconcileMotion, takenCats]);
+  }, [setScatter, variant, sem, joltSwap, after, reconcileMotion, takenCats]);
 
   // Keep the ambient motion map reconciled with the scatter after every commit —
   // churn-ins, reaction refills and flyer recycles all surface here. reconcileMotion
