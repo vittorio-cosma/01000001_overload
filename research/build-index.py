@@ -99,7 +99,7 @@ for line in (HERE / "social-physics.md").read_text().splitlines():
         title, ref = CITED_IN_A_SENTENCE[url]
         add(title, url, ref, principle, True)
 
-# Papers stored as notes in papers/. These were checked to exist, and not all were read.
+# Papers stored as notes in papers/. Every one was read in full.
 for path in sorted((HERE / "papers").glob("0*.md")):
     lines = path.read_text().splitlines()
     subject = re.match(r"# (.+)", lines[0]).group(1)
@@ -108,11 +108,11 @@ for path in sorted((HERE / "papers").glob("0*.md")):
         heading = re.match(r"### \[(.+?)\]\((https?://.+?)\)\s*$", line)
         if heading:
             ref = next(text for text in lines[i + 1:] if text.strip())
-            add(heading.group(1), heading.group(2), ref, place, False)
+            add(heading.group(1), heading.group(2), ref, place, True)
             continue
         inline = re.match(r"- (?:\*\*See also:\*\* )?\[(.+?)\]\((https?://.+?)\)\. (.+)", line)
         if inline:
-            add(inline.group(1), inline.group(2), inline.group(3), place, False)
+            add(inline.group(1), inline.group(2), inline.group(3), place, True)
 
 
 def sort_key(entry):
@@ -120,7 +120,9 @@ def sort_key(entry):
 
 
 rows = sorted(papers.values(), key=sort_key)
-read = sum(1 for entry in rows if entry["read"])
+unread = [entry["title"] for entry in rows if not entry["read"]]
+if unread:
+    raise SystemExit(f"These papers are not marked as read in full: {unread}")
 
 text = f"""# Every paper in the research folder
 
@@ -138,18 +140,18 @@ A paper is kept in one of two places, and this page covers both:
 - A paper about the technology, the mind or the ideas of the story is kept as a note in
   the file for its subject, in [`papers/`](papers/).
 
-The last column says whether we have read the whole paper. We have read {read} of the
-{len(rows)} in full. The others were checked only to confirm that the paper exists and
-that its link opens. Read one of those in full before you rely on it for a new claim.
+We have read every paper on this page in full, and we checked every statement that we
+make about it against its text. A paper that we could not obtain in full is not kept.
+Some papers were read in a version that the authors posted before the printed one, and
+the note on the paper says so.
 
-| Paper | Authors | Year | Published in | Where we use it | Read in full |
-|-------|---------|------|--------------|-----------------|--------------|
+| Paper | Authors | Year | Published in | Where we use it |
+|-------|---------|------|--------------|-----------------|
 """
 for entry in rows:
-    text += "| [{}]({}) | {} | {} | *{}* | {} | {} |\n".format(
+    text += "| [{}]({}) | {} | {} | *{}* | {} |\n".format(
         clean(entry["title"]), entry["url"], clean(entry["authors"]), entry["year"],
         clean(entry["journal"]), ", ".join(entry["places"]),
-        "Yes" if entry["read"] else "Not yet",
     )
 
 if "--check" in sys.argv:
@@ -158,4 +160,4 @@ if "--check" in sys.argv:
     print("all-papers.md is up to date.")
 else:
     OUT.write_text(text)
-    print(f"Wrote {OUT.name}: {len(rows)} papers, {read} read in full.")
+    print(f"Wrote {OUT.name}: {len(rows)} papers, all read in full.")

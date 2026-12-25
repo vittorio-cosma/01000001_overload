@@ -7,86 +7,72 @@ find these papers are in section 2 of the
 
 ## What these papers support
 
-These papers are about the divided self. They support the claim that two running copies
-of one person become truly different people once their experiences differ. They support
-the confusion between the real and the virtual that immersive therapy and living immersed
-in projections bring with them. They also support exceptional recall beside deep amnesia
-about one's own life.
+The story is about the divided self. It claims that two running copies of one person
+become truly different people once their experiences differ. It shows confusion between
+the real and the virtual, which immersive therapy and living immersed in projections bring
+with them. It also shows exceptional recall beside deep amnesia about one's own life.
+
+The papers below support only part of this. They show that a short session in a virtual
+reality headset can make people feel pleasantly detached from themselves, and that a
+headset used while walking on a treadmill can make them feel outside their own body.
+They show that people can briefly feel that a virtual body is their own. One case study
+describes exceptional memory for dates beside very poor memory for events. No paper stored
+here supports the claim that two copies of one person grow apart. For now that claim is
+the book's own.
 
 ## Questions these papers should answer
 
-- [x] How fast can personalities and memories diverge from an identical starting point?
+- [ ] How fast can personalities and memories diverge from an identical starting point?
   This is the evidence behind "copies become two different people", and it tells us how
-  far the book can believably push the claim. Answered: see the papers below.
-- [x] Can exceptional memory exist beside severe amnesia about one's own life? Answered:
-  yes. See the papers below.
+  far the book can believably push the claim. Not answered yet. We could not obtain the
+  full text of one paper, which pooled earlier studies of twins, and a second study of
+  twins turned out not to support the claim, so we removed both.
+- [x] Can exceptional memory exist beside severe amnesia about one's own life? Answered in
+  part: one case study describes exceptional memory for dates beside very poor memory for
+  events. His memory of his own life was badly impaired and not absent. See the paper
+  below.
 - [x] Can immersive virtual reality make people feel detached from themselves or from
-  reality? This concerns the therapy sessions. Answered: yes, and more exposure brings
-  more symptoms. See the papers below.
+  reality? This concerns the therapy sessions. Answered in part: in one experiment, people
+  who played in a headset reported more pleasant detachment from themselves than people
+  who played at a desktop computer. We hold no paper that shows that more exposure brings
+  more symptoms. See the paper below.
 - [x] Can a person feel that a synthetic or virtual body is their own, and what breaks
-  that feeling? This concerns Synths. Answered: see the papers below.
+  that feeling? This concerns Synths. Answered for short sessions in virtual reality: see
+  the papers below.
 
 ## Papers
 
 **Verified ✅** means that we confirmed the paper exists with this title, these authors
-and this year, and that the link opens it.
-
-### [Virtual reality induces symptoms of depersonalization and derealization: A longitudinal randomised control trial](https://doi.org/10.1016/j.chb.2022.107233)
-
-Peckmann, Kannen, Pryss, Reichert et al. *Computers in Human Behavior*, 2022. Verified ✅
-
-- **What it supports in the story:** The confusion between the real and the virtual that comes with immersive therapy, and the psychological cost of living immersed in projections.
-- **What the paper found:** In a randomised controlled trial that followed people over time, repeated exposure to immersive virtual reality raised symptoms of depersonalisation and derealisation, compared with a control group. Depersonalisation is the feeling of being detached from oneself. Derealisation is the feeling that the world is not real.
-- **Why it matters for the book:** It is controlled evidence that heavy immersion weakens the felt boundary between the self and reality, and that more immersion weakens it more. The clients' dissociation and the question "which reality is real?" therefore rest on a real effect and not on a convenience of the plot.
-- **Where the book departs from the science:** In healthy adults the real effects are mild and pass quickly. The book pushes them to clinical extremes that shake a person's identity, under technology of total immersion.
-
-### [Virtual Reality Induces Dissociation and Lowers Sense of Presence in Objective Reality](https://doi.org/10.1089/cyber.2009.0164)
-
-Aardema, O'Connor, Côté & Taillon. *Cyberpsychology, Behavior, and Social Networking*, 2010. Verified ✅
-
-- **What it supports in the story:** Dissociation and a weaker hold on the real world after immersion. This concerns the theme of the real against the virtual, and confusion between a person and their avatar.
-- **What the paper found:** After a session in virtual reality, participants reported more dissociative experiences and felt less present in the real world. The more present they had felt in the virtual world, the less present they felt in the real one afterwards.
-- **Why it matters for the book:** It is the founding result that immersion is paid for with a weaker hold on ordinary reality. It supports characters who return from projections and feel that the real world is the less real of the two.
-- **Where the book departs from the science:** The study measured a short dip after one session. The book treats it as a change that may last in which world feels real.
+and this year, that the link opens it, and that we read the paper in full and checked
+every statement in the note against its text.
 
 ### [Immersive Virtual Reality Gameplay Alters Embodiment, Time Perception, and States of Consciousness](https://doi.org/10.3390/virtualworlds5020016)
 
-De Pisapia et al. *Virtual Worlds*, 2026. Verified ✅
+De Pisapia, Polo & Signorelli. *Virtual Worlds*, 2026. Verified ✅
 
-- **What it supports in the story:** Changes in the sense of one's body, in the sense of time and in states of consciousness under immersion. This concerns life in a Synth body and the theme of the real against the virtual. It connects to [personal identity](05-philosophy-personal-identity.md) and to [consciousness](07-neuroscience-memory-consciousness.md).
-- **What the paper found:** Playing games in immersive virtual reality measurably changes the sense of having a body, the perception of time and the states of consciousness that players report.
-- **Why it matters for the book:** It widens the effect from dissociation to the body and to the experience of time. It supports the feeling of owning a Synth body, and the stretched and distorted time of living inside projections.
-- **Where the book departs from the science:** Sessions as long as a game produce modest changes. In the book, technology of full immersion and of changing bodies makes these changes central and lasting.
-
-### [Growing up and growing apart: A developmental meta-analysis of twin studies](https://doi.org/10.1037/0033-2909.107.2.226)
-
-McCartney, Harris & Bernieri. *Psychological Bulletin*, 1990. Verified ✅
-
-- **What it supports in the story:** The claim that two copies with the same starting point become different people. It answers the question of how fast identical selves diverge.
-- **What the paper found:** This study combines the results of many twin studies. Identical twins measurably grow apart over time, and the experiences that they do not share drive more and more of the difference.
-- **Why it matters for the book:** It establishes that identical starting points reliably diverge and that different experience is the cause. That is exactly what separates one copy from another.
-- **Where the book departs from the science:** Real divergence takes years. The book shortens it to minutes, because the copies are thrown into completely different situations at once. How far to push this is the author's decision.
-- **See also:** [Kids becoming less alike: developmental increases in personality variance](https://doi.org/10.1037/pspp0000194). Mõttus, Briley & Zheng. *Journal of Personality and Social Psychology*, 2019. Verified ✅ Genetically identical people become measurably less alike as their experience accumulates.
+- **What it supports in the story:** Changes in the sense of one's body and in the judgement of time under immersion. This concerns the confusion between the real and the virtual that comes with immersive therapy. It connects to [personal identity](05-philosophy-personal-identity.md) and to [consciousness](07-neuroscience-memory-consciousness.md).
+- **What the paper found:** Seventy-two young adults played the same 35 minutes of a video game at a desktop computer, in a virtual reality headset, or in a headset while walking on a treadmill. Headset players reported more pleasant detachment from themselves than desktop players. Players who also used the treadmill reported a stronger feeling of being outside their own body. They also judged less accurately how long they had played, although time did not feel faster or slower to them. The overall score for altered states of consciousness did not differ between the groups.
+- **Why it matters for the book:** It is experimental evidence that about half an hour in a headset while walking on a treadmill can loosen a person's sense of being inside their own body, and can make them a poorer judge of how much time has passed. It does not support the feeling of owning a Synth body, because the study did not test ownership of a virtual body. It does not support time that feels stretched.
+- **Where the book departs from the science:** The study found modest changes in what people reported after one session with one game, and nobody knows whether they last. Many people left the study because they felt sick, mostly in the headset groups. In the book, technology of full immersion makes these changes central and lasting.
 
 ### [A calendar savant with episodic memory impairments](https://doi.org/10.1080/13554790903405701)
 
-Olson, Berryhill & Drowos. *Neurocase*, 2010. Verified ✅
+Olson, Berryhill, Drowos, Brown & Chatterjee. *Neurocase*, 2010. Verified ✅
 
-- **What it supports in the story:** Exceptional recall beside deep amnesia about one's own life. It answers the question of whether the two can exist together.
-- **What the paper found:** The paper describes a person with savant-level memory for calendar dates and a severe impairment of memory for the events of their own life. The exceptional system works while the personal one fails.
-- **Why it matters for the book:** It is a documented human case of exactly this division: a mind that calculates at a prodigious level and cannot recall its own life.
-- **Where the book departs from the science:** Real cases come from development or from injury. In the book the condition is engineered and not present from birth.
-- **See also:** [Superior explicit memory despite severe developmental amnesia](https://doi.org/10.1002/hipo.23010). Jonin et al. *Hippocampus*, 2018. Verified ✅ Knowledge and recognition can stay normal or even superior in severe amnesia, so the division is real and has been found more than once.
+- **What it supports in the story:** Exceptional recall beside deep amnesia about one's own life. It bears on the question of whether the two can exist together.
+- **What the paper found:** The researchers studied a 25-year-old man with an exceptional memory for calendar dates and a very poor memory for events. His memory for events was in the lowest 0.1 per cent for his age, yet he knew the weekday of most dates in recent decades. He had memorised the calendar and did not calculate it, because his arithmetic was at the level of a child aged six or seven. Thinking of a date helped him to reach some events of his own life that he could not otherwise recall.
+- **Why it matters for the book:** It is a documented human case in which one kind of memory is exceptional while memory for the events of one's own life is badly impaired. It is one case, and it is narrower than the story needs. His exceptional ability was memory for dates and not calculation. His memory of his own life was badly impaired and not absent: he knew the facts about himself normally.
+- **Where the book departs from the science:** The real case is one man, whose condition is presumed to come from a lack of oxygen at birth. In the book the condition is engineered and not present from birth, and the amnesia is deeper.
 
 ### [The building blocks of the full body ownership illusion](https://doi.org/10.3389/fnhum.2013.00083)
 
 Maselli & Slater. *Frontiers in Human Neuroscience*, 2013. Verified ✅
 
 - **What it supports in the story:** Whether a person can feel that a synthetic or virtual body is their own, and what breaks that feeling. This concerns Synths.
-- **What the paper found:** People can be made to feel that a whole body is their own when they see it from a first-person view, when it looks realistic and when it occupies the same place as their real body. The feeling breaks when those conditions are violated.
-- **Why it matters for the book:** It names the exact conditions under which a mind accepts or rejects a new body. These are the mechanics of living in a Synth body, and of the cases where a mind resists it.
-- **Where the book departs from the science:** Real illusions of this kind are fragile and partial. The book allows lasting and complete ownership of a synthetic body.
-- **See also:** [First Person Experience of Body Transfer in Virtual Reality](https://doi.org/10.1371/journal.pone.0010564). Slater, Spanlang & Sanchez-Vives. *PLoS ONE*, 2010. Verified ✅ This is the founding demonstration that people can feel that a virtual body is their own.
+- **What the paper found:** People wearing a virtual reality headset could feel that a life-size virtual body was their own. They needed to see the body from a first-person view, as if they were looking down at themselves. When the body looked realistic and lay exactly where their real body was, the feeling arose even without matching touch. A body that looked like a plastic mannequin made the feeling weaker and did not remove it.
+- **Why it matters for the book:** It identifies some of the conditions that create or strengthen the feeling that a new body is one's own. These bear on the mechanics of living in a Synth body, and on the cases where a mind resists it. Only the loss of the first-person view prevented the feeling. The study had nine people in each condition, and they could move only the head, so it did not test what happens when the body moves.
+- **Where the book departs from the science:** The real feeling is temporary and varies in strength. The book allows lasting and complete ownership of a synthetic body.
+- **See also:** [First Person Experience of Body Transfer in Virtual Reality](https://doi.org/10.1371/journal.pone.0010564). Slater, Spanlang, Sanchez-Vives & Blanke. *PLoS ONE*, 2010. Verified ✅ Twenty-four men wore a headset and saw the body of a virtual girl. Those who saw the scene through the girl's eyes felt more strongly that her body was their own than those who watched from beside her. The feeling was temporary. The authors describe their experiment as the first to show this for an entirely virtual body.
 
 ## Related principles of behaviour
 

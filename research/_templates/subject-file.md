@@ -19,7 +19,8 @@ glossary terms these papers are about, and link to them. Do not reveal the plot.
 ## Papers
 
 **Verified ✅** means that we confirmed the paper exists with this title, these authors
-and this year, and that the link opens it.
+and this year, that the link opens it, and that we read the paper in full and checked
+every statement in the note against its text.
 
 <!-- Add each paper with the form in _templates/paper-note.md. Put the paper that the
      story depends on most at the top. -->

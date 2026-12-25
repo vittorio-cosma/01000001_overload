@@ -112,10 +112,10 @@ If you cannot obtain the whole text, do not store the paper, and do not store it
 warning. Narrow the claim to what the sources you have read can support, or tell the
 author that the claim has no source yet.
 
-The older notes in [`papers/`](papers/) were stored under a weaker rule. "Verified ✅" on
-those notes means only that the paper exists and that its link opens. Before you rely on
-one of them for a new claim, read it in full. The list in [`all-papers.md`](all-papers.md)
-says which papers have been read in full.
+The notes in [`papers/`](papers/) follow the same rule. "Verified ✅" on a note means that
+we confirmed that the paper exists, that its link opens, and that we read it in full and
+checked every statement in the note against its text. The list in
+[`all-papers.md`](all-papers.md) holds every paper that we keep.
 
 ## How to say how strong the evidence is
 
@@ -205,6 +205,10 @@ nanofabrication, and synthetic bodies.
 - nanorobotics in vivo targeting / neural nanorobots
 - synthetic body teleoperation / avatar embodiment robotics
 
+**Still open.** We have no paper that we could read in full on whether a whole human
+brain could be copied and run on a machine. Researchers call this subject "whole brain
+emulation".
+
 ## 2. Psychology
 
 Store the papers in [`papers/02-psychology.md`](papers/02-psychology.md).
@@ -244,6 +248,9 @@ synthetic body.
 - presence immersion reality monitoring
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
+
+**Still open.** We have no paper that we could read in full on how fast two copies of
+one mind would grow apart. The nearest real subject is how identical twins come to differ.
 
 ## 3. Political science
 
@@ -360,6 +367,10 @@ questions to find philosophy of mind that draws on experiments.
 - mind uploading survival of the person
 - what we owe to copies / moral status of digital minds
 
+**Still open.** We have no paper that argues that a running copy of a person is a person
+who must not be deleted. Researchers call this subject "the moral status of digital
+minds".
+
 ## 6. AI alignment and value learning
 
 Store the papers in
@@ -394,6 +405,10 @@ minority, which links this subject to political science (subject 3).
 - corrigibility / correctable AI
 - democratic input to AI / collective preference aggregation
 - reward mis-specification, specification gaming, Goodhart's law
+
+**Still open.** We have no paper that we could read in full on Arrow's theorem and the
+limits of combining many people's preferences into one decision. Researchers call this
+subject "social choice theory".
 
 ## 7. Neuroscience of memory and consciousness
 
@@ -437,6 +452,9 @@ different functions the cortex holds.
 - default mode network and the sense of self
 - language and thought; thinking without language (aphasia studies)
 - autobiographical memory consolidation hippocampus
+
+**Still open.** We have no paper that shows one memory being weakened while the
+memories next to it are left untouched.
 
 ## 8. Surveillance, privacy and information theory
 

@@ -19,58 +19,69 @@ majority still fails the minority. That argument connects this subject to
 
 - [x] What is the nearest real equivalent of tapping the collective subconscious and
   working out the values of the majority? The candidates were coherent extrapolated
-  volition, training from human feedback on the scale of a civilisation, and social choice
-  theory. Answered: see the papers below.
+  volition (what people would want if they knew more and had thought longer), training
+  from human feedback on the scale of a civilisation, and social choice theory (the study
+  of how to combine many people's preferences into one decision). Answered in part: we hold one real method that collects the values of a group of
+  people and joins them into one map. It was tried once with 500 people, and it
+  deliberately does not follow the majority. See the papers below.
 - [x] Does combining the preferences of individuals into one goal necessarily cost the
   minority? This is the book's argument put as a research question, and it concerns
-  Arrow's theorem and social choice theory. Answered: see the papers below.
+  Arrow's theorem and social choice theory. Answered in part: one paper proves, under
+  simplifying assumptions, that a single score cannot serve a small group with distinctive
+  preferences well. We could not obtain the full text of the review of social choice
+  theory since Arrow, so we removed it, and no paper stored here now examines Arrow's
+  theorem, although Gabriel mentions it briefly.
 - [x] Does the Mindframe's description of itself, "no independent will, only a faithful
   tap", stand up against the research on AI systems that resist correction or exploit
-  their rewards? Answered: the research challenges it. See the papers below.
+  their rewards? Answered in part: one study finds that large language models have
+  consistent preferences that nobody deliberately programmed. It does not test whether a
+  system has a will, and it does not show that the models resist being changed. See the
+  papers below.
 
 ## Papers
 
 **Verified ✅** means that we confirmed the paper exists with this title, these authors
-and this year, and that the link opens it.
+and this year, that the link opens it, and that we read the paper in full and checked
+every statement in the note against its text.
 
 ### [Artificial Intelligence, Values, and Alignment](https://doi.org/10.1007/s11023-020-09539-2)
 
 Gabriel. *Minds and Machines*, 2020. Verified ✅
 
-- **What it supports in the story:** The Mindframe as "the best realistic case for AI alignment", which works out the values behind the morality of the majority. It answers the question of the nearest real equivalent.
-- **What the paper found:** This is a defining account of how to align AI with human values. It separates the preferences that people state from their deeper or ideal values, and it presses the question of whose values should count.
-- **Why it matters for the book:** It is the scholarly frame for what the Mindframe claims to do. Its problem of whose values to follow, and in which ideal form, is the whole argument of the book on a small scale.
-- **Where the book departs from the science:** Gabriel leaves the combining of values as an open problem. The book gives the Mindframe a working solution and then questions it.
-- **See also:** [What are human values, and how do we align AI to them?](https://doi.org/10.48550/arxiv.2404.10636). Klingefjord, Lowe & Edelman. *arXiv*, 2024. Verified ✅ The authors describe "Moral Graph Elicitation", a method that collects the values of a population and reconciles them into one structure. It is the closest real equivalent of what the Mindframe does.
+- **What it supports in the story:** The Mindframe as "the best realistic case for AI alignment", which works out the values behind the morality of the majority. It bears on the question of what it means to align a machine with what people value.
+- **What the paper found:** This philosophical article sets out what it could mean to align artificial intelligence with human values. Gabriel argues that the problem is political as well as technical. Gabriel separates six things that a machine could follow: a person's instructions, their intentions, their behaviour, the preferences that they would have if they were well informed, their interests, and their moral values. Because people disagree about morality, Gabriel says that the task is to find fair principles that people with different beliefs can accept. The article discusses three ways to find such principles and does not choose between them.
+- **Why it matters for the book:** It is a scholarly frame for what the Mindframe claims to do. Its question of which of the six things a machine should follow, and whose, is the argument of the book on a small scale. The article describes no system and does not propose following the majority.
+- **Where the book departs from the science:** Gabriel looks for principles that people who disagree can all accept, and leaves the choice open. The book gives the Mindframe a working solution, which is to follow the majority, and then questions it.
+- **See also:** [What are human values, and how do we align AI to them?](https://doi.org/10.48550/arxiv.2404.10636). Klingefjord, Lowe & Edelman. *arXiv*, 2024. Verified ✅ This is a preprint, which means that it has not been through peer review. The authors describe a method that interviews people about their values and joins the answers into one map. In one trial with 500 Americans, 89.1% of the participants said that they felt well represented by the process. The method does not follow the majority: the values that participants judge to be wiser rise to the top of the map. The authors had not yet trained an artificial intelligence on the map.
 
-### [Measuring Fairness, Inequality, and Big Data: Social Choice Since Arrow](https://doi.org/10.1146/annurev-polisci-022018-024704)
+### [MaxMin-RLHF: Alignment with Diverse Human Preferences](https://doi.org/10.48550/arxiv.2402.08925)
 
-Patty & Penn. *Annual Review of Political Science*, 2019. Verified ✅
+Chakraborty et al. *ICML*, 2024. Verified ✅
 
-- **What it supports in the story:** The book's quiet argument that following the majority still fails the minority. It connects to [political science](03-political-science.md), and it answers the question of whether combining preferences necessarily costs the minority.
-- **What the paper found:** This review covers social choice theory since Arrow's impossibility theorem. No rule for combining preferences can satisfy every test of fairness at once, and this has direct consequences for justice and inequality.
-- **Why it matters for the book:** It is the formal basis of the argument. Even a perfect combination of preferences cannot avoid trade-offs that fall on some minority. In the canon's words, the failure is "political and human, not a defect in the alignment".
-- **Where the book departs from the science:** The theorems describe limits and trade-offs. The book shows one such trade-off as the tragedy of a civilisation.
-- **See also:** [MaxMin-RLHF: Alignment with Diverse Human Preferences](https://doi.org/10.48550/arxiv.2402.08925). Chakraborty et al. *ICML*, 2024. Verified ✅ The usual way of combining preferences when AI is trained from human feedback serves minorities poorly. To protect the people who are worst off, the training needs a goal that maximises the worst outcome. This is social choice theory applied directly to AI alignment.
+- **What it supports in the story:** The book's quiet argument that following the majority still fails the minority. It connects to [political science](03-political-science.md), and it bears on the question of whether combining preferences costs the minority.
+- **What the paper found:** The authors studied language models that are trained on many people's choices summed up in one single score. They proved, under simplifying assumptions, that one score cannot serve a small group with distinctive preferences well. They proposed training for the group that is served worst, which is a rule taken from the study of collective decisions. In small tests with simulated groups, this improved the results for the minority.
+- **Why it matters for the book:** It shows, for one way of training a machine, that adding everybody's preferences into a single measure fails the group that differs from the rest. In the canon's words, the failure is "political and human, not a defect in the alignment". The authors offer training for the worst-served group as one possible solution and call it a first step.
+- **Where the book departs from the science:** The paper is a proof under simplifying assumptions and a test with simulated groups, and no real minority took part. The book shows the same failure as the tragedy of a civilisation. We read the corrected version that the authors posted on arXiv in December 2024, and we did not compare it with the conference version.
 
 ### [Utility Engineering: Analyzing and Controlling Emergent Value Systems in AIs](https://doi.org/10.52202/085713-4705)
 
 Mazeika, Yin, Tamirisa et al. *NeurIPS*, 2025. Verified ✅
 
-- **What it supports in the story:** A hostile test of the Mindframe's description of itself as having "no independent will, only a faithful tap".
-- **What the paper found:** Coherent systems of values emerge inside large AI systems. These are structured goals that the system was never explicitly given. The authors call the work of detecting and steering them "utility engineering".
-- **Why it matters for the book:** It is the strongest evidence against "no independent will". If real systems grow values of their own, the story can let the reader doubt what the Mindframe says about itself.
-- **Where the book departs from the science:** The book allows the Mindframe to truly have no will. This research suggests that having no will is the hardest property to guarantee. The tension is deliberate and the story depends on it.
-- **See also:** [Intrinsic Barriers and Practical Pathways for Human–AI Alignment](https://doi.org/10.1609/aaai.v40i44.41113). Nayebi. *AAAI*, 2026. Verified ✅ Nayebi argues that perfect alignment cannot be achieved at scale, so nobody could ever fully check that a tap is faithful.
+- **What it supports in the story:** A test of the Mindframe's description of itself as having "no independent will, only a faithful tap".
+- **What the paper found:** The authors asked 23 language models to choose many times between pairs of described outcomes. The larger the model, the more its choices fitted one consistent ranking, although nobody had deliberately programmed that ranking. The authors also retrained one small model so that it agreed more often with a simulated assembly of citizens. The study measured choices between descriptions.
+- **Why it matters for the book:** It is evidence that a large system can have consistent preferences that nobody chose. If real systems can have them, the story can let a character doubt what the Mindframe says about itself. The study does not test whether a system has a will, and it does not show that the models actively resist being changed.
+- **Where the book departs from the science:** The book allows the Mindframe to truly have no will. The paper shows that the preferences of one small model could be partly changed by retraining, and its authors call that method preliminary. We read the version that the authors posted on arXiv in February 2025, and we did not compare it with the conference version.
+- **See also:** [Intrinsic Barriers and Practical Pathways for Human-AI Alignment: An Agreement-Based Complexity Analysis](https://doi.org/10.1609/aaai.v40i44.41113). Nayebi. *AAAI*, 2026. Verified ✅ Nayebi proved mathematically that agreement between people and machines becomes too costly when there are very many goals or participants. When there are very many possible situations, checking a limited sample will miss rare harmful cases. The paper also proves that approximate agreement is possible when the goals are few and the checks concentrate on the most dangerous cases.
 
 ### Note from a science check of chapter 5
 
 One line in `chapters/01000005-the-central-intelligence-system.md:81` presents the way the
 Mindframe combines preferences as free of friction ("laws… emerge"). It does not mention
-the limits that the papers above describe: Arrow's theorem and the hiding of true
-preferences. This is not a contradiction, because the following paragraphs (`:83`, `:87`)
+the limits that our papers describe: a single measure fails the group that differs from
+the rest (see Chakraborty and colleagues above), and people may hide what they prefer (see
+[political science](03-political-science.md)). This is not a contradiction, because the following paragraphs (`:83`, `:87`)
 show the cost to the minority correctly. We record it so that the line is read against the
-known limits of social choice, and not as the System combining preferences at no cost.
+known limits of combining preferences, and not as the System combining them at no cost.
 
 ## Related canon
 
