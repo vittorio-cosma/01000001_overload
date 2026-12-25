@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 28 general principles about human behaviour, each built on published
+It contains 61 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 28 principles
+## The 61 principles
 
 **Power**
 
@@ -97,6 +97,57 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 26. [Rejected people look for a group that will accept them](#26-rejected-people-look-for-a-group-that-will-accept-them)
 27. [Long isolation harms the mind and the body](#27-long-isolation-harms-the-mind-and-the-body)
 28. [A person can be lonely while surrounded by other people](#28-a-person-can-be-lonely-while-surrounded-by-other-people)
+
+**One system or many**
+
+29. [Barriers and distance keep governments apart, and a shared danger pushes them together](#29-barriers-and-distance-keep-governments-apart-and-a-shared-danger-pushes-them-together)
+30. [When a system becomes more useful with every new user, one system tends to win everything](#30-when-a-system-becomes-more-useful-with-every-new-user-one-system-tends-to-win-everything)
+31. [Many local authorities often manage local problems as well as one central authority](#31-many-local-authorities-often-manage-local-problems-as-well-as-one-central-authority)
+
+**Bodies that limit power**
+
+32. [A ruler keeps to a limit only while breaking it would cost something](#32-a-ruler-keeps-to-a-limit-only-while-breaking-it-would-cost-something)
+33. [Judges protect freedom when their posts are secure and the founding text is hard to change](#33-judges-protect-freedom-when-their-posts-are-secure-and-the-founding-text-is-hard-to-change)
+34. [In small groups, the members keep their leaders in check](#34-in-small-groups-the-members-keep-their-leaders-in-check)
+35. [Watchers do their work when they answer to the people they watch over](#35-watchers-do-their-work-when-they-answer-to-the-people-they-watch-over)
+36. [A supervising body loses trust when it seems to take a side, and when times are hard](#36-a-supervising-body-loses-trust-when-it-seems-to-take-a-side-and-when-times-are-hard)
+37. [A lottery can choose a small body that resembles the whole population](#37-a-lottery-can-choose-a-small-body-that-resembles-the-whole-population)
+38. [A ruler who cannot crush a moral authority tries to buy its support](#38-a-ruler-who-cannot-crush-a-moral-authority-tries-to-buy-its-support)
+
+**The press**
+
+39. [Officials serve people better where local news reports on them](#39-officials-serve-people-better-where-local-news-reports-on-them)
+40. [A published finding changes more votes when a local outlet carries it](#40-a-published-finding-changes-more-votes-when-a-local-outlet-carries-it)
+41. [When local news disappears, local government is watched less and politics turns national](#41-when-local-news-disappears-local-government-is-watched-less-and-politics-turns-national)
+42. [A ruler who wants silence must buy every outlet, so many independent outlets are hard to silence](#42-a-ruler-who-wants-silence-must-buy-every-outlet-so-many-independent-outlets-are-hard-to-silence)
+43. [When people can choose what to watch, many of them stop following the news](#43-when-people-can-choose-what-to-watch-many-of-them-stop-following-the-news)
+44. [Wrongdoing inside an organisation is often exposed by people with no duty to expose it](#44-wrongdoing-inside-an-organisation-is-often-exposed-by-people-with-no-duty-to-expose-it)
+
+**Direct democracy and informed majorities**
+
+45. [Where citizens can vote on laws directly, the law follows the majority more closely](#45-where-citizens-can-vote-on-laws-directly-the-law-follows-the-majority-more-closely)
+46. [Long discussion with balanced information changes opinions, and a corrected fact alone sometimes does not](#46-long-discussion-with-balanced-information-changes-opinions-and-a-corrected-fact-alone-sometimes-does-not)
+47. [A body that only publishes its findings changes behaviour when someone else can act on them](#47-a-body-that-only-publishes-its-findings-changes-behaviour-when-someone-else-can-act-on-them)
+48. [A crowd is most reliable when its members have separate sources of information](#48-a-crowd-is-most-reliable-when-its-members-have-separate-sources-of-information)
+49. [When people may pass their vote to someone they trust, votes gather in a few hands](#49-when-people-may-pass-their-vote-to-someone-they-trust-votes-gather-in-a-few-hands)
+50. [A government that sees fresh figures on public opinion can move its words towards the majority](#50-a-government-that-sees-fresh-figures-on-public-opinion-can-move-its-words-towards-the-majority)
+51. [Voters reward help after a disaster more than spending that would have prevented it](#51-voters-reward-help-after-a-disaster-more-than-spending-that-would-have-prevented-it)
+
+**Religion and belief**
+
+52. [Religion declines mostly because each generation passes on less of it](#52-religion-declines-mostly-because-each-generation-passes-on-less-of-it)
+53. [Religious people have more children, which slows or reverses the decline](#53-religious-people-have-more-children-which-slows-or-reverses-the-decline)
+54. [Groups that demand more of their members get more commitment from them](#54-groups-that-demand-more-of-their-members-get-more-commitment-from-them)
+55. [People who believe in a watchful, punishing god treat distant strangers a little more fairly](#55-people-who-believe-in-a-watchful-punishing-god-treat-distant-strangers-a-little-more-fairly)
+56. [A brief feeling of lost control does not, in careful experiments, make people believe more](#56-a-brief-feeling-of-lost-control-does-not-in-careful-experiments-make-people-believe-more)
+
+**Races between great powers**
+
+57. [Rivals who race to build a powerful technology are tempted to spend less on safety](#57-rivals-who-race-to-build-a-powerful-technology-are-tempted-to-spend-less-on-safety)
+58. [Describing a competition as a race can help to turn it into one](#58-describing-a-competition-as-a-race-can-help-to-turn-it-into-one)
+59. [A technology that spreads quickly makes a lead hard to keep](#59-a-technology-that-spreads-quickly-makes-a-lead-hard-to-keep)
+60. [States agree to limit a weapon when its military use can be told apart from its civilian use](#60-states-agree-to-limit-a-weapon-when-its-military-use-can-be-told-apart-from-its-civilian-use)
+61. [One central body carries more weight than many small ones, but it is slower to build and harder to change](#61-one-central-body-carries-more-weight-than-many-small-ones-but-it-is-slower-to-build-and-harder-to-change)
 
 ---
 
@@ -918,6 +969,957 @@ conclusions.
 
 ---
 
+## One system or many
+
+These three principles concern a question that the story must answer: whether a whole
+civilisation ends up under one system or under several. The research does not point
+clearly one way. It suggests that shared technical standards tend to become universal,
+while governments tend to stay separate unless something pushes them together.
+
+### 29. Barriers and distance keep governments apart, and a shared danger pushes them together
+
+Large states form most easily where the land is open and one region is much richer than
+its neighbours. Mountains, seas and long distances help small states to survive, because
+a distant ruler finds it costly to send an army across them. A severe danger that comes
+from one direction pushes people to unite against it. Weaker dangers that come from
+several directions favour several states, each of which guards its own border.
+
+**In the story:** The canon describes one Mindframe for everyone, on Earth and away from
+it. These studies show what would make that easier to believe: a time when everyone faced
+the same danger, or one centre that was far richer than every other place. Imagine a
+settlement so far from Earth that a message takes hours to arrive. The reader may wonder
+why its people accept decisions made so far away, and the story should give them a reason.
+
+**Hard to believe:** A reader would doubt a single government that formed peacefully
+across many distant and equally wealthy settlements, when nothing threatened them all
+and nothing made any one of them depend on the others.
+
+**When it may not happen:** These studies are about armies that walked and rode. Faster
+communication and transport weaken the effect of distance, and principle 30 describes a
+separate force that can unite people without any conquest.
+
+**Research:** Both sources explain the past and neither tests a prediction about the
+future. The first is a computer simulation and the second is a model supported by a
+historical link, which its authors do not present as proof of a cause.
+
+- [The Fractured-Land Hypothesis](https://doi.org/10.1093/qje/qjad003) (Fernández-Villaverde, Koyama, Lin and Sng, *The Quarterly Journal of Economics*, 2023). The authors simulated wars between small states on a map of the world divided into 65,641 hexagonal cells, each with a radius of 28 kilometres. Rough terrain and harsh climate helped defenders, richer cells attracted more fighting, and states with more productive land won more wars. China became one state quickly in every run and Europe stayed divided. Europe stayed divided either because of its mountain barriers or because it had no single dominant fertile region. In a further test that began from the map of the year 250, the Roman Empire was not restored after it fell, while China always reunited. The authors say that the simulation has no alliances and no change in military technology, and that it fails to produce the Mongol Empire.
+- [Unified China and Divided Europe](https://doi.org/10.1111/iere.12270) (Ko, Koyama and Sng, *International Economic Review*, 2018). In the authors' model a state's military strength falls with distance from its capital. One severe threat from one direction favours a single large state. An empire that is threatened from two sides must protect two distant frontiers and may need to spend heavily, so several states cope better. In Chinese records that cover 2,060 years, each additional nomadic attack per decade went with a long-run probability of unification that was 6.3 to 8.3 percentage points higher. In 1750 the central government collected about 12 grams of silver per person in China and about 58 grams on average in Europe. The authors also find that population rose and fell more sharply under the single empire. They describe the Chinese result as a correlation, and their European evidence is descriptive.
+
+### 30. When a system becomes more useful with every new user, one system tends to win everything
+
+Some things are worth more to each user when more people use them. A telephone network
+and a common language are examples. When two such systems compete, an early lead tends to
+grow, because new users join the larger one. The winner is not always the better system,
+and small accidents early on can decide which one wins. Once most people have joined,
+changing to another system is very hard.
+
+**In the story:** The link to the Mindframe is the kind of system that becomes more useful
+as more people join it. This principle makes one shared link for everyone easy to believe.
+It supports a shared standard, which is different from a shared government. Imagine two
+communities that use the same link and still disagree about the law.
+
+**Hard to believe:** A reader would doubt a world in which several incompatible links
+competed on equal terms for centuries, although every user would gain by joining the
+largest one.
+
+**When it may not happen:** Several systems survive when groups of users want different
+things and each system serves a different group. They also survive when a cheap adapter
+lets the users of one system reach the users of another. In the model described under
+"Research", the market can stay shared when the gain from extra users stops growing.
+
+**Research:** The source below is a review of economic theory illustrated with cases from
+industry, and it contains no systematic test on data. The model mentioned above is by
+Arthur and is kept under principle 3. In that model, two technologies compete for two
+kinds of adopters. If each technology keeps improving as more people adopt it, one takes
+the whole market, and chance events early on decide which. If the gains level off, the
+market may stay shared. Its author says that nobody yet knows how far the real economy is
+locked in to inferior technologies.
+
+- [Systems Competition and Network Effects](https://doi.org/10.1257/jep.8.2.93) (Katz and Shapiro, *Journal of Economic Perspectives*, 1994). This review of economic theory explains that markets for such systems tend to tip towards one winner once it gains an early lead, as happened with video cassette formats. Several systems survive when users want different things and the systems differ in what they offer. Settling on one system is costly if it later proves inferior, because switching is very hard. Adapters and shared standards let rival suppliers exist side by side, and a firm that expects to win usually opposes compatibility. The authors say that they did not survey the studies that test these ideas on data.
+
+### 31. Many local authorities often manage local problems as well as one central authority
+
+People often assume that one central authority is more efficient than many small ones.
+Field studies of police forces, irrigation systems and forests do not support that
+assumption. Communities that manage their own shared resources often do as well as a
+central government, and sometimes better, because they know local conditions and can
+watch one another.
+
+**In the story:** Imagine a settlement that sets its own rules for water and air, while
+it shares the link to the Mindframe with everyone else. This principle suggests that such
+an arrangement could work well. It does not say who should decide questions that affect
+everyone.
+
+**Hard to believe:** A reader would doubt a single distant authority that manages every
+local detail of every settlement better than the people who live there, with no local
+knowledge and no local decisions.
+
+**When it may not happen:** Local self-government also fails often, and no single rule
+works everywhere. Almost all the evidence concerns local and regional resources. It says
+little about problems that span a whole civilisation.
+
+**Research:** The source is a Nobel lecture that summarises fifty years of field and
+laboratory studies, most of them by the author's own research group. The figures that it
+gives for irrigation systems do not add up in the text, so they are not repeated here.
+
+- [Beyond Markets and States: Polycentric Governance of Complex Economic Systems](https://doi.org/10.1257/aer.100.3.641) (Ostrom, *American Economic Review*, 2010). Ostrom reports that across 80 American metropolitan areas, those with many police departments were not less efficient than those with few. In Nepal, irrigation systems managed by farmers performed better than systems managed by the government. In a comparison of 76 forests protected by governments with 87 other forests, protection made no statistical difference to the density of the forest. A separate study of 178 groups of forest users found that forests were in better condition where the users themselves regularly checked that the rules were kept. She states that self-organisation often fails as well.
+
+---
+
+## Bodies that limit power
+
+These principles concern a small body that supervises a government and commands no force
+of its own. Courts, auditors, councils of elders and religious authorities are examples.
+The research describes when such a body is heeded, when it is trusted, and how it loses
+its standing.
+
+### 32. A ruler keeps to a limit only while breaking it would cost something
+
+A body with no army cannot force a ruler to obey a rule. Rulers keep to limits when
+breaking them would cost them money, public support or their office. The limit therefore
+depends on other people: on lenders who would stop lending, on a parliament that could
+remove the ruler, or on a public that would disapprove.
+
+**In the story:** A body that supervises the Mindframe, such as the Council of Elders,
+commands no force. Its strength lies in what the public does after it speaks. Imagine that
+the Council shows people something they did not know about how a law works. If people
+change their minds, the law changes, because the Mindframe follows the majority. If people
+shrug, nothing happens.
+
+**Hard to believe:** A reader would doubt a supervising body that is obeyed for centuries
+although nobody would lose anything by ignoring it.
+
+**When it may not happen:** The public does not always punish a broken rule. In the
+experiment below, people who sympathised with the cause were much more forgiving, and in
+one case they rewarded the government for breaking the law.
+
+**Research:** The first source is a single historical case with no comparison case. The
+second is an experiment in two rich democracies, in which people read invented stories
+about a government and a protest. It measures public approval, and it does not study a
+supervising body directly.
+
+- [Constitutions and Commitment: The Evolution of Institutions Governing Public Choice in Seventeenth-Century England](https://doi.org/10.1017/S0022050700009451) (North and Weingast, *The Journal of Economic History*, 1989). Before 1688 the English Crown took forced loans and repaid them late, seized £130,000 of merchants' bullion in 1640, and dismissed judges who ruled against it. After 1688 Parliament had to agree to taxes and audited spending, and judges could no longer be dismissed at the Crown's pleasure. The authors argue that the new limits held because Parliament could credibly threaten to remove the king and agreed in return to provide enough tax revenue, and because several bodies could each block a decision. Lenders then trusted the state. Government debt rose from about £1 million in 1688 to nearly £17 million by 1697, and the interest rate that the government paid fell from 14 per cent in the early 1690s to 3 per cent in the 1730s.
+- [Preferences or principles? The "noncompliance penalty" and the limits of public support for the rule of law](https://doi.org/10.1017/S1475676526101534) (Chewning, Driscoll, Martín Gandur, Krehbiel and Nelson, *European Journal of Political Research*, 2026). In survey experiments with 3,198 Germans and 1,000 Americans, people read about a government that either enforced or ignored a legal limit on the size of a protest. When the government ignored the law, a combined score of approval and legitimacy fell by about one standard deviation. The penalty shrank as people agreed more with the protesters. In the pooled results, people who fully sympathised rewarded the government for breaking the law, and a stated commitment to the rule of law made that reward larger. The result differed between protests, and the authors call this part of the analysis exploratory.
+
+### 33. Judges protect freedom when their posts are secure and the founding text is hard to change
+
+Two separate arrangements help courts to limit a government. The first is secure posts:
+judges who cannot be dismissed can rule against the government. The second is a founding
+text that is hard to amend, together with courts that may strike down laws that break it.
+A country can have one arrangement without the other.
+
+**In the story:** How the members of the Council of Elders are chosen, and how long they
+serve, is not yet decided. This principle says that the answer matters. Imagine a member
+who could be removed whenever the majority disliked a finding. That member would have a
+reason to stay silent.
+
+**Hard to believe:** A reader would doubt a supervising body whose members can be
+dismissed at will and who still regularly tell the public what it does not want to hear.
+
+**When it may not happen:** Rules on paper are not always applied. A government can leave
+the text unchanged and still ignore it.
+
+**Research:** The source compares the written constitutions of many countries at one point
+in time. It measures the rules as written and not as applied. We read the authors' final
+manuscript, and the published summary confirms the general conclusions given here.
+
+- [Judicial Checks and Balances](https://doi.org/10.1086/381480) (La Porta, López-de-Silanes, Pop-Eleches and Shleifer, *Journal of Political Economy*, 2004). The authors scored the constitutions of 71 countries for judicial independence, which they measured mainly by how long senior judges hold office, and for constitutional review, which they measured by how hard the constitution is to amend and whether courts may strike down laws. Countries with more of either had more freedom. Judicial independence went most strongly with economic freedom, and constitutional review went most strongly with political freedom. The two scores were only weakly related to each other.
+
+### 34. In small groups, the members keep their leaders in check
+
+In many small societies that govern themselves, ordinary members act together to stop any
+one person from dominating the rest. They criticise and ridicule a leader who gives
+orders, refuse to obey, leave, or remove the leader. In a few recorded cases they killed
+him. The leader is tolerated as long as he behaves as a first among equals.
+
+**In the story:** Imagine a small community, perhaps a few hundred people in a shared
+virtual world, whose founder begins to give orders. This principle suggests that the
+members would mock the founder, ignore the orders or leave. It works where everyone knows
+everyone, and a society of billions cannot rely on it.
+
+**Hard to believe:** A reader would doubt a small community of equals in which one member
+takes control and nobody mocks, resists or leaves.
+
+**When it may not happen:** The author suggests that control fails when a group grows
+large and divides into factions, and that a leader with great charisma or religious
+standing may escape it. He offers these as possibilities and did not test them.
+
+**Research:** The source is an informal survey of written descriptions of small societies,
+and it is not a statistical test. Societies in which conflict was visible are more likely
+to have been recorded. Other scholars, whose comments are printed with the article,
+questioned the choice of societies.
+
+- [Egalitarian Behavior and Reverse Dominance Hierarchy](https://doi.org/10.1086/204166) (Boehm, *Current Anthropology*, 1993). Boehm found clear evidence in 48 small societies that ordinary members deliberately limited their leaders. In 38 of them, members ended their relationship with an overbearing person or removed that person from leadership, and in 11 a leader was executed or assassinated. Of 47 recorded causes, 27 were a leader who was too domineering or too aggressive. In some of these societies the elders were the ones who voiced public opinion. In his reply to the commentators, Boehm accepted that such behaviour is widespread and may not be universal.
+
+### 35. Watchers do their work when they answer to the people they watch over
+
+Communities that share a resource need somebody to check that the rules are kept. The
+arrangement lasts when the people who check are members of the community or answer to it.
+Where the watchers answer to nobody, or to an outside power, the arrangement tends to
+fail.
+
+**In the story:** This principle asks to whom a supervising body answers. Imagine that the
+public can see how the Council of Elders reached a finding and can question it. The
+research suggests that people would accept such a Council more readily than one that
+works behind closed doors.
+
+**Hard to believe:** A reader would doubt a supervising body that answers to nobody, is
+never questioned, and still keeps the trust of everyone for centuries.
+
+**When it may not happen:** The evidence comes from small communities that share fields,
+forests and fisheries. A large society may behave differently.
+
+**Research:** The source reviews published case studies. Much information was missing
+from those studies, and the reviewers relied on what the original authors reported.
+
+- [A Review of Design Principles for Community-based Natural Resource Management](https://doi.org/10.5751/ES-03704-150438) (Cox, Arnold and Villamayor Tomás, *Ecology and Society*, 2010). The authors reviewed 91 studies that tested eight rules proposed by Elinor Ostrom for lasting self-government of shared resources, and they also built a separate set of 77 cases. Each rule was supported much more often than it was contradicted. The rule that separated success from failure most sharply was that monitors must answer to the users or be users themselves. Among successful cases, 27 had such monitors and 2 did not. Among failed cases, 1 had them and 8 did not.
+
+### 36. A supervising body loses trust when it seems to take a side, and when times are hard
+
+People trust a court or an expert body when they believe that it stands above the
+quarrels of the day. That trust falls when the members appear to vote as the political
+camps outside would vote. It also falls in hard times, when people lose trust in
+institutions in general and blame the bodies that they connect with the trouble.
+
+**In the story:** Imagine that the members of the Council of Elders split into the same
+two groups on every question. The public might start to treat the Council as one more
+party in the argument, and might listen less to what it reveals.
+
+**Hard to believe:** A reader would doubt a supervising body that divides along the same
+lines as the public on every question and is still trusted equally by everyone.
+
+**When it may not happen:** In the first study below, people who knew more about the
+court kept more respect for it among two of the three groups of voters. Knowledge can
+therefore protect a body's standing with part of the public.
+
+**Research:** The first source followed the same people before and after one famous court
+ruling in one country, and it cannot prove a cause. For the second source we read a
+working paper and the published summary, so we give its general conclusion without
+figures.
+
+- [Has the Supreme Court become just another political branch? Public perceptions of court approval and legitimacy in a post-Dobbs world](https://doi.org/10.1126/sciadv.adk9590) (Levendusky, Patterson, Margolis, Pasek, Winneg and Jamieson, *Science Advances*, 2024). The authors followed a panel of people in three American states through a ruling of the United States Supreme Court on abortion. Trust in the court fell by nearly half a standard deviation after the ruling, and the fall was concentrated among Democrats. People who lost trust were more likely to support reforms that would weaken the court's independence, such as term limits. Knowledge about the court no longer protected its standing among Democrats, although it still did among Republicans and Independents.
+- [Explaining European Union Citizens' Trust in the European Central Bank in Normal and Crisis Times](https://doi.org/10.1111/sjoe.12020) (Ehrmann, Soudan and Stracca, *The Scandinavian Journal of Economics*, 2013). The authors used surveys of citizens in the countries that use the euro. They conclude that the fall in trust in the central bank during the financial crisis is fairly well explained by three things: the worsening economy, a general fall in trust in European institutions, and the troubles of the commercial banks, with which the public associated the central bank. The authors worked for the bank that they studied.
+
+### 37. A lottery can choose a small body that resembles the whole population
+
+Some countries ask a group of ordinary citizens, chosen by lottery, to study a question
+and advise the government. The organisers want the group to resemble the population in
+age, sex, education and similar features. A lottery can meet that aim while giving every
+volunteer a fair chance, and the draw can be made in public.
+
+**In the story:** How the members of the Council of Elders are chosen is not yet decided,
+and this principle does not decide it. It records only that a lottery is a real method
+that can be made fair and open to checking.
+
+**Hard to believe:** A reader would doubt a body that is described as chosen by lot when
+the same few families are drawn every time and nobody asks why.
+
+**When it may not happen:** A fair draw does not make a wise body. The source says nothing
+about whether people chosen by lot judge well or stay independent.
+
+**Research:** The mathematics in the source is proved and was tested on real selections.
+One of the authors helped to found an organisation that runs such selections.
+
+- [Fair algorithms for selecting citizens' assemblies](https://doi.org/10.1038/s41586-021-03788-6) (Flanigan, Gölz, Gupta, Hennig and Procaccia, *Nature*, 2021). The authors examined ten real citizens' assemblies. The selection method then in common use gave some volunteers a very small chance of being chosen, which was at most 0.32 per cent in eight of the ten cases. Their new method raised the lowest chance to between 2.4 and 32.5 per cent. The method had been used to select more than 40 assemblies. The final draw was shown as a live public lottery for one assembly in Michigan, and the authors say that more work is needed to show that this public form is fair in general.
+
+### 38. A ruler who cannot crush a moral authority tries to buy its support
+
+Religious and moral authorities can give a ruler legitimacy, and they can also lead
+people against him. A ruler whose army is strong enough can ignore them. A ruler whose
+army could not defeat a revolt that they led has a reason to pay for their support, and
+he then avoids the reforms that they dislike.
+
+**In the story:** Imagine a respected moral figure whom a powerful interest courts with
+honours and favours. The reader may then wonder whether that figure's later silence is
+agreement or payment.
+
+**Hard to believe:** A reader would doubt a moral authority that could bring the whole
+public onto the streets and that nobody powerful ever tries to win over.
+
+**When it may not happen:** The model concerns autocratic rulers who depend on an army.
+A society without an army, or one in which force is not in a ruler's hands, may not
+follow it.
+
+**Research:** The core of the source is a mathematical model. Its evidence is a set of
+case histories that the authors chose, with no statistical test. We read the version
+revised for the journal and the published summary, which states the same main conclusion.
+
+- [The Quran and the Sword](https://doi.org/10.1093/jeea/jvad015) (Auriol, Platteau and Verdier, *Journal of the European Economic Association*, 2023). The model has three players: an autocratic ruler, an army, and religious clerics who can grant legitimacy or lead a revolt. The ruler must always pay for the army's loyalty. He pays for the clerics' support only when the army is too weak to defeat a revolt that they back, and he then slows the reforms that they dislike. The authors conclude that paying both the army and the clerics is the most common arrangement. Near the turning point of the model, a small change in the army's strength or in the clerics' influence can bring a sharp change of policy.
+
+---
+
+## The press
+
+These six principles concern news organisations as a limit on power. Most of the
+evidence comes from newspapers, radio and television in the twentieth and early
+twenty-first centuries. A reader should ask of each principle whether it still holds
+when everyone is connected all the time.
+
+### 39. Officials serve people better where local news reports on them
+
+An official who knows that local reporters cover the office works harder for the people
+it serves. Where no news organisation has a reason to cover a particular office, the
+people it serves know less about its holder, and the holder does less for them. Money
+that is meant for the public also arrives more reliably when the public is told how
+much to expect.
+
+**In the story:** Everyone in this world is linked to the Mindframe, but a link is not a
+reporter. Imagine a small settlement whose affairs nobody is paid to follow. Its officials
+could be careless for years, even if the facts about them were open to anyone who looked.
+
+**Hard to believe:** A reader would doubt officials who serve a district faithfully for
+decades when nobody ever reports on what they do.
+
+**When it may not happen:** These studies compare places with more and less news
+coverage. None of them changed the coverage in an experiment, so something else that
+goes with coverage could explain part of the effect.
+
+**Research:** The three studies agree in direction and use different countries and
+methods. The Indian study has only sixteen states, and we read it in the copy that its
+authors placed in a university archive. For the American study we read the working paper
+in full and the summary of the published article, so only its general findings are
+repeated here. The Ugandan study also reported gains in enrolment and learning. A later
+replication confirmed that less money was kept back, found that the gain in enrolment
+depends on how the data are handled, and did not support the gain in learning.
+
+- [The Political Economy of Government Responsiveness: Theory and Evidence from India](https://doi.org/10.1162/003355302320935061) (Besley and Burgess, *The Quarterly Journal of Economics*, 2002). The authors studied sixteen Indian states from 1958 to 1992. State governments distributed more public food and spent more on disaster relief where more newspapers were read. Newspapers also strengthened the response to a crisis: when food production fell, states with higher circulation increased food distribution by more. Newspapers in regional languages had this effect, and newspapers in English and Hindi did not. The authors say that some other feature of a state could raise both circulation and responsiveness.
+- [Press Coverage and Political Accountability](https://doi.org/10.1086/652903) (Snyder and Strömberg, *Journal of Political Economy*, 2010). The authors measured how well the area served by each American newspaper matched a congressional district. Where the match was poor, the newspapers wrote less about the local member of Congress, and voters were less able to name or rate that member. Members from poorly covered districts appeared less often as witnesses at hearings and voted with their party more often, and their districts received less federal spending.
+- [Fighting Corruption to Improve Schooling: Evidence from a Newspaper Campaign in Uganda](https://doi.org/10.1162/1542476054472883) (Reinikka and Svensson, *Journal of the European Economic Association*, 2005). In 1995 the average Ugandan school received 24 per cent of a grant that the central government had sent, because local officials kept the rest. The government then began to publish the monthly transfers in newspapers. By 2001 the average school received more than 80 per cent. Schools nearer to a place where newspapers were sold gained the most.
+
+### 40. A published finding changes more votes when a local outlet carries it
+
+A report that proves wrongdoing changes little while it sits in an archive. It changes
+more votes when a news outlet that local people follow tells them about it. The same
+outlet also helps honest officials, because it tells voters that the report found nothing
+against them.
+
+**In the story:** A supervising body in this world works by showing people what they did
+not know. This principle says that publishing alone may achieve little. Imagine a finding
+that is open to all and that almost nobody reads, because no voice that people follow has
+repeated it.
+
+**Hard to believe:** A reader would doubt a public that changes its mind about a leader
+on the day a long official report is filed, when no one has told them what it says.
+
+**When it may not happen:** Principle 47 lists other routes by which a published finding
+can work without reaching voters, such as courts that act on it.
+
+**Research:** The audits were assigned by lottery, which is strong evidence. The presence
+of a local radio station was not assigned by lottery, and several of the key estimates
+are only weakly significant.
+
+- [Exposing Corrupt Politicians: The Effects of Brazil's Publicly Released Audits on Electoral Outcomes](https://doi.org/10.1162/qjec.2008.123.2.703) (Ferraz and Finan, *The Quarterly Journal of Economics*, 2008). Brazil chose municipalities by lottery, audited their use of federal money and published the results. The authors studied 373 municipalities. On average, an audit released before the 2004 election did not change a mayor's chance of being elected again. Where the audit reported two violations, that chance fell by 7 percentage points. Local radio made the difference larger: where the audit reported three violations, the chance fell by 16.1 points in places with a local radio station and by 3.7 points in places without one. Mayors whose audits found no violations were more likely to be elected again in places with local radio.
+
+### 41. When local news disappears, local government is watched less and politics turns national
+
+When a local newspaper closes, local government can become more costly to run, and people
+may vote more by party. The authors of one study suggest that readers turn to national
+news instead. A local outlet can also keep its name and most of its audience while a new
+owner gives more of its time to national politics and less to local politics.
+
+**In the story:** Imagine a neighbourhood whose people follow only the great arguments of
+the whole civilisation. They know every side of those arguments, and none of them knows
+who decides how their own water is shared.
+
+**Hard to believe:** A reader would doubt a town that loses its only source of local
+news and whose local government stays exactly as careful as before.
+
+**When it may not happen:** The effects that these studies measured are small. The study
+of voting covers one election year. Nobody has shown what happens when a different kind
+of local source replaces a newspaper.
+
+**Research:** The three studies compare similar places with and without a closure or a
+change of owner. None is an experiment. All three concern the United States between 1996
+and 2017. For the first study we read the working paper in full, and the figures for
+interest and cost repeated here are those in the summary of the published article.
+
+- [Financing dies in darkness? The impact of newspaper closures on public finance](https://doi.org/10.1016/j.jfineco.2019.06.003) (Gao, Lee and Murphy, *Journal of Financial Economics*, 2020). The authors studied American daily newspapers that closed or stopped daily publication between 1996 and 2015. After a closure, lenders charged the local government between 5 and 11 hundredths of a percentage point more in interest. The authors put the added cost at about 650,000 dollars over the life of each bond issue, using the higher of their estimates. Government wages and deficits also rose.
+- [Newspaper Closures Polarize Voting Behavior](https://doi.org/10.1093/joc/jqy051) (Darr, Hitt and Dunaway, *Journal of Communication*, 2018). The authors compared American counties that lost a newspaper between 2009 and 2012 with similar counties that did not. In the 2012 election, the gap between the vote for president and the vote for senator was 1.9 percentage points smaller in the counties that had lost a newspaper, which suggests that more people voted for one party throughout. Counties that lost a newspaper only after the election showed no such effect. The authors call the effect small and their explanation suggestive.
+- [Local News and National Politics](https://doi.org/10.1017/S0003055418000965) (Martin and McCrain, *American Political Science Review*, 2019). In 2017 the Sinclair group bought local television stations, ten of which broadcast local news. The authors compared those ten with rival stations in the same markets. The bought stations gave about 3 percentage points more of their airtime to national politics, which is an increase of about a quarter. They gave about 1.5 points less to local politics, from an average of 12.6. Their coverage also moved to the political right. The audience fell by an amount too small to be sure of. The authors think that savings in cost are the most likely reason, and they note that the change also fits the owner's politics.
+
+### 42. A ruler who wants silence must buy every outlet, so many independent outlets are hard to silence
+
+In one model, one outlet that refuses the bribe is enough to break a story. A ruler in
+that model must therefore pay each outlet as if it alone could reveal everything, and the
+price of silence rises with the number of independent outlets and with the income that
+they earn elsewhere. Where news comes through one channel, or through channels that depend
+on the ruler, silence is cheap.
+
+**In the story:** This principle matters for any body that supervises the system. Imagine
+that everyone learns of public affairs through one channel. Whoever controls that
+channel then decides what the majority knows, and the majority cannot dislike what it
+has never seen.
+
+**Hard to believe:** A reader would doubt a ruler who keeps a great scandal hidden for
+years in a society with hundreds of independent news outlets that compete for readers.
+
+**When it may not happen:** The first source says that other theories predict the
+opposite: more outlets can mean more bias, because each one tells its own audience what
+that audience wants to hear.
+
+**Research:** The first source is a mathematical model that its authors call extremely
+stylised, with a rough comparison of countries that shows no cause. The second is one
+case from one country, built on court records and videotapes.
+
+- [Handcuffs for the Grabbing Hand? Media Capture and Government Accountability](https://doi.org/10.1257/aer.96.3.720) (Besley and Prat, *American Economic Review*, 2006). In the authors' model a government can pay news outlets to stay silent. Each outlet must be paid as if it alone would publish, so silence costs more when there are more independent outlets and when they earn more from their audience. Silence keeps bad politicians in office for longer. In a comparison of 88 countries, leaders had been in office for 12.44 years on average where the state held a large share of the newspaper market and for 5.23 years where it did not. The authors say that this comparison is crude and does not show a cause.
+- [How to Subvert Democracy: Montesinos in Peru](https://doi.org/10.1257/0895330042632690) (McMillan and Zoido, *Journal of Economic Perspectives*, 2004). The head of Peru's secret police kept receipts and videotapes of the bribes that he paid between 1998 and 2000. He paid politicians mostly between 5,000 and 20,000 dollars a month. He paid the largest television channel 1.5 million dollars a month. The television channels together received more than 3 million dollars a month, which was about five and a half times the sum that he paid to members of Congress and judges together. The government fell after opposition members of Congress obtained one of the tapes and the one small cable channel that he had not bribed broadcast it. The authors conclude that he judged television to be the check on his power most worth buying.
+
+### 43. When people can choose what to watch, many of them stop following the news
+
+Where there are few channels, people who do not care about politics are likely to see some
+news. Where there is much more choice, many of those people can choose entertainment
+instead. The gap in political knowledge between them and the people who like news is then
+large. Some people also avoid the news on purpose, and they do so more where they trust
+the news less.
+
+**In the story:** The majority in this world can know only what it pays attention to.
+Imagine that half the population never follows public affairs at all. The system would
+still count their wishes, and those wishes would rest on very little knowledge.
+
+**Hard to believe:** A reader would doubt a society with endless entertainment in which
+every person still follows public affairs closely and by choice.
+
+**When it may not happen:** The first study's result for the internet was not repeated
+for knowledge in the other surveys that its author checked. The second study is one
+survey at one moment and shows no cause.
+
+**Research:** Both sources are surveys in which people describe their own habits. The
+second covers only people who use the internet and who look at news at least once a month.
+We read it in the version accepted for publication, which its authors placed in a
+university archive, and not in the printed article. The study cannot separate the effect
+of press freedom from that of political freedom.
+
+- [News vs. Entertainment: How Increasing Media Choice Widens Gaps in Political Knowledge and Turnout](https://doi.org/10.1111/j.1540-5907.2005.00143.x) (Prior, *American Journal of Political Science*, 2005). The author surveyed 2,358 residents of the United States and interviewed 1,650 of them a second time. Among people who had both cable television and the internet, the gap in political knowledge between those who most preferred entertainment and those who least preferred it was about 27 per cent. That was three times the gap between the most and the least educated people. In the author's model, people who liked news were more likely to vote if they had access to these media, and people who were indifferent to news were less likely to vote. About half of those surveyed were indifferent to news.
+- [All the News That's Fit to Ignore: How the Information Environment Does and Does Not Shape News Avoidance](https://doi.org/10.1093/poq/nfaa016) (Toff and Kalogeropoulos, *Public Opinion Quarterly*, 2020). The authors analysed a 2017 survey of 67,245 internet users in 35 countries, which asked people whether they actively avoided the news. Low trust in the news and a preference for lighter news were the strongest personal predictors of avoiding it. People avoided the news less in countries with more press freedom and more political stability. The authors say that their countries do not include the most repressive governments, so the finding may not extend to them.
+
+### 44. Wrongdoing inside an organisation is often exposed by people with no duty to expose it
+
+Many frauds are revealed by employees, journalists and outside analysts, and fewer by the
+officials whose job is to find them. Employees who speak out usually suffer for it. In
+healthcare, where the law can reward them with money, a larger share of frauds was exposed
+by employees.
+
+**In the story:** A supervising body learns of hidden bias only if someone tells it, or
+if it can look for itself. Imagine an ordinary worker who sees that a count is wrong.
+Whether that worker speaks depends on what happened to the last person who did.
+
+**Hard to believe:** A reader would doubt an organisation in which every wrongdoing is
+found by the official inspectors and no insider ever needs to speak.
+
+**When it may not happen:** The study covers only frauds that were eventually caught, in
+large American companies. It cannot say who would have exposed the frauds that stayed
+hidden.
+
+**Research:** The source is a description of cases that the authors classified by hand.
+The comparison between healthcare and other industries is a single comparison, and the
+figure on what happened to employees rests on fewer than twenty named people.
+
+- [Who Blows the Whistle on Corporate Fraud?](https://doi.org/10.1111/j.1540-6261.2010.01614.x) (Dyck, Morse and Zingales, *The Journal of Finance*, 2010). The authors studied 216 alleged frauds at large American companies between 1996 and 2004. People outside the company's own system of checks revealed 152 of them. Among these, employees revealed 17.1 per cent, investors who had bet against the company 14.5 per cent, analysts 13.8 per cent, industry regulators 13.2 per cent, the media 13.2 per cent, auditors 10.5 per cent and the national securities regulator 6.6 per cent. Of the employees who were named, 82 per cent said that they had been dismissed, had left under pressure or had been given very different duties. In healthcare, where an employee who reports fraud against the government receives a share of the money recovered, employees revealed 41 per cent of cases, against 14 per cent in other industries.
+
+---
+
+## Direct democracy and informed majorities
+
+These seven principles concern a system in which the law follows what most people want.
+They ask three questions. Does the law really follow the majority when people vote on it
+directly? Does the majority change its mind when it learns something new? And can a body
+that only publishes what it finds change anything? No study exists of a society in which
+the law follows a continuous measure of opinion, so every answer here is taken from
+smaller and slower systems.
+
+### 45. Where citizens can vote on laws directly, the law follows the majority more closely
+
+Where it is easy for citizens to call a vote on a law, the laws match what most citizens
+want more often. The difference appears mainly where politicians and citizens disagree.
+Politicians seem to give way in advance, because they know that a vote could overturn
+them. Principle 5 describes the cost: a majority that decides directly can treat an
+unpopular minority worse than elected representatives do, as one study of Swiss votes on
+citizenship found.
+
+**In the story:** The Mindframe takes this to its limit, because it has no will of its
+own and mirrors the majority. This principle supports the idea that such a system keeps
+the law close to what most people want. It says nothing about whether what they want is
+well informed.
+
+**Hard to believe:** A reader would doubt a system of constant direct voting in which
+the law regularly goes against what most people want.
+
+**When it may not happen:** The evidence comes from one country at one time. The study
+compares regions and did not change their rules, so it cannot fully separate the effect
+of the rules from the character of the regions.
+
+**Research:** The source is a single comparison of 26 Swiss cantons. The authors'
+explanation, that politicians give way in advance, is an interpretation and was not
+tested directly.
+
+- [The Democratic Effect of Direct Democracy](https://doi.org/10.1017/S0003055416000307) (Leemann and Wasserfallen, *American Political Science Review*, 2016). The authors compared 26 Swiss cantons on 10 disputed policies, using a survey of 1,507 voters and a survey of 431 politicians. They asked whether each canton's policy matched what most of its voters wanted. Where politicians and voters disagreed, cantons in which popular votes were easy to call were much more likely to have the policy that the majority wanted: the predicted chance was 40.7 percentage points higher when the gap between politicians and voters was moderate. Where politicians and voters agreed, the rules made no clear difference. How often votes had actually been held in the previous three years had no detectable effect.
+
+### 46. Long discussion with balanced information changes opinions, and a corrected fact alone sometimes does not
+
+People who spend days discussing a question with others, with balanced material and with
+experts to question, can change their opinions a great deal. People who are told that a
+fact is wrong often become somewhat more accurate, although the gain may fade. They
+sometimes keep the opinion that the false fact had supported.
+
+**In the story:** A supervising body in this world shows the majority what it did not
+know, and the law changes only if opinion changes. This principle is a warning for that
+design. Imagine that the body proves a figure wrong, that everyone accepts the new
+figure, and that almost nobody changes what they want.
+
+**Hard to believe:** A reader would doubt a whole population that reverses a strongly
+held opinion on the day it is shown one corrected fact.
+
+**When it may not happen:** Corrections almost never make a false belief stronger. The
+review says that findings vary on whether opinions follow the facts. The discussion
+study measured opinions at the end of the meeting, and it reports that some of the
+changes faded and others lasted more than a year.
+
+**Research:** The first source is one large event with a comparison group. Its authors
+call it a proof of concept, and they cannot separate the effect of information from the
+effect of discussion and of meeting opponents in person. The second is a specialist's
+review, partly of his own work, and most of its studies are American.
+
+- [Is Deliberation an Antidote to Extreme Partisan Polarization? Reflections on "America in One Room"](https://doi.org/10.1017/S0003055421000642) (Fishkin, Siu, Diamond and Bradburn, *American Political Science Review*, 2021). The authors brought 526 registered American voters, chosen to represent the country, to a three-day meeting in 2019. The voters read balanced material, talked in small groups led by moderators and questioned experts. A comparison group of 844 answered the same questions without meeting. On 26 proposals where the two parties were far apart, their supporters moved closer together on 22. For example, the share of Republicans who supported sending undocumented immigrants back by force fell from 79 to 40 per cent, and the share of Democrats who supported a minimum wage of 15 dollars fell from 82 to 59 per cent.
+- [Why the backfire effect does not explain the durability of political misperceptions](https://doi.org/10.1073/pnas.1912440117) (Nyhan, *Proceedings of the National Academy of Sciences*, 2021). This review covers studies of what happens when people are shown that a political belief is false. An early finding, that corrections make false beliefs stronger, was not confirmed, and later research suggests that this is extremely rare. Corrections do make beliefs more accurate, but the gain is often modest and often fades. Opinions sometimes stay the same even when the facts behind them have been corrected. Few people see a correction: in the weeks before the 2016 American election, only 3 per cent of the people who read an article from an untrustworthy website that had been checked also read the check.
+
+### 47. A body that only publishes its findings changes behaviour when someone else can act on them
+
+A body with no power to command can still reduce wrongdoing by publishing what it finds.
+In Brazil, most of the effect seems to have come from the legal and reputational costs
+that mayors feared, and less from elections. Legislators who were reminded that they could
+be checked were also more careful. Information that was handed privately to individual
+voters did not, on average, change how they voted.
+
+**In the story:** This is the nearest evidence to a supervising body that exposes bias and
+gives no orders. It suggests two things that might make such a body believable. Officials
+know in advance that it is watching, and some other part of the system is able to act on
+what it publishes. A writer might also let everyone see its findings at the same time,
+although no study here tests that.
+
+**Hard to believe:** A reader would doubt a body whose findings are sent quietly to each
+person in private and which nonetheless overturns an election.
+
+**When it may not happen:** The audit study measured the corruption that later auditors
+detected, so officials may have learned to hide it better. The voter study tested single
+private messages. Its authors cannot rule out an effect from disclosure that is larger,
+public or repeated.
+
+**Research:** The first source used audits assigned by lottery, which is strong evidence
+for its main result. The second combines six experiments that were planned together in
+advance, and it is very strong evidence that the effect is small or absent. The third is
+one small experiment whose result rests on about 25 events. For the first and third
+studies we read the versions accepted for publication, which the authors placed online,
+and not the printed articles. The figures given for the first study are those in the
+summary of the printed article.
+
+- [Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians](https://doi.org/10.1086/699209) (Avis, Ferraz and Finan, *Journal of Political Economy*, 2018). Brazil's audit agency chose municipalities by lottery and published its reports, which it also sent to prosecutors, courts and the police. The authors compared municipalities that had been audited before with municipalities audited for the first time. An earlier audit reduced later corruption by 8 per cent. In a separate comparison over many years, an audit made later legal action 20 per cent more likely. The authors estimate that the reduction came mostly from the legal and reputational costs that mayors feared, and less from elections.
+- [Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials](https://doi.org/10.1126/sciadv.aaw2612) (Dunning, Grossman, Humphreys, Hyde, McIntosh, Nellis and others, *Science Advances*, 2019). Six research teams in Benin, Brazil, Burkina Faso, Mexico and Uganda gave voters neutral information about how well their politicians had performed, shortly before an election. The teams agreed their methods in advance, and the combined studies covered 24,007 voters. Good news raised the vote for the politician by 0.62 percentage points and bad news by 0.36 points, and neither figure can be told apart from zero. The studies could have detected a change of about 5 points. On average the information did not change what voters thought of the politician's honesty or effort.
+- [The Effect of Fact-Checking on Elites: A Field Experiment on U.S. State Legislators](https://doi.org/10.1111/ajps.12162) (Nyhan and Reifler, *American Journal of Political Science*, 2015). The authors studied 1,169 legislators in nine American states that had an active fact-checking organisation. Before the 2012 election they sent some of the legislators, chosen at random, letters that reminded them of the harm to their reputation if they were caught making false statements. Legislators who received the letters were less likely to be given a poor rating by the fact-checkers or to have their accuracy questioned in public. The authors conclude that the threat of being checked can make politicians more careful.
+
+### 48. A crowd is most reliable when its members have separate sources of information
+
+The average of many guesses is often close to the truth, because individual errors cancel
+out. They cancel out only when people err in different directions. When many people lean
+on the same source, they tend to make the same error, and counting more of them may add
+nothing. A crowd that listens mostly to one voice is pulled towards that voice, for better
+or worse. Principle 16 gives the related evidence on groups whose members think alike.
+
+**In the story:** Belief in this world flows from people to the Mindframe. The Mindframe's
+picture of the majority therefore depends heavily on the separate knowledge of the people.
+Imagine a supervising body that everyone trusts and follows. If that body were right, the
+whole population could improve. If it were wrong, the whole population could be wrong with
+it.
+
+**Hard to believe:** A reader would doubt a population that learns everything from one
+source and that is nonetheless wiser, as a crowd, than the source.
+
+**When it may not happen:** When people influence one another evenly, with no dominant
+voice, the crowd becomes more accurate and not less. In a mathematical model, very large
+groups do well when most members hold correct information of their own.
+
+**Research:** The first source is an online experiment on questions that have a known
+numerical answer, which is far from a political question. The second is a mathematical
+model first built to explain animal groups, with no data.
+
+- [Network dynamics of social influence in the wisdom of crowds](https://doi.org/10.1073/pnas.1615978114) (Becker, Brackbill and Centola, *Proceedings of the National Academy of Sciences*, 2017). The authors asked 1,360 people online to estimate quantities, and 1,040 of them could see the estimates of others in networks of 40. Where everyone had equal influence, the group's average estimate became more accurate after people saw one another's answers, because the more accurate people changed their answers least. Where one member was connected to far more people than the rest, the group's average followed that member. The error of the group fell by 43 per cent when that member's first estimate pulled towards the truth and rose by 19 per cent when it pulled away from the truth. The authors made this comparison after the experiment.
+- [Decision accuracy in complex environments is often maximized by small group sizes](https://doi.org/10.1098/rspb.2013.3305) (Kao and Couzin, *Proceedings of the Royal Society B*, 2014). A classic result says that a majority vote becomes more accurate as the group grows. The authors show that this result depends on the voters judging independently, and on each being right more often than wrong. In their model, some voters rely on a piece of evidence that all of them share. A very large group can then be no more accurate than that shared evidence, and a group of moderate size can do better.
+
+### 49. When people may pass their vote to someone they trust, votes gather in a few hands
+
+Some systems let a person hand a vote to another person, who may hand it on again. In one
+such system, run by a German political party, a small number of people came to hold a very
+large number of votes. People who held many votes used only part of the power that they
+could have used, although the authors' detailed figures leave out the most powerful of
+them. Nothing in the system required restraint.
+
+**In the story:** If anyone in this world can lend their voice to another, a few voices
+could become very loud. Imagine a person who speaks for many thousands of others in
+every measurement of opinion, and whom nobody elected.
+
+**Hard to believe:** A reader would doubt a system of freely passed votes in which every
+person ends with about the same influence.
+
+**When it may not happen:** In the system studied, removing every passed vote would have
+left most results unchanged. The authors warn that there is no reason to assume the
+behaviour of the powerful voters is stable.
+
+**Research:** The source describes one political party's platform over three years. It
+is a description and shows no cause.
+
+- [Voting Behaviour and Power in Online Democracy: A Study of LiquidFeedback in Germany's Pirate Party](https://doi.org/10.1609/icwsm.v9i1.14618) (Kling, Kunegis, Hartmann, Strohmaier and Staab, *Proceedings of the International AAAI Conference on Web and Social Media*, 2015). The authors analysed the complete records of the online voting platform of the German Pirate Party from 2010 to 2013, with 13,836 users and 499,009 votes. Members could pass their vote to another member. Thirty-eight users each held the votes of more than 100 others. Removing every passed vote would have left 84.9 per cent of the results unchanged. The number of active users rose after an electoral success and later fell, after which members debated whether the system was democratic. The study does not establish why the number fell.
+
+### 50. A government that sees fresh figures on public opinion can move its words towards the majority
+
+In one study, a government that received a new report on public opinion adjusted what it
+said within a few weeks. Its wording became slightly closer to the wording of the report,
+and on subjects that the public cared little about, its stated positions moved towards the
+majority view.
+
+**In the story:** The Mindframe mirrors the majority. Imagine that people could see that
+picture at any moment, so that this pull never rested. Imagine a public figure whose every
+statement drifts towards the latest measurement, until nobody can say what that person
+believed before.
+
+**Hard to believe:** A reader would doubt leaders who read exact figures on public
+opinion every day and never let those figures change a word that they say.
+
+**When it may not happen:** The movement of positions was found on subjects that the
+public cared little about, and not on the subjects it cared about most. The study
+measured speech and not law.
+
+**Research:** The source is one study of one government. The main effect is small.
+
+- [Does Public Opinion Affect Political Speech?](https://doi.org/10.1111/ajps.12516) (Hager and Hilbig, *American Journal of Political Science*, 2020). The German government ordered about 150 private opinion surveys a year. The authors used 125 of the reports from 2009 to 2013, which had been released after a lawsuit, and compared what the government said just before and just after each report reached the cabinet. After a report, the wording of government statements became slightly closer to the wording of the report. On 214 pairs of statements that the authors classified by hand, the government's position moved 0.2 points towards the majority view on a scale of 7 points. The authors found no such movement on unrelated subjects or in the speeches of opposition members of parliament.
+
+### 51. Voters reward help after a disaster more than spending that would have prevented it
+
+Voters thank a government that pays them after a flood or a storm. They do not thank a
+government that spent money beforehand so that the flood did less harm. A government that
+depends on votes therefore has a reason to spend too little on preparation.
+
+**In the story:** A system that follows the majority might inherit this habit. Imagine a
+danger that could be prevented cheaply and that nobody votes to prevent. This is the
+kind of blind spot that a supervising body would have to make visible, and principle 46
+suggests that making it visible may not be enough.
+
+**Hard to believe:** A reader would doubt a population that gladly pays every year to
+prevent disasters that it has never seen.
+
+**When it may not happen:** The result may depend on how help is given, because voters
+rewarded only relief paid directly to individuals. The authors did not find that voters
+simply prefer benefits that arrive sooner.
+
+**Research:** The source is a study of one country over five elections. Relief money was
+not handed out at random, and it went more often to counties that were politically
+useful.
+
+- [Myopic Voters and Natural Disaster Policy](https://doi.org/10.1017/S0003055409990104) (Healy and Malhotra, *American Political Science Review*, 2009). The authors studied American counties over the five presidential elections from 1988 to 2004. Voters rewarded the president's party for money spent on relief after a disaster, and they did not reward it for money spent on preparing for one. About 27,000 dollars of relief gained the party one more vote. The authors estimate that one dollar spent on preparation prevented about 15 dollars of later damage.
+
+---
+
+## Religion and belief
+
+These principles concern what happens to religion over many generations. The research
+points in two directions. In several rich countries each generation is less religious
+than the one before. Religious people also have more children, and demanding religious
+communities hold together for a long time. None of these studies looks much further than
+a century ahead, so anything about a distant future is an inference.
+
+### 52. Religion declines mostly because each generation passes on less of it
+
+In several rich countries, religion has declined slowly for decades. Most adults do not
+abandon their religion. The decline happens mainly because each generation is a little
+less religious than its parents and stays that way through life. Attendance at services
+falls faster than belief, and private prayer or contemplation remains common.
+
+**In the story:** After many generations of such a decline, organised religion would be
+small, and private spiritual habits could still be widespread. This fits a story in which
+there is little organised religion and a good deal of spirituality. Imagine a character
+who has never entered a place of worship and who still sits in silence every evening.
+
+**Hard to believe:** A reader would doubt a far-future society in which every trace of
+religious or spiritual feeling has vanished, and equally one in which the churches of
+today are as full as they were centuries earlier, with no reason given.
+
+**When it may not happen:** Revivals occur. A revival in the United States in the 1980s
+raised strong religious affiliation by about ten points before it ran its course.
+Principle 53 describes a force that works in the opposite direction.
+
+**Research:** The first source uses large national surveys repeated over decades in five
+English-speaking countries. It describes a regular pattern and does not test why the
+pattern exists, so it does not show that safety or wealth causes the decline. For the
+second source we read the authors' manuscript and the published summary, so we give its
+general conclusions without figures.
+
+- [Is the United States a Counterexample to the Secularization Thesis?](https://doi.org/10.1086/684202) (Voas and Chaves, *American Journal of Sociology*, 2016). The authors show that religion in the United States has been declining slowly for decades, as it has in Britain, Canada, Australia and New Zealand, and that the decline comes mainly from the replacement of older generations by less religious younger ones. Americans with no religious affiliation rose from 3 per cent in 1957 to 20 per cent in 2012. Among those born after 1975, 71 per cent had an affiliation in 2014, against 94 per cent of those born before 1935. People who call themselves spiritual and not religious rose from 9 to 17 per cent between 1998 and 2014, and the authors say that this rise does not make up for the decline of religion. Belief in God or a higher power fell much less, from 99 per cent in the 1950s to about 91 per cent in 2014.
+- ['Believing without Belonging' in Twenty European Countries (1981–2008): De-institutionalization of Christianity or Spiritualization of Religion?](https://doi.org/10.1007/s13644-020-00432-z) (Tromp, Pless and Houtman, *Review of Religious Research*, 2020). The authors used surveys in twenty European countries to test two ideas. The first idea is that Christian belief has come loose from church attendance, most of all in the countries where few people attend. They reject it. The second idea is that private prayer and contemplation have become detached from Christian belief in the least Christian countries, and they find support for it. They also observe that belief appears to decline more slowly than attendance.
+
+### 53. Religious people have more children, which slows or reverses the decline
+
+In surveys across the world, religious women have more children on average than women
+with no religion. People with no religion are also older on average. The religious share
+of a population can therefore grow even while many people leave their religion. Which
+force wins depends on how large the difference in births is and how many people leave.
+
+**In the story:** This principle matters wherever some communities have many more
+children than others. Their beliefs could then spread through numbers alone, even while
+individual members leave. Imagine a devout community on Earth whose families are three
+times the size of their neighbours' families.
+
+**Hard to believe:** A reader would doubt a society in which one community has far more
+children than everyone else for many generations and still remains the same small share
+of the population, with no reason given.
+
+**When it may not happen:** The projections assume that present patterns continue. The
+authors of the first study allow for the difference in births to shrink gradually and to
+disappear by 2110.
+
+**Research:** Both sources are population projections, which calculate what follows if
+present rates of birth, death, migration and change of religion continue. They are not
+predictions. For the second source we read the unrefereed manuscript and the published
+summary, so we give only the figures from the summary.
+
+- [The future size of religiously affiliated and unaffiliated populations](https://doi.org/10.4054/DemRes.2015.32.27) (Hackett, Stonawski, Potančoková, Grim and Skirbekk, *Demographic Research*, 2015). People with no religious affiliation were 16.4 per cent of the world's population in 2010, and the authors project that they will be 13.2 per cent in 2050. The share falls although 61 million more people are expected to leave religion than to join it. The reasons are births and age: affiliated women had 2.59 children on average and unaffiliated women had 1.65, and unaffiliated women were older. The unaffiliated still grow in Europe and North America. Information on changes of religion existed for only 70 countries, and there was none for China or India.
+- [Secularism, Fundamentalism, or Catholicism? The Religious Composition of the United States to 2043](https://doi.org/10.1111/j.1468-5906.2010.01510.x) (Skirbekk, Kaufmann and Goujon, *Journal for the Scientific Study of Religion*, 2010). The authors projected the religious groups of the United States from 2003 to 2043. They conclude that the low birth rate of non-religious people and the religiosity of immigrants work against the decline of religion, so that the non-religious share of the population reaches a peak before 2043. In the same projection, Hispanic Catholics rise from 10 to 18 per cent of the population and Protestants fall from 47 to 39 per cent.
+
+### 54. Groups that demand more of their members get more commitment from them
+
+Religious groups that ask for a distinctive way of life receive more attendance and more
+money from their members than groups that ask for little. One explanation is that the
+demands drive away people who are only half committed, so those who stay can rely on one
+another. Among nineteenth-century communes in the United States, the religious ones
+lasted several times longer than the secular ones.
+
+**In the story:** If religious communities exist in the far future, this principle
+suggests that the lasting ones would be small, demanding and visibly different from the
+society around them. Imagine a community whose members refuse some ordinary convenience
+that everyone else takes for granted. Their neighbours find the refusal strange, and the
+members find that it binds them together.
+
+**Hard to believe:** A reader would doubt a community that asks nothing of its members,
+gives them nothing that marks them out, and still holds their devoted loyalty for
+centuries.
+
+**When it may not happen:** There is a limit. Among the communes, the very strictest did
+not last the longest, and costly rules did not help the secular communes at all.
+
+**Research:** The first source gives a theory and supports it with surveys taken at one
+point in time, so it shows a link and not a cause. It does not study how long churches
+survive. The second source is one historical sample, coded from books about the communes.
+Its authors call the support for their theory mixed.
+
+- [Why Strict Churches Are Strong](https://doi.org/10.1086/230409) (Iannaccone, *American Journal of Sociology*, 1994). Iannaccone argues that strict demands make a church stronger because they remove members who contribute little. In American surveys, experts' ratings of how strict each Protestant denomination was correlated at .82 with how often its members attended. Members of the strictest groups attended about 48 Sunday services a year, against about 21 in liberal churches, although they were poorer on average. Among American Jews, 54 per cent of the Orthodox attended synagogue regularly, against 9 per cent of Reform Jews. He says that his argument fits Christianity, Islam and Judaism better than Buddhism or Hinduism.
+- [Cooperation and Commune Longevity: A Test of the Costly Signaling Theory of Religion](https://doi.org/10.1177/1069397103037002003) (Sosis and Bressler, *Cross-Cultural Research*, 2003). The authors studied 83 communes founded in the United States in the nineteenth century. The 30 religious communes lasted 35.6 years on average and the 53 secular ones lasted 7.7 years. Religious communes imposed more than twice as many costly rules, such as celibacy, fasting and giving up possessions. Among religious communes, more rules went with longer survival. Among secular communes, costly rules made no difference.
+
+### 55. People who believe in a watchful, punishing god treat distant strangers a little more fairly
+
+One theory holds that belief in gods who watch and punish helped large societies of
+strangers to cooperate. Experiments support a small part of it: people who believe more
+firmly in such a god share a little more fairly with distant members of their own
+religion. Whether such beliefs came before large societies or after them is disputed, and
+a prominent study on the question was withdrawn.
+
+**In the story:** Everyone linked to the Mindframe is, in a plain sense, observed. The
+research does not say whether an observing system has the effect that an observing god
+has, and the story is free to explore the question. Imagine a character who behaves well
+because someone might be watching, and another who behaves well for some other reason
+that the reader must work out.
+
+**Hard to believe:** A reader would doubt a claim, stated as settled fact, that religion
+built civilisation or that civilisation has no need of it. The evidence supports neither
+statement firmly.
+
+**When it may not happen:** The measured effect is small. In the same experiment, an
+attempt to produce the effect by reminding people of religion did not work overall.
+
+**Research:** The experiment is careful and covers eight societies, and its authors say
+that the findings are correlations and should be read with caution. The historical
+question is unsettled. The second and third sources below disagree, each group of authors
+is connected with its own database, and the 2019 study that began the dispute is
+retracted.
+
+- [Moralistic gods, supernatural punishment and the expansion of human sociality](https://doi.org/10.1038/nature16980) (Purzycki, Apicella, Atkinson, Cohen, McNamara, Willard, Xygalatas, Norenzayan and Henrich, *Nature*, 2016). In eight communities, from Vanuatu and Fiji to Tanzania and Siberia, 591 people privately divided coins between themselves or a local person and a distant stranger of the same religion. The more a person described their god as knowing and punishing, the more fairly they treated the distant stranger. The effect was small, with odds ratios of about 1.1 to 1.2. Beliefs about local spirits had no such effect.
+- [The cultural evolution of prosocial religions](https://doi.org/10.1017/S0140525X14001356) (Norenzayan, Shariff, Gervais, Willard, McNamara, Slingerland and Henrich, *Behavioral and Brain Sciences*, 2016). This review sets out the theory that belief in watchful gods, together with costly rituals, spread because it helped large groups to cooperate and to outcompete their rivals. The authors argue that courts, police and trusted governments can now do the same work in secular societies. They accept that the historical evidence is a set of correlations and that religion may have followed large societies and not caused them. They also note that religious people have more children, so it is unclear whether secular societies will outgrow religious ones.
+- [Treatment of missing data determined conclusions regarding moralizing gods](https://doi.org/10.1038/s41586-021-03655-4) (Beheim and fourteen co-authors, *Nature*, 2021). This critique examined a 2019 study which had claimed that moralising gods appear only after societies grow very large. Of the 801 observations in that study, 490 were recorded as unknown and had been treated as showing that no moralising god was present. When the authors removed the unknown cases or estimated them by standard methods, the result reversed. Moralising gods then probably appeared 600 to 1,400 years before the date at which they first appear in the database. The 2019 study was retracted. We read the accepted version of this critique and an excerpt of the published one.
+- [Testing the Big Gods hypothesis with global historical data: a review and "retake"](https://doi.org/10.1080/2153599X.2022.2074085) (Whitehouse and eleven co-authors, *Religion, Brain & Behavior*, 2023). Most of the authors of the retracted study admitted its errors and analysed 309 historical states again with improved data. They found no evidence that moralising religion made societies more complex. They found that complexity predicted the later appearance of moralising religion. They conclude that both have shared causes, of which competition between states is the most important.
+
+### 56. A brief feeling of lost control does not, in careful experiments, make people believe more
+
+Well-known experiments once reported that people who are made to feel helpless for a few
+minutes start to see patterns that are not there and believe more firmly in a controlling
+god. Larger and more careful repetitions did not find these effects. The idea that a
+long-lasting lack of control over one's life encourages belief has not been refuted, and
+the evidence for it is weak and mixed.
+
+**In the story:** The story should not treat it as established that frightened people
+turn at once to superstition or to God. Imagine a crowd that loses its link to the
+Mindframe for an hour. Research does not predict that the crowd starts to pray.
+
+**Hard to believe:** A reader who knows this research would doubt a scene presented as
+science in which one moment of helplessness turns sceptics into believers.
+
+**When it may not happen:** In both studies the method used to make people feel helpless
+did not change how much control they felt over their lives in general. The studies
+therefore show that this method does not work. They do not show that real and lasting
+insecurity has no effect.
+
+**Research:** The second source was planned and registered before the data were collected,
+it is large, and the author of the original finding took part. The first source is a set
+of seven smaller experiments that were not registered in advance.
+
+- [Experimental Manipulations of Personal Control do Not Increase Illusory Pattern Perception](https://doi.org/10.1525/collabra.155) (van Elk and Lodder, *Collabra: Psychology*, 2018). The authors ran seven experiments with 685 people to repeat an earlier finding that a feeling of lost control makes people see illusory patterns and believe in conspiracies. Six experiments found no such effect. One found a small effect, which the authors judge to be a probable false alarm. When they analysed the earlier published studies together again, they found signs that studies without an effect had gone unpublished, and the average effect became smaller after correction although it stayed above zero. The links between a person's general sense of control and their beliefs ran in both directions.
+- [Compensatory control and religious beliefs: a registered replication report across two countries](https://doi.org/10.1080/23743603.2019.1684821) (Hoogeveen, Wagenmakers, Kay and van Elk, *Comprehensive Results in Social Psychology*, 2018). The authors repeated, with 829 people in the Netherlands and the United States, a 2008 experiment which had reported that a threat to people's sense of control raises their belief in a controlling God. The original result came from nine people in each group. The repetition found moderate to strong evidence that there is no effect in either country. In the United States, and not in the Netherlands, people who felt less in control of their lives believed somewhat more in a controlling God.
+
+---
+
+## Races between great powers
+
+These five principles concern states that compete to build a powerful technology first.
+In 2026 the United States and China are competing in this way over advanced artificial
+intelligence. Most of the research is theory or argument from history, because nobody
+has data on a race that is still under way. The one large body of evidence is the record
+of past arms control agreements.
+
+### 57. Rivals who race to build a powerful technology are tempted to spend less on safety
+
+When two rivals compete to be first, each one can gain speed by taking less care. The
+temptation is strongest when a small lead is enough to win everything, and when each rival
+fears the other's victory. When a small lead decides little, one of the models finds that
+rivals have much less reason to take risks.
+
+**In the story:** The history of the world before the Mindframe can use this. Imagine two
+governments that each believe the other is one step from a decisive advantage. Each one
+then releases systems that it has not finished testing. A history that ends well needs a
+reason why the rivals stopped believing that a small lead would decide everything.
+
+**Hard to believe:** A reader would doubt rivals who distrust each other deeply, who
+believe that the first to succeed wins everything, and who still take every precaution
+at full cost.
+
+**When it may not happen:** In one model, taking risks is the better choice for everyone
+when the chance of disaster is low. The same model finds that when the prize is far
+away, competitors are too cautious and not too reckless. Both models are theory, and
+neither has been tested on a real race.
+
+**Research:** Both sources are mathematical models with no data. The first uses
+historical cases only as illustrations. The second assumes that all competitors are
+identical and that speed can be bought only by giving up safety.
+
+- [Uncertainty, Information, and Risk in International Technology Races](https://doi.org/10.1177/00220027231214996) (Emery-Xu, Park and Trager, *Journal of Conflict Resolution*, 2024). In this model two states race, and each chooses how much safety to give up for speed. Under most of the conditions that the authors examine, the risk of disaster is higher when a small lead converts more sharply into victory. When neither state knows either side's capability, the race is at least as safe as when each state knows only its own. When both capabilities are public, the race is safer than when they are private, except where a small lead is highly decisive and the rivals are very hostile. The authors conclude that openness about capabilities helps early in a race and may be dangerous near its end. They also warn against exaggerated claims that progress is rapid and certain.
+- [To Regulate or Not: A Social Dynamics Analysis of an Idealised AI Race](https://doi.org/10.1613/jair.1.12225) (Han, Pereira, Santos and Lenaerts, *Journal of Artificial Intelligence Research*, 2020). In this model, teams choose between safe development, which is slower and costs more, and unsafe development, which is faster and carries a chance of losing everything. When the prize is near and unsafe teams are one and a half times faster, unsafe development is worse for everyone whenever the chance of disaster is above 0.33. Unsafe behaviour still spreads until that chance passes 0.78, and with five teams it spreads until 0.94. Below 0.33, racing without precautions is both what the teams choose and what serves them best. When the prize is far away the problem reverses, and the teams are more cautious than is good for them. The authors say that no data exist on the race that the model describes.
+
+### 58. Describing a competition as a race can help to turn it into one
+
+Leaders who say that a technology will give the winner everything give their rivals a
+reason to hurry. The description can then become true. The picture of two unified rivals
+can be much simpler than the reality. In China, for example, ministries, regions and
+companies pursue their own aims.
+
+**In the story:** Imagine a history book in this world that calls the years before the
+Mindframe "the race". A character who lived through them remembers hundreds of companies
+and cities, each one chasing money, and very few people who thought that they were
+running against another country.
+
+**Hard to believe:** A reader would doubt two governments that each direct every
+laboratory, company and province as one disciplined team for decades.
+
+**When it may not happen:** The first source says that a race may bring benefits sooner.
+Its argument is not based on data. Nobody has measured how much the choice of words
+changes what governments do.
+
+**Research:** The first source is a short argument with no data. The second is a review
+of policy documents and published commentary, with no interviews, and it was written
+before China's later regulations on artificial intelligence.
+
+- [An AI Race for Strategic Advantage: Rhetoric and Risks](https://doi.org/10.1145/3278721.3278780) (Cave and ÓhÉigeartaigh, *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society*, 2018). The authors separate three dangers. Talk of a race is harmful even when no race exists, because it crowds out careful and open discussion and could help to start a race. A real race gives each side a reason to neglect safety, and it raises the risk of conflict. A race that one side wins puts great power in few hands. The authors distinguish a race for technological superiority from a military arms race. They ask researchers to speak against the race description and to offer other descriptions in its place.
+- [The Chinese approach to artificial intelligence: an analysis of policy, ethics, and regulation](https://doi.org/10.1007/s00146-020-00992-2) (Roberts, Cowls, Morley, Taddeo, Wang and Floridi, *AI & Society*, 2021). The authors, who were based at Oxford, reviewed China's national plan of July 2017 and what has been written about it. They describe the plan as a list of wishes that guides local governments and companies and does not command them. Those bodies do the work, follow their own interests and sometimes waste money. The plan aims to make China the world's centre of innovation in artificial intelligence by 2030. Chinese officials express concern about an arms race, and China supported limits on autonomous weapons, but the ban that it proposed covered their use and not their development. The authors write that efforts to curb an arms race seem largely hollow.
+
+### 59. A technology that spreads quickly makes a lead hard to keep
+
+One scholar argues that a country keeps an advantage mainly while others cannot copy it. A
+technology that businesses everywhere use and improve is likely to spread fast, and an
+early lead in it is hard to keep. If the parts that matter for war are costly and
+exclusive, it is likely to spread slowly, and the few countries that hold them stay ahead
+for longer.
+
+**In the story:** This principle matters for the choice between one Mindframe and
+several. Imagine that the machines needed to run a system of that size existed in only
+two countries. The rest of the world would then have to join one of the two systems or
+go without.
+
+**Hard to believe:** A reader would doubt one country that keeps sole control for
+generations of a technology that every business in the world already uses.
+
+**When it may not happen:** The first source covers narrow artificial intelligence. On
+general artificial intelligence it gives only a brief opinion, without evidence, that
+no country is likely to gain a lead large enough to lock in before others catch up. The
+second source is a count taken at one moment.
+
+**Research:** The first source is an argument from military history with no data. The
+second counts the public data centres of six large companies. It cannot see private or
+government machines, and it counts places and types of chip, not the number of chips.
+
+- [Artificial Intelligence, International Competition, and the Balance of Power](https://doi.org/10.15781/T2639KP49) (Horowitz, *Texas National Security Review*, 2018). Horowitz argues that artificial intelligence is an enabling technology like the combustion engine or electricity, and is not a weapon. He argues that the winner depends on how fast it spreads. If it stays mainly commercial, it spreads quickly, an early lead is hard to keep, and many countries compete. If the parts that matter for war are costly and exclusive, it spreads slowly and the first countries could gain substantial advantages. In both cases each state finds it hard to see the other's progress, so each is likely to assume the worst. He calls his forecasts tentative.
+- [Compute North vs. Compute South: The Uneven Possibilities of Compute-based AI Governance Around the Globe](https://doi.org/10.1609/aies.v7i1.31683) (Lehdonvirta, Wú and Hawkins, *Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society*, 2024). In October 2023 the authors counted every public cloud region of six large providers, three American and three Chinese. They found 187 regions in 39 countries, and 101 of them offered the specialised chips used for artificial intelligence. China and the United States together held 49 of those 101 regions. Seventeen countries held chips suited to training large systems, thirteen held only chips suited to running them, and the six providers offered no such chips in any other country. No provider offered the newest chip in China, and the authors conclude that American export restrictions appear to have worked in the public cloud. They add that the restrictions cannot explain why other countries also hold mainly older chips.
+
+### 60. States agree to limit a weapon when its military use can be told apart from its civilian use
+
+Rivals accept limits on a weapon when each can check that the other keeps them. Checking
+is easy when the military form of a technology looks different from the civilian form. It
+is very hard when the two look the same and the technology is used throughout the economy,
+because an inspection thorough enough to find cheating would expose too many other
+secrets. The authors of the first study suggest that rivals in that position try to agree
+on rules of behaviour instead.
+
+**In the story:** A history that ends well probably does not include one great treaty that
+limited what artificial intelligence could do. Imagine a series of smaller agreements:
+rules about what the systems may be used for, shared tests, and controls on the very large
+buildings that such systems might need.
+
+**Hard to believe:** A reader would doubt two hostile governments that open every
+laboratory and every company to the other side's inspectors.
+
+**When it may not happen:** The first source says that technology does not decide the
+outcome alone. A technology can become easier to control when the way it is deployed
+makes military use visible. The second source shows that predictions of an unstoppable
+spread of weapons have been wrong before.
+
+**Research:** The first source examines every weapons technology of the modern era, and
+it is the strongest evidence in this section. Its authors classified the cases
+themselves, and they did not include artificial intelligence among the cases. Their
+judgement on artificial intelligence is an extension of their findings. The second
+source is an argument by comparison with nuclear weapons.
+
+- [Dual Use Deception: How Technology Shapes Cooperation in International Relations](https://doi.org/10.1017/S0020818323000140) (Vaynman and Volpe, *International Organization*, 2023). The authors classified 24 weapons technologies across 29 periods, using the arms control agreements made between 1816 and 2010. Where military use could be told apart from civilian use, an agreement was reached in all 18 periods, usually with few or no inspections. Where it could not be told apart and the technology had few uses, an agreement was reached in 3 of 6 periods. Where it could not be told apart and the technology was used widely, an agreement was reached in 1 of 5 periods, and that agreement has no means of checking. The authors place artificial intelligence in this last group and expect efforts to limit its capabilities to face insurmountable challenges. They suggest that states regulate behaviour instead, and they note that a state can then respond to a violation only after the damage is done.
+- [How viable is international arms control for military artificial intelligence? Three lessons from nuclear weapons](https://doi.org/10.1080/13523260.2019.1576464) (Maas, *Contemporary Security Policy*, 2019). Maas draws three lessons from the history of nuclear weapons. The spread of weapons was not inevitable: by some estimates up to 56 states could have built them and up to 39 took steps towards them, but ten built them and nine have them now. A small community of experts provided the ideas on which the 1972 treaty on missile defence was founded, and Maas writes that no such community yet appears to exist for military artificial intelligence. Complex systems have accidents in normal operation, so a promise of human control is a weak base for an agreement. He says that the comparison with nuclear weapons cannot be used as a blueprint, and that artificial intelligence is easier to hide.
+
+### 61. One central body carries more weight than many small ones, but it is slower to build and harder to change
+
+A single international body can make powerful states change their behaviour, and poorer
+states find one body easier to follow than many. It also takes longer to create, and it
+may have to weaken its rules so that reluctant states will join. Several smaller bodies
+can start sooner and adapt faster, but each one carries less weight.
+
+**In the story:** This principle bears on how the Mindframe came to exist. Imagine that a
+small group of capable states agreed a narrow set of rules first, and that other states
+joined over many years. That is easier to believe than one body that every state founded
+together on one day.
+
+**Hard to believe:** A reader would doubt a world body with strong rules that every
+state, including the two most powerful, joined quickly and without changing the rules.
+
+**When it may not happen:** The source says that a badly designed central body could be
+worse than having many bodies. It also says that the real obstacle may be the rivalry
+between states and not the design of the institution.
+
+**Research:** The source is a framework illustrated with selected examples from trade,
+the environment and arms control. It contains no new data, and its authors say that it
+is far from the final word.
+
+- [Fragmentation and the Future: Investigating Architectures for International AI Governance](https://doi.org/10.1111/1758-5899.12890) (Cihon, Maas and Kemp, *Global Policy*, 2020). The authors compare one central institution with many separate ones. A central body has more political weight and is easier for poorer states to take part in. It can be slow: inside one trade system, the talks of 1947 took 8 months among 19 countries, and the round that ended in 1994 took 91 months among 125 parties. It also faces a choice between wide membership and strong rules. The authors find a central body particularly promising for very advanced artificial intelligence, but they note that the time needed to build one is a serious weakness if such systems arrive in less than 10 to 15 years. They suggest that a small number of capable states could adopt shared rules first.
+
+---
+
 ## Principles that work against each other
 
 Two principles can apply to the same situation and push people in opposite directions. This
@@ -944,6 +1946,23 @@ is normal, and it can be a good source of conflict in a story.
 - **A close community can cure loneliness and can also cut people off.** Principle 26 says
   that rejected people need a group that accepts them. Principle 24 says that people can
   come to hear mostly from those who already agree with them.
+- **A single system can unite people against a danger and be less able to correct itself.** Principle 29
+  says that a shared danger pushes governments together. Principle 31 says that many local
+  authorities often manage local problems as well as one central authority, and principle 61 says that one central body is slower to build and harder to change.
+- **Following the majority closely can serve most people and harm a few.** Principle 45 says
+  that the law follows the majority more closely where citizens vote on laws directly.
+  Principle 5 says that majority rule can be unfair to people who always lose the vote.
+- **A trusted voice can inform a whole population and can also mislead all of it.**
+  Principle 40 says that a finding changes more votes when an outlet that people follow carries it. Principle 48 says that a crowd which listens mostly to one voice is pulled towards that voice.
+- **Showing people the truth can change what they know and leave what they want unchanged.**
+  Principle 47 says that a body which only publishes its findings can change behaviour when someone else can act on them. Principle 46 says that a corrected fact sometimes leaves the opinion where it was.
+- **A watcher must be close to the people and must not seem to take a side.** Principle 35
+  says that watchers do their work when they answer to the people they watch over.
+  Principle 36 says that a supervising body loses trust when it seems to take a side.
+- **Haste can seem necessary to win a race and can gain very little.** Principle 57 says
+  that rivals who race are tempted to spend less on safety. Principle 59 says that a
+  technology which spreads quickly makes a lead hard to keep, so the safety that was
+  given up may buy very little.
 
 ## How far to trust this page
 

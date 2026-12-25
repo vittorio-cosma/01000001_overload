@@ -481,3 +481,69 @@ when everyone is "a robot". Researchers call this subject "proof of personhood".
 - information theory entropy and life (Schrödinger negentropy)
 - free-energy principle / maximum-entropy-production (Friston)
 - data ownership / self-sovereign identity / blockchain identity
+
+## Behaviour of people, groups and institutions
+
+Store the papers under the principle that they support in
+[`social-physics.md`](social-physics.md). If no principle fits, write a new one in the
+same five parts.
+
+Best places to look: OpenAlex and Google Scholar for political science, economics and
+sociology, and the websites of authors and universities for a copy that can be read in
+full.
+
+This subject covers how the society of the story governs itself. The law follows the
+majority, and a supervising body shows the majority what it does not know. The subject
+also covers how many systems a world is likely to have, what the press does, how religion
+changes over generations, and what happens when great powers race to build a technology.
+
+**Still open.** We have no paper that we could read in full on these questions:
+
+- What would the public want if everyone were fully informed? Researchers call this
+  subject "information effects".
+- Do bodies that only advise or report, such as ombudsmen, independent budget offices,
+  statistical offices and election observers, change what governments do?
+- Does the law that protects a journalist's sources change how much wrongdoing is
+  reported?
+- What happens to law that follows a continuous measure of opinion? No such system has
+  been studied.
+- Does an independent television channel change votes where the state controls the other
+  channels? A well-known study of Russia exists (Enikolopov, Petrova and Zhuravskaya,
+  *American Economic Review*, 2011), but we could not read the published article.
+- Does direct democracy change how much a government spends? A study of Swiss cantons
+  exists (Funk and Gathmann, *The Economic Journal*, 2011), but we could read only an early
+  draft.
+- Does telling people the true number of immigrants change their opinion on immigration?
+  A study exists (Hopkins, Sides and Citrin, *The Journal of Politics*, 2019), but we could
+  read only an early draft.
+- Does an arms race between states make an accident with artificial intelligence more
+  likely? The published sources are mathematical models and case histories, and no study
+  measures it.
+
+**Yes-or-no questions**
+
+- Does a world tend towards one government or system, or towards several?
+- Do courts, auditors and councils limit a ruler who has the support of the majority?
+- Does a body chosen by lottery resemble the population, and do people trust it?
+- Does local news coverage make officials more honest?
+- Does a published audit change an election?
+- Does correcting a false belief change the opinion that rested on it?
+- Does long discussion change what a group of citizens wants?
+- Does religion decline as societies become richer and safer?
+- Do rivals who race to build a technology spend less on safety?
+- Do states keep agreements that limit a technology with both civil and military uses?
+
+**Keywords**
+
+- state formation fragmentation unification; network effects lock-in; polycentric
+  governance
+- judicial independence; constitutional review public support; credible commitment
+- sortition citizens' assembly representativeness
+- media capture; newspaper closures accountability; news avoidance
+- direct democracy responsiveness; deliberative polling; fact-checking attitudes
+- transparency audits corruption field experiment
+- wisdom of crowds social influence; liquid democracy delegation
+- secularisation cohort replacement; religiosity fertility projections; costly signalling
+  religion
+- AI race dynamics safety; arms control dual-use verification; technology diffusion
+  military power; compute governance
