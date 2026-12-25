@@ -18,7 +18,7 @@ export function ContinueReading() {
   if (!last) return null;
   return (
     <Link className="continue" href={`/read/${last.slug}`}>
-      Continue reading · <b>{last.label}</b> ›
+      Continue reading · <b>{last.label}</b>&nbsp;›
     </Link>
   );
 }
