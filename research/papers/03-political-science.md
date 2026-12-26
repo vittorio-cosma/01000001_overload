@@ -13,14 +13,8 @@ people hide what they really prefer.
 
 ## Questions these papers should answer
 
-- [x] Is there evidence that majority rule systematically disadvantages minorities?
-  Answered in part: one paper finds that direct majority decisions can produce a tyranny
-  of the majority, depending on the constitution and on the protections that minorities
-  have.
-- [x] Which designs of government protect minorities, such as federal systems, shared
-  power or pluralism? Answered in part: one paper finds that sharing power between the
-  groups of a divided society remains a workable protection, and we hold no paper on
-  federal systems.
+- [x] Is there evidence that majority rule systematically disadvantages minorities? Answered in part: one short debate article argues that referendums put minorities at risk only in very specific circumstances. We hold no paper on majority decisions taken by parliaments.
+- [x] Which designs of government protect minorities, such as federal systems, shared power or pluralism? Answered in part: one review article argues that sharing power between the groups of a divided society is still a useful approach, and we hold no paper on federal systems.
 - [x] Do people reliably misstate what they really prefer? Answered in part: one study
   shows that many people in China hide their opposition to the ruling party when a survey
   asks them directly. We hold no paper on hidden preferences in a free society. See the
@@ -36,19 +30,19 @@ every statement in the note against its text.
 
 Moeckli. *Swiss Political Science Review*, 2018. Verified ✅
 
-- **What the paper found:** Decisions taken directly by the majority, such as referendums, can produce a tyranny of the majority. Whether they do depends on the design of the constitution and on the protections that minorities have.
+- **What the paper found:** This is a short debate article by a legal scholar, not a new study. It argues that referendums put minorities at risk of a tyranny of the majority only in very specific circumstances, with reliable evidence only for groups that are seen as outsiders. It says that the effect depends on the design of the vote and of the constitution, and that court review and keeping some issues off the ballot can prevent the harm.
 
 ### [Consociation in the Present](https://doi.org/10.1111/spsr.12385)
 
 O'Leary. *Swiss Political Science Review*, 2019. Verified ✅
 
-- **What the paper found:** Consociation is a way of sharing power between the groups of a divided society. It rests on equal standing, proportional representation, autonomy for each group and a veto for minorities. O'Leary finds that it remains a workable way to protect minorities.
+- **What the paper found:** This is a review article in which O'Leary replies to a set of studies. Consociation is a way of sharing power between the groups of a divided society. It rests on equal standing, proportionality, autonomy for each group and a veto for minorities. O'Leary argues that these principles are still useful for studying and managing deeply divided places, although consociation does not solve every conflict and not every such arrangement serves an ethically defensible purpose.
 
 ### [Do Chinese Citizens Conceal Opposition to the CCP in Surveys? Evidence from Two Experiments](https://doi.org/10.1017/s0305741023001819)
 
 Carter, Carter & Schick. *The China Quarterly*, 2024. Verified ✅
 
-- **What the paper found:** The authors ran two online surveys in China in 2020, each with about 2,000 people. Around nine in ten respondents expressed support for the Communist Party or its leader when they were asked directly. When the authors used a method that hid each person's answers, support fell to between about 50 and 70 per cent, and the authors think that the true figure may be lower still. About 40 per cent indicated in this more private way that fear of repression kept them from protesting, compared with 8 per cent when they were asked directly.
+- **What the paper found:** The authors ran two online surveys in China in 2020, each with about 2,000 people. Around nine in ten respondents expressed support for the Communist Party or its leader when they were asked directly. When the authors used a method that hid each person's answers, support fell to between about 50 and 70 per cent, and the authors think that the true figure may be lower still. About 40 per cent of respondents indicated in this more private way that fear of repression kept them from protesting. When asked directly, only 8 per cent of those who said they would not protest gave fear as the reason.
 
 ## Related principles of behaviour
 

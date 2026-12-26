@@ -79,7 +79,7 @@ CITED_IN_A_SENTENCE = {
     "https://doi.org/10.1093/pnasnexus/pgaf327": (
         "Estimating the effect size of moral contagion in online networks: "
         "A pre-registered replication and meta-analysis",
-        "Brady, Rathje, Globig and Van Bavel, *PNAS Nexus*, 2025"),
+        "Brady, Rathje, Globig, Van Bavel and Rand, *PNAS Nexus*, 2025"),
 }
 principle = None
 for line in (HERE / "social-physics.md").read_text().splitlines():

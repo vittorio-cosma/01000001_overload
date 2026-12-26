@@ -268,11 +268,11 @@ Store the papers in [`papers/04-game-theory.md`](papers/04-game-theory.md).
 Best places to look: OpenAlex and Google Scholar for economics and sociology, and arXiv
 for models and for experiments with many AI agents.
 
-This subject covers four things. The first is what happens when two agents each try to
-shape the same outcome to their own advantage. The second is how a rule that nobody
-enforces, such as a taboo, holds because people commit to it and coordinate on it. The
-third is how a whole population changes its mind. The fourth is how large numbers of
-nearly identical agents coordinate without a centre.
+This subject covers four things. The first is how agents that compete with one another
+behave. The second is how a rule that nobody enforces, such as a taboo, holds because
+people commit to it and coordinate on it. The third is how a whole population changes its
+mind. The fourth is how large numbers of nearly identical agents coordinate without a
+centre.
 
 **Yes-or-no questions**
 
@@ -284,10 +284,9 @@ nearly identical agents coordinate without a centre.
 
 **Questions about size or speed**
 
-- What minority size is needed to tip a social convention? The research on committed
-  minorities puts it at about 25%.
+- What minority size is needed to tip a social convention? One online experiment found about 25%, and its authors say that the figure will differ from one setting to another.
 - Under what conditions do two optimising agents competing for one resource reach a stable
-  outcome? This is the case of two agents that contest a single prize.
+  outcome?
 
 **Keywords**
 
