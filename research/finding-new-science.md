@@ -1,39 +1,29 @@
-# How to find new science for the story
+# How to find new science
 
 This page is for an agent, or a person, who needs to find a scientific fact or a paper for
-*01000001 · Overload*. It explains when to search, where to search, how to decide whether
-a source is good enough, and what to do with the result. The second half lists searches to
-start from, grouped by the eight subjects of the [research folder](README.md).
+the [research folder](README.md). It explains when to search, where to search, how to
+decide whether a source is good enough, and what to do with the result. The second half
+lists searches to start from, grouped by the eight subjects of the folder.
 
-The [canon](../canon/README.md) decides what is true in the story. The book allows itself
-one impossibility, which is nanodust that reads and writes the whole brain at full
-fidelity (see [`../canon/00-prime-axiom.md`](../canon/00-prime-axiom.md)). Everything else
-should be a believable extension of real science. A search has one of two purposes: to
-confirm that something in the story is believable, or to find the places where the story
-knowingly goes further than the science.
+The research folder holds research only. A search has one purpose: to find out what
+published studies say about how the real world behaves. This page says nothing about the
+novel, and neither should a search or a note.
 
 ## When to search
 
 Search when one of these happens:
 
-- A scene, a law or a piece of technology depends on a claim about the real world, and no
-  paper in this folder supports that claim.
-- The story has to commit to a number, such as a size, a speed, a delay or a proportion.
 - The author asks whether something is possible, or asks which research shows it.
-- A science check of a chapter finds a passage with no paper behind it.
 - A question in one of the files in [`papers/`](papers/) is still open.
-- A claim in this folder rests on one weak source, or on a source that nobody has read in
-  full.
-
-Do not search in order to decide what happens in the story. The canon and the author
-decide that. A search can only say how the real world behaves.
+- A principle in [`social-physics.md`](social-physics.md) rests on one weak source.
+- A claim in this folder has no paper behind it, or rests on a source that nobody has
+  read in full.
+- A number is needed, such as a size, a speed, a delay or a proportion.
 
 ## Before you search
 
-1. **Write the claim as one sentence about the real world.** Leave the story out of it.
-   For example, the story says that a memory can be edited while a new layer of nanodust
-   links up with the brain. The claim to test is "A human memory can be changed during a
-   short period after it is recalled."
+1. **Write the claim as one sentence about the real world.** An example is "A human
+   memory can be changed during a short period after it is recalled."
 2. **Decide what kind of answer you need.** It can be a yes or a no, a number with its
    unit, an explanation of how something works, or a named position in a debate.
 3. **Look at what we already have.** Search [`all-papers.md`](all-papers.md), which lists
@@ -83,7 +73,7 @@ read it yourself.
 - **Yes-or-no questions** suit a claim that something is real, or that one thing causes
   another. An example is "Can specific memories be selectively erased?"
 - **Questions about size or speed**, which begin "How much", "How fast" or "How many",
-  bring up numbers. Use them when the book has to commit to a number.
+  bring up numbers.
 - **Keywords** suit a first look at a whole field, when you do not yet have one question.
 - **Add the kind of study you want.** The words "review", "meta-analysis" and
   "replication" bring up the strongest evidence. A meta-analysis is a study that combines
@@ -130,8 +120,8 @@ Two good sources can differ greatly in what they prove. Record these points in y
   failed to confirm it or disputed it.
 - **The year.** For fast-moving technology, prefer recent work. For a settled claim, the
   original study and a recent review together are best.
-- **How far the result reaches.** Write what the paper found, and not what the story would
-  like it to have found. Keep words such as "in some conditions" and "partly".
+- **How far the result reaches.** Write what the paper found, and nothing more. Keep words
+  such as "in some conditions" and "partly".
 
 ## What to do with the result
 
@@ -142,9 +132,8 @@ Two good sources can differ greatly in what they prove. Record these points in y
   [paper form](_templates/paper-note.md) and put it in the matching file in
   [`papers/`](papers/), under the question that it answers. Then
   run `python3 research/build-index.py` to rebuild the list of all papers.
-- **The science seems to differ from the story.** Do not write this in the research
-  folder, which holds research only. Tell the author, with the source. Do not edit a
-  chapter or the canon.
+- **The result seems to matter for the novel.** Do not write this in the research
+  folder, which holds research only. Tell the author, with the source.
 - **You found nothing good enough.** Say so plainly, and add the question to the matching
   file in [`papers/`](papers/) as an open question. An honest gap is better than a weak
   source.
@@ -152,8 +141,8 @@ Two good sources can differ greatly in what they prove. Record these points in y
   so that the next search can begin from it.
 
 When you report to the author, begin with the source: who wrote it, where and when it was
-published, and what it found. Then say how strong the evidence is, what it means for the
-story, and what you could not confirm.
+published, and what it found. Then say how strong the evidence is and what you could not
+confirm.
 
 ## Starting searches by subject
 
@@ -168,11 +157,9 @@ Store the papers in [`papers/01-tech-bmi-uploading.md`](papers/01-tech-bmi-uploa
 Best places to look: PubMed and bioRxiv for work on the brain, arXiv for engineering and
 computing, and the journals *Nature*, *Science* and *Neuron* for the landmark studies.
 
-This subject covers the book's one impossibility and what follows from it. Nanodust is a
-brain-machine interface that reads and writes the whole brain. From that follow the backup
-and restore of minds, the copying of a running brain onto machines (AIs, Synths and
-virtual worlds), minds that travel across the solar system at the speed of light,
-nanofabrication, and synthetic bodies.
+This subject covers devices that read from the brain and write to it, how much data a
+brain holds, whether a brain could be copied onto a machine, how long a signal takes to
+cross the solar system, nanofabrication and synthetic bodies.
 
 **Yes-or-no questions**
 
@@ -187,9 +174,7 @@ nanofabrication, and synthetic bodies.
 - How much data is needed to store a complete human connectome?
 - What spatial and temporal resolution do current brain–machine interfaces achieve?
 - How large is a nanoparticle compared with a neuron, and how many could attach to one?
-  This compares the size of a neuron with the size of a nanoneuron.
 - What communication latency does light-speed signalling impose across the solar system?
-  This supports the claim that minds upload in minutes across the inner system.
 
 **Keywords**
 
@@ -202,9 +187,8 @@ nanofabrication, and synthetic bodies.
 - nanorobotics in vivo targeting / neural nanorobots
 - synthetic body teleoperation / avatar embodiment robotics
 
-**Chosen by the author, no search needed.** The story assumes that a whole human brain
-can be copied and run on a machine. This is part of the story's one impossible
-technology, and the author accepts that no paper supports it.
+**We hold no paper on this.** No study that we have read shows that a whole human brain
+can be copied and run on a machine.
 
 ## 2. Psychology
 
@@ -213,11 +197,9 @@ Store the papers in [`papers/02-psychology.md`](papers/02-psychology.md).
 Best places to look: PubMed and Semantic Scholar. Psychology has many results that later
 failed when repeated, so always search for a replication or a meta-analysis as well.
 
-This subject covers the divided self, and the way two running copies of one person become
-different people once their experiences differ. It also covers the confusion between the
-real and the virtual that comes with immersive therapy and with living immersed in
-projections, exceptional memory beside deep amnesia, and the feeling of living in a
-synthetic body.
+This subject covers how fast two people who start out identical grow apart, the confusion
+between the real and the virtual that immersive technology can cause, exceptional memory
+beside deep amnesia, and the feeling of owning an artificial or virtual body.
 
 **Yes-or-no questions**
 
@@ -230,10 +212,9 @@ synthetic body.
 **Questions about size or speed**
 
 - How fast do personality and memory diverge between people with identical starting points
-  but different experiences? This supports the claim that copies become different people.
+  but different experiences?
 - Can exceptional memory (savant / hyperthymesia) coexist with severe autobiographical
-  amnesia? This supports exceptional recall beside holes in the memory of one's own
-  life.
+  amnesia?
 - What psychological effects follow loss of a continuous sense of self?
 
 **Keywords**
@@ -246,9 +227,8 @@ synthetic body.
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
 
-**Chosen by the author, no search needed.** The story holds that two copies of one mind
-grow apart and become two different people. This is a narrative element, and the author
-accepts that no paper supports it.
+**We hold no paper on this.** No study that we have read measures how two copies of one
+mind would grow apart.
 
 ## 3. Political science
 
@@ -257,11 +237,9 @@ Store the papers in [`papers/03-political-science.md`](papers/03-political-scien
 Best places to look: OpenAlex and Google Scholar, the *Annual Review of Political Science*
 for reviews, and SSRN and NBER for working papers.
 
-This subject covers the first theme of the book: even a System that is perfectly aligned
-with the majority tramples the minority. It covers the System's single set of rules, which
-is imposed on every mind and every world, and the tension over whether worlds away from
-Earth may decide their own rules. The canon calls this failure "political and human, not
-a defect in alignment".
+This subject covers majority rule and minorities: whether a system that follows the
+majority harms minorities, what happens when one set of rules is imposed on very different
+populations, and whether distant territories govern themselves.
 
 **Yes-or-no questions**
 
@@ -270,9 +248,7 @@ a defect in alignment".
 - Do federal or consociational systems protect minority rights better than unitary ones?
 - Does imposing uniform rules across diverse populations increase instability or secession
   pressure?
-- Do people misrepresent their true preferences under social or political pressure? This
-  supports the line in the story that "the Mindframe is the closest thing to a democracy,
-  but people don't know what they want".
+- Do people misrepresent their true preferences under social or political pressure?
 
 **Keywords**
 
@@ -293,17 +269,14 @@ Best places to look: OpenAlex and Google Scholar for economics and sociology, an
 for models and for experiments with many AI agents.
 
 This subject covers four things. The first is what happens when two agents each try to
-shape the same outcome to their own advantage. The second is the taboo on altering
-memory, seen as a rule that people commit to and coordinate on (only one instance of a
-mind may run at a time). The third is the theme that a System tuned to the majority has to
-be adjusted by the collective: the Mindframe tracks the majority, so when the collective
-shifts, the Mindframe follows. The fourth is how large numbers of nearly identical agents
-coordinate without a centre.
+shape the same outcome to their own advantage. The second is how a rule that nobody
+enforces, such as a taboo, holds because people commit to it and coordinate on it. The
+third is how a whole population changes its mind. The fourth is how large numbers of
+nearly identical agents coordinate without a centre.
 
 **Yes-or-no questions**
 
-- Can information cascades produce rapid, large shifts in public opinion? This supports
-  the theme that the collective changes its mind and the Mindframe mirrors it.
+- Can information cascades produce rapid, large shifts in public opinion?
 - Do social conventions exhibit tipping points once a committed minority reaches a
   threshold?
 - Does repeated interaction sustain cooperation among self-interested agents?
@@ -336,11 +309,9 @@ Best places to look: PhilPapers, which is the catalogue of academic philosophy. 
 Stanford Encyclopedia of Philosophy is a good map of the positions, but cite the original
 papers and books that it lists.
 
-This subject covers the question of the divided self: what identity means when a mind can
-be copied, hosted on a machine and run in more than one place. It asks whether a copy is
-the same person or a new one. It covers the canon's rule that continuity carries identity
-and content does not, and the reason why a running copy cannot be shut down: it has become
-a person.
+This subject covers what identity means if a mind could be copied, hosted on a machine and
+run in more than one place. It asks whether a copy would be the same person or a new one,
+whether continuity or content carries identity, and what moral standing a copy would have.
 
 Philosophy is argued and not measured, so a search here finds positions and their critics
 and never a settled result. Use the keywords to find the main positions. Use the yes-or-no
@@ -349,7 +320,7 @@ questions to find philosophy of mind that draws on experiments.
 **Yes-or-no questions**
 
 - Is personal identity preserved through gradual replacement of neurons? This is the old
-  puzzle of the ship of Theseus, applied to a Synth.
+  puzzle of the ship of Theseus, applied to a brain.
 - Does psychological continuity require physical/biological continuity?
 - Would a perfect copy of a person be the same person or a distinct one? Philosophers call
   this the fission problem.
@@ -365,9 +336,8 @@ questions to find philosophy of mind that draws on experiments.
 - mind uploading survival of the person
 - what we owe to copies / moral status of digital minds
 
-**Chosen by the author, no search needed.** The story holds that a running copy of a
-person is a person who must not be deleted. This is a narrative element, and the author
-accepts that no paper supports it.
+**We hold no paper on this.** No paper that we have read argues that a running copy of a
+person is itself a person who must not be deleted.
 
 ## 6. AI alignment and value learning
 
@@ -378,18 +348,15 @@ Best places to look: arXiv and Semantic Scholar, and the proceedings of the conf
 NeurIPS, ICML, ICLR, AAAI and FAccT. Much of this field appears first as a preprint, so
 check whether a reviewed version exists.
 
-This subject covers the Mindframe itself. The Mindframe taps the live stream of
-humanity's collective thought and works out the values of the majority. The canon calls it
-"the best realistic case for AI alignment". It has no independent will. It mirrors the
-crowd, so change in the world comes through the crowd and not against the machine. The
-book's quiet argument is that a System truly tuned to the majority still fails the
-minority, which links this subject to political science (subject 3).
+This subject covers how an AI system could learn the values of a large group of people,
+whether combining many people's preferences into one goal costs a minority, and whether AI
+systems develop a will of their own. It is linked to political science (subject 3).
 
 **Yes-or-no questions**
 
 - Can an AI reliably infer human values from behaviour or feedback?
 - Does aggregating many individuals' preferences into a single objective necessarily harm
-  minorities? This is the book's argument put as a research question. See Arrow's theorem
+  minorities? See Arrow's theorem
   and social choice theory.
 - Can a single social-welfare function represent conflicting human values without loss?
 
@@ -416,13 +383,10 @@ Store the papers in
 Best places to look: PubMed and PubMed Central. Many results here come from mice or rats,
 so always note the species.
 
-This subject covers the brain science under the mind technology of the world. It asks
-whether one specific memory can be weakened or erased. The taboo on altering memory exists
-because, in principle, it could be broken. It covers the rule that coherence carries
-health, which means that an incoherent mind is healed to its last coherent self. It covers
-the model of thought in two layers, one before words and one in language, which lies under
-the Mindframe's tap. It also looks for a biological number for how many regions with
-different functions the cortex holds.
+This subject covers the brain science of memory and thought. It asks whether one specific
+memory can be weakened or erased, whether a damaged mind can be restored to an earlier
+state, whether thought exists before words, and how many regions with different functions
+the cortex holds.
 
 **Yes-or-no questions**
 
@@ -430,16 +394,12 @@ different functions the cortex holds.
 - Does memory reconsolidation allow targeted modification of an existing memory?
 - Can a single memory engram be identified and manipulated? This refers to the engram
   experiments that use optogenetics.
-- Is there a pre-linguistic layer of thought separable from language? This checks the
-  model of thought in two layers.
+- Is there a pre-linguistic layer of thought separable from language?
 
 **Questions about size or speed**
 
-- How many functionally distinct regions / parcels does the human cortex contain? The
-  answer gives a biological number for counting distinct regions of the cortex.
-- How quickly can a memory be disrupted during its reconsolidation window? This supports
-  the idea that a memory can be edited during the window of a few minutes in which a new
-  layer of nanodust links up with the brain.
+- How many functionally distinct regions / parcels does the human cortex contain?
+- How quickly can a memory be disrupted during its reconsolidation window?
 
 **Keywords**
 
@@ -451,9 +411,8 @@ different functions the cortex holds.
 - language and thought; thinking without language (aphasia studies)
 - autobiographical memory consolidation hippocampus
 
-**Chosen by the author, no search needed.** The story holds that a memory can be erased.
-The papers that we keep show only that a memory can be made weaker or harder to reach.
-This is a narrative element, and the author accepts the difference.
+**We hold no paper on this.** No study that we have read shows a memory being erased. The
+papers that we keep show only that a memory can be made weaker or harder to reach.
 
 ## 8. Surveillance, privacy and information theory
 
@@ -464,27 +423,21 @@ Best places to look: PubMed for decoding the brain, OpenAlex and Google Scholar 
 surveillance and behaviour, and arXiv and the IEEE and ACM libraries for privacy and
 identity technology.
 
-This subject covers the daily texture of the world. Every mind is backed up through the
-continuous link that begins at baptism. Memory is lawful evidence, while altering memory
-is taboo. The subject also covers the theme of post-truth and of the real against the
-virtual, and the First Principle, which is resistance to entropy: order, life and meaning
-held against dissolution. Two open puzzles of the world belong here too: who owns the
-data, and how anyone proves they are a person when everyone is "a robot".
+This subject covers what constant observation does to behaviour, whether brain activity
+can be read well enough to serve as evidence, whether crimes can be predicted, how people
+come to believe false things, the physics of life as resistance to disorder, who owns
+personal data, and how a person can prove that they are a human being.
 
-**Still open.** We have no good paper yet on how a person proves that they are a person
-when everyone is "a robot". Researchers call this subject "proof of personhood".
+**Still open.** We have no good paper yet on how a person can prove that they are a human
+being when machines can pass for people. Researchers call this subject "proof of personhood".
 
 **Yes-or-no questions**
 
 - Does pervasive surveillance change people's behaviour (a chilling effect)?
-- Can brain activity be decoded to reveal the content of a person's thoughts? This
-  supports the idea that a mind can be read for evidence.
-- Is neuroimaging reliable enough to serve as legal evidence? This concerns the rule that
-  memory is evidence.
+- Can brain activity be decoded to reveal the content of a person's thoughts?
+- Is neuroimaging reliable enough to serve as legal evidence?
 - Can algorithmic systems reliably predict individual criminal acts before they occur?
-  This supports the "Crime Forecast" dispatch in chapter 5.
-- Do living systems locally reduce entropy by exporting it to their surroundings? This
-  concerns the First Principle.
+- Do living systems locally reduce entropy by exporting it to their surroundings?
 
 **Keywords**
 
@@ -492,8 +445,7 @@ when everyone is "a robot". Researchers call this subject "proof of personhood".
 - brain decoding fMRI reconstructing perceived or imagined content
 - chilling effect mass surveillance behaviour
 - panopticon surveillance self-regulation
-- predictive policing / pre-crime risk forecasting; algorithmic risk assessment. This
-  supports the "Crime Forecast Nearby" dispatch in chapter 5.
+- predictive policing / pre-crime risk forecasting; algorithmic risk assessment.
 - post-truth misinformation belief formation; deepfake reality perception
 - information theory entropy and life (Schrödinger negentropy)
 - free-energy principle / maximum-entropy-production (Friston)
@@ -503,22 +455,22 @@ when everyone is "a robot". Researchers call this subject "proof of personhood".
 
 Store the papers under the principle that they support in
 [`social-physics.md`](social-physics.md). If no principle fits, write a new one in the
-same five parts.
+same form.
 
 Best places to look: OpenAlex and Google Scholar for political science, economics and
 sociology, and the websites of authors and universities for a copy that can be read in
 full.
 
-This subject covers how the society of the story governs itself. The law follows the
-majority, and a supervising body shows the majority what it does not know. The subject
-also covers how many systems a world is likely to have, what the press does, how religion
-changes over generations, and what happens when great powers race to build a technology.
-It also covers how a government is divided into levels, and how quickly the opinions of
-a person and of a society change. It covers who informs the majority when news comes
-from individuals and platforms, whether wealth steers the law, and how religion changes
-in groups that hold it as part of their ancestry. It also covers who steers the public
-debate online: what personal data reveals, what targeted political messages achieve, what
-governments and fake accounts do, and what the design of a platform changes.
+This subject covers how societies govern themselves. It covers law that follows the
+majority, and bodies that show the majority what it does not know. It covers how many
+systems a world is likely to have, what the press does, how religion changes over
+generations, and what happens when great powers race to build a technology. It also covers
+how a government is divided into levels, and how quickly the opinions of a person and of a
+society change. It covers who informs the majority when news comes from individuals and
+platforms, whether wealth steers the law, and how religion changes in groups that hold it
+as part of their ancestry. It also covers who steers the public debate online: what
+personal data reveals, what targeted political messages achieve, what governments and fake
+accounts do, and what the design of a platform changes.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
