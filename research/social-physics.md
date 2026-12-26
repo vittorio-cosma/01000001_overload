@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 87 general principles about human behaviour, each built on published
+It contains 97 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 87 principles
+## The 97 principles
 
 **Power**
 
@@ -189,6 +189,19 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 85. [In northern Europe, many people call themselves spiritual but not religious, and more call themselves neither](#85-in-northern-europe-many-people-call-themselves-spiritual-but-not-religious-and-more-call-themselves-neither)
 86. [After local abuse scandals, fewer Americans raised Catholic called themselves Catholic, and no change in belief in God was detected](#86-after-local-abuse-scandals-fewer-americans-raised-catholic-called-themselves-catholic-and-no-change-in-belief-in-god-was-detected)
 87. [Non-believers who answered an online survey held definite views about the world and named science most often](#87-non-believers-who-answered-an-online-survey-held-definite-views-about-the-world-and-named-science-most-often)
+
+**Who owns the news**
+
+88. [In 97 countries in 1999, families and the state owned almost all of the largest newspapers and television stations](#88-in-97-countries-in-1999-families-and-the-state-owned-almost-all-of-the-largest-newspapers-and-television-stations)
+89. [After two very rich people took over news outlets, what those outlets put forward changed](#89-after-two-very-rich-people-took-over-news-outlets-what-those-outlets-put-forward-changed)
+90. [Across American daily newspapers, the politics of the readers explained far more of a paper's political lean than its owner did](#90-across-american-daily-newspapers-the-politics-of-the-readers-explained-far-more-of-a-papers-political-lean-than-its-owner-did)
+91. [In the United States, direct measurements found that one television news channel moved the vote by less than a percentage point](#91-in-the-united-states-direct-measurements-found-that-one-television-news-channel-moved-the-vote-by-less-than-a-percentage-point)
+92. [In Russia, Germany and Italy, broadcasters under a government's control leaned its way, and in Russia one independent channel cost the government's party many votes](#92-in-russia-germany-and-italy-broadcasters-under-a-governments-control-leaned-its-way-and-in-russia-one-independent-channel-cost-the-governments-party-many-votes)
+93. [In Hungary, state advertising went to the outlets of the government's allies, and those outlets reported less on corruption](#93-in-hungary-state-advertising-went-to-the-outlets-of-the-governments-allies-and-those-outlets-reported-less-on-corruption)
+94. [Public broadcasters were more independent of the government where the law protected their chiefs and where many people read newspapers](#94-public-broadcasters-were-more-independent-of-the-government-where-the-law-protected-their-chiefs-and-where-many-people-read-newspapers)
+95. [In Sweden and Germany, people who followed the public broadcaster's news knew slightly more about politics and current events](#95-in-sweden-and-germany-people-who-followed-the-public-broadcasters-news-knew-slightly-more-about-politics-and-current-events)
+96. [A worst-case measure of an owner's possible sway over an election can be large where the usual measure of market concentration looks low](#96-a-worst-case-measure-of-an-owners-possible-sway-over-an-election-can-be-large-where-the-usual-measure-of-market-concentration-looks-low)
+97. [More competing newspapers did not always go with higher turnout or fuller news, and the one ownership rule whose study we read could not be shown to have changed anything](#97-more-competing-newspapers-did-not-always-go-with-higher-turnout-or-fuller-news-and-the-one-ownership-rule-whose-study-we-read-could-not-be-shown-to-have-changed-anything)
 
 ---
 
@@ -2781,6 +2794,361 @@ experiment with 3,804 people.
 - [What do nonreligious nonbelievers believe in? Secular worldviews around the world](https://doi.org/10.1037/rel0000480) (van Mulukom and colleagues, *Psychology of Religion and Spirituality*, 2023). In 2018 the authors surveyed, online, 996 people from ten countries who said that they did not believe in God and were not religious. In their own words, 35.1 per cent mentioned science and 25.5 per cent mentioned humanism. Science was the most common theme in eight of the ten national samples. The sample was recruited online and represents no country. We read the accepted manuscript.
 - [Belief in belief: Even atheists in secular countries show intuitive preferences favoring religious belief](https://doi.org/10.1073/pnas.2404720122) (Gervais and colleagues, *Proceedings of the National Academy of Sciences*, 2025). In eight comparatively non-religious countries, 3,804 people read a story in which an action had a side effect. The odds that they called the side effect intentional were 1.42 times as high when it was a loss of belief in God as when it was a gain. The odds are the number who said yes divided by the number who said no. The authors found no evidence that this depended on whether a person was an atheist. The pattern was weak or absent in some countries.
 
+## Who owns the news
+
+### 88. In 97 countries in 1999, families and the state owned almost all of the largest newspapers and television stations
+
+One study recorded who controlled the five largest daily newspapers and the five largest
+television stations in each of 97 countries at the end of 1999. Almost all of them
+belonged to a family or to the state. Of all the media companies studied, radio stations
+included, only 4 in 100 had no controlling owner. On average the state controlled about 29
+per cent of the leading newspapers and 60 per cent of the leading television stations.
+Countries where the state owned more of the media also tended to have less press freedom
+and fewer political rights, although these links were much clearer for newspapers than for
+television.
+
+**In the story:** Among the largest news outlets of 1999, one that belonged to nobody in
+particular was rare. A society that wants its news to be independent of both rich families
+and the government would therefore have had to build something unusual, and a reader would
+expect to be told how. Imagine a character who asks who owns the news service that she
+reads every morning, and finds that the answer is one family.
+
+**Hard to believe:** A reader would doubt a society in which every large news outlet is
+independent and nobody ever had to arrange for that.
+
+**When it may not happen:** The data describe 1999, before most people read news online.
+The study compares countries at one moment, and its authors say that it cannot show that
+state ownership causes less freedom. The authors count the British BBC as owned by the
+state, so their measure does not separate an independent public broadcaster from a
+government's mouthpiece. Principle 94 covers that difference.
+
+**Research:** One comparison of 97 countries. We read it in two drafts that the authors
+posted in 2001, before the printed article, so figures may differ slightly in print.
+
+- [Who Owns the Media?](https://doi.org/10.1086/377116) (Djankov, McLiesh, Nenova and Shleifer, *The Journal of Law and Economics*, 2003). The authors counted an owner as controlling when a person, a family or a government held at least 20 per cent of the votes in the company. Only 4 per cent of the media companies had no such owner. On average, families controlled 57 per cent of the leading newspapers and 34 per cent of the leading television stations, and the state controlled about 29 per cent of the newspapers, 60 per cent of the television stations and 72 per cent of the largest radio stations. More state ownership went together with less press freedom, fewer political and economic rights, and worse health and education. These links were weaker for television than for newspapers.
+
+### 89. After two very rich people took over news outlets, what those outlets put forward changed
+
+Two studies followed a news outlet before and after a very rich person bought it. After
+Rupert Murdoch bought an American business newspaper in 2007, the share of its front page
+given to politics rose clearly more than in a rival newspaper. After a French billionaire
+took control of three television channels in 2015, guests from the radical right received
+a larger share of the time given to political guests, and many presenters left. Neither
+study measured what the audience then believed or how it voted.
+
+**In the story:** Principle 81 describes a rich owner whose free newspaper went with a
+shift in votes. This principle adds what a takeover looked like from inside. The signs
+that these studies could count were a change in which subjects reached the front page and,
+in the French case, a change in who was invited to speak and in which presenters stayed.
+Imagine a presenter who notices that the guests booked for her programme have changed
+since the channel was sold, although nobody has given her an order.
+
+**Hard to believe:** A reader would doubt a rich owner who buys a news outlet for its
+influence and then changes nothing about it. Principle 90 gives evidence that pulls the
+other way.
+
+**When it may not happen:** Each study follows one owner. The American study counts how
+much politics the paper printed, and not which side the paper favoured. Its authors cannot
+say why the change happened, and the years studied include an election campaign. The
+French study counts speaking time, and not what was said. It is a working paper that no
+journal had reviewed when we read it. Its main figure for the later years is uncertain.
+The paper gives it as about 5.5 points in one place and 5.3 in another, it could more
+easily be due to chance than most published results, and it falls to 3.2 points when the
+authors allow for which presenters were on air. Its authors say that they cannot measure
+any effect on votes.
+
+**Research:** Two studies of one takeover each. The second is a working paper, not yet
+reviewed by a journal when we read its version of March 2024.
+
+- [Changing Owners, Changing Content: Does Who Owns the News Matter for the News?](https://doi.org/10.1080/10584609.2017.1375581) (Archer and Clinton, *Political Communication*, 2018). The authors classified front-page stories and opinion articles in the *Wall Street Journal* and the *New York Times* in 2004, 2007 and 2008. After the purchase, the share of front-page stories about politics rose from about 30 to 47 per cent in the *Wall Street Journal* and from about 60 to 67 per cent in the *New York Times*. The gap between the two papers shrank by about a third. The amount of politics in the opinion pages did not clearly change.
+- [Hosting Media Bias: Evidence From the Universe of French Broadcasts, 2002-2020](https://www.crctr224.de/research/discussion-papers/archive/dp537) (Cagé, Hengel, Hervé and Urvoy, *CRC TR 224 Discussion Paper Series*, 2024). This is a working paper. The authors used the records of the French national broadcasting archive for 12 television channels and 6 radio stations. After Vincent Bolloré became the main shareholder of the company that owned three channels, the radical right's share of the speaking time of political guests on those channels rose, compared with other channels, by about 2 percentage points in 2015 to 2017 and about 5.5 points in 2017 to 2019. The level on other channels was 7.6 per cent. In 2015 to 2017, the chance that a presenter was still on those channels a year later fell by about 19 percentage points, from a level of about 50 per cent. The channels' audiences fell at first, which the authors read as a sign that the owner, and not the viewers, wanted the change.
+
+### 90. Across American daily newspapers, the politics of the readers explained far more of a paper's political lean than its owner did
+
+One study measured how far each of 433 American daily newspapers leaned towards one party
+in 2005, by counting the phrases that the paper shared with politicians of each party.
+Papers leaned the way their local readers voted. Two papers with the same owner were no
+more alike than two papers chosen at random, once the places where each owner's papers are
+sold were taken into account. The politics of readers accounted for about a fifth of the
+differences between papers, and owners for about one twenty-fifth.
+
+**In the story:** An owner who sells news must also please the audience. This limits how
+far an owner can pull an outlet away from what its readers already think. It also suggests
+a different danger, that each community mostly reads news that leans the way it already
+leans. Imagine two news services with the same owner that take opposite sides, because
+each serves a different community.
+
+**Hard to believe:** A reader would doubt an owner who turns a whole community's opinions
+around simply by buying the outlet that the community reads, with no loss of readers.
+
+**When it may not happen:** This is one country, and most of the papers were local papers
+with little local competition. The measure is a broad average over all subjects. The
+authors warn that owners may still steer coverage of the particular subjects where their
+own money is at stake, and that the result may not hold where the state owns the media or
+the press is less free. The owners' politics were estimated from their political
+donations, and much of the difference between newspapers is left unexplained. Principle
+81, and the French case in principle 89, describe owners who seemed willing to give up
+income or audience.
+
+**Research:** One study of American newspapers.
+
+- [What Drives Media Slant? Evidence From U.S. Daily Newspapers](https://doi.org/10.3982/ECTA7195) (Gentzkow and Shapiro, *Econometrica*, 2010). In 2001, the 433 newspapers accounted for 74 per cent of all copies of daily newspapers sold in the United States. Readers preferred papers that leaned their own way, and papers in more Republican areas used more Republican language. The authors estimated that removing all differences between owners would reduce the variation in lean by 4 per cent, and that removing all differences between readers would reduce it by 22 per cent.
+
+### 91. In the United States, direct measurements found that one television news channel moved the vote by less than a percentage point
+
+Fox News is an American television news channel that leans towards the Republican Party.
+It started in 1996. One study used the fact that it reached some towns before others, and
+a second used the fact that people watch a channel more when it has a low number on their
+cable television list. In the first, the Republican candidate's share of the vote rose 0.4
+to 0.7 percentage points more between 1996 and 2000 in towns that received the channel
+than in towns that did not. In the second, about two and a half extra minutes of the
+channel a week raised the Republican vote by 0.3 points among the viewers affected. A
+study of American newspapers, mainly from 1869 to 1928, found that on average those which
+openly supported a party did not measurably change which party people voted for, although
+single newspapers may have had larger effects.
+
+**In the story:** The measured effect of one partisan outlet on one vote was small. It
+could still decide a question on which a society is split almost evenly, and the first
+study's authors judge that it probably decided the election of 2000. In a system where the
+law follows present opinion, a small steady push on a closely divided question would
+matter more than a large push on a settled one. That last point is our own reasoning.
+Imagine a question on which opinion stands at 51 to 49, and one widely watched channel
+that covers only one side of it.
+
+**Hard to believe:** A reader would doubt a single channel that turns a large majority
+into a minority within one season. A reader would equally doubt that a channel watched by
+millions changes nobody's mind.
+
+**When it may not happen:** All four studies are from the United States. An earlier draft
+of the first study, with fewer towns and a different weighting, found no effect, and the
+estimate is close to zero if differences between regions are not taken into account. The
+second study reports that nearly 40 per cent of the towns counted as without the channel
+did receive it, and that correcting this lowers the first estimate to between 0.26 and
+0.36 points. The second study also gives much larger figures, up to 6.3 points in 2008,
+but those come from a mathematical model with assumptions and were not observed directly.
+An equal amount of time spent on a left-leaning channel showed no clear effect. A
+newspaper's endorsement moved readers mainly when it was a surprise.
+
+**Research:** Two studies of one television channel, one study of newspaper endorsements
+and one study of newspapers from 1869 to 2004. We read the endorsement study in a draft of
+August 2008, before the printed article.
+
+- [The Fox News Effect: Media Bias and Voting](https://doi.org/10.1162/qjec.122.3.1187) (DellaVigna and Kaplan, *The Quarterly Journal of Economics*, 2007). The authors compared 9,256 towns in 28 states. Where the local cable company carried Fox News, the Republican share of the presidential vote rose 0.4 to 0.7 percentage points more between 1996 and 2000. The authors estimated that the channel shifted about 200,000 votes in the whole country, and that it persuaded between 3 and 28 per cent of its viewers to vote Republican, depending on how the audience is counted.
+- [Bias in Cable News: Persuasion and Polarization](https://doi.org/10.1257/aer.20160812) (Martin and Yurukoglu, *American Economic Review*, 2017). Viewers watch a channel more when it has a low number on the cable list, and the number is unrelated to local politics. A lower number that led to about 2.5 extra minutes of Fox News a week raised the Republican presidential vote by 0.3 percentage points among the viewers affected. The authors' model estimated that without the channel the Republican share would have been 0.46 points lower in 2000 and 6.34 points lower in 2008. We did not read the online appendices.
+- [Media Bias and Influence: Evidence from Newspaper Endorsements](https://doi.org/10.1093/restud/rdq037) (Chiang and Knight, *The Review of Economic Studies*, 2011). The authors used daily polls of 32,014 people in the American elections of 2000 and 2004, and compared readers before and after their own newspaper endorsed a candidate. Readers moved towards the endorsed candidate mainly when the endorsement was surprising. The authors estimated that the endorsement by the *New York Times* moved less than 1 per cent of its readers, and that the endorsement of the Republican by the *Chicago Sun-Times* in 2000 moved almost 4 per cent.
+- [The Effect of Newspaper Entry and Exit on Electoral Politics](https://doi.org/10.1257/aer.101.7.2980) (Gentzkow, Shapiro and Sinkinson, *American Economic Review*, 2011). The authors followed the openings and closures of American daily newspapers from 1869 to 2004. One more newspaper raised turnout by about 0.3 percentage points, and the first newspaper in a county raised it by about 1.0 point. Newspapers that declared a party did not measurably change which party people voted for, and the authors could rule out effects larger than about 0.5 points on the Republican share of the presidential vote.
+
+### 92. In Russia, Germany and Italy, broadcasters under a government's control leaned its way, and in Russia one independent channel cost the government's party many votes
+
+Three studies examined broadcasters under the control of a government. In Russia in 1999
+the two state channels gave the government's party about a quarter of their news time, and
+the one independent national channel gave it one twentieth. In the areas that could
+receive the independent channel, the government's party won far fewer votes. In Germany
+before 1933, government radio leaned against the Nazi Party and held its vote down, and
+within about five weeks of the Nazis taking over the radio the effect had reversed. In
+Italy, the main public news channel moved to the right after the right won the election.
+
+**In the story:** Principle 42 says that a ruler who wants silence must buy every outlet.
+The Russian study shows what one remaining independent channel was worth in one election,
+and the German study shows how quickly the effect of radio changed sides when its
+controller changed. A news service paid for by the public is only a defence if the
+government of the day cannot direct it. Principle 94 covers what has gone together with
+the independence of such services. Imagine a single channel that the authorities do not
+control, and a map on which support for the authorities is lowest wherever that channel
+can be received.
+
+**Hard to believe:** A reader would doubt a government that controls every broadcaster and
+never uses them in its own favour.
+
+**When it may not happen:** In Italy, when all the public channels taken together are
+compared with Berlusconi's private channels, the shift was small and could have been
+chance, and viewers who changed channel undid part of the change. That escape exists only
+where people have several channels to choose from. The Russian authors warn against
+assuming an effect of the same size elsewhere. The Russian and German results rest on the
+assumption that the strength of a signal is unrelated to other causes of voting. The
+effect of Nazi radio on the vote was modest, and repression was happening at the same
+time.
+
+**Research:** Three studies, each of one country. We read the Russian and German studies
+as working papers of 2010 and 2013, before the printed articles, and did not read their
+tables in detail. We read the Italian study in the version that its authors deposited.
+
+- [Media and Political Persuasion: Evidence from Russia](https://doi.org/10.1257/aer.101.7.3253) (Enikolopov, Petrova and Zhuravskaya, *American Economic Review*, 2011). In the parliamentary election of December 1999, about three quarters of Russians could receive NTV, the only national channel independent of the government. The authors estimated that NTV lowered the vote for the government's party by 8.9 percentage points, raised the combined vote of the main opposition parties by 6.3 points and lowered turnout by 3.8 points. A company owned by the state took over NTV in April 2001.
+- [Radio and the Rise of The Nazis in Prewar Germany](https://doi.org/10.1093/qje/qjv030) (Adena, Enikolopov, Petrova, Santarosa and Zhuravskaya, *The Quarterly Journal of Economics*, 2015). The authors compared German districts with more and less radio signal from 1929 to 1939. They estimated that without the Nazi takeover of radio the Nazi vote in March 1933 would have been 1.2 percentage points lower. Later radio propaganda against Jews did most to encourage hostile acts and attitudes in places with a long history of hostility to Jews, and had the opposite effect in places with little such history, although some of these results could be due to chance.
+- [Partisan Control, Media Bias, and Viewer Responses: Evidence from Berlusconi's Italy](https://doi.org/10.1111/j.1542-4774.2011.01060.x) (Durante and Knight, *Journal of the European Economic Association*, 2012). From 2001 to 2007 Silvio Berlusconi owned the main private television network, and the government of the day largely controlled the public broadcaster. After his side won in 2001, the news of the main public channel gave more speaking time to the right, compared with each of the five other channels studied. His own channels favoured the right even while the left governed. In a survey of 1,882 people, right-leaning viewers moved towards public news and some left-leaning viewers moved to a public channel that the left still controlled.
+
+### 93. In Hungary, state advertising went to the outlets of the government's allies, and those outlets reported less on corruption
+
+A government can reward a friendly news outlet without owning it. In Hungary, companies
+owned by the state placed their advertising with the outlets of the governing party's
+allies. When one ally fell out with the prime minister in 2015, the advertising left his
+newspapers within a few months. His daily newspaper had reported little on corruption
+scandals while it received the advertising, and reported much more afterwards.
+
+**In the story:** Public money for news can protect the press, and it can also buy it. Our
+own reasoning is that the difference lies in who decides where the money goes, and in
+whether that decision can follow political favour. Imagine a news outlet whose largest
+advertiser is a public body, and an editor who knows it.
+
+**Hard to believe:** A reader would doubt a system in which the authorities hand out money
+to news outlets as they please and coverage of the authorities never changes.
+
+**When it may not happen:** This is one country. Coverage of corruption is the only
+measure of bias, and advertising is the only reward that the authors could observe. The
+authors found no clear pattern of this kind under an earlier government of the left. For
+one news website, the authors' model estimated that the owner's own politics reduced
+corruption coverage even more than the advertising did. Their estimate that a ban on
+government advertising aimed at chosen outlets would have raised that website's coverage
+by 41 to 79 per cent also comes from the model and was not observed. Principle 77 shows
+that newspaper subsidies in three Nordic countries went with very different results.
+
+**Research:** One study of Hungary.
+
+- [Media Capture Through Favor Exchange](https://doi.org/10.3982/ecta15641) (Szeidl and Szucs, *Econometrica*, 2021). The authors used monthly advertising data from 1994 to 2016 and news content from 2013 to 2016. After a business partner of an ally of the governing party bought a free daily newspaper in 2011, its share of the print advertising of state-owned companies rose from below 20 per cent to above 50 per cent, while its share of private advertising hardly changed. After the ally fell out with the prime minister, the share of state-owned companies' advertising that went to his newspapers fell from above 60 per cent to below 20 per cent.
+
+### 94. Public broadcasters were more independent of the government where the law protected their chiefs and where many people read newspapers
+
+One study compared 36 public broadcasters in established democracies. It judged each one's
+independence by how often its chief was replaced, and how often that happened just after a
+change of government. Broadcasters were more independent in practice where the law made it
+harder for politicians to appoint, dismiss or punish their leaders. They were also more
+independent in countries where many people read newspapers, as measured in 1975. A
+separate comparison of the laws of 12 democracies names four protections: funding fixed
+for several years, a legal charter, supervisors who cannot all be appointed by one side,
+and ways for the audience to be heard.
+
+**In the story:** A news service under a public charter already exists in many countries,
+and its independence varies widely. A future society that relies on such a service would
+have had to make these protections strong, and a reader would expect the government of the
+day to keep testing them. Imagine a newly elected leader who wants to replace the head of
+the public news service, and who finds that the law gives the decision to others.
+
+**Hard to believe:** A reader would doubt a public news service that the government pays
+for year by year, whose head the government may dismiss at will, and that still criticises
+the government freely.
+
+**When it may not happen:** The first study uses the replacement of chiefs as a stand-in
+for interference, which it could not observe directly. Its sample is small, it probably
+under-counts very dependent broadcasters, and it shows a link and not a cause. The second
+source compares laws and is the authors' reasoned judgement. They did not test the four
+protections against any measure of the news that was broadcast, and their countries were
+not picked at random and leave out Italy and Spain.
+
+**Research:** One statistical comparison and one comparison of laws. We read the first in
+the version accepted for publication.
+
+- [Explaining the De Facto Independence of Public Broadcasters](https://doi.org/10.1017/s000712340999024x) (Hanretty, *British Journal of Political Science*, 2010). The author scored the legal protection of each broadcaster from thirteen features of its law. Legal protection, the size of the newspaper market in 1975 and whether the country had been communist together explained a little over half of the differences in independence. The Swiss and Norwegian broadcasters scored highest and the Bulgarian and Hungarian ones lowest. How far apart the political parties stood made no clear difference.
+- [Public Media Autonomy and Accountability: Best and Worst Policy Practices in 12 Leading Democracies](https://ijoc.org/index.php/ijoc/article/view/4779) (Benson, Powers and Neff, *International Journal of Communication*, 2017). The authors compared laws and official documents and consulted 33 scholars and regulators. Public funding for each person ranged from about 3 American dollars a year in the United States to about 177 in Norway. The authors argue that a licence fee fixed for several years makes it harder for a government to tie money to its approval of programmes than a yearly grant does. In nearly all of the countries, the law stops the head of government or the governing party from appointing or removing the broadcaster's leaders alone.
+
+### 95. In Sweden and Germany, people who followed the public broadcaster's news knew slightly more about politics and current events
+
+A Swedish study questioned the same 2,281 adults four times in 2014. People who watched
+the main news programme of the public broadcaster knew slightly more about recent events
+afterwards, and people who watched the news of the commercial channel knew slightly less.
+A German survey found the same pattern at one moment in time. In a survey of 36 countries,
+a public broadcaster was among the three largest news organisations in 27.
+
+**In the story:** Principle 75 says that in the Netherlands the public broadcaster reached
+most adults. These studies add that in Sweden and Germany the viewers of public news knew
+a little more. The differences were small, and they do not show that a public news service
+holds a society together. Imagine two neighbours who each follow the news every day, one
+of whom can name what the assembly decided this week and one of whom cannot.
+
+**Hard to believe:** A reader would doubt a public news service that by itself makes a
+whole population well informed, including the people who avoid the news.
+
+**When it may not happen:** The effects were small. People choose which news to watch, so
+neither study can firmly show that the programme caused the knowledge. In Sweden the
+second public news programme showed a clear link in only one of three rounds, and the
+author concludes that the content and format of a programme matter as well as who owns the
+channel. The German study is a single survey whose sample was more educated than the
+population. In the survey of 36 countries, very few users relied on a public broadcaster
+alone, and its authors conclude that these broadcasters do not mainly reach the people who
+get the least news. The Dutch survey in principle 75 found the opposite: there, the public
+broadcaster was the most important source for the people who followed the least news.
+
+**Research:** One study that followed the same people, and one single survey. Principle 96
+gives the survey of 36 countries.
+
+- [Does Public Service TV and the Intensity of the Political Information Environment Matter?](https://doi.org/10.1080/1461670x.2015.1133253) (Strömbäck, *Journalism Studies*, 2017). The author followed Swedish adults through four online surveys over about five months around two elections. Each later survey asked six questions about events since the previous one. After age, sex, education, political interest and earlier knowledge were taken into account, watching the public programme *Rapport* went with higher knowledge in all three later surveys. Watching the commercial channel's news went with slightly lower knowledge, clearly so in two of the three. Only a third of the people invited answered all four surveys.
+- [Informed participation? An investigation of the relationship between exposure to different news channels and participation mediated through actual and perceived knowledge](https://doi.org/10.3389/fpsyg.2023.1251379) (Schäfer and Schemer, *Frontiers in Psychology*, 2023). In an online survey of 1,670 people in Germany in December 2019, people who followed the public broadcasters' news more often did better on a test of seven questions about politics, and people who followed commercial television news more often did slightly worse. Using social media for news was not linked to what people knew, but it was linked to feeling well informed.
+
+### 96. A worst-case measure of an owner's possible sway over an election can be large where the usual measure of market concentration looks low
+
+Regulators usually judge concentration by each company's share of sales in one market,
+such as television. Two studies counted how much of people's attention to news each owner
+holds, across television, radio, print and the internet together, and used these shares to
+ask how much an owner could sway an election. In 36 countries in 2017, the largest news
+organisation held about 12 per cent of attention in the average country, and the five
+largest held about a third. The authors then calculated the most that such an owner could
+move an election if its audience believed everything it reported. That ceiling was large
+in the United States, although the usual index, which adds up how large each company's
+share is, showed no worrying concentration there.
+
+**In the story:** A rule that limits how much of the news one owner may hold needs a way
+to count what an owner holds. Counting attention across every kind of outlet is one way
+that researchers have proposed. A society that links most people to one system could count
+attention far more exactly than a survey can. That last sentence is our own reasoning.
+Imagine a public table that shows, for each owner, what share of the population's news
+reading that owner supplied last month.
+
+**Hard to believe:** A reader would doubt a society that fears rich owners of the news and
+has no way to tell how much of the public's attention each of them holds.
+
+**When it may not happen:** The election figures are ceilings for the worst case, in which
+voters make no allowance for bias. Their author states that they do not show that any
+company can or will use this power, and other researchers printed with the second study
+say that the worst case may overstate it. The direct measurements in principle 91, of one
+television channel in its first years, found much smaller effects. Both studies rest on
+what people told a survey, and the second survey reached internet users only and recorded
+whether a source was used, not for how long.
+
+**Research:** One model applied to American surveys, and one survey of 36 countries. We
+read the first in a manuscript of March 2015, before the printed article, so its figures
+may differ in print.
+
+- [Media Power](https://doi.org/10.1086/698107) (Prat, *Journal of Political Economy*, 2018). The author defines the power of a media organisation as its ability to make voters choose differently from how they would choose with unbiased news. Using American surveys from 2000 to 2012, he found that the three most powerful groups in 2012 were News Corporation, Comcast and Time Warner. If voters needed very little attention from a source to be swayed by it and made no allowance for its bias, News Corporation could in the worst case have reversed an election that would otherwise have been won by up to 22 percentage points. He advises regulators to be very wary of mergers between large television organisations.
+- [Where Do People Get Their News?](https://doi.org/10.1093/epolic/eiy016) (Kennedy and Prat, *Economic Policy*, 2019). The authors used an online survey of more than 72,000 people in 36 countries in early 2017. Of the 88 organisations that were among the three largest in some country, 72 worked in television, 12 mainly in print and 4 on the internet, and Facebook was among the three largest in 14 countries. A public broadcaster was among the three largest in 27 countries. Fewer than 800 of the 37,203 users of public broadcasters used them as their only source of news. Public broadcasters that were more independent of politics also tended to hold more attention, which is a link and not a proven cause.
+
+### 97. More competing newspapers did not always go with higher turnout or fuller news, and the one ownership rule whose study we read could not be shown to have changed anything
+
+Two studies examined competition between newspapers. In a model of American newspapers in
+1924, competition produced papers of different political colours, and a single owner for
+all the papers of a town would have reduced that variety. In France from 1944 to 2014,
+each extra local newspaper went with slightly lower turnout in elections for mayor. Data
+for 2005 to 2012, which are weaker evidence of cause, also link an extra newspaper to
+thinner papers with less news about public affairs. A third study followed a Belgian rule
+that required a merged publisher to keep its newspapers distinct for five years. Its
+authors could not show that the rule had any effect.
+
+**In the story:** Rules that limit ownership exist in our world, but the evidence that we
+read does not show that they work. Many small outlets competing for the same readers can
+each become too poor to report well. A reader would accept a society that limits owners,
+and would also accept that the limit has costs. Imagine a town with six small news
+services, none of which can afford to send anyone to the council meeting.
+
+**Hard to believe:** A reader would doubt a rule on ownership that is described as having
+solved the problem, with nothing else needed and no cost.
+
+**When it may not happen:** The American results on a single owner and on subsidies are
+simulations from a model of 1924, before radio and television, and were not observed. The
+French author stresses that her result does not mean that one newspaper alone is better,
+because a single paper can more easily fall under the influence of the powerful. In the
+United States the first newspaper in a county raised turnout, as principle 91 reports. The
+Belgian study's data begin in the year the rule ended, so it has no earlier period to
+compare with. It covers only two newspapers of one company, during years that include the
+COVID-19 pandemic. We could not read any study of a law that makes news outlets disclose
+their owners.
+
+**Research:** One model of American newspapers, one study of France and one study of two
+Belgian newspapers.
+
+- [Competition and Ideological Diversity: Historical Evidence from US Newspapers](https://doi.org/10.1257/aer.104.10.3073) (Gentzkow, Shapiro and Sinkinson, *American Economic Review*, 2014). The authors used data on 1,338 American daily newspapers in 1924. In their model, removing the effects of competition would halve the political variety of newspapers. In a simulation, one owner for all the papers in each market reduced the number of markets with papers of different politics from 143 to 62. A subsidy for each copy sold raised it from 143 to 704. The authors conclude that the market supplied fewer newspapers and less variety than would be best for society.
+- [Media competition, information provision and political participation: Evidence from French local newspapers and elections, 1944-2014](https://doi.org/10.1016/j.jpubeco.2019.104077) (Cagé, *Journal of Public Economics*, 2020). The author studied 287 local daily newspapers. Each extra newspaper lowered turnout in elections for mayor by about 0.3 percentage points. When a newspaper entered, those already there lost about 20 per cent of their circulation, and also lost revenue and journalists. From 2005 to 2012, one extra newspaper on the market went with 178 fewer articles in each paper, a fall of 42 per cent, and a smaller share of news about politics and public affairs.
+- [Newspaper Ownership, Democracy and News Diversity: A Quantitative Content Homogeneity Study](https://doi.org/10.1080/17512786.2022.2159500) (Hendrickx and Van Remoortere, *Journalism Practice*, 2024). The Belgian competition authority required a publisher formed by a merger in 2013 to protect the variety and editorial independence of its newspapers until October 2018. The authors compared 658,493 news articles in two of its papers from 2018 to mid-2021. The share that was identical or nearly identical in both papers was 4.22 per cent in 2018 and 3.94 per cent in the first half of 2021. The authors write that they could not establish a real link between these figures and the end of the rule.
+
+
+
 ---
 
 ## Principles that work against each other
@@ -2854,6 +3222,13 @@ is normal, and it can be a good source of conflict in a story.
   messages lowered hostility between camps in an American experiment. The same experiment
   found that the messages which lowered hostility most were not reliably the ones which
   most lowered support for undemocratic practices.
+- **An owner can change what a news outlet covers, and an outlet also follows its
+  readers.** Principle 89 says that what two news businesses put forward changed after
+  very rich people took them over. Principle 90 says that, across American newspapers, the
+  politics of readers explained far more of a paper's lean than its owner did.
+- **Public support can come with safeguards, or it can be used to buy favour.** Principle
+  94 says that public broadcasters tended to be more independent where the law protected
+  them. Principle 93 says that in Hungary state advertising followed political favour.
 - **A minority can practise its religion less while tying it more closely to its ethnic
   identity.** Principle 84 says that the second generation of immigrants is often a
   little less religious than the generation that arrived. In one Dutch study, religious

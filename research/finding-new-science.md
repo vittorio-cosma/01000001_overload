@@ -205,9 +205,9 @@ nanofabrication, and synthetic bodies.
 - nanorobotics in vivo targeting / neural nanorobots
 - synthetic body teleoperation / avatar embodiment robotics
 
-**Still open.** We have no paper that we could read in full on whether a whole human
-brain could be copied and run on a machine. Researchers call this subject "whole brain
-emulation".
+**Chosen by the author, no search needed.** The story assumes that a whole human brain
+can be copied and run on a machine. This is part of the story's one impossible
+technology, and the author accepts that no paper supports it.
 
 ## 2. Psychology
 
@@ -249,8 +249,9 @@ synthetic body.
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
 
-**Still open.** We have no paper that we could read in full on how fast two copies of
-one mind would grow apart. The nearest real subject is how identical twins come to differ.
+**Chosen by the author, no search needed.** The story holds that two copies of one mind
+grow apart and become two different people. This is a narrative element, and the author
+accepts that no paper supports it.
 
 ## 3. Political science
 
@@ -367,9 +368,9 @@ questions to find philosophy of mind that draws on experiments.
 - mind uploading survival of the person
 - what we owe to copies / moral status of digital minds
 
-**Still open.** We have no paper that argues that a running copy of a person is a person
-who must not be deleted. Researchers call this subject "the moral status of digital
-minds".
+**Chosen by the author, no search needed.** The story holds that a running copy of a
+person is a person who must not be deleted. This is a narrative element, and the author
+accepts that no paper supports it.
 
 ## 6. AI alignment and value learning
 
@@ -453,8 +454,9 @@ different functions the cortex holds.
 - language and thought; thinking without language (aphasia studies)
 - autobiographical memory consolidation hippocampus
 
-**Still open.** We have no paper that shows one memory being weakened while the
-memories next to it are left untouched.
+**Chosen by the author, no search needed.** The story holds that a memory can be erased.
+The papers that we keep show only that a memory can be made weaker or harder to reach.
+This is a narrative element, and the author accepts the difference.
 
 ## 8. Surveillance, privacy and information theory
 
@@ -562,12 +564,15 @@ in groups that hold it as part of their ancestry.
 - Do corrections written by a platform's users change what people on the platform
   believe? Do users from opposed camps agree on corrections under the rule that the
   platform X now uses?
-- Does a broadcaster paid for by the public make people better informed, more trusting
-  or less hostile to other camps? Studies that compare countries exist (Curran and
-  colleagues, 2009; Soroka and colleagues, 2013), but we could not read them in full.
-- What keeps a public broadcaster independent of the government? A study exists
-  (Hanretty, *British Journal of Political Science*, 2010), but the copy we could read
-  lacked its tables of results.
+- Does a broadcaster paid for by the public make people more trusting or less hostile
+  to other camps? Principle 95 covers only what its viewers know. Studies that compare
+  countries exist (Curran and colleagues, 2009; Soroka and colleagues, 2013), but we
+  could not read them in full.
+- Does a law that makes news outlets disclose their owners change anything? A study of
+  such rules in Europe exists (Craufurd Smith and colleagues, 2021), but we could not
+  read it in full.
+- Does a legal limit on how much of the news one owner may hold change what is reported?
+  Principle 97 holds the one study we could read, and it could not show an effect.
 - Does a media system split into many partisan sources make political camps more
   hostile to each other? No study we could read tests this directly.
 - Do rules that force political donors to be named change anything? Does public money
