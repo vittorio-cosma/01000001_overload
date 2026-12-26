@@ -1,51 +1,24 @@
 # Social physics: how people, crowds and institutions behave
 
-This page helps a writer to check whether the society in the story behaves like a real
-one. The other research files check the technology and the ideas. This file checks the
-people.
+This page collects general principles about how people, crowds and institutions behave.
+The other research files cover technology and ideas. This file covers people.
 
 It contains 115 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
-do.
+do. People do not obey these principles in the way that objects obey gravity, so each
+principle also says when people often behave differently.
 
-**Nothing on this page is canon.** The [canon](../canon/README.md) decides what the world
-is like. This page only describes how people would probably behave in such a world.
+**This page contains research only.** It says nothing about the novel. Comparing the
+novel with these principles is a separate, later step.
 
-## How to use this page
+## How to read a principle
 
-Choose a scene, a law, a custom or a historical event from the story. Look through the
-list below for the principles that concern it, and compare the story with what each
-principle says.
+Each principle has the same three parts:
 
-If the story and a principle disagree, the story is not necessarily wrong. People do not
-obey these principles in the way that objects obey gravity. The reader only needs to
-understand why the people in the story behaved differently.
-
-Each principle has the same five parts:
-
-- **The explanation**, directly under the title, says what usually happens and why.
-- **In the story** shows how the principle could appear in this world. The examples that
-  begin with "Imagine" are invented illustrations. They are not canon.
-- **Hard to believe** describes a version of events that would make a reader doubt the
-  story.
-- **When it may not happen** describes the situations in which people often behave
-  differently.
+- **The explanation**, directly under the title, says what the research found.
+- **When it may not happen** describes the limits of the research and the situations in
+  which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
-
-## What is different about this world
-
-The people in the story think and feel as we do, but they live in different conditions.
-Four facts from the [canon](../canon/03-world-and-society.md) matter most:
-
-- **Everyone is linked to the Mindframe from the age of eleven.** The Mindframe is the
-  single AI that governs society. It receives people's private thoughts, but a person's
-  neighbours do not.
-- **The Mindframe follows the values of the majority.** People whose values differ from
-  the majority's live under a System that does not reflect them.
-- **Minds are backed up and people live for centuries.** The same people can therefore
-  hold the same positions, friendships and grudges for far longer than we can.
-- **Nobody can leave the solar system.** People who reject this society cannot go and
-  start another one elsewhere.
 
 ## The 115 principles
 
@@ -236,14 +209,6 @@ still be wrong or fail to notice who is suffering. Power also tends to last, bec
 powerful people can use their position to keep it. Being an honest person does not fully
 protect a leader from the temptation to misuse power.
 
-**In the story:** The Mindframe sincerely tries to serve humanity, and there is no second
-Mindframe to correct it. Imagine that one of its decisions harms a small group of people.
-The group would probably notice the harm long before anyone in authority did.
-
-**Hard to believe:** A reader would doubt a world in which every injustice is the work of
-an evil person or entity. Some injustices come from decent people, or from a decent system,
-making decisions that nobody could challenge.
-
 **When it may not happen:** The danger is smaller when power is shared between several
 people or bodies. It is also smaller when leaders must win the approval of voters again in
 order to stay in office, or when ordinary people can appeal against a decision and win.
@@ -266,14 +231,6 @@ look legal and reasonable when it is made, and the people who object to one chan
 often too scattered to stop it. The total becomes clear only when the changes are added
 together.
 
-**In the story:** Every powerful institution should have a history of ordinary decisions
-behind it. Imagine an old official who can explain why each past decision was sensible,
-yet who dislikes the society that those decisions produced.
-
-**Hard to believe:** A reader would doubt a world in which freedom can only be lost
-through a sudden seizure of power. In recent decades the slow way has been the more common
-one.
-
 **When it may not happen:** Sudden seizures of power still happen in real history,
 although they have become rarer. A slow decline can also be stopped before it ends a
 democracy, but the research suggests that this is uncommon.
@@ -290,13 +247,6 @@ authors' interpretation.
 When almost everyone uses the same system, the alternatives disappear because nobody
 maintains them. People can also become worse at doing the things that the system does for
 them. After a while, leaving is so difficult that even people who dislike the system stay.
-
-**In the story:** The Mindframe keeps the backup of every mind. A person who left it would
-risk dying permanently, as well as losing its everyday help. Many of its critics would
-therefore go on using it, and would feel uneasy about doing so.
-
-**Hard to believe:** A reader would doubt a character who leaves the Mindframe easily and
-whose life continues as before. Leaving should cost the character something important.
 
 **When it may not happen:** Leaving is easier if a group of people has kept another way of
 living in working order, and has gone on teaching the skills that it requires.
@@ -315,15 +265,6 @@ A vote can be perfectly honest and still be controlled by whoever decided what p
 could vote on. The same is true of an automatic choice, which is what happens to people
 who do not decide for themselves. Many people accept the automatic choice, so whoever sets
 it affects a great many lives.
-
-**In the story:** The Council of Elders tells the public what it has read in the
-Collective Mind, which is the sum of what people think and value. Imagine that the Council
-finds ten important things and announces only nine. One Elder argues for announcing the
-tenth, and the others refuse. The Council has told no lies, but it has decided what the
-public will discuss.
-
-**Hard to believe:** A reader would doubt a society in which nobody ever asks who chose
-the options, or why a certain subject was never raised.
 
 **When it may not happen:** The automatic choice has less pull on people who care strongly
 about a question and already know what they prefer.
@@ -346,15 +287,6 @@ Counting votes honestly does not guarantee a fair result. If the same small grou
 every vote, its members live under rules that other people chose for them. The majority may
 not even dislike this group. It may simply never think about the group's needs.
 
-**In the story:** The Mindframe follows the
-majority faithfully, and for that very reason it fails the minority. Imagine a member of
-the majority who honestly believes that the System is fair, talking to a member of the
-minority who can list all the ways in which it is not.
-
-**Hard to believe:** A reader would doubt a majority made up entirely of cruel people. Most
-members of the majority should be ordinary people who do not realise that anyone is being
-harmed.
-
 **When it may not happen:** Minorities suffer less when some rights cannot be voted away,
 when courts can cancel an unfair decision, or when minorities can block laws that affect
 them. A right to block laws is not always fair, because it can also protect a minority
@@ -374,19 +306,6 @@ to themselves. Because so many stay silent, people often believe that fewer othe
 the opinion than really do. An opinion can therefore be more common than almost anyone
 realises.
 
-**In the story:** An unpopular opinion can be hidden from the neighbours, but it cannot be
-hidden from the Mindframe. The Council of Elders reads the Collective Mind, and its members
-are a diverse group of people. At least one of them would notice that many people secretly
-share the same opinion, and would raise it with the others. If the Council then told the
-public, a great many people would discover on the same day that they had never been alone.
-The silence between neighbours would therefore last only until the Council spoke. (The canon
-does not yet say how the members of the Council are chosen.)
-
-**Hard to believe:** A reader would doubt a Council that is completely surprised by an
-opinion that millions of people secretly share. If the Council knows about the opinion and
-the public does not, the story should show who decided to stay silent, and which Elder
-disagreed.
-
 **When it may not happen:** The mistaken belief can also arise when nobody hides anything,
 because people judge others by what they do in public and not by what they think. The
 belief can be corrected when people are told what others really think.
@@ -402,14 +321,6 @@ Neither study tested whether hiding opinions is what causes it.
 Many people follow a custom only because everyone else does. If a few people stop, others
 feel free to stop too, and each person who stops encourages the next. For a long time
 nothing seems to change. Then the custom can disappear very quickly.
-
-**In the story:** Imagine a ceremony that everyone attends and almost everyone secretly
-finds pointless. For decades, a few people refuse to go and are ignored. One year, enough
-people stay at home for others to notice, and soon hardly anyone attends.
-
-**Hard to believe:** A reader would doubt a major change in public behaviour that happens
-at the same steady speed every year. Real change of this kind is often slow at first and
-then sudden.
 
 **When it may not happen:** A custom is harder to overturn if people truly believe in it.
 No fixed number of people guarantees a change, because the number needed depends on the
@@ -434,13 +345,6 @@ A score is meant to show how well something is going. Once people are rewarded f
 score, they look for ways to raise it, including ways that do not improve anything. The
 score then goes up while the situation stays the same or gets worse.
 
-**In the story:** Imagine that people receive some benefit for appearing calm. Many would
-learn to look calm without feeling it. The official figures would show a peaceful
-population, while anyone who worked closely with people would know better.
-
-**Hard to believe:** A reader would doubt an official score that has decided people's
-rewards for centuries, if nobody in all that time has learned to cheat.
-
 **When it may not happen:** A score stays honest for longer when it is difficult to fake,
 or when nobody gains or loses anything because of it. A score that is difficult to fake
 can still be distrusted when a great deal depends on it.
@@ -462,19 +366,6 @@ People in many very different cultures, past and present, also look for ways to 
 alone, although their rules about privacy differ greatly. People who are watched closely
 find ways to keep some things to themselves. In one large factory, workers who were
 watched all day hid their quicker ways of working from their managers.
-
-**In the story:** Everyone has been linked to the Mindframe since the age of eleven, so
-being known by it may feel as ordinary as the weather. Being known by a neighbour is a
-different matter, because neighbours cannot read one another's thoughts. The way people use
-Faraday cages may show this difference. A Faraday cage protects electronic equipment from
-electromagnetic interference, including the kind caused by solar flares. It also cuts the
-link to the Mindframe, so some people may step inside one simply to be alone with their
-thoughts.
-
-**Hard to believe:** A reader would doubt a society in which everyone reacts to being
-watched in the same way, whether everyone is afraid or nobody minds. A reader would also
-doubt a society that has been watched for generations and has no customs, places or rules
-that protect a private moment.
 
 **When it may not happen:** People accept being watched more easily when they trust
 whoever is watching. Their acceptance falls when they worry about their privacy, or when
@@ -504,18 +395,9 @@ hearing, because nobody else knows the full story. Groups also have a habit of d
 what all their members already know. If only one member knows an important fact, the group
 may never hear about it.
 
-**In the story:** Only the Elders may enter the Mindframe. Even a humble Elder has seen
-things that other people have not, and cannot easily explain them. Imagine a Council
-meeting where one Elder knows a crucial fact and says nothing, because that Elder assumes
-that the others know it too.
-
-**Hard to believe:** A reader would doubt a small group that has guarded secret knowledge
-for generations and still understands ordinary people perfectly.
-
 **When it may not happen:** A group makes this mistake less often if it regularly asks each
 member what they know that the others do not. A group whose members disagree at the
-start is also more likely to bring hidden facts into the open. The diversity of the Council
-should therefore protect it from this mistake, as long as its members feel free to disagree.
+start is also more likely to bring hidden facts into the open.
 
 **Research:** Experiments have measured three parts of this: groups fail to share facts,
 informed people misjudge uninformed people, and people trust secret information too
@@ -538,14 +420,6 @@ Most people will accept a limit that benefits everyone if they believe that othe
 accept it too. When they see others doing less than their share, many of them do less as
 well. Cooperation then shrinks, and in the end the rule may collapse.
 
-**In the story:** People must leave Earth after about two centuries to make room for new
-generations. Imagine that a famous person is quietly allowed to stay for no good reason.
-If the public found out, that one case could do more damage to the rule than many cases
-that nobody heard about.
-
-**Hard to believe:** A reader would doubt a rule that demands a great sacrifice and is
-obeyed for centuries, if nobody ever checks, complains or cheats.
-
 **When it may not happen:** People are more likely to keep cooperating when they can see
 what others do, when they helped to make the rules, and when cheats are punished.
 
@@ -562,14 +436,6 @@ same way.
 A ban usually makes an activity less common, but it rarely ends it. Some of the people who
 want the banned thing find a way round the ban. Over time, the activity can recover part
 of the ground that it lost.
-
-**In the story:** If something is forbidden and many people still want it, there should be
-a secret way to get it. Imagine a hidden market with its own prices, passwords and
-dangers. A person who goes there for one forbidden thing would soon hear about others.
-
-**Hard to believe:** A reader would doubt a ban that instantly stops everyone from doing
-something they badly want to do. A reader would also doubt a strict ban that changes
-nothing at all.
 
 **When it may not happen:** A ban works better when the forbidden thing is easy to replace
 with something permitted, or when people are punished for carrying on.
@@ -588,14 +454,6 @@ Information that can be found in only one place can be removed. Once it is avail
 many places, closing one of them changes little, because people simply go to another.
 False information is also hard to remove, because people often go on being influenced by a
 story after learning that it was untrue.
-
-**In the story:** In this world, information is valued above everything, and a mind is
-itself a kind of information. Imagine that a secret document reaches thousands of people.
-The authorities could punish whoever released it, or publish their own explanation, but
-they could not make the document secret again.
-
-**Hard to believe:** A reader would doubt a secret that spreads across the solar system and
-is then completely withdrawn, so that nobody has a copy and nobody remembers it.
 
 **When it may not happen:** Information can still be contained when only a few copies
 exist, when a copy needs rare equipment to be used, or when the authorities close many
@@ -620,13 +478,6 @@ take on particular jobs, and the others begin to expect certain behaviour. After
 the group has rules. Some groups write their rules down and vote on them, and others never
 state them at all.
 
-**In the story:** A gang, a group of neighbours or a group of machines should each have
-its own way of doing things. Imagine a newcomer who joins a band of outlaws and offends
-everyone by breaking a rule that nobody had mentioned.
-
-**Hard to believe:** A reader would doubt a group of criminals who live together for years
-with no rules at all. People who reject society's laws still need rules among themselves.
-
 **When it may not happen:** A very large group may fail to settle on shared rules through
 habit alone. In experiments with AI programs, agreement became practically impossible once
 a group passed a certain size. Large criminal groups have dealt with this problem by
@@ -645,18 +496,6 @@ in experiments with AI programs.
 Two systems can each work exactly as designed and still cause a disaster when they meet.
 Each one follows its own rules, and nobody has checked whether the two sets of rules fit
 together. When machines are involved, the disaster may be over before a person can react.
-
-**In the story:** Every society adds a shared rule wherever two sets of rules are known to
-clash, as a traffic light does at a crossing. This world would have many such rules. The
-disasters that remain come from meetings that nobody foresaw. Imagine one system that
-saves energy by switching off idle machines, and another that keeps machines idle so that
-they are ready for an emergency. Both would do their job correctly, and on the day of the
-emergency the spare machines would be switched off.
-
-**Hard to believe:** A reader would doubt a world in which every disaster is caused by a
-villain or a broken machine. Some disasters should happen although everyone did what they
-were supposed to do. A reader would also doubt an advanced society that had never thought
-of an obvious clash, such as two vehicles meeting at a crossing.
 
 **When it may not happen:** A clash that people have foreseen can be prevented by a shared
 rule that both sides obey, as a traffic light does. Disasters from clashes that nobody
@@ -682,13 +521,6 @@ mistakes partly cancel out. This is why the combined answer of a crowd can be ve
 If everyone copies the same source, they tend to make the same mistakes. They can also
 become more confident without becoming more accurate.
 
-**In the story:** The Collective Mind is the sum of what people think and value, so a
-false belief that most people hold would become part of it. Imagine a mistake that a whole
-city accepts as obvious, and a stranger who sees the problem on the first day.
-
-**Hard to believe:** A reader would doubt a society in which everyone agrees about
-everything and is also right about everything.
-
 **When it may not happen:** Thinking alike is not always harmful. In one mathematical
 model, a shared tool still gave better results than independent judgement when the tool
 was much more accurate than the people who used it.
@@ -711,13 +543,6 @@ with a group that is clearly wrong. Some of them know that the group is mistaken
 others decide that they must be mistaken themselves. It becomes much easier to disagree
 once one other person has given the answer that they believe is true.
 
-**In the story:** The pressure to agree should appear in small moments, such as a family
-dinner, as well as in politics. Imagine a table of people praising a decision that three of
-them dislike. When one finally says so, the other two speak up as well.
-
-**Hard to believe:** A reader would doubt a crowd in which every person calmly gives an
-independent opinion, and nobody is influenced by anyone else.
-
 **When it may not happen:** Some cultures value independence more than others, and people
 in those cultures agree with the group less often. The pressure can also become weaker or
 stronger from one century to the next.
@@ -735,14 +560,6 @@ People care about how they rank against others, and not only about how much they
 experiments, people work harder for a higher rank, and some even pay for one, when the
 rank brings them no money. People who feel less respected by those around them tend to be
 less happy, and respect is linked to happiness more strongly than income is.
-
-**In the story:** People in this world can replace their bodies, so health and youth may
-no longer impress anyone. People might instead admire skill, courage, good taste, or a
-friendship with an Elder. Imagine a small detail of clothing that means nothing to a
-visitor and tells every local person who is important.
-
-**Hard to believe:** A reader would doubt a society that has ended poverty and has
-therefore also ended envy, rivalry and pride.
 
 **When it may not happen:** The respect that matters most seems to be that of the people
 someone meets face to face. Someone who counts for little in society as a whole may still
@@ -763,14 +580,6 @@ People do not only care about how much they receive. They also care about whethe
 shared fairly. Many people will refuse a bad offer, or spend their own money to punish a
 cheat, even though this leaves them worse off.
 
-**In the story:** Imagine that two groups are offered a deal that helps both of them, but
-helps one group far more. The other one might refuse out of anger, although accepting would
-have made it richer.
-
-**Hard to believe:** A reader would doubt people who calmly accept an insulting offer
-because it is slightly better than nothing. At least some of them should be angry enough
-to refuse.
-
 **When it may not happen:** In some places, people also punish those who are unusually
 generous. Punishment then discourages good behaviour as well as bad. People are also much
 less likely to refuse an unfair offer when several of them are competing for it.
@@ -787,14 +596,6 @@ People trust strangers more easily when they feel that everyone is treated alike
 some people are clearly treated better than others, those who are treated worse learn to
 be careful. The two groups may describe the same society in completely different ways.
 
-**In the story:** Imagine a character who trusts companions from a virtual world
-completely, although they have never met in person, because everyone in that world is
-treated alike. The same character is wary of strangers in society at large, where some
-people are plainly treated better than others.
-
-**Hard to believe:** A reader would doubt a society with deep inequality in which the
-richest and the poorest trust each other completely.
-
 **When it may not happen:** People in an unequal society can still trust their own family,
 friends or community very strongly. What they lack is trust in strangers.
 
@@ -808,14 +609,6 @@ equality is the cause of trust.
 Fear of being caught is only one reason why people obey. Many people follow rules because
 they believe that the authority is fair and has the right to make them. If they lose that
 belief, the same rules become harder to enforce.
-
-**In the story:** People deeply respect the Council of Elders, so the Council rarely needs
-force. Imagine that the public learns that the Council has been unfair. That discovery
-could weaken the Council more than an honest mistake would, even if the mistake did more
-harm.
-
-**Hard to believe:** A reader would doubt a government that everyone hates and that rules
-peacefully for centuries, using only fear and making no special effort to stay in power.
 
 **When it may not happen:** People sometimes obey an authority that they do not respect.
 They may obey out of habit, because they depend on it, or because they see no alternative.
@@ -833,14 +626,6 @@ People tend to become friends with those who resemble them. They also treat memb
 their own group somewhat better than outsiders. This happens even when researchers have
 created the groups only for an experiment.
 
-**In the story:** Bios, Synths and Workbots are all people, and the form of a synthetic
-body is a choice. Groups are therefore more likely to form around age, shared interests
-and shared virtual worlds than around bodies. Some ill feeling between Bios, Synths and
-Workbots may still occur.
-
-**Hard to believe:** A reader would doubt a city in which very different kinds of people
-mix perfectly evenly, if nobody in the story finds this unusual.
-
 **When it may not happen:** Prejudice usually becomes weaker when members of different
 groups spend time together face to face. People also favour their own group much less when
 the other person does not know which group they belong to.
@@ -856,14 +641,6 @@ the other person does not know which group they belong to.
 A respected leader can hold back new ideas without intending to. Other people hesitate to
 challenge someone so admired, so they stay silent or work on something else. When the
 leader leaves, new people arrive and bring different ideas with them.
-
-**In the story:** People in this world live for centuries, so a leader could stay in the
-same position for a very long time. Imagine a brilliant scientist who is a hundred years
-old and still waiting for a teacher to retire. The rule that people must leave Earth after
-about two centuries might be one of the few things that makes room for the young.
-
-**Hard to believe:** A reader would doubt a society in which nobody ever leaves a position
-of power, and in which ideas still change as quickly as they do today.
 
 **When it may not happen:** Older people are not always opposed to change. Research on
 political opinions in the United States suggests that young adults change their opinions
@@ -881,10 +658,7 @@ what happens to people who live for centuries.
 
 ## Communities and isolation
 
-These five principles draw partly on research into social media. The Mindframe is not a
-social network, but people in this world are connected all the time, and they can choose
-among countless virtual worlds. The research on social media is the closest thing we have
-to a study of such a life.
+These five principles draw partly on research into social media.
 
 ### 24. People gather in information bubbles, but few live entirely inside one
 
@@ -893,16 +667,6 @@ already agree with them. Bubbles form mainly because people choose friends and n
 they like. Websites that show people more of what they have chosen before add a little to
 this. Most people still meet other opinions from time to time. They know that other views
 exist, even if they dislike them.
-
-**In the story:** People can spend much of their lives in virtual worlds of their own
-choosing. Imagine two sisters who live in the same house and spend every evening
-in different worlds. When they discuss the same event, they disagree about its meaning, and
-also about what took place.
-
-**Hard to believe:** A reader would doubt a bubble so perfect that the people inside it have
-never heard of any other opinion, unless someone is deliberately keeping them from the
-truth. A reader would also doubt a society with countless virtual worlds in which everyone
-knows the same facts.
 
 **When it may not happen:** Bubbles are weaker when people get their news from many
 different sources, and when they are curious about public affairs.
@@ -922,16 +686,6 @@ when every disagreement follows the same line, so that people on one side share 
 politics, the same friends and the same enemies. An argument about one subject then feels
 like an attack on the whole group. Messages about the other side are also shared more
 widely than other messages, which rewards the people who write them.
-
-**In the story:** People spend their first century in a biological body and their second
-in a synthetic one, so most Synths are old and most Bios are young. Imagine that a small
-dispute begins about whether an old Synth should give up a post to a young Bio. Within a
-month, people who have never met either of them have taken a side. A person who tries to
-be fair to both generations is called a traitor by each of them.
-
-**Hard to believe:** A reader would doubt two groups that hate each other fiercely, if
-nobody in the story gains attention, power or friends from the quarrel. A reader would also
-doubt a quarrel that ends as soon as someone explains the facts.
 
 **When it may not happen:** Hostility may stay lower when people belong to several groups
 that overlap. A young person and an old person who sing in the same choir have a reason to
@@ -958,15 +712,6 @@ friendship. Researchers have suggested that it may lead other people to an extre
 if that group is the one that shows an interest in them. The need is the same in both
 cases, and the result depends partly on who opens the door.
 
-**In the story:** People whose values differ from the majority's have the strongest reason
-to look for one another. Imagine a young person who feels like a stranger everywhere and
-finds a virtual world full of people who feel the same. The first visit brings
-enormous relief. Only much later does the young person ask what the group expects in return.
-
-**Hard to believe:** A reader would doubt an extreme group whose members all joined because
-they had carefully studied its ideas. Many of them should have come for the company, and
-adopted the ideas afterwards.
-
 **When it may not happen:** Many rejected people never join an extreme group. Some work
 harder to please the people who rejected them. Others may become sad and withdraw from
 everyone when the rejection lasts for a long time, although there is little research on
@@ -988,14 +733,6 @@ days or weeks often become confused, angry or distressed. Small crews that spend
 cut off from the rest of the world tend to sleep worse and to become more irritable and
 sad as the months pass. People who are socially isolated are also more likely to die
 early.
-
-**In the story:** People who are always connected are rarely left without company. A
-person who feels alone can find other people online, or can talk with an AI whose only job
-is to keep people company. Imagine a character who has not met another person face to face
-for months, and who has never spent a few hours with nobody to talk to.
-
-**Hard to believe:** A reader would doubt a character who spends years completely alone and
-returns with the same mood, habits and social skills as before.
 
 **When it may not happen:** Isolation seems easier to bear when it is short, and when
 people are told clearly why it is needed. Not everyone suffers more as time passes, and
@@ -1020,14 +757,6 @@ on the quality of a person's relationships than on their number. Lonely people a
 more alert to signs of rejection, so they may see an insult where none was intended. They
 then protect themselves by keeping their distance, which makes them lonelier still.
 
-**In the story:** Everybody is linked to the Mindframe, yet a link to a System is not a
-friendship. Imagine a character who chats with dozens of people every day, and who cannot
-name one of them who would notice their sadness. A friend would instead ask what is wrong.
-
-**Hard to believe:** A reader would doubt a society that has ended loneliness simply by
-connecting everyone. A reader would also doubt a very lonely character who is cured by one
-cheerful party.
-
 **When it may not happen:** Technology can reduce loneliness when people use it to
 strengthen friendships, or to make new ones that also reach into life away from the
 screen. It tends to go with more loneliness when people use it to hide from others.
@@ -1046,8 +775,8 @@ conclusions.
 
 ## One system or many
 
-These three principles concern a question that the story must answer: whether a whole
-civilisation ends up under one system or under several. The research does not point
+These three principles concern one question: whether a whole civilisation ends up under
+one system or under several. The research does not point
 clearly one way. It suggests that shared technical standards tend to become universal,
 while governments tend to stay separate unless something pushes them together.
 
@@ -1058,16 +787,6 @@ its neighbours. Mountains, seas and long distances help small states to survive,
 a distant ruler finds it costly to send an army across them. A severe danger that comes
 from one direction pushes people to unite against it. Weaker dangers that come from
 several directions favour several states, each of which guards its own border.
-
-**In the story:** The canon describes one Mindframe for everyone, on Earth and away from
-it. These studies show what would make that easier to believe: a time when everyone faced
-the same danger, or one centre that was far richer than every other place. Imagine a
-settlement so far from Earth that a message takes hours to arrive. The reader may wonder
-why its people accept decisions made so far away, and the story should give them a reason.
-
-**Hard to believe:** A reader would doubt a single government that formed peacefully
-across many distant and equally wealthy settlements, when nothing threatened them all
-and nothing made any one of them depend on the others.
 
 **When it may not happen:** These studies are about armies that walked and rode. Faster
 communication and transport weaken the effect of distance, and principle 30 describes a
@@ -1087,15 +806,6 @@ and a common language are examples. When two such systems compete, an early lead
 grow, because new users join the larger one. The winner is not always the better system,
 and small accidents early on can decide which one wins. Once most people have joined,
 changing to another system is very hard.
-
-**In the story:** The link to the Mindframe is the kind of system that becomes more useful
-as more people join it. This principle makes one shared link for everyone easy to believe.
-It supports a shared standard, which is different from a shared government. Imagine two
-communities that use the same link and still disagree about the law.
-
-**Hard to believe:** A reader would doubt a world in which several incompatible links
-competed on equal terms for centuries, although every user would gain by joining the
-largest one.
 
 **When it may not happen:** Several systems survive when groups of users want different
 things and each system serves a different group. They also survive when a cheap adapter
@@ -1119,15 +829,6 @@ Field studies of police forces, irrigation systems and forests do not support th
 assumption. Communities that manage their own shared resources often do as well as a
 central government, and sometimes better, because they know local conditions and can
 watch one another.
-
-**In the story:** Imagine a settlement that sets its own rules for water and air, while
-it shares the link to the Mindframe with everyone else. This principle suggests that such
-an arrangement could work well. It does not say who should decide questions that affect
-everyone.
-
-**Hard to believe:** A reader would doubt a single distant authority that manages every
-local detail of every settlement better than the people who live there, with no local
-knowledge and no local decisions.
 
 **When it may not happen:** Local self-government also fails often, and no single rule
 works everywhere. Almost all the evidence concerns local and regional resources. It says
@@ -1155,15 +856,6 @@ breaking them would cost them money, public support or their office. The limit t
 depends on other people: on lenders who would stop lending, on a parliament that could
 remove the ruler, or on a public that would disapprove.
 
-**In the story:** A body that supervises the Mindframe, such as the Council of Elders,
-commands no force. Its strength lies in what the public does after it speaks. Imagine that
-the Council shows people something they did not know about how a law works. If people
-change their minds, the law changes, because the Mindframe follows the majority. If people
-shrug, nothing happens.
-
-**Hard to believe:** A reader would doubt a supervising body that is obeyed for centuries
-although nobody would lose anything by ignoring it.
-
 **When it may not happen:** The public does not always punish a broken rule. In the
 experiment below, people who sympathised with the cause were much more forgiving, and in
 one case they rewarded the government for breaking the law.
@@ -1183,14 +875,6 @@ judges who cannot be dismissed can rule against the government. The second is a 
 text that is hard to amend, together with courts that may strike down laws that break it.
 A country can have one arrangement without the other.
 
-**In the story:** How the members of the Council of Elders are chosen, and how long they
-serve, is not yet decided. This principle says that the answer matters. Imagine a member
-who could be removed whenever the majority disliked a finding. That member would have a
-reason to stay silent.
-
-**Hard to believe:** A reader would doubt a supervising body whose members can be
-dismissed at will and who still regularly tell the public what it does not want to hear.
-
 **When it may not happen:** Rules on paper are not always applied. A government can leave
 the text unchanged and still ignore it.
 
@@ -1206,14 +890,6 @@ In many small societies that govern themselves, ordinary members act together to
 one person from dominating the rest. They criticise and ridicule a leader who gives
 orders, refuse to obey, leave, or remove the leader. In a few recorded cases they killed
 him. The leader is tolerated as long as he behaves as a first among equals.
-
-**In the story:** Imagine a small community, perhaps a few hundred people in a shared
-virtual world, whose founder begins to give orders. This principle suggests that the
-members would mock the founder, ignore the orders or leave. It works where everyone knows
-everyone, and a society of billions cannot rely on it.
-
-**Hard to believe:** A reader would doubt a small community of equals in which one member
-takes control and nobody mocks, resists or leaves.
 
 **When it may not happen:** The author suggests that control fails when a group grows
 large and divides into factions, and that a leader with great charisma or religious
@@ -1233,14 +909,6 @@ arrangement lasts when the people who check are members of the community or answ
 Where the watchers answer to nobody, or to an outside power, the arrangement tends to
 fail.
 
-**In the story:** This principle asks to whom a supervising body answers. Imagine that the
-public can see how the Council of Elders reached a finding and can question it. The
-research suggests that people would accept such a Council more readily than one that
-works behind closed doors.
-
-**Hard to believe:** A reader would doubt a supervising body that answers to nobody, is
-never questioned, and still keeps the trust of everyone for centuries.
-
 **When it may not happen:** The evidence comes from small communities that share fields,
 forests and fisheries. A large society may behave differently.
 
@@ -1255,13 +923,6 @@ People trust a court or an expert body when they believe that it stands above th
 quarrels of the day. That trust falls when the members appear to vote as the political
 camps outside would vote. It also falls in hard times, when people lose trust in
 institutions in general and blame the bodies that they connect with the trouble.
-
-**In the story:** Imagine that the members of the Council of Elders split into the same
-two groups on every question. The public might start to treat the Council as one more
-party in the argument, and might listen less to what it reveals.
-
-**Hard to believe:** A reader would doubt a supervising body that divides along the same
-lines as the public on every question and is still trusted equally by everyone.
 
 **When it may not happen:** In the first study below, people who knew more about the
 court kept more respect for it among two of the three groups of voters. Knowledge can
@@ -1282,13 +943,6 @@ and advise the government. The organisers want the group to resemble the populat
 age, sex, education and similar features. A lottery can meet that aim while giving every
 volunteer a fair chance, and the draw can be made in public.
 
-**In the story:** How the members of the Council of Elders are chosen is not yet decided,
-and this principle does not decide it. It records only that a lottery is a real method
-that can be made fair and open to checking.
-
-**Hard to believe:** A reader would doubt a body that is described as chosen by lot when
-the same few families are drawn every time and nobody asks why.
-
 **When it may not happen:** A fair draw does not make a wise body. The source says nothing
 about whether people chosen by lot judge well or stay independent.
 
@@ -1303,13 +957,6 @@ Religious and moral authorities can give a ruler legitimacy, and they can also l
 people against him. A ruler whose army is strong enough can ignore them. A ruler whose
 army could not defeat a revolt that they led has a reason to pay for their support, and
 he then avoids the reforms that they dislike.
-
-**In the story:** Imagine a respected moral figure whom a powerful interest courts with
-honours and favours. The reader may then wonder whether that figure's later silence is
-agreement or payment.
-
-**Hard to believe:** A reader would doubt a moral authority that could bring the whole
-public onto the streets and that nobody powerful ever tries to win over.
 
 **When it may not happen:** The model concerns autocratic rulers who depend on an army.
 A society without an army, or one in which force is not in a ruler's hands, may not
@@ -1338,13 +985,6 @@ people it serves know less about its holder, and the holder does less for them. 
 that is meant for the public also arrives more reliably when the public is told how
 much to expect.
 
-**In the story:** Everyone in this world is linked to the Mindframe, but a link is not a
-reporter. Imagine a small settlement whose affairs nobody is paid to follow. Its officials
-could be careless for years, even if the facts about them were open to anyone who looked.
-
-**Hard to believe:** A reader would doubt officials who serve a district faithfully for
-decades when nobody ever reports on what they do.
-
 **When it may not happen:** These studies compare places with more and less news
 coverage. None of them changed the coverage in an experiment, so something else that
 goes with coverage could explain part of the effect.
@@ -1368,14 +1008,6 @@ more votes when a news outlet that local people follow tells them about it. The 
 outlet also helps honest officials, because it tells voters that the report found nothing
 against them.
 
-**In the story:** A supervising body in this world works by showing people what they did
-not know. This principle says that publishing alone may achieve little. Imagine a finding
-that is open to all and that almost nobody reads, because no voice that people follow has
-repeated it.
-
-**Hard to believe:** A reader would doubt a public that changes its mind about a leader
-on the day a long official report is filed, when no one has told them what it says.
-
 **When it may not happen:** Principle 47 lists other routes by which a published finding
 can work without reaching voters, such as courts that act on it.
 
@@ -1391,13 +1023,6 @@ When a local newspaper closes, local government can become more costly to run, a
 may vote more by party. The authors of one study suggest that readers turn to national
 news instead. A local outlet can also keep its name and most of its audience while a new
 owner gives more of its time to national politics and less to local politics.
-
-**In the story:** Imagine a neighbourhood whose people follow only the great arguments of
-the whole civilisation. They know every side of those arguments, and none of them knows
-who decides how their own water is shared.
-
-**Hard to believe:** A reader would doubt a town that loses its only source of local
-news and whose local government stays exactly as careful as before.
 
 **When it may not happen:** The effects that these studies measured are small. The study
 of voting covers one election year. Nobody has shown what happens when a different kind
@@ -1420,14 +1045,6 @@ price of silence rises with the number of independent outlets and with the incom
 they earn elsewhere. Where news comes through one channel, or through channels that depend
 on the ruler, silence is cheap.
 
-**In the story:** This principle matters for any body that supervises the system. Imagine
-that everyone learns of public affairs through one channel. Whoever controls that
-channel then decides what the majority knows, and the majority cannot dislike what it
-has never seen.
-
-**Hard to believe:** A reader would doubt a ruler who keeps a great scandal hidden for
-years in a society with hundreds of independent news outlets that compete for readers.
-
 **When it may not happen:** The first source says that other theories predict the
 opposite: more outlets can mean more bias, because each one tells its own audience what
 that audience wants to hear.
@@ -1446,13 +1063,6 @@ news. Where there is much more choice, many of those people can choose entertain
 instead. The gap in political knowledge between them and the people who like news is then
 large. Some people also avoid the news on purpose, and they do so more where they trust
 the news less.
-
-**In the story:** The majority in this world can know only what it pays attention to.
-Imagine that half the population never follows public affairs at all. The system would
-still count their wishes, and those wishes would rest on very little knowledge.
-
-**Hard to believe:** A reader would doubt a society with endless entertainment in which
-every person still follows public affairs closely and by choice.
 
 **When it may not happen:** The first study's result for the internet was not repeated
 for knowledge in the other surveys that its author checked. The second study is one
@@ -1473,13 +1083,6 @@ Many frauds are revealed by employees, journalists and outside analysts, and few
 officials whose job is to find them. Employees who speak out usually suffer for it. In
 healthcare, where the law can reward them with money, a larger share of frauds was exposed
 by employees.
-
-**In the story:** A supervising body learns of hidden bias only if someone tells it, or
-if it can look for itself. Imagine an ordinary worker who sees that a count is wrong.
-Whether that worker speaks depends on what happened to the last person who did.
-
-**Hard to believe:** A reader would doubt an organisation in which every wrongdoing is
-found by the official inspectors and no insider ever needs to speak.
 
 **When it may not happen:** The study covers only frauds that were eventually caught, in
 large American companies. It cannot say who would have exposed the frauds that stayed
@@ -1511,14 +1114,6 @@ them. Principle 5 describes the cost: a majority that decides directly can treat
 unpopular minority worse than elected representatives do, as one study of Swiss votes on
 citizenship found.
 
-**In the story:** The Mindframe takes this to its limit, because it has no will of its
-own and mirrors the majority. This principle supports the idea that such a system keeps
-the law close to what most people want. It says nothing about whether what they want is
-well informed.
-
-**Hard to believe:** A reader would doubt a system of constant direct voting in which
-the law regularly goes against what most people want.
-
 **When it may not happen:** The evidence comes from one country at one time. The study
 compares regions and did not change their rules, so it cannot fully separate the effect
 of the rules from the character of the regions.
@@ -1535,14 +1130,6 @@ People who spend days discussing a question with others, with balanced material 
 experts to question, can change their opinions a great deal. People who are told that a
 fact is wrong often become somewhat more accurate, although the gain may fade. They
 sometimes keep the opinion that the false fact had supported.
-
-**In the story:** A supervising body in this world shows the majority what it did not
-know, and the law changes only if opinion changes. This principle is a warning for that
-design. Imagine that the body proves a figure wrong, that everyone accepts the new
-figure, and that almost nobody changes what they want.
-
-**Hard to believe:** A reader would doubt a whole population that reverses a strongly
-held opinion on the day it is shown one corrected fact.
 
 **When it may not happen:** Corrections almost never make a false belief stronger. The
 review says that findings vary on whether opinions follow the facts. The discussion
@@ -1564,15 +1151,6 @@ In Brazil, most of the effect seems to have come from the legal and reputational
 that mayors feared, and less from elections. Legislators who were reminded that they could
 be checked were also more careful. Information that was handed privately to individual
 voters did not, on average, change how they voted.
-
-**In the story:** This is the nearest evidence to a supervising body that exposes bias and
-gives no orders. It suggests two things that might make such a body believable. Officials
-know in advance that it is watching, and some other part of the system is able to act on
-what it publishes. A writer might also let everyone see its findings at the same time,
-although no study here tests that.
-
-**Hard to believe:** A reader would doubt a body whose findings are sent quietly to each
-person in private and which nonetheless overturns an election.
 
 **When it may not happen:** The audit study measured the corruption that later auditors
 detected, so officials may have learned to hide it better. The voter study tested single
@@ -1599,15 +1177,6 @@ on the same source, they tend to make the same error, and counting more of them 
 nothing. A crowd that listens mostly to one voice is pulled towards that voice, for better
 or worse. Principle 16 gives the related evidence on groups whose members think alike.
 
-**In the story:** Belief in this world flows from people to the Mindframe. The Mindframe's
-picture of the majority therefore depends heavily on the separate knowledge of the people.
-Imagine a supervising body that everyone trusts and follows. If that body were right, the
-whole population could improve. If it were wrong, the whole population could be wrong with
-it.
-
-**Hard to believe:** A reader would doubt a population that learns everything from one
-source and that is nonetheless wiser, as a crowd, than the source.
-
 **When it may not happen:** When people influence one another evenly, with no dominant
 voice, the crowd becomes more accurate and not less. In a mathematical model, very large
 groups do well when most members hold correct information of their own.
@@ -1627,13 +1196,6 @@ large number of votes. People who held many votes used only part of the power th
 could have used, although the authors' detailed figures leave out the most powerful of
 them. Nothing in the system required restraint.
 
-**In the story:** If anyone in this world can lend their voice to another, a few voices
-could become very loud. Imagine a person who speaks for many thousands of others in
-every measurement of opinion, and whom nobody elected.
-
-**Hard to believe:** A reader would doubt a system of freely passed votes in which every
-person ends with about the same influence.
-
 **When it may not happen:** In the system studied, removing every passed vote would have
 left most results unchanged. The authors warn that there is no reason to assume the
 behaviour of the powerful voters is stable.
@@ -1650,14 +1212,6 @@ said within a few weeks. Its wording became slightly closer to the wording of th
 and on subjects that the public cared little about, its stated positions moved towards the
 majority view.
 
-**In the story:** The Mindframe mirrors the majority. Imagine that people could see that
-picture at any moment, so that this pull never rested. Imagine a public figure whose every
-statement drifts towards the latest measurement, until nobody can say what that person
-believed before.
-
-**Hard to believe:** A reader would doubt leaders who read exact figures on public
-opinion every day and never let those figures change a word that they say.
-
 **When it may not happen:** The movement of positions was found on subjects that the
 public cared little about, and not on the subjects it cared about most. The study
 measured speech and not law.
@@ -1671,14 +1225,6 @@ measured speech and not law.
 Voters thank a government that pays them after a flood or a storm. They do not thank a
 government that spent money beforehand so that the flood did less harm. A government that
 depends on votes therefore has a reason to spend too little on preparation.
-
-**In the story:** A system that follows the majority might inherit this habit. Imagine a
-danger that could be prevented cheaply and that nobody votes to prevent. This is the
-kind of blind spot that a supervising body would have to make visible, and principle 46
-suggests that making it visible may not be enough.
-
-**Hard to believe:** A reader would doubt a population that gladly pays every year to
-prevent disasters that it has never seen.
 
 **When it may not happen:** The result may depend on how help is given, because voters
 rewarded only relief paid directly to individuals. The authors did not find that voters
@@ -1707,15 +1253,6 @@ abandon their religion. The decline happens mainly because each generation is a 
 less religious than its parents and stays that way through life. Attendance at services
 falls faster than belief, and private prayer or contemplation remains common.
 
-**In the story:** After many generations of such a decline, organised religion would be
-small, and private spiritual habits could still be widespread. This fits a story in which
-there is little organised religion and a good deal of spirituality. Imagine a character
-who has never entered a place of worship and who still sits in silence every evening.
-
-**Hard to believe:** A reader would doubt a far-future society in which every trace of
-religious or spiritual feeling has vanished, and equally one in which the churches of
-today are as full as they were centuries earlier, with no reason given.
-
 **When it may not happen:** Revivals occur. A revival in the United States in the 1980s
 raised strong religious affiliation by about ten points before it ran its course.
 Principle 53 describes a force that works in the opposite direction.
@@ -1735,15 +1272,6 @@ In surveys across the world, religious women have more children on average than 
 with no religion. People with no religion are also older on average. The religious share
 of a population can therefore grow even while many people leave their religion. Which
 force wins depends on how large the difference in births is and how many people leave.
-
-**In the story:** This principle matters wherever some communities have many more
-children than others. Their beliefs could then spread through numbers alone, even while
-individual members leave. Imagine a devout community on Earth whose families are three
-times the size of their neighbours' families.
-
-**Hard to believe:** A reader would doubt a society in which one community has far more
-children than everyone else for many generations and still remains the same small share
-of the population, with no reason given.
 
 **When it may not happen:** The projections assume that present patterns continue. The
 authors of the first study allow for the difference in births to shrink gradually and to
@@ -1765,16 +1293,6 @@ demands drive away people who are only half committed, so those who stay can rel
 another. Among nineteenth-century communes in the United States, the religious ones
 lasted several times longer than the secular ones.
 
-**In the story:** If religious communities exist in the far future, this principle
-suggests that the lasting ones would be small, demanding and visibly different from the
-society around them. Imagine a community whose members refuse some ordinary convenience
-that everyone else takes for granted. Their neighbours find the refusal strange, and the
-members find that it binds them together.
-
-**Hard to believe:** A reader would doubt a community that asks nothing of its members,
-gives them nothing that marks them out, and still holds their devoted loyalty for
-centuries.
-
 **When it may not happen:** There is a limit. Among the communes, the very strictest did
 not last the longest, and costly rules did not help the secular communes at all.
 
@@ -1793,16 +1311,6 @@ strangers to cooperate. Experiments support a small part of it: people who belie
 firmly in such a god share a little more fairly with distant members of their own
 religion. Whether such beliefs came before large societies or after them is disputed, and
 a prominent study on the question was withdrawn.
-
-**In the story:** Everyone linked to the Mindframe is, in a plain sense, observed. The
-research does not say whether an observing system has the effect that an observing god
-has, and the story is free to explore the question. Imagine a character who behaves well
-because someone might be watching, and another who behaves well for some other reason
-that the reader must work out.
-
-**Hard to believe:** A reader would doubt a claim, stated as settled fact, that religion
-built civilisation or that civilisation has no need of it. The evidence supports neither
-statement firmly.
 
 **When it may not happen:** The measured effect is small. In the same experiment, an
 attempt to produce the effect by reminding people of religion did not work overall.
@@ -1825,13 +1333,6 @@ minutes start to see patterns that are not there and believe more firmly in a co
 god. Larger and more careful repetitions did not find these effects. The idea that a
 long-lasting lack of control over one's life encourages belief has not been refuted, and
 the evidence for it is weak and mixed.
-
-**In the story:** The story should not treat it as established that frightened people
-turn at once to superstition or to God. Imagine a crowd that loses its link to the
-Mindframe for an hour. Research does not predict that the crowd starts to pray.
-
-**Hard to believe:** A reader who knows this research would doubt a scene presented as
-science in which one moment of helplessness turns sceptics into believers.
 
 **When it may not happen:** In both studies the method used to make people feel helpless
 did not change how much control they felt over their lives in general. The studies
@@ -1862,15 +1363,6 @@ temptation is strongest when a small lead is enough to win everything, and when 
 fears the other's victory. When a small lead decides little, one of the models finds that
 rivals have much less reason to take risks.
 
-**In the story:** The history of the world before the Mindframe can use this. Imagine two
-governments that each believe the other is one step from a decisive advantage. Each one
-then releases systems that it has not finished testing. A history that ends well needs a
-reason why the rivals stopped believing that a small lead would decide everything.
-
-**Hard to believe:** A reader would doubt rivals who distrust each other deeply, who
-believe that the first to succeed wins everything, and who still take every precaution
-at full cost.
-
 **When it may not happen:** In one model, taking risks is the better choice for everyone
 when the chance of disaster is low. The same model finds that when the prize is far
 away, competitors are too cautious and not too reckless. Both models are theory, and
@@ -1890,14 +1382,6 @@ reason to hurry. The description can then become true. The picture of two unifie
 can be much simpler than the reality. In China, for example, ministries, regions and
 companies pursue their own aims.
 
-**In the story:** Imagine a history book in this world that calls the years before the
-Mindframe "the race". A character who lived through them remembers hundreds of companies
-and cities, each one chasing money, and very few people who thought that they were
-running against another country.
-
-**Hard to believe:** A reader would doubt two governments that each direct every
-laboratory, company and province as one disciplined team for decades.
-
 **When it may not happen:** The first source says that a race may bring benefits sooner.
 Its argument is not based on data. Nobody has measured how much the choice of words
 changes what governments do.
@@ -1916,14 +1400,6 @@ technology that businesses everywhere use and improve is likely to spread fast, 
 early lead in it is hard to keep. If the parts that matter for war are costly and
 exclusive, it is likely to spread slowly, and the few countries that hold them stay ahead
 for longer.
-
-**In the story:** This principle matters for the choice between one Mindframe and
-several. Imagine that the machines needed to run a system of that size existed in only
-two countries. The rest of the world would then have to join one of the two systems or
-go without.
-
-**Hard to believe:** A reader would doubt one country that keeps sole control for
-generations of a technology that every business in the world already uses.
 
 **When it may not happen:** The first source covers narrow artificial intelligence. On
 general artificial intelligence it gives only a brief opinion, without evidence, that
@@ -1946,14 +1422,6 @@ because an inspection thorough enough to find cheating would expose too many oth
 secrets. The authors of the first study suggest that rivals in that position try to agree
 on rules of behaviour instead.
 
-**In the story:** A history that ends well probably does not include one great treaty that
-limited what artificial intelligence could do. Imagine a series of smaller agreements:
-rules about what the systems may be used for, shared tests, and controls on the very large
-buildings that such systems might need.
-
-**Hard to believe:** A reader would doubt two hostile governments that open every
-laboratory and every company to the other side's inspectors.
-
 **When it may not happen:** The first source says that technology does not decide the
 outcome alone. A technology can become easier to control when the way it is deployed
 makes military use visible. The second source shows that predictions of an unstoppable
@@ -1974,14 +1442,6 @@ A single international body can make powerful states change their behaviour, and
 states find one body easier to follow than many. It also takes longer to create, and it
 may have to weaken its rules so that reluctant states will join. Several smaller bodies
 can start sooner and adapt faster, but each one carries less weight.
-
-**In the story:** This principle bears on how the Mindframe came to exist. Imagine that a
-small group of capable states agreed a narrow set of rules first, and that other states
-joined over many years. That is easier to believe than one body that every state founded
-together on one day.
-
-**Hard to believe:** A reader would doubt a world body with strong rules that every
-state, including the two most powerful, joined quickly and without changing the rules.
 
 **When it may not happen:** The source says that a badly designed central body could be
 worse than having many bodies. It also says that the real obstacle may be the rivalry
@@ -2010,14 +1470,6 @@ different places wanted different things, and less likely where alcohol sellers 
 potential to lobby. In a review of health care and schooling in developing countries, the
 better studies indicate that local control makes these services run more efficiently.
 
-**In the story:** Imagine a rule that the people of one world care about deeply and the
-people of another world do not care about at all. A system that follows opinion closely
-would have a reason to let each world settle that rule for itself.
-
-**Hard to believe:** A reader would doubt a single rule on a matter of taste that is kept
-identical everywhere for generations, although people in different places want very
-different things and nobody gains from the uniformity.
-
 **When it may not happen:** The first study covers one policy in one country, and it does
 not measure whether people were better off afterwards. The review covers health and
 education in developing countries only, and it has less evidence on whether local control
@@ -2040,14 +1492,6 @@ them can be created and closed more easily. The authors describe the two as kind
 exist side by side. In a sample of international organisations, both regional and
 worldwide, their authority on paper was more limited than is often suggested.
 
-**In the story:** Imagine that a person belongs to a world, a region and a city, and also
-to several bodies that each look after one matter, such as a virtual world with its own
-rules. The second kind of body would multiply quickly, and people would belong to many of
-them at the same time.
-
-**Hard to believe:** A reader would doubt a society in which every public matter fits
-neatly into one tidy ladder of levels, with no body that cuts across the ladder.
-
 **When it may not happen:** The first source describes the two kinds and does not test
 which works better. The second source measures the written rules of international
 organisations and not how they behave.
@@ -2067,14 +1511,6 @@ the centre and five were balanced or did not favour it, and that none clearly fa
 lower level. In the European Union, national parliaments may object to a central proposal.
 In five years their objections forced a formal review once, and that proposal became law
 anyway.
-
-**In the story:** Imagine a community that believes a matter is its own business, and a
-majority of all humanity that believes the matter concerns everyone. The question of which
-level decides is itself a question that somebody must decide. A reader will want to know
-who.
-
-**Hard to believe:** A reader would doubt a layered system in which the highest level
-regularly loses disputes about its own powers and nobody remarks on it.
 
 **When it may not happen:** The first source is a pilot study of eleven federations that
 rests on the author's own appraisal, and it found no conclusive evidence for any of its
@@ -2098,14 +1534,6 @@ the benefits have often been modest. On amateur game servers, where one administ
 chooses the rules, larger successful servers relied more on rules that strengthen that
 administrator.
 
-**In the story:** Imagine a community that exists only in a virtual world and governs its
-own affairs. The research suggests two questions that a reader may ask: how much the
-community can really decide, and how much power gathers in the hands of the person who
-runs the place.
-
-**Hard to believe:** A reader would doubt a scattered community that governs itself as
-fully as a city does, with no territory, no budget of its own and no standing in law.
-
 **When it may not happen:** The first source reports that some scholars find limited gains
 in recognition and in access to the state, even in the countries where others find almost
 none. The same review also gives positive examples, from Canada and among the Maori. The
@@ -2123,13 +1551,6 @@ cause.
 Size cuts both ways. Elections in larger districts are more closely contested. When small
 towns merge into a larger one, the smallest partner has few seats on the new council, and
 public jobs can move away from it.
-
-**In the story:** Imagine a small settlement that is counted together with a large city
-for every decision. The research suggests that public jobs could drift away from such a
-settlement if it had few seats, although it does not show that a vote would be the cause.
-
-**Hard to believe:** A reader would doubt a merger of a small community into a large one
-that saves money and leaves the small community's public offices exactly where they were.
 
 **When it may not happen:** The first source says that close contests are only one part of
 democracy. The second covers voluntary mergers in one country, which came with a subsidy
@@ -2161,14 +1582,6 @@ because older people die and younger people take their place. People also change
 minds during their lives, but in one long American survey that change was the smaller part
 on most questions.
 
-**In the story:** Synths can live for a very long time. If few people die, this slow
-source of change becomes weaker, and a society's opinions would change mainly when living
-people change their minds. That conclusion is our own reasoning, because nobody has
-studied such a society.
-
-**Hard to believe:** A reader would doubt a whole society that reverses a deep moral
-opinion within a few weeks, with every age group moving together and nobody left behind.
-
 **When it may not happen:** People do change during their lives. In one country, prejudice
 against lesbian, gay and bisexual people fell by small amounts over ten years among people
 of almost every birth year. In the first source, support for legal marijuana fell and
@@ -2188,14 +1601,6 @@ A stranger who knocks on a door and talks with a person for about ten minutes ca
 that person's view of a disliked group, and the change can still be measured months later.
 The change is small. In one experiment it appeared only when the two people exchanged
 personal stories, and arguments alone did nothing that could be detected.
-
-**In the story:** Imagine a person who is visited by a stranger, and the two tell each
-other about times in their own lives that bear on a rule. The research suggests that the
-listener may shift a little and stay shifted for months, while a list of arguments may
-leave the listener where they were.
-
-**Hard to believe:** A reader would doubt a population whose settled opinion of a disliked
-group is transformed by a single speech made of arguments.
 
 **When it may not happen:** These experiments were run in the United States, on a few
 subjects, with trained visitors. Nobody followed the people for longer than a few months.
@@ -2220,14 +1625,6 @@ earlier meeting is enough. The effect is strongest at once and becomes weaker ov
 following days and weeks. Further repetitions add less and less. A correction often fails
 to remove the influence of a false statement completely.
 
-**In the story:** Imagine a claim that circulates everywhere for a week. The research
-suggests that it would seem a little more true to people during that week than a claim
-they had never heard, and that much of this extra would fade within a month, even if
-nobody corrected it.
-
-**Hard to believe:** A reader would doubt a society in which a false claim that everyone
-has heard many times is wiped out completely by one correction.
-
 **When it may not happen:** The first two sources used trivia statements and not opinions,
 and the second used only true statements. Neither tested a moral or political opinion. In
 the first, the effect was smaller after a month but had not disappeared.
@@ -2248,13 +1645,6 @@ difference is small. Approval of a government during an emergency can also be cl
 lower five months later. An opinion measured during a crisis may therefore not be the
 opinion that people hold later.
 
-**In the story:** Imagine a law that follows opinion at once. It would follow the mood of
-the week after a disaster. Neither study shows that such a mood passes, but it is our own
-guess that part of it may be gone some months later.
-
-**Hard to believe:** A reader would doubt a society whose opinions after a disaster are
-identical, a year later, to the opinions it held in the first days.
-
 **When it may not happen:** Neither source shows opinion returning to where it began. The
 second has no measurement from before the emergency, so the fall may or may not be a
 return. The first compares different studies with each other and does not follow the same
@@ -2272,14 +1662,6 @@ After some large changes, public opinion has been seen to move the other way. On
 many countries links a rise in liberal democracy with an immediate fall in public support
 for democracy, and the author's model implies that support takes ten years or more to
 return.
-
-**In the story:** Imagine that the law changes because the majority wanted it. It is our
-own guess that some people may then want the change less, because the research concerns
-support for democracy and not particular laws, and it cannot show cause. A law that
-follows opinion at once could swing back and forth.
-
-**Hard to believe:** A reader would doubt a society in which every change in the law makes
-the public more content with it, year after year, with no reaction at all.
 
 **When it may not happen:** The first source concerns support for democracy and not
 particular laws, describes what goes together and cannot prove cause, and takes its
@@ -2315,14 +1697,6 @@ established media, because that information is checked. Young Austrians who were
 about a war used social media personalities for news less than they used established media
 or the posts of ordinary users.
 
-**In the story:** A world in which most reporting is done by individuals would still have
-sources that people treat as checked. Imagine a character who follows one independent
-investigator every day and enjoys her, and who still looks for a second, established
-source before he decides what to believe about a serious matter.
-
-**Hard to believe:** A reader would doubt a society in which everyone believes whichever
-single presenter they like, and nobody looks anywhere else before forming a view.
-
 **When it may not happen:** The German study is twelve interviews with people who came
 forward through personal contacts, most of them in higher education, and one person alone
 sorted their answers, so it shows that something happens and not how often. The one
@@ -2346,15 +1720,6 @@ study of the platform X, posts were shared and liked less after such a note appe
 the fall was larger when the note came early. An earlier study of the same programme found
 no clear fall. In an experiment, American adults trusted a written note more than a plain
 label that said a post was false.
-
-**In the story:** If part of the supervising function is done by ordinary people who
-attach corrections to what others publish, the corrections would matter most in the first
-hours. Imagine a false report about an accident. A correction that arrives within the hour
-might stop many people from passing the report on. A correction that arrives two days
-later might change very little.
-
-**Hard to believe:** A reader would doubt a correction that arrives days after a false
-report and still undoes all of its effect.
 
 **When it may not happen:** Both studies of the live platform compare posts without
 changing anything in an experiment, and they cover one platform in two different periods
@@ -2381,14 +1746,6 @@ posts, the users did not pick posts evenly. They more often wrote about posts fr
 political side opposed to their own, and knowing the party of the writer and of the target
 made the verdict much easier to predict than knowing the content of the post alone.
 
-**In the story:** A system of corrections written by volunteers would be driven partly by
-rivalry. Imagine two camps in a dispute. Each camp checks the other's statements with
-great care and seldom checks its own. Every statement gets checked, but nobody is checked
-by a friend.
-
-**Hard to believe:** A reader would doubt volunteers who correct the statements of their
-own side as eagerly as those of their opponents.
-
 **When it may not happen:** The study covers an early trial of one programme in 2021, with
 volunteers who were not typical of the public, and about four of them were men for every
 woman. The party of each user was estimated from the accounts that the user followed. The
@@ -2408,14 +1765,6 @@ reached about three quarters of adults every week. It was the most important sou
 the group that followed the least news. Supporters of one populist party used it less than
 supporters of the social democrats.
 
-**In the story:** A society whose people live in separate virtual communities could still
-have one source that most of them meet every week. Imagine a daily summary that almost
-everyone glances at, whatever else they follow. It would not make them agree. It would
-give them the same list of events to disagree about.
-
-**Hard to believe:** A reader would doubt a society in which no two groups ever hear of
-the same event, and which still holds together and votes on shared laws without strain.
-
 **When it may not happen:** This is one survey in one country in one month, and people
 reported their own habits. It shows that the broadcaster reached people. It does not show
 that the broadcaster made them better informed, more trusting or less hostile to other
@@ -2434,16 +1783,6 @@ press was less free. In another, democracy went with less perceived corruption o
 the media were freer. These links appear when countries are compared with each other.
 Neither link was significant when each country was compared with itself over time. In the
 bribery study, press freedom in a country hardly changed from year to year.
-
-**In the story:** A free flow of reporting would be expected alongside honest officials,
-and the author is free to decide which of the two came first. Imagine a world where
-reporters work without fear and officials rarely take bribes. A historian in that world
-could not easily say whether the reporters keep the officials honest, or whether honest
-officials simply leave reporters alone.
-
-**Hard to believe:** A reader would doubt a society where nobody is free to report on
-officials and where officials are nonetheless known to be honest, with no other check
-given.
 
 **When it may not happen:** Both studies compare countries and cannot show cause. The
 first measures corruption by how experts perceive it, and its result did not hold with
@@ -2466,14 +1805,6 @@ of its newspapers. Sweden paid more and lost about one newspaper in eight, and i
 most of the Swedish newspaper companies in the data made a loss. Finland paid almost
 nothing and lost about one in six.
 
-**In the story:** Public money could keep independent reporting alive in one place and
-fail to do so in another. Imagine two regions that both pay their reporters from public
-funds. In one the reporters thrive. In the other they close one by one, for reasons that
-have little to do with the money.
-
-**Hard to believe:** A reader would doubt a claim that paying reporters from public funds
-is enough, by itself, to keep reporting alive everywhere.
-
 **When it may not happen:** The study describes figures and makes no statistical test. Its
 authors say that other causes could explain the differences. It measures the business of
 newspapers, and not the quality or the freedom of their journalism.
@@ -2492,15 +1823,6 @@ use grew more. A review of several hundred studies found that most reported link
 digital media and division or trust were harmful for democracy, that most links with
 participation and information were beneficial, and that few of the studies could show
 cause.
-
-**In the story:** These studies do not settle whether separate information bubbles make
-camps hate each other, so the author is free to decide. Imagine two worlds with the same
-technology. In one, two camps regard each other as enemies. In the other, people disagree
-as sharply and still share meals. The difference would lie in something other than the
-technology, such as how far apart the leaders of the camps stand.
-
-**Hard to believe:** A reader would doubt a claim that every society with personal feeds
-must end in two camps that hate each other, and equally a claim that none can.
 
 **When it may not happen:** Both comparisons between countries fit a straight line to a
 small number of surveys for some countries, which the authors of the first call only a
@@ -2526,14 +1848,6 @@ little. About a third of the effect on hostility was left two weeks later. The m
 that lowered hostility most were not reliably the ones that most lowered support for
 breaking democratic rules or for political violence, although they did tend to lower
 willingness to vote for an undemocratic candidate.
-
-**In the story:** A campaign to calm two camps could succeed for a few days and change
-little afterwards. Imagine that every citizen is shown a moving story about a friendship
-across the divide. For a week people speak more kindly of their opponents. They remain
-just as willing as before to see the rules bent in their own side's favour.
-
-**Hard to believe:** A reader would doubt a single message that ends a long hostility
-between two camps for good.
 
 **When it may not happen:** This was one experiment in one country. People saw each
 message once, online, were paid to take part, and reported their own feelings. The authors
@@ -2564,15 +1878,6 @@ show the rich better represented than the poor, and somewhat fewer show the rich
 represented than the middle. The same review found results of every kind, and the results
 depend heavily on the method.
 
-**In the story:** In a system that follows the majority, the wealthy would usually get
-what they want simply because they usually want what the majority wants. The questions on
-which they differ would be few, and they would be the ones worth writing about. Imagine
-one question on which the wealthiest tenth disagrees with everyone else. That question
-would show whom the system really follows.
-
-**Hard to believe:** A reader would doubt a society in which the wealthy lose on every
-question, and equally one in which the middle never gets its way on anything.
-
 **When it may not happen:** Almost all of this evidence is from the United States. The
 first source is a calculation on one set of survey questions, and it compares the middle
 with the rich and says nothing about the poor. It appeared in a discussion section of its
@@ -2601,16 +1906,6 @@ political investment. Areas where more people read it moved further toward the p
 the right, by a few percentage points, and one party gained almost all of the increase.
 The authors found no evidence that the newspaper changed how many people voted.
 
-**In the story:** In a world of many small voices, a person with great resources could
-still pay for a voice that is free to everyone and louder than the rest. Imagine an
-investigator whose work costs nothing to follow, because one wealthy supporter pays for
-all of it. Her audience would shift a little toward the supporter's views, and nobody in
-it would have been forced.
-
-**Hard to believe:** A reader would doubt a wealthy owner whose outlet reverses the
-opinion of a whole population within a season. A reader would equally doubt an outlet that
-is given away for years and changes nothing.
-
 **When it may not happen:** This is one newspaper in one country, measured by area and not
 by person, and Arab citizens were left out of the analysis. The method was weakest for the
 first election after the launch. The authors say that one case cannot show how general the
@@ -2628,15 +1923,6 @@ Seattle gives its residents vouchers that they can pass to a candidate for city 
 a campaign donation, paid from public funds. After the programme began, many more
 residents gave to campaigns and more candidates stood in each race. Few residents used
 their vouchers.
-
-**In the story:** Giving every citizen the same small means of support could widen the
-circle of people who take part, without removing the advantage of the wealthy. Imagine
-that every citizen receives the same small allowance each year, which can only be passed
-to an investigator or a candidate. Most people would never use it. The few who did would
-still outnumber the old donors several times over.
-
-**Hard to believe:** A reader would doubt a scheme of public funding that every citizen
-uses, or one that ends the influence of large donors at a stroke.
 
 **When it may not happen:** This is one city, compared with other cities and not chosen at
 random, over two elections. Donations in Seattle were already on a different path before
@@ -2668,14 +1954,6 @@ countries do not follow this sequence. A separate study found that in Orthodox c
 of eastern Europe, more people named the national church as their own in 2007 than in the
 middle of the 1990s.
 
-**In the story:** A world settled by people from every part of Earth would not hold one
-level of religion. Imagine two neighbouring communities. In the first, nobody has attended
-a service for generations. In the second, almost everybody names the church of their
-ancestors as their own, although few attend. Both are plausible in the same century.
-
-**Hard to believe:** A reader would doubt a future in which every people on every world
-gave up religion in the same generation.
-
 **When it may not happen:** The first study treats each country as one unit and mostly
 reads differences between age groups as differences between generations, which its authors
 say is better supported in Western countries. It found a weaker fit when it followed 17
@@ -2701,17 +1979,6 @@ Muslims showed no clear average change. Among Muslims of Turkish and Moroccan or
 Dutch cities, religious identity and ethnic identity went together somewhat more closely
 in the second generation than among those who had arrived, although the study did not test
 this difference.
-
-**In the story:** A group that carries its religion to a new world may keep it for longer
-than the people around it, while each generation practises a little less. Imagine a
-granddaughter who keeps the festivals of her grandparents' faith and calls it hers, and
-who rarely prays. The link between faith and descent could grow stronger in her generation
-even as practice weakens. We found no study of groups such as Jews, Sikhs or Druze, so
-this picture for a people whose religion is also its ancestry is our own guess.
-
-**Hard to believe:** A reader would doubt a minority that has lived among non-religious
-neighbours for many generations and practises exactly as its first arrivals did, with no
-reason given.
 
 **When it may not happen:** The three studies compare different people at one time, or
 follow adolescents for only two years. None follows parents and their own children, and
@@ -2739,14 +2006,6 @@ it. In the United States, the use of meditation and yoga has grown over twenty y
 the study that shows this treats them as health practices and has no information on
 spiritual meaning.
 
-**In the story:** A mostly non-religious society could contain many people who meditate or
-practise yoga and who attach no belief to it. Imagine a character who meditates every
-morning and who would be puzzled to hear it called a religion.
-
-**Hard to believe:** A reader would doubt a society in which organised religion has almost
-vanished and a single new spiritual movement has taken its whole place, with the same hold
-on daily life.
-
 **When it may not happen:** The first source asked different people at two dates ten years
 apart, and up to about one in six gave no usable answer about being religious or
 spiritual. Its interviews were with 32 highly educated couples in Scotland and Sweden who
@@ -2768,15 +2027,6 @@ themselves Catholic, and later less likely to attend, after an abuse scandal in 
 area. The same study detected no change in belief in God or in an afterlife, although its
 estimates for belief are imprecise.
 
-**In the story:** People may withdraw from an organisation that has disgraced itself and
-still keep what they believe. Imagine a believer who stops attending after a scandal and
-who goes on praying alone. An author might imagine such a person turning to an individual
-teacher instead, but that is our own guess, because no study that we read measures trust
-in religious leaders.
-
-**Hard to believe:** A reader would doubt a religious organisation that is caught in a
-grave scandal and loses no members in the places where it happened.
-
 **When it may not happen:** This is one study of one church in one country. It reads the
 scandals as the cause only on the assumption that their timing was unrelated to other
 local changes. It did not follow individual people, and the people who left may not be
@@ -2796,13 +2046,6 @@ often, followed by humanism. In one experiment in eight fairly non-religious cou
 people were more ready to say that a loss of belief in God had been brought about on
 purpose than a gain of belief, though not clearly in every country. The authors read this
 as a remaining preference for belief. That reading is disputed.
-
-**In the story:** A non-religious majority would have its own shared convictions, and they
-could be held with feeling. Imagine a character with no religion who speaks of scientific
-method with the seriousness that another person gives to a creed.
-
-**Hard to believe:** A reader would doubt a non-religious society whose members hold no
-strong convictions about anything.
 
 **When it may not happen:** The survey recruited people online, partly through secular
 organisations, and they were highly educated. Its authors say that non-believers in the
@@ -2828,15 +2071,6 @@ Countries where the state owned more of the media also tended to have less press
 and fewer political rights, although these links were much clearer for newspapers than for
 television.
 
-**In the story:** Among the largest news outlets of 1999, one that belonged to nobody in
-particular was rare. A society that wants its news to be independent of both rich families
-and the government would therefore have had to build something unusual, and a reader would
-expect to be told how. Imagine a character who asks who owns the news service that she
-reads every morning, and finds that the answer is one family.
-
-**Hard to believe:** A reader would doubt a society in which every large news outlet is
-independent and nobody ever had to arrange for that.
-
 **When it may not happen:** The data describe 1999, before most people read news online.
 The study compares countries at one moment, and its authors say that it cannot show that
 state ownership causes less freedom. The authors count the British BBC as owned by the
@@ -2856,17 +2090,6 @@ given to politics rose clearly more than in a rival newspaper. After a French bi
 took control of three television channels in 2015, guests from the radical right received
 a larger share of the time given to political guests, and many presenters left. Neither
 study measured what the audience then believed or how it voted.
-
-**In the story:** Principle 81 describes a rich owner whose free newspaper went with a
-shift in votes. This principle adds what a takeover looked like from inside. The signs
-that these studies could count were a change in which subjects reached the front page and,
-in the French case, a change in who was invited to speak and in which presenters stayed.
-Imagine a presenter who notices that the guests booked for her programme have changed
-since the channel was sold, although nobody has given her an order.
-
-**Hard to believe:** A reader would doubt a rich owner who buys a news outlet for its
-influence and then changes nothing about it. Principle 90 gives evidence that pulls the
-other way.
 
 **When it may not happen:** Each study follows one owner. The American study counts how
 much politics the paper printed, and not which side the paper favoured. Its authors cannot
@@ -2893,15 +2116,6 @@ more alike than two papers chosen at random, once the places where each owner's 
 sold were taken into account. The politics of readers accounted for about a fifth of the
 differences between papers, and owners for about one twenty-fifth.
 
-**In the story:** An owner who sells news must also please the audience. This limits how
-far an owner can pull an outlet away from what its readers already think. It also suggests
-a different danger, that each community mostly reads news that leans the way it already
-leans. Imagine two news services with the same owner that take opposite sides, because
-each serves a different community.
-
-**Hard to believe:** A reader would doubt an owner who turns a whole community's opinions
-around simply by buying the outlet that the community reads, with no loss of readers.
-
 **When it may not happen:** This is one country, and most of the papers were local papers
 with little local competition. The measure is a broad average over all subjects. The
 authors warn that owners may still steer coverage of the particular subjects where their
@@ -2927,18 +2141,6 @@ channel a week raised the Republican vote by 0.3 points among the viewers affect
 study of American newspapers, mainly from 1869 to 1928, found that on average those which
 openly supported a party did not measurably change which party people voted for, although
 single newspapers may have had larger effects.
-
-**In the story:** The measured effect of one partisan outlet on one vote was small. It
-could still decide a question on which a society is split almost evenly, and the first
-study's authors judge that it probably decided the election of 2000. In a system where the
-law follows present opinion, a small steady push on a closely divided question would
-matter more than a large push on a settled one. That last point is our own reasoning.
-Imagine a question on which opinion stands at 51 to 49, and one widely watched channel
-that covers only one side of it.
-
-**Hard to believe:** A reader would doubt a single channel that turns a large majority
-into a minority within one season. A reader would equally doubt that a channel watched by
-millions changes nobody's mind.
 
 **When it may not happen:** All four studies are from the United States. An earlier draft
 of the first study, with fewer towns and a different weighting, found no effect, and the
@@ -2969,18 +2171,6 @@ before 1933, government radio leaned against the Nazi Party and held its vote do
 within about five weeks of the Nazis taking over the radio the effect had reversed. In
 Italy, the main public news channel moved to the right after the right won the election.
 
-**In the story:** Principle 42 says that a ruler who wants silence must buy every outlet.
-The Russian study shows what one remaining independent channel was worth in one election,
-and the German study shows how quickly the effect of radio changed sides when its
-controller changed. A news service paid for by the public is only a defence if the
-government of the day cannot direct it. Principle 94 covers what has gone together with
-the independence of such services. Imagine a single channel that the authorities do not
-control, and a map on which support for the authorities is lowest wherever that channel
-can be received.
-
-**Hard to believe:** A reader would doubt a government that controls every broadcaster and
-never uses them in its own favour.
-
 **When it may not happen:** In Italy, when all the public channels taken together are
 compared with Berlusconi's private channels, the shift was small and could have been
 chance, and viewers who changed channel undid part of the change. That escape exists only
@@ -3006,14 +2196,6 @@ allies. When one ally fell out with the prime minister in 2015, the advertising 
 newspapers within a few months. His daily newspaper had reported little on corruption
 scandals while it received the advertising, and reported much more afterwards.
 
-**In the story:** Public money for news can protect the press, and it can also buy it. Our
-own reasoning is that the difference lies in who decides where the money goes, and in
-whether that decision can follow political favour. Imagine a news outlet whose largest
-advertiser is a public body, and an editor who knows it.
-
-**Hard to believe:** A reader would doubt a system in which the authorities hand out money
-to news outlets as they please and coverage of the authorities never changes.
-
 **When it may not happen:** This is one country. Coverage of corruption is the only
 measure of bias, and advertising is the only reward that the authors could observe. The
 authors found no clear pattern of this kind under an earlier government of the left. For
@@ -3038,16 +2220,6 @@ separate comparison of the laws of 12 democracies names four protections: fundin
 for several years, a legal charter, supervisors who cannot all be appointed by one side,
 and ways for the audience to be heard.
 
-**In the story:** A news service under a public charter already exists in many countries,
-and its independence varies widely. A future society that relies on such a service would
-have had to make these protections strong, and a reader would expect the government of the
-day to keep testing them. Imagine a newly elected leader who wants to replace the head of
-the public news service, and who finds that the law gives the decision to others.
-
-**Hard to believe:** A reader would doubt a public news service that the government pays
-for year by year, whose head the government may dismiss at will, and that still criticises
-the government freely.
-
 **When it may not happen:** The first study uses the replacement of chiefs as a stand-in
 for interference, which it could not observe directly. Its sample is small, it probably
 under-counts very dependent broadcasters, and it shows a link and not a cause. The second
@@ -3068,15 +2240,6 @@ the main news programme of the public broadcaster knew slightly more about recen
 afterwards, and people who watched the news of the commercial channel knew slightly less.
 A German survey found the same pattern at one moment in time. In a survey of 36 countries,
 a public broadcaster was among the three largest news organisations in 27.
-
-**In the story:** Principle 75 says that in the Netherlands the public broadcaster reached
-most adults. These studies add that in Sweden and Germany the viewers of public news knew
-a little more. The differences were small, and they do not show that a public news service
-holds a society together. Imagine two neighbours who each follow the news every day, one
-of whom can name what the assembly decided this week and one of whom cannot.
-
-**Hard to believe:** A reader would doubt a public news service that by itself makes a
-whole population well informed, including the people who avoid the news.
 
 **When it may not happen:** The effects were small. People choose which news to watch, so
 neither study can firmly show that the programme caused the knowledge. In Sweden the
@@ -3106,16 +2269,6 @@ move an election if its audience believed everything it reported. That ceiling w
 in the United States, although the usual index, which adds up how large each company's
 share is, showed no worrying concentration there.
 
-**In the story:** A rule that limits how much of the news one owner may hold needs a way
-to count what an owner holds. Counting attention across every kind of outlet is one way
-that researchers have proposed. A society that links most people to one system could count
-attention far more exactly than a survey can. That last sentence is our own reasoning.
-Imagine a public table that shows, for each owner, what share of the population's news
-reading that owner supplied last month.
-
-**Hard to believe:** A reader would doubt a society that fears rich owners of the news and
-has no way to tell how much of the public's attention each of them holds.
-
 **When it may not happen:** The election figures are ceilings for the worst case, in which
 voters make no allowance for bias. Their author states that they do not show that any
 company can or will use this power, and other researchers printed with the second study
@@ -3141,15 +2294,6 @@ for 2005 to 2012, which are weaker evidence of cause, also link an extra newspap
 thinner papers with less news about public affairs. A third study followed a Belgian rule
 that required a merged publisher to keep its newspapers distinct for five years. Its
 authors could not show that the rule had any effect.
-
-**In the story:** Rules that limit ownership exist in our world, but the evidence that we
-read does not show that they work. Many small outlets competing for the same readers can
-each become too poor to report well. A reader would accept a society that limits owners,
-and would also accept that the limit has costs. Imagine a town with six small news
-services, none of which can afford to send anyone to the council meeting.
-
-**Hard to believe:** A reader would doubt a rule on ownership that is described as having
-solved the problem, with nothing else needed and no cost.
 
 **When it may not happen:** The American results on a single owner and on subsidies are
 simulations from a model of 1924, before radio and television, and were not observed. The
@@ -3180,17 +2324,6 @@ and for a gay man and a straight man in 88 of 100 pairs. It guessed personality 
 well. For most personality traits, the computer's guess agreed only weakly or moderately
 with the person's own answers to a personality questionnaire.
 
-**In the story:** A system that sees what people choose to look at can work out a good
-deal that they never said, above all which camp they belong to. The same study suggests
-that it works out character less well, although for openness to new experiences it came
-close to a short personality test. A reader would accept a system that knows a stranger's
-politics and faith from small traces. Imagine a shop assistant who can usually tell a
-customer's party from the music the customer plays, and who is much less sure whether the
-customer is shy.
-
-**Hard to believe:** A reader would doubt a system that knows a person's whole character
-from a few traces, with no mistakes.
-
 **When it may not happen:** The volunteers all used one Facebook personality application
 in the United States, and they were not a random sample. The figures say how well the
 computer told two people apart, and they do not say how often it would be right about one
@@ -3215,17 +2348,6 @@ than its guesses about the people whose data it had used to build its models. It
 that the company's claim to hold more than 5,000 pieces of data on each of 230 million
 American adults appears to have been an exaggeration.
 
-**In the story:** The affair shows two separate things. An application collected data
-about millions of people who had never used it, because they were Facebook friends of
-people who had. The regulator did not find that the company had unusual powers of
-persuasion, and its letter does not measure any effect on a vote. A reader would accept a
-scandal in which data really was collected on a large scale and the company's claims about
-its own data were partly a sales pitch. Imagine a firm that sells a campaign a list of
-every voter's fears, and that has guessed many entries on the list with little accuracy.
-
-**Hard to believe:** A reader would doubt a small company that decides a national election
-by reading minds, when the only evidence is the company's own advertising.
-
 **When it may not happen:** The letter is a regulator's summary and is not a research
 study. The regulator could not establish from the digital evidence which data was used in
 which campaign. The letter does not say whether any advertisement changed any vote. We did
@@ -3249,17 +2371,6 @@ best message on one policy question and did not beat it on a broader set of ques
 the other, a computer program that writes text was given the reader's age, party and other
 details, and the messages it wrote for that reader did no better than its messages written
 for nobody in particular.
-
-**In the story:** The fear that each voter can be moved by a message built for that voter
-alone has little support so far for political opinions. In some tests a good message shown
-to everyone did about as well, and in one test the fitted messages did clearly better. A
-reader would accept a campaign that knows a great deal about each voter and gains from it
-on some questions and not on others. Imagine a candidate who pays for many versions of a
-speech, gains more support than a rival on one question, and gains nothing extra on the
-next.
-
-**Hard to believe:** A reader would doubt a campaign that turns any voter by pressing a
-hidden button in that voter's character.
 
 **When it may not happen:** The political experiments were online surveys in which people
 had to read the message and answered at once, and they measured stated support for a
@@ -3293,15 +2404,6 @@ in 2020, and about 2 million voters were divided by lot into people who received
 adverts and people who did not. The researchers detected no difference in overall turnout
 between the two groups.
 
-**In the story:** In these studies, political adverts had at most a small effect on each
-person reached. A small effect still matters when an election is close, and the authors of
-the first study say so. A reader would accept a rich campaign that gains a little and
-cannot be sure that it gained anything. Imagine a campaign manager who has spent the whole
-budget and cannot find, in the count, the voters that the money was meant to bring.
-
-**Hard to believe:** A reader would doubt an election in which advertising alone moves a
-third of the voters from one side to the other.
-
 **When it may not happen:** The first study measured one more advert, seen in an online
 survey, in a presidential race in which people had already seen a great many. The second
 measured who voted and not whom they voted for, and all of its authors had worked for the
@@ -3329,16 +2431,6 @@ propaganda office. The posts that officials wrote while pretending to be ordinar
 mostly cheered for the country and almost never argued with critics. They came in bursts
 around events that could have led to protest.
 
-**In the story:** The authors of these two studies conclude that the aim of control was to
-stop people acting together and to change the subject, and that it was not to win the
-argument. In the first study, criticism of the rulers was not removed more often than
-support for them. A reader would accept an authority that lets people complain and steps
-in when they start to organise. Imagine a town square where anyone may shout that the
-mayor is a fool, and where the lights go out whenever two people agree on a time to meet.
-
-**Hard to believe:** A reader would doubt a censor who removes every unkind word and
-leaves no complaint anywhere.
-
 **When it may not happen:** The first study covers half a year in one country, and the
 second covers the leaked emails of one district of about 468,000 people. Neither study
 measured what the censorship or the posts did to people's beliefs, and the authors of the
@@ -3361,15 +2453,6 @@ paid quizzes that encouraged them to read a foreign newspaper in Chinese. These 
 kept reading it afterwards. They knew more about the news, they expected lower economic
 growth, and their trust in the central government was 1.58 points lower on a scale of 10
 than in the comparison group.
-
-**In the story:** Censorship worked in this study partly because people did not go looking
-for what was hidden. Once the students had a reason to look, their opinions changed, and
-some of what they learned passed to the students who shared their rooms. A reader would
-accept a population that has the means to find out and does not use it. Imagine a library
-where the forbidden shelf is unlocked and nobody walks over to it.
-
-**Hard to believe:** A reader would doubt a people who all rush to read forbidden news on
-the day that the barrier is lifted.
 
 **When it may not happen:** The students came from two leading universities and do not
 represent China. About 24 in 100 left the study before the end, and many of the measures
@@ -3394,17 +2477,6 @@ people who called themselves strong Republicans saw about nine times as many as 
 The authors found no meaningful link between seeing the posts and any change in opinions
 or in voting. A second study, in late 2017, detected no effect on six measures of
 political attitude.
-
-**In the story:** Most of the posts from a foreign campaign of fake accounts went to a
-small group of users, many of them already on one side, and these posts were few beside
-the posts from news outlets and politicians. The authors of one study suggest that the
-largest effect of the campaign may have been to convince Americans that it had worked. A
-reader would accept an outside power that runs many fake voices and mostly talks to the
-already convinced. Imagine a stranger who joins a crowd of supporters in order to turn
-them, and who finds that they were already shouting louder than the stranger can.
-
-**Hard to believe:** A reader would doubt a few thousand fake accounts that change the
-mind of a whole country.
 
 **When it may not happen:** Neither study could decide by lot who met the accounts, so
 neither can prove cause. Both cover only Twitter. The 2016 study records posts that a
@@ -3438,16 +2510,6 @@ posted the same message within a minute of each other. The known and suspected c
 accounts together wrote barely more than 1 in 100 of the original posts in the data, and a
 large part of the reposts of their messages came from inside the campaign itself.
 
-**In the story:** In Russia, accounts that favoured the government posted more when the
-opposition was active, and in South Korea the secret campaign left traces such as office
-hours and identical messages. In South Korea, about 40 in 100 reposts of the campaign's
-messages came from the campaign's own accounts. A reader would accept secret official
-accounts that are busy, clumsy and found out. Imagine a row of clerks who all post the
-same praise at one minute past nine and stop for lunch together.
-
-**Hard to believe:** A reader would doubt a secret campaign by officials that nobody ever
-notices and that every citizen believes.
-
 **When it may not happen:** Neither study measured what people believed. The authors of
 the Russian study say that who controls the automated accounts is not proven, and that
 their count is a minimum. Russian Twitter users at the time were mainly activists and
@@ -3473,15 +2535,6 @@ the sharing. On Facebook, more than 90 in 100 users in one sample shared no arti
 such a site, and people over 65 shared nearly seven times as many as the youngest adults.
 A survey estimated that the average American adult saw and remembered about one of the
 false election stories on the authors' list.
-
-**In the story:** False news spread quickly and was concentrated in a small, very active
-part of the public. For most people it was a small part of what they read. A reader would
-accept a society where a lie outruns the truth and where most people still hardly meet it.
-Imagine a rumour that crosses the city faster and further than the truth, although one
-small group of neighbours does most of the repeating.
-
-**Hard to believe:** A reader would doubt a population in which everybody reads mostly
-false news and everybody believes it.
 
 **When it may not happen:** None of these studies shows that false news changed a vote.
 One of them could rule out only very large effects, such as a rise of 10 points in support
@@ -3512,16 +2565,6 @@ organisations were passed on far more than others, and automated accounts drew o
 slightly more attention than ordinary human ones. The study of true and false stories in
 principle 106 found that automated accounts sped up true and false stories equally.
 
-**In the story:** In the study of Spain and France, the voices passed on most were largely
-well known, such as news organisations, journalists and public figures, but this was not
-shown in the other two studies. Automated accounts added volume, above all at the start. A
-reader would accept machines that swell a message and people who decide whether it
-travels. Imagine a hall where hired hands clap first and loudest, and where many real
-guests then join in without noticing who started.
-
-**Hard to believe:** A reader would doubt a public debate that is run entirely by machines
-with no known person behind any message.
-
 **When it may not happen:** The three studies measure different things, so they do not
 give one verdict. Each relies on a computer program that guesses whether an account is
 automated, and the program makes mistakes. In the second study the program was applied to
@@ -3546,15 +2589,6 @@ followed. A separate study estimated what one very well-known person can do. In 
 television presenter Oprah Winfrey gave her support to Barack Obama in the contest inside
 his party. By comparing areas where more or fewer people subscribed to her magazine, the
 authors estimated that her support brought him about one million votes.
-
-**In the story:** Politicians in this study were more likely to follow than to lead what
-their own supporters were talking about. A person whom millions already trust for other
-reasons could move votes. A reader would accept leaders who chase the public's attention,
-and a much-loved entertainer whose support moves many voters. Imagine a senator who reads
-each morning what the supporters are angry about and then gives a speech about it.
-
-**Hard to believe:** A reader would doubt a politician who can make a whole public care
-about any subject by speaking of it once.
 
 **When it may not happen:** The first study shows which change came first and does not
 prove cause. It measures attention to subjects and not opinions, and Twitter users do not
@@ -3582,17 +2616,6 @@ examined 164 American organisations that opposed action on climate change. Those
 received money from the same oil company or from one family's foundations held more
 central places among these organisations, and wrote about different themes.
 
-**In the story:** A company with money can say one thing where few people read and another
-where millions read. In the second study, organisations that had received such money held
-more central places, but the study cannot show that the money was the reason. A reader
-would accept a rich interest that knows one thing in its own papers and pays for adverts
-that spread doubt about it. Imagine a firm whose own engineers warn in the yearly
-technical report that a bridge is weakening, while the firm's advertisements ask whether
-anyone can really know.
-
-**Hard to believe:** A reader would doubt a company that fools the whole public for
-decades and leaves no written trace of what it knew.
-
 **When it may not happen:** Neither study measures what the public came to believe. The
 first rests on the authors' own reading of each document, which they call subjective, and
 it covers only documents that were public. Its authors conclude that the company misled
@@ -3615,16 +2638,6 @@ newspaper over the two years before, the newspaper wrote about the recall less o
 0.2 to 0.7 percentage points. The effect was stronger for serious and large recalls. It
 was weaker where newspapers competed with each other, and stronger where a free website
 for small advertisements had taken away part of the newspapers' income.
-
-**In the story:** In this study of car makers, newspapers reported a company's recalls a
-little less often when that company had advertised more in them. The effect is small, and
-it grows when the news service is short of money. A reader would accept news that goes a
-little soft on large advertisers, whether or not anyone is seen to give an order. Imagine
-an editor who is a little more likely to leave out news of a faulty engine when its maker
-has been a large advertiser for two years.
-
-**Hard to believe:** A reader would doubt a newspaper that prints nothing at all against
-any company that advertises in it.
 
 **When it may not happen:** We read the working paper of October 2017 and not the printed
 article of 2021, so the figures may differ. The study found articles by searching for
@@ -3652,16 +2665,6 @@ platforms, saw fewer uncivil posts and fewer posts from like-minded sources, and
 posts from sources rated as untrustworthy. Without passed-on posts, people saw much less
 political news. In neither group did the researchers detect a change in how far people's
 opinions lay apart or in how much they disliked the other political side.
-
-**In the story:** In this experiment, the design of the feed strongly shaped what people
-saw and how long they stayed, and three months of a different design did not detectably
-move their political opinions. A reader would accept a system whose ordering rules change
-what people look at without quickly changing what they think. Imagine a newsstand that
-moves the angriest paper from the front row to the back, and customers who walk away
-sooner and argue just as before.
-
-**Hard to believe:** A reader would doubt a population whose opinions turn around within
-weeks because the order of their posts was changed.
 
 **When it may not happen:** The experiment covers one country, one election period and
 three months, and only people who agreed to take part. It changed the feed of single
@@ -3692,18 +2695,6 @@ pages that opposed their own side than from pages that agreed with it. Compared 
 offered pages of their own side, users offered pages of the other side showed no
 detectable difference in political opinions and slightly less dislike of the other party.
 
-**In the story:** A ranking system was found to favour one side, and the Twitter study
-does not explain why or say that anyone had decided it should. The Facebook experiment
-adds that offering people news from the other side changed which news websites they
-visited and slightly softened their dislike, without detectably changing their political
-opinions. A reader would accept a system that gives one camp more reach for reasons that
-have not been explained. Imagine a town crier who is found to repeat one party's speeches
-more often than the other's, while nobody can yet say why.
-
-**Hard to believe:** A reader would doubt a ranking system that treats every side exactly
-alike without anyone checking it, or one that pushes the most extreme voices above
-everyone else in every country.
-
 **When it may not happen:** The Twitter study measured how far posts reached and did not
 measure any change in opinions or votes. Its authors worked at or with Twitter, and they
 say that the figures are not clean measures of cause, because users on the two kinds of
@@ -3731,15 +2722,6 @@ better. In 2020 neither dislike of the other side nor the distance between opini
 changed clearly, and people who stayed off Facebook took less part in politics, mostly
 online.
 
-**In the story:** In these experiments Facebook was a source of news for its users, and
-leaving it for some weeks made them less informed without making them much less divided. A
-reader would accept a character who leaves the common feed, feels a little better and no
-longer knows what happened last week. Imagine a villager who stops going to the market
-square and is calmer, and who learns of the flood a day after everyone else.
-
-**Hard to believe:** A reader would doubt a society whose quarrels end as soon as people
-switch off one platform for a month.
-
 **When it may not happen:** Both experiments measure one person leaving while everyone
 else stays, which differs from everyone leaving. The people who took part had agreed to do
 so, and in 2018 they were younger, more educated and further to the left than users in
@@ -3765,17 +2747,6 @@ their friends' pictures were 0.39 percentage points more likely to vote than peo
 saw no message. For the message without friends' pictures, the researchers detected no
 difference.
 
-**In the story:** In this experiment the information alone had no detectable effect on
-turnout. What moved people was seeing that people they knew had acted. The effect on each
-person was very small, and a platform that reaches tens of millions can still add many
-votes with it. A reader would accept a system that moves people by showing them what their
-friends did, and that moves each of them only a little. Imagine a notice on a village door
-that says "vote today" and is ignored, and the same notice with the names of five
-neighbours who have already been, which sends a few more people out.
-
-**Hard to believe:** A reader would doubt a single message that sends half of a population
-to the polls.
-
 **When it may not happen:** The experiment covers one election day, one country and one
 message. It measured whether people voted and not what they thought or whom they chose.
 The measured effect has a wide margin of error. The authors' estimate that the message
@@ -3800,19 +2771,6 @@ party posted more about refugees on its Facebook page, attacks on refugees rose 
 towns where more people used Facebook, and this link disappeared during internet and
 Facebook outages.
 
-**In the story:** In these studies a social network was linked to street protest in one
-country and to violence against refugees in another, and in the third country to the way
-some people voted. The Russian study concludes that the network helped people to
-coordinate, and not that it spread criticism of the government. The American study found
-no advantage for a populist candidate of the right. A reader would accept a network that
-can feed both a march and an attack. Imagine one notice board in a town hall that fills a
-public meeting one week and, in a week of angry notices about newcomers, is followed by
-broken windows.
-
-**Hard to believe:** A reader would doubt a social network that creates attacks out of
-nothing in a town with no hostility at all. The authors of the German study say that they
-do not claim this.
-
 **When it may not happen:** All three studies rest on assumptions that cannot be fully
 tested, because chance did not decide which places had more users. In the Russian study
 the statistical tool that the authors used is weak, so the size of the effect is very
@@ -3834,7 +2792,7 @@ period.
 ## Principles that work against each other
 
 Two principles can apply to the same situation and push people in opposite directions. This
-is normal, and it can be a good source of conflict in a story.
+is normal.
 
 - **Punishment can protect a rule and also hide the people who break it.** Principle 11
   says that people keep to a rule when cheats are punished. Principle 12 says that some
@@ -3850,10 +2808,9 @@ is normal, and it can be a good source of conflict in a story.
   prejudice usually becomes weaker when groups spend time together. Principle 25 says that
   being shown the opinions of opponents online can push people's opinions further apart. Meeting a person
   and being shown a stranger's opinions are very different experiences.
-- **A person can be open with the Mindframe and still hide from the neighbours.** Principle 9
-  says that people may stop caring about a watcher who is always there. Principle 6 says
-  that people hide unpopular opinions from those around them. Someone may accept that the
-  Mindframe knows everything, and still be terrified that a friend will find out.
+- **A person can stop caring about a constant watcher and still hide from the
+  neighbours.** Principle 9 says that people may stop caring about a watcher who is always
+  there. Principle 6 says that people hide unpopular opinions from those around them.
 - **A close community can cure loneliness and can also cut people off.** Principle 26 says
   that rejected people need a group that accepts them. Principle 24 says that people can
   come to hear mostly from those who already agree with them.
@@ -3944,11 +2901,10 @@ is normal, and it can be a good source of conflict in a story.
 - **Each "Research" paragraph says how far the evidence goes.** Where no source tests a
   part of a principle, the paragraph says so. Those parts are our own reasoning, and they
   may be wrong.
-- **Only the research is evidence.** The parts called "In the story", "Hard to believe" and
-  "When it may not happen" are mostly our own reasoning.
-- **The research is about our world.** Nobody has studied people who are linked to an AI,
-  backed up, or hundreds of years old. Many of the studies were also done in rich Western
-  countries, where people may behave differently from people elsewhere.
+- **Only the research is evidence.** The parts called "When it may not happen" contain
+  some of our own reasoning.
+- **Many of the studies were done in rich Western countries.** People elsewhere, and
+  people in other times, may behave differently.
 - **Studies of AI programs are only a comparison.** They show how some AI programs behave,
   which does not prove that people behave in the same way.
 

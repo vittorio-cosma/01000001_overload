@@ -7,7 +7,4 @@
 
 <Authors>. *<Journal or conference>*, <year>. Verified ✅
 
-- **What it supports in the story:** <the part of the world, the canon page or the glossary term that this paper is about>
 - **What the paper found:** <the one result that matters to us>
-- **Why it matters for the book:** <how the result supports the story, or how it questions the story>
-- **Where the book departs from the science:** <where we knowingly go further than the paper, and why; write "Nowhere." if we do not>

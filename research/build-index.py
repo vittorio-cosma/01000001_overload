@@ -137,7 +137,7 @@ A paper is kept in one of two places, and this page covers both:
 
 - A paper about how people, groups or institutions behave is kept under the principle
   that it supports, in [`social-physics.md`](social-physics.md).
-- A paper about the technology, the mind or the ideas of the story is kept as a note in
+- A paper about technology, the mind or philosophy is kept as a note in
   the file for its subject, in [`papers/`](papers/).
 
 We have read every paper on this page in full, and we checked every statement that we

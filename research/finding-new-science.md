@@ -135,19 +135,16 @@ Two good sources can differ greatly in what they prove. Record these points in y
 
 ## What to do with the result
 
-- **The science supports the story.** Store the paper in one place. If it is about how
+- **You found a good source.** Store the paper in one place. If it is about how
   people, groups or institutions behave, add it under the principle that it supports in
   [`social-physics.md`](social-physics.md), as a link followed by a few sentences on what
   the study did and found. Otherwise write a note with the
   [paper form](_templates/paper-note.md) and put it in the matching file in
-  [`papers/`](papers/), with the paper that the story depends on most at the top. Then
+  [`papers/`](papers/), under the question that it answers. Then
   run `python3 research/build-index.py` to rebuild the list of all papers.
-- **The story goes further than the science.** This is allowed, and it must be written
-  down. Store the paper and describe the gap under "Where the book departs from the
-  science".
-- **The science contradicts the story.** Tell the author, with the source. Do not edit a
-  chapter or the canon. The author decides whether the story changes, or whether the
-  departure is deliberate.
+- **The science seems to differ from the story.** Do not write this in the research
+  folder, which holds research only. Tell the author, with the source. Do not edit a
+  chapter or the canon.
 - **You found nothing good enough.** Say so plainly, and add the question to the matching
   file in [`papers/`](papers/) as an open question. An honest gap is better than a weak
   source.

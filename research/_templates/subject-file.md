@@ -2,19 +2,19 @@
 
 # <Subject>
 
-This file holds the papers on <subject> that support the world of *01000001 · Overload*.
+This file holds the papers on <subject>.
 It is subject <N> of the eight in the [research folder](../README.md). The questions used
 to find these papers are in section <N> of the
 [starting searches](../finding-new-science.md#<anchor>).
 
-## What these papers support
+## What these papers cover
 
-<Two to four full sentences. Say which parts of the world, which canon pages and which
-glossary terms these papers are about, and link to them. Do not reveal the plot.>
+<Two to four full sentences. Say what the papers are about and what we hold no paper on.
+Do not mention the novel.>
 
 ## Questions these papers should answer
 
-- [ ] <A question about one concrete part of the world. Do not reveal the plot.>
+- [ ] <A question about the real world. Do not mention the novel.>
 
 ## Papers
 
@@ -22,13 +22,7 @@ glossary terms these papers are about, and link to them. Do not reveal the plot.
 and this year, that the link opens it, and that we read the paper in full and checked
 every statement in the note against its text.
 
-<!-- Add each paper with the form in _templates/paper-note.md. Put the paper that the
-     story depends on most at the top. -->
+<!-- Add each paper with the form in _templates/paper-note.md. -->
 
 No papers are stored yet. Use the [starting searches](../finding-new-science.md#<anchor>) to
 find some.
-
-## Related canon
-
-- Canon: <links to pages in ../../canon/>
-- Glossary and worldbuilding: <links>
