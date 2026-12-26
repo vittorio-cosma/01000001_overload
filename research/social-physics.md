@@ -4,7 +4,7 @@ This page helps a writer to check whether the society in the story behaves like 
 one. The other research files check the technology and the ideas. This file checks the
 people.
 
-It contains 97 general principles about human behaviour, each built on published
+It contains 115 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do.
 
@@ -47,7 +47,7 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 - **Nobody can leave the solar system.** People who reject this society cannot go and
   start another one elsewhere.
 
-## The 97 principles
+## The 115 principles
 
 **Power**
 
@@ -202,6 +202,27 @@ Four facts from the [canon](../canon/03-world-and-society.md) matter most:
 95. [In Sweden and Germany, people who followed the public broadcaster's news knew slightly more about politics and current events](#95-in-sweden-and-germany-people-who-followed-the-public-broadcasters-news-knew-slightly-more-about-politics-and-current-events)
 96. [A worst-case measure of an owner's possible sway over an election can be large where the usual measure of market concentration looks low](#96-a-worst-case-measure-of-an-owners-possible-sway-over-an-election-can-be-large-where-the-usual-measure-of-market-concentration-looks-low)
 97. [More competing newspapers did not always go with higher turnout or fuller news, and the one ownership rule whose study we read could not be shown to have changed anything](#97-more-competing-newspapers-did-not-always-go-with-higher-turnout-or-fuller-news-and-the-one-ownership-rule-whose-study-we-read-could-not-be-shown-to-have-changed-anything)
+
+**Who steers the public debate**
+
+98. [In one American study, the pages that people liked on Facebook revealed their politics and religion well, and their personality less well](#98-in-one-american-study-the-pages-that-people-liked-on-facebook-revealed-their-politics-and-religion-well-and-their-personality-less-well)
+99. [The British data regulator found that Cambridge Analytica used mostly ordinary methods and appears to have exaggerated how much data it held](#99-the-british-data-regulator-found-that-cambridge-analytica-used-mostly-ordinary-methods-and-appears-to-have-exaggerated-how-much-data-it-held)
+100. [In American experiments, political messages chosen to fit each person did not reliably change opinions more than the single best message shown to everyone](#100-in-american-experiments-political-messages-chosen-to-fit-each-person-did-not-reliably-change-opinions-more-than-the-single-best-message-shown-to-everyone)
+101. [In American experiments, one political advert moved voting intention by less than one percentage point, and a large online campaign did not detectably change overall turnout](#101-in-american-experiments-one-political-advert-moved-voting-intention-by-less-than-one-percentage-point-and-a-large-online-campaign-did-not-detectably-change-overall-turnout)
+102. [In China in 2011, censors removed posts that could bring people together in the street far more than posts that criticised the government](#102-in-china-in-2011-censors-removed-posts-that-could-bring-people-together-in-the-street-far-more-than-posts-that-criticised-the-government)
+103. [Chinese students who were given a free way round censorship rarely used it to read foreign news, unless they were also encouraged to](#103-chinese-students-who-were-given-a-free-way-round-censorship-rarely-used-it-to-read-foreign-news-unless-they-were-also-encouraged-to)
+104. [Two American studies could not detect any effect of Russian fake accounts on the political attitudes of Twitter users, and the one that looked at voting detected no effect there either](#104-two-american-studies-could-not-detect-any-effect-of-russian-fake-accounts-on-the-political-attitudes-of-twitter-users-and-the-one-that-looked-at-voting-detected-no-effect-there-either)
+105. [Automated accounts that favoured the Russian government posted more when the opposition was active, and a secret campaign by South Korea's intelligence service wrote only a small part of the political posts that were studied](#105-automated-accounts-that-favoured-the-russian-government-posted-more-when-the-opposition-was-active-and-a-secret-campaign-by-south-koreas-intelligence-service-wrote-only-a-small-part-of-the-political-posts-that-were-studied)
+106. [On Twitter, false stories travelled faster than true ones, and yet a very small share of users received and shared most of the false news](#106-on-twitter-false-stories-travelled-faster-than-true-ones-and-yet-a-very-small-share-of-users-received-and-shared-most-of-the-false-news)
+107. [Studies disagree about how much automated accounts matter, and in two protest movements they mattered much less than well-known verified accounts](#107-studies-disagree-about-how-much-automated-accounts-matter-and-in-two-protest-movements-they-mattered-much-less-than-well-known-verified-accounts)
+108. [On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes](#108-on-twitter-members-of-the-american-congress-followed-the-subjects-that-the-public-was-discussing-more-than-they-led-them-and-one-very-famous-presenters-support-was-estimated-to-have-won-a-candidate-about-a-million-votes)
+109. [An oil company accepted the science of climate change in its research papers and expressed doubt about it in its newspaper advertisements](#109-an-oil-company-accepted-the-science-of-climate-change-in-its-research-papers-and-expressed-doubt-about-it-in-its-newspaper-advertisements)
+110. [American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them](#110-american-newspapers-reported-a-car-makers-safety-recalls-slightly-less-often-when-that-car-maker-advertised-more-in-them)
+111. [In an American experiment in 2020, changing the order of posts on Facebook and Instagram changed what people saw and did not detectably change their opinions](#111-in-an-american-experiment-in-2020-changing-the-order-of-posts-on-facebook-and-instagram-changed-what-people-saw-and-did-not-detectably-change-their-opinions)
+112. [On Twitter, ranking spread posts by legislators of the mainstream right further than posts by the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side](#112-on-twitter-ranking-spread-posts-by-legislators-of-the-mainstream-right-further-than-posts-by-the-mainstream-left-in-six-of-seven-countries-and-on-facebook-ranking-showed-american-users-fewer-posts-from-newly-followed-news-outlets-of-the-other-side)
+113. [Americans who were paid to stay off Facebook for some weeks before an election knew less about the news afterwards, and their turnout did not detectably change](#113-americans-who-were-paid-to-stay-off-facebook-for-some-weeks-before-an-election-knew-less-about-the-news-afterwards-and-their-turnout-did-not-detectably-change)
+114. [On the day of an American election in 2010, a Facebook message that urged people to vote raised turnout detectably only when it showed which of the user's friends had said that they had voted](#114-on-the-day-of-an-american-election-in-2010-a-facebook-message-that-urged-people-to-vote-raised-turnout-detectably-only-when-it-showed-which-of-the-users-friends-had-said-that-they-had-voted)
+115. [Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-a-social-network-to-slightly-fewer-votes-for-one-american-candidate-to-more-protest-in-russian-cities-and-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
 
 ---
 
@@ -3147,7 +3168,666 @@ Belgian newspapers.
 - [Media competition, information provision and political participation: Evidence from French local newspapers and elections, 1944-2014](https://doi.org/10.1016/j.jpubeco.2019.104077) (Cagé, *Journal of Public Economics*, 2020). The author studied 287 local daily newspapers. Each extra newspaper lowered turnout in elections for mayor by about 0.3 percentage points. When a newspaper entered, those already there lost about 20 per cent of their circulation, and also lost revenue and journalists. From 2005 to 2012, one extra newspaper on the market went with 178 fewer articles in each paper, a fall of 42 per cent, and a smaller share of news about politics and public affairs.
 - [Newspaper Ownership, Democracy and News Diversity: A Quantitative Content Homogeneity Study](https://doi.org/10.1080/17512786.2022.2159500) (Hendrickx and Van Remoortere, *Journalism Practice*, 2024). The Belgian competition authority required a publisher formed by a merger in 2013 to protect the variety and editorial independence of its newspapers until October 2018. The authors compared 658,493 news articles in two of its papers from 2018 to mid-2021. The share that was identical or nearly identical in both papers was 4.22 per cent in 2018 and 3.94 per cent in the first half of 2021. The authors write that they could not establish a real link between these figures and the end of the rule.
 
+## Who steers the public debate
 
+### 98. In one American study, the pages that people liked on Facebook revealed their politics and religion well, and their personality less well
+
+Researchers took the list of pages that each of 58,466 American volunteers had liked on
+Facebook, and trained a computer to guess private facts about each person from that list.
+When the computer was shown one Democrat and one Republican, it said correctly which was
+which in 85 of 100 pairs. It did the same for a Christian and a Muslim in 82 of 100 pairs,
+and for a gay man and a straight man in 88 of 100 pairs. It guessed personality much less
+well. For most personality traits, the computer's guess agreed only weakly or moderately
+with the person's own answers to a personality questionnaire.
+
+**In the story:** A system that sees what people choose to look at can work out a good
+deal that they never said, above all which camp they belong to. The same study suggests
+that it works out character less well, although for openness to new experiences it came
+close to a short personality test. A reader would accept a system that knows a stranger's
+politics and faith from small traces. Imagine a shop assistant who can usually tell a
+customer's party from the music the customer plays, and who is much less sure whether the
+customer is shy.
+
+**Hard to believe:** A reader would doubt a system that knows a person's whole character
+from a few traces, with no mistakes.
+
+**When it may not happen:** The volunteers all used one Facebook personality application
+in the United States, and they were not a random sample. The figures say how well the
+computer told two people apart, and they do not say how often it would be right about one
+person in a real population where some groups are rare. The study did not test whether
+anyone can be persuaded by using these guesses. One author received income from the
+application that supplied the data.
+
+**Research:** One study of American Facebook users.
+
+- [Private traits and attributes are predictable from digital records of human behavior](https://doi.org/10.1073/pnas.1218772110) (Kosinski, Stillwell and Graepel, *PNAS*, 2013). The 58,466 volunteers had liked 170 pages each on average. The computer told a gay man from a straight man in 88 per cent of pairs, a Democrat from a Republican in 85 per cent, and a Christian from a Muslim in 82 per cent. Its guess of a person's age agreed closely with the real age. For personality traits and for satisfaction with life, the agreement was weak to moderate, between about 0.17 and 0.43 on a scale where 0 means no agreement and 1 means perfect agreement. Fewer than 5 in 100 of the users labelled as gay had liked a page that was openly about being gay.
+
+### 99. The British data regulator found that Cambridge Analytica used mostly ordinary methods and appears to have exaggerated how much data it held
+
+Cambridge Analytica was a British company that sold advice to political campaigns. The
+British regulator for data protection investigated the company and reported its findings
+to Parliament in 2020. About 300,000 people had used a Facebook application built by an
+academic, and the application also collected data about their Facebook friends. Facebook
+estimated that up to 87 million people were affected. The regulator found that the
+company's methods were mostly well-known techniques that used widely available tools. It
+found that the company's guesses about new people were likely to be much less accurate
+than its guesses about the people whose data it had used to build its models. It judged
+that the company's claim to hold more than 5,000 pieces of data on each of 230 million
+American adults appears to have been an exaggeration.
+
+**In the story:** The affair shows two separate things. An application collected data
+about millions of people who had never used it, because they were Facebook friends of
+people who had. The regulator did not find that the company had unusual powers of
+persuasion, and its letter does not measure any effect on a vote. A reader would accept a
+scandal in which data really was collected on a large scale and the company's claims about
+its own data were partly a sales pitch. Imagine a firm that sells a campaign a list of
+every voter's fears, and that has guessed many entries on the list with little accuracy.
+
+**Hard to believe:** A reader would doubt a small company that decides a national election
+by reading minds, when the only evidence is the company's own advertising.
+
+**When it may not happen:** The letter is a regulator's summary and is not a research
+study. The regulator could not establish from the digital evidence which data was used in
+which campaign. The letter does not say whether any advertisement changed any vote. We did
+not read the regulator's longer report of 2018 or the decision of the American trade
+regulator of 2019.
+
+**Research:** One official letter from a regulator.
+
+- [Letter from the Information Commissioner to the Chair of the Digital, Culture, Media and Sport Committee, 2 October 2020](https://cy.ico.org.uk/media2/migrated/2618383/20201002_ico-o-ed-l-rtl-0181_to-julian-knight-mp.pdf) (Denham, *Information Commissioner's Office*, 2020). This is an official report by a regulator and not a research paper. The data passed to the parent company of Cambridge Analytica eventually related to about 30 million registered voters in the United States, and the company combined it with data that it had bought. The regulator found no further evidence that the company worked on the British referendum on membership of the European Union, beyond some first enquiries about data from one political party. The letter states that Facebook paid a penalty of 500,000 pounds and that the parent company was fined 18,000 pounds for failing to comply with an order from the regulator.
+
+### 100. In American experiments, political messages chosen to fit each person did not reliably change opinions more than the single best message shown to everyone
+
+The idea behind Cambridge Analytica was that a message works better when it is written for
+the personality or the personal details of the person who reads it. Researchers have
+tested this. In one study, adverts for cosmetics and for phone applications that matched a
+person's likely personality led somewhat more often to a purchase, a click or an installed
+application, although other researchers showed that the way Facebook chooses who sees an
+advert could explain that result. In two American experiments on political opinions, the
+result was mixed or negative. In one, messages chosen to fit the reader beat the single
+best message on one policy question and did not beat it on a broader set of questions. In
+the other, a computer program that writes text was given the reader's age, party and other
+details, and the messages it wrote for that reader did no better than its messages written
+for nobody in particular.
+
+**In the story:** The fear that each voter can be moved by a message built for that voter
+alone has little support so far for political opinions. In some tests a good message shown
+to everyone did about as well, and in one test the fitted messages did clearly better. A
+reader would accept a campaign that knows a great deal about each voter and gains from it
+on some questions and not on others. Imagine a candidate who pays for many versions of a
+speech, gains more support than a rival on one question, and gains nothing extra on the
+next.
+
+**Hard to believe:** A reader would doubt a campaign that turns any voter by pressing a
+hidden button in that voter's character.
+
+**When it may not happen:** The political experiments were online surveys in which people
+had to read the message and answered at once, and they measured stated support for a
+policy and not a vote. The authors of the second experiment say that later programs, or a
+conversation that goes back and forth, might do better. In a British study, political
+adverts that matched how open a person is to new experiences were rated as slightly more
+persuasive, but that study did not measure whether anyone changed opinion. The commercial
+study concerned cosmetics, a game and an application, and fewer than 2 in 10,000 of the
+women reached by the cosmetics adverts bought anything. Several authors of these studies
+had financial ties to the companies or applications involved.
+
+**Research:** One paper with field studies of commercial adverts, one published criticism
+of it, and three papers that report online experiments.
+
+- [Psychological targeting as an effective approach to digital mass persuasion](https://doi.org/10.1073/pnas.1710966114) (Matz, Kosinski, Nave and Stillwell, *PNAS*, 2017). The authors ran three advertising campaigns on Facebook that reached more than 3.5 million people. They matched the words and pictures of each advert to a personality trait that they guessed from a single page the person had liked. In a campaign for a British beauty retailer, women who saw adverts that matched how outgoing they probably were bought 1.54 times as often as women who saw adverts that did not match, and clicked no more often. About 3.1 million women were reached and 390 bought. The authors sum up the gains as up to 40 per cent more clicks and up to 50 per cent more purchases.
+- [Field studies of psychologically targeted ads face threats to internal validity](https://doi.org/10.1073/pnas.1805363115) (Eckles, Gordon and Johnson, *PNAS*, 2018). We read the authors' own copy of this two-page letter, which may differ from the printed letter. The authors explain that Facebook does not divide users at random between adverts, and that it chooses for itself who sees each advert in order to get more responses. The groups that the earlier study compared differed in age and sex. The authors show that differences of this kind, of a size between 5 and 25 per cent, would be enough to explain the earlier results. The letter shows that the result could come from this cause, and does not show that it did.
+- [Quantifying the potential persuasive returns to political microtargeting](https://doi.org/10.1073/pnas.2216261120) (Tappin, Wittenberg, Hewitt, Berinsky and Rand, *PNAS*, 2023). The authors first used results from earlier experiments to learn which messages worked best for which kinds of people, and then ran an online experiment with 5,284 American adults in 2022. In the first study, messages chosen to fit the person moved support for a policy by 5.96 percentage points on average, against 3.48 points for the single best message shown to everyone. Most of that advantage came from one of the two policies tested. Using more than one personal detail brought no further gain. In the second study, messages chosen to fit the person moved support by 12.30 points and the single best message by 15.42 points, and this difference could be due to chance.
+- [Evaluating the persuasive influence of political microtargeting with large language models](https://doi.org/10.1073/pnas.2403116121) (Hackenburg and Margetts, *PNAS*, 2024). In an online experiment with 8,587 American adults, each person read one message of about 200 words on one of four policies, written by the program GPT-4 in July 2023. The messages raised support by up to 12 percentage points compared with no message. Messages written for the reader's own details moved opinion by 4.83 points on average and messages written for nobody in particular by 6.20 points, and the difference could be due to chance. The participants were paid volunteers who leaned towards the Democratic party.
+- [The persuasive effects of political microtargeting in the age of generative artificial intelligence](https://doi.org/10.1093/pnasnexus/pgae035) (Simchon, Edwards and Lewandowsky, *PNAS Nexus*, 2024). In four online studies with between about 440 and 800 British participants each, people rated how persuasive political adverts seemed. Adverts that fitted how open the person was to new experiences were rated higher in most of the studies. The authors call the effects rather small, and one of the four results could be due to chance. The study did not measure whether anyone changed opinion or vote.
+
+### 101. In American experiments, one political advert moved voting intention by less than one percentage point, and a large online campaign did not detectably change overall turnout
+
+Two large American studies measured what political advertising does. In the first, 59
+experiments spread over eight months tested real adverts from the presidential election of
+2016 on 34,000 people, some of whom saw an advert while others did not. On average, one
+more advert moved the share of people who said they would vote for a candidate by 0.7
+percentage points, a difference that could be due to chance. The effect stayed small
+whoever paid for the advert, whatever its tone and whoever watched it. In the second, a
+political organisation spent 8.9 million dollars on online adverts against one candidate
+in 2020, and about 2 million voters were divided by lot into people who received the
+adverts and people who did not. The researchers detected no difference in overall turnout
+between the two groups.
+
+**In the story:** In these studies, political adverts had at most a small effect on each
+person reached. A small effect still matters when an election is close, and the authors of
+the first study say so. A reader would accept a rich campaign that gains a little and
+cannot be sure that it gained anything. Imagine a campaign manager who has spent the whole
+budget and cannot find, in the count, the voters that the money was meant to bring.
+
+**Hard to believe:** A reader would doubt an election in which advertising alone moves a
+third of the voters from one side to the other.
+
+**When it may not happen:** The first study measured one more advert, seen in an online
+survey, in a presidential race in which people had already seen a great many. The second
+measured who voted and not whom they voted for, and all of its authors had worked for the
+organisation that ran the adverts. In the second study the adverts appeared to raise
+turnout by 0.4 points among people who leaned towards one candidate and to lower it by 0.3
+points among people who leaned towards the other, but this gap only just passed the usual
+statistical test, and the authors had changed how they divided people after they had seen
+early voting figures. Neither study covers a small local election, so the effects there
+could be different.
+
+**Research:** Two American studies in which chance decided who saw the adverts.
+
+- [The small effects of political advertising are small regardless of context, message, sender, or receiver: Evidence from 59 real-time randomized experiments](https://doi.org/10.1126/sciadv.abc4046) (Coppock, Hill and Vavreck, *Science Advances*, 2020). The authors tested 49 real adverts from the American presidential election of 2016 on 34,000 people between March and November. On average an advert moved opinion of the candidate by 0.049 points on a scale from 1 to 5. The average effect on the candidate people said they would vote for was 0.7 percentage points and could be due to chance. On average, 42 in 100 of the people who started the survey did not finish it.
+- [A 2 million-person, campaign-wide field experiment shows how digital advertising affects voter turnout](https://doi.org/10.1038/s41562-022-01487-4) (Aggarwal and others, *Nature Human Behaviour*, 2023). An organisation of the political left ran adverts against Donald Trump for eight months in 2020 in five closely contested states. A voter who was reached was shown the adverts 754 times on average. Overall the adverts changed turnout by minus 0.06 percentage points. Only about 60 in 100 of the people chosen to receive adverts could be found on Facebook. The authors conclude that even large online campaigns are likely to change who turns out to vote only modestly in presidential elections.
+
+### 102. In China in 2011, censors removed posts that could bring people together in the street far more than posts that criticised the government
+
+Researchers collected millions of posts from Chinese social media sites before the censors
+could act, and then looked at which posts had disappeared. About 13 in 100 posts were
+removed. When a subject suddenly drew many posts and could lead to a protest or another
+gathering, about 80 in 100 posts on it were removed, whether they supported the government
+or criticised it. When a subject concerned government policy, about 10 in 100 were
+removed, again on both sides. A second study read leaked emails from one district's
+propaganda office. The posts that officials wrote while pretending to be ordinary people
+mostly cheered for the country and almost never argued with critics. They came in bursts
+around events that could have led to protest.
+
+**In the story:** The authors of these two studies conclude that the aim of control was to
+stop people acting together and to change the subject, and that it was not to win the
+argument. In the first study, criticism of the rulers was not removed more often than
+support for them. A reader would accept an authority that lets people complain and steps
+in when they start to organise. Imagine a town square where anyone may shout that the
+mayor is a fool, and where the lights go out whenever two people agree on a time to meet.
+
+**Hard to believe:** A reader would doubt a censor who removes every unkind word and
+leaves no complaint anywhere.
+
+**When it may not happen:** The first study covers half a year in one country, and the
+second covers the leaked emails of one district of about 468,000 people. Neither study
+measured what the censorship or the posts did to people's beliefs, and the authors of the
+second say that they could not measure it. The first study does not capture people who
+censor themselves, words that are blocked before a post appears, or arrests. The purpose
+of the officials' posts is the authors' inference.
+
+**Research:** Two studies of China.
+
+- [How Censorship in China Allows Government Criticism but Silences Collective Expression](https://doi.org/10.1017/S0003055413000014) (King, Pan and Roberts, *American Political Science Review*, 2013). The authors collected posts from 1,382 Chinese social media sites in the first half of 2011 and analysed 127,283 of them chosen at random. During sudden bursts of posting about subjects that could lead to collective action, the share of posts removed was on average 27 percentage points above the usual level, while bursts about policy or news showed no such rise. The authors conclude that in this period censorship aimed mainly at stopping people from organising together.
+- [How the Chinese Government Fabricates Social Media Posts for Strategic Distraction, Not Engaged Argument](https://doi.org/10.1017/S0003055417000144) (King, Pan and Roberts, *American Political Science Review*, 2017). The leaked emails of 2013 and 2014 contained 43,757 posts written on government instruction. Staff of more than 200 government agencies wrote 99.3 per cent of them, and the authors found no evidence that the writers were paid for each post. About 80 per cent of the posts cheered for China, the ruling party or national symbols. By extending the figures of this one district to the whole country, which is a large step, the authors estimated that the government produces about 448 million such comments a year.
+
+### 103. Chinese students who were given a free way round censorship rarely used it to read foreign news, unless they were also encouraged to
+
+Researchers gave some of 1,807 students at two universities in Beijing a free tool that
+opened the censored parts of the internet for 18 months. The tool alone changed little.
+Only 55 in 100 of the students who were offered it switched it on, and almost none of them
+read censored foreign news. A second group also received four months of newsletters and
+paid quizzes that encouraged them to read a foreign newspaper in Chinese. These students
+kept reading it afterwards. They knew more about the news, they expected lower economic
+growth, and their trust in the central government was 1.58 points lower on a scale of 10
+than in the comparison group.
+
+**In the story:** Censorship worked in this study partly because people did not go looking
+for what was hidden. Once the students had a reason to look, their opinions changed, and
+some of what they learned passed to the students who shared their rooms. A reader would
+accept a population that has the means to find out and does not use it. Imagine a library
+where the forbidden shelf is unlocked and nobody walks over to it.
+
+**Hard to believe:** A reader would doubt a people who all rush to read forbidden news on
+the day that the barrier is lifted.
+
+**When it may not happen:** The students came from two leading universities and do not
+represent China. About 24 in 100 left the study before the end, and many of the measures
+are the students' own reports. The study cannot say how the government would respond if
+many people did the same. We read the authors' draft of December 2018, which may differ
+from the printed article, and only part of its appendix.
+
+**Research:** One experiment with university students in Beijing.
+
+- [The Impact of Media Censorship: 1984 or Brave New World?](https://doi.org/10.1257/aer.20171765) (Chen and Yang, *American Economic Review*, 2019). The experiment ran from November 2015 to April 2017, and 1,372 students completed the final survey. Students who received both the tool and the encouragement read the foreign newspaper 3.4 minutes more each week even after the encouragement had ended, and about 23 in 100 of them later paid for the tool themselves. They answered 0.9 more of 7 questions about the news correctly. When a student read foreign news websites and knew about a sensitive event, the student's roommate was on average 12.7 percentage points more likely to answer a question about that event correctly.
+
+### 104. Two American studies could not detect any effect of Russian fake accounts on the political attitudes of Twitter users, and the one that looked at voting detected no effect there either
+
+Before the American election of 2016, a Russian company ran Twitter accounts that
+pretended to belong to ordinary Americans. A study of the accounts found five types, among
+them invented supporters of the right, invented supporters of the left and invented local
+news services. The invented supporters of the right and of the left pushed opposite camps.
+Two studies then asked whether meeting these accounts changed anyone. In a survey of
+American Twitter users during the 2016 campaign, one user in 100 accounted for 70 in 100
+of all the times that the surveyed users could have seen a post from these accounts, and
+people who called themselves strong Republicans saw about nine times as many as others.
+The authors found no meaningful link between seeing the posts and any change in opinions
+or in voting. A second study, in late 2017, detected no effect on six measures of
+political attitude.
+
+**In the story:** Most of the posts from a foreign campaign of fake accounts went to a
+small group of users, many of them already on one side, and these posts were few beside
+the posts from news outlets and politicians. The authors of one study suggest that the
+largest effect of the campaign may have been to convince Americans that it had worked. A
+reader would accept an outside power that runs many fake voices and mostly talks to the
+already convinced. Imagine a stranger who joins a crowd of supporters in order to turn
+them, and who finds that they were already shouting louder than the stranger can.
+
+**Hard to believe:** A reader would doubt a few thousand fake accounts that change the
+mind of a whole country.
+
+**When it may not happen:** Neither study could decide by lot who met the accounts, so
+neither can prove cause. Both cover only Twitter. The 2016 study records posts that a
+person could have seen and not posts that the person certainly saw, while the 2017 study
+records contacts such as likes, mentions and reposts. The 2017 study compared only 44
+people who met the accounts for the first time with others who did not, so it could have
+missed a small effect. The authors of the 2016 study say that it leaves out pictures,
+videos, other platforms and the hacking of emails, and that it cannot rule out indirect
+effects, for example on trust or through the news media. For the study of the account
+types, we read an undated working paper by the authors, whose title and details may differ
+from the printed article.
+
+**Research:** Two studies of American Twitter users and one study of the accounts
+themselves.
+
+- [Exposure to the Russian Internet Research Agency foreign influence campaign on Twitter in the 2016 US election and its relationship to attitudes and voting behavior](https://doi.org/10.1038/s41467-022-35576-9) (Eady, Paskhalis, Zilinsky, Bonneau, Nagler and Tucker, *Nature Communications*, 2023). The authors linked a survey of 1,496 American adults who used Twitter, questioned three times between April and October 2016, to the posts of the accounts that they followed. About 70 in 100 could have seen at least one post from a foreign influence campaign. In the last month of the campaign, a typical user could have seen about 4 Russian posts a day, against 106 from national news media and 35 from politicians. The authors' estimate of the change in voting for Donald Trump was a fall of 0.18 percentage points, and the range of likely values ran from a fall of 1.15 points to a rise of 0.78 points.
+- [Assessing the Russian Internet Research Agency's impact on the political attitudes and behaviors of American Twitter users in late 2017](https://doi.org/10.1073/pnas.1906420116) (Bail and others, *PNAS*, 2020). The authors surveyed 1,239 Republican and Democratic Twitter users twice, in October and November 2017, and compared their activity with 4,256 accounts run by the Russian company. In this sample, 19 in 100 had interacted with one of the accounts. Interaction was most likely among frequent users who were very interested in politics and whose contacts were already mostly on one side. Interactions with these accounts were on average 0.1 per cent of the likes, mentions and reposts of the people who interacted with them.
+- [Troll Factories: Manufacturing Specialized Disinformation on Twitter](https://doi.org/10.1080/10584609.2020.1718257) (Linvill and Warren, *Political Communication*, 2020). We read an undated working paper by the authors with a different title. The authors studied about 1.9 million tweets sent between June 2015 and December 2017 by 1,311 accounts that Twitter had linked to the Russian company. They sorted 1,133 accounts by reading them: 617 posed as supporters of the right, 230 as supporters of the left, 54 as local news services, 110 played word games and 122 spread an invented scare about food poisoning. The study describes what the accounts did and does not measure whether anyone was persuaded.
+
+### 105. Automated accounts that favoured the Russian government posted more when the opposition was active, and a secret campaign by South Korea's intelligence service wrote only a small part of the political posts that were studied
+
+Two studies looked at hidden political posting on Twitter: automated accounts that
+favoured the government in Russia, whose controller is not proven, and a secret campaign
+by the intelligence service in South Korea. In Russia, researchers identified 1,516
+automated accounts that favoured the government. These accounts posted more on days of
+large street protests, and more still on days when the opposition was very active online.
+In South Korea, the national intelligence service secretly posted on Twitter to help the
+candidate of the ruling party in the presidential election of 2012, and a court later
+published the names of the accounts. The agents posted mostly in office hours and often
+posted the same message within a minute of each other. The known and suspected campaign
+accounts together wrote barely more than 1 in 100 of the original posts in the data, and a
+large part of the reposts of their messages came from inside the campaign itself.
+
+**In the story:** In Russia, accounts that favoured the government posted more when the
+opposition was active, and in South Korea the secret campaign left traces such as office
+hours and identical messages. In South Korea, about 40 in 100 reposts of the campaign's
+messages came from the campaign's own accounts. A reader would accept secret official
+accounts that are busy, clumsy and found out. Imagine a row of clerks who all post the
+same praise at one minute past nine and stop for lunch together.
+
+**Hard to believe:** A reader would doubt a secret campaign by officials that nobody ever
+notices and that every citizen believes.
+
+**When it may not happen:** Neither study measured what people believed. The authors of
+the Russian study say that who controls the automated accounts is not proven, and that
+their count is a minimum. Russian Twitter users at the time were mainly activists and
+journalists. The South Korean data are an incomplete sample that was put together
+afterwards, and its authors could not judge any effect on the election result. For the
+South Korean study we read the authors' accepted version before printing, which may differ
+from the printed article.
+
+**Research:** One study of Russia and one of South Korea.
+
+- [Why Botter: How Pro-Government Bots Fight Opposition in Russia](https://doi.org/10.1017/S0003055421001507) (Stukal, Sanovich, Bonneau and Tucker, *American Political Science Review*, 2022). The authors studied about 32 million political tweets in Russian by about 1.4 million users from 2015 to 2018. On days of high opposition activity online, the automated accounts that favoured the government produced around 1,500 extra tweets a day in total, about 750 of them in praise of President Putin. The paper reports, from an earlier estimate by its first author, that only 27 in 100 of the automated accounts active in Russian political Twitter favoured the government.
+- [Political Astroturfing on Twitter: How to Coordinate a Disinformation Campaign](https://doi.org/10.1080/10584609.2019.1661888) (Keller, Schoch, Stier and Yang, *Political Communication*, 2020). The data were a sample of one tenth of the tweets in Korean from June to December 2012, in which 702 of the accounts named in court records were active and posted about 195,000 tweets. About 40 in 100 of the reposts of these accounts came from inside the campaign. Other users mentioned the campaign accounts less often than they mentioned ordinary users, about 6 times against 25 on average. The authors found no sign that the campaign changed what other users discussed. The campaign's known accounts were reposted more often than ordinary users were, but other users mentioned them less often.
+
+### 106. On Twitter, false stories travelled faster than true ones, and yet a very small share of users received and shared most of the false news
+
+A study of about 126,000 stories that fact-checking organisations had judged true or false
+found that the false ones were 70 per cent more likely to be passed on, and that a true
+story took about six times as long to reach 1,500 people. Four other American studies
+measured how often ordinary people met or passed on false news around the election of
+2016. Among 16,442 voters on Twitter, 1 in 100 accounted for 80 in 100 of all the times
+that a link to a false news site appeared before anyone, and 1 in 1,000 did 80 in 100 of
+the sharing. On Facebook, more than 90 in 100 users in one sample shared no article from
+such a site, and people over 65 shared nearly seven times as many as the youngest adults.
+A survey estimated that the average American adult saw and remembered about one of the
+false election stories on the authors' list.
+
+**In the story:** False news spread quickly and was concentrated in a small, very active
+part of the public. For most people it was a small part of what they read. A reader would
+accept a society where a lie outruns the truth and where most people still hardly meet it.
+Imagine a rumour that crosses the city faster and further than the truth, although one
+small group of neighbours does most of the repeating.
+
+**Hard to believe:** A reader would doubt a population in which everybody reads mostly
+false news and everybody believes it.
+
+**When it may not happen:** None of these studies shows that false news changed a vote.
+One of them could rule out only very large effects, such as a rise of 10 points in support
+for one candidate. The first study covers only stories that fact-checkers chose to check,
+and only Twitter. Three of the other studies class a whole website as untrustworthy and do
+not check each article, while the survey used single stories that fact-checkers had judged
+false. They concern the United States in 2016. Principle 69 says that a statement heard
+before seems more true, although this effect weakens within weeks, so a small amount of
+repeated false news may still matter.
+
+**Research:** Five studies, four of them about the American election of 2016.
+
+- [The spread of true and false news online](https://doi.org/10.1126/science.aap9559) (Vosoughi, Roy and Aral, *Science*, 2018). The authors studied stories in English on Twitter from 2006 to 2017, passed on more than 4.5 million times by about 3 million people. The most widely spread 1 per cent of false stories reached between 1,000 and 100,000 people, and true stories rarely reached more than 1,000. False political news spread further and faster than other false news. The people who spread false news had fewer followers and were less active than the people who spread true news. The false stories were more novel, but the authors say that they cannot show that novelty is the cause.
+- [Fake news on Twitter during the 2016 U.S. presidential election](https://doi.org/10.1126/science.aau2706) (Grinberg, Joseph, Friedland, Swire-Thompson and Lazer, *Science*, 2019). The authors linked the Twitter accounts of 16,442 registered American voters to voter records from August to December 2016. For the average person in the sample, leaving out extreme cases, links to false news sites were 1.18 per cent of the political links that appeared before them. The heaviest sharers posted 71 tweets a day at the midpoint, against 0.1 for the typical person. In a simulation, limiting each account to 20 political links a day cut the false news that people saw by 32 per cent.
+- [Less than you think: Prevalence and predictors of fake news dissemination on Facebook](https://doi.org/10.1126/sciadv.aau4586) (Guess, Nagler and Tucker, *Science Advances*, 2019). The authors joined a survey of American adults to the Facebook posts of the 1,191 respondents who agreed and could be linked. About 18.1 per cent of Republicans and 3.5 per cent of Democrats shared at least one article from a false news site. The difference by age remained after the authors took account of party and of how much people posted. Sharing was rare, so the comparison of parties rests on 38 Republican and 17 Democratic sharers.
+- [Exposure to untrustworthy websites in the 2016 US election](https://doi.org/10.1038/s41562-020-0833-x) (Guess, Nyhan and Reifler, *Nature Human Behaviour*, 2020). We read the authors' accepted version, which may differ slightly from the printed article. The authors recorded the web browsing of 2,525 American adults on computers for five weeks around the election. An estimated 44.3 per cent visited at least one article on an untrustworthy site, and such articles were 5.9 per cent of the political news that people read. The fifth of people whose reading was most conservative made 62 per cent of the visits. Of 111 people who read an article for which a matching fact-check existed, only 3 also saw that fact-check.
+- [Social Media and Fake News in the 2016 Election](https://doi.org/10.1257/jep.31.2.211) (Allcott and Gentzkow, *Journal of Economic Perspectives*, 2017). The authors gathered 156 false election stories and surveyed 1,208 adults online. The 115 false stories that favoured Donald Trump were shared 30.3 million times on Facebook and the 41 that favoured Hillary Clinton 7.6 million times. About 15 per cent of respondents recalled seeing the false stories, and about 14 per cent also recalled invented headlines that had never circulated. The authors estimated that the average adult saw and remembered about 1.14 of the stories. Their calculation of an effect on the vote is a rough illustration and not a measurement.
+
+### 107. Studies disagree about how much automated accounts matter, and in two protest movements they mattered much less than well-known verified accounts
+
+An automated account is one that a computer program runs without a person writing each
+post. Three studies give different pictures of such accounts. In one, about 6 in 100 of
+the accounts that shared links to unreliable websites were classed as automated, and they
+posted 31 in 100 of the tweets with those links. They were most active in the first
+seconds after an article appeared. In a second, during a referendum in Spain and street
+protests in France, accounts that Twitter had verified as belonging to known people and
+organisations were passed on far more than others, and automated accounts drew only
+slightly more attention than ordinary human ones. The study of true and false stories in
+principle 106 found that automated accounts sped up true and false stories equally.
+
+**In the story:** In the study of Spain and France, the voices passed on most were largely
+well known, such as news organisations, journalists and public figures, but this was not
+shown in the other two studies. Automated accounts added volume, above all at the start. A
+reader would accept machines that swell a message and people who decide whether it
+travels. Imagine a hall where hired hands clap first and loudest, and where many real
+guests then join in without noticing who started.
+
+**Hard to believe:** A reader would doubt a public debate that is run entirely by machines
+with no known person behind any message.
+
+**When it may not happen:** The three studies measure different things, so they do not
+give one verdict. Each relies on a computer program that guesses whether an account is
+automated, and the program makes mistakes. In the second study the program was applied to
+languages and events unlike those it was built on. None of the studies measures an effect
+on beliefs or votes. All concern Twitter. The study of true and false stories covers 2006
+to 2017, and the other two studies cover events between 2016 and 2018.
+
+**Research:** Two studies of Twitter, and one finding from the study of true and false
+stories in principle 106.
+
+- [The spread of low-credibility content by social bots](https://doi.org/10.1038/s41467-018-06930-7) (Shao, Ciampaglia, Varol, Yang, Flammini and Menczer, *Nature Communications*, 2018). The authors collected 13.6 million tweets that linked to articles from 120 unreliable websites between May 2016 and March 2017. Among the most active spreaders, 33 per cent were classed as automated. Accounts that were probably automated often addressed users with many followers, and people passed on their posts almost as much as posts by other people. In a simulation, removing the most influential accounts, which were unlikely to be automated, cut unreliable articles the most, and removing the probably automated accounts was the second best way.
+- [Bots are less central than verified accounts during contentious political events](https://doi.org/10.1073/pnas.2013443118) (González-Bailón and De Domenico, *PNAS*, 2021). The authors studied Twitter during the Catalan independence referendum of 2017, with about 630,000 users, and the Yellow Vests protests in France in 2018, with about 880,000 users. About 4 in 10 accounts were unverified and classed as automated, and about 6 in 10 were classed as human. Verified accounts were much more central to what people saw. The authors say that automated content could still matter for some groups of users.
+
+### 108. On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes
+
+Researchers sorted the tweets of members of the American Congress, of ordinary users and
+of news outlets during 2013 and 2014 into 46 political subjects. They then looked at who
+turned to a subject first. When a party's own supporters gave a subject more attention,
+that party's members of Congress followed over the next 15 days. The movement in the other
+direction, from Congress to the public, was smaller. News outlets led both more than they
+followed. A separate study estimated what one very well-known person can do. In 2007 the
+television presenter Oprah Winfrey gave her support to Barack Obama in the contest inside
+his party. By comparing areas where more or fewer people subscribed to her magazine, the
+authors estimated that her support brought him about one million votes.
+
+**In the story:** Politicians in this study were more likely to follow than to lead what
+their own supporters were talking about. A person whom millions already trust for other
+reasons could move votes. A reader would accept leaders who chase the public's attention,
+and a much-loved entertainer whose support moves many voters. Imagine a senator who reads
+each morning what the supporters are angry about and then gives a speech about it.
+
+**Hard to believe:** A reader would doubt a politician who can make a whole public care
+about any subject by speaking of it once.
+
+**When it may not happen:** The first study shows which change came first and does not
+prove cause. It measures attention to subjects and not opinions, and Twitter users do not
+represent the whole population. The second study compares places and does not observe
+single voters. Its authors call the presenter a celebrity of nearly unequalled popularity
+and treat their estimate as an upper limit for such support. The contest was between
+candidates of the same party, and the effect may be different in a general election.
+
+**Research:** One study of Twitter and one study of an American election inside a party.
+
+- [Who Leads? Who Follows? Measuring Issue Attention and Agenda Setting by Legislators and the Mass Public Using Social Media Data](https://doi.org/10.1017/S0003055419000352) (Barberá and others, *American Political Science Review*, 2019). The data included 651,116 tweets by members of Congress and tweets from 36 news outlets, from January 2013 to December 2014. A rise of 10 percentage points in the attention that a party's supporters gave a subject was followed by a rise of about 3 points in the attention of that party's members over 15 days. The effect from Congress to Republican supporters was between 0.75 and 1.25 points.
+- [Can Celebrity Endorsements Affect Political Outcomes? Evidence from the 2008 US Democratic Presidential Primary](https://doi.org/10.1093/jleo/ewr031) (Garthwaite and Moore, *Journal of Law, Economics, and Organization*, 2013). The authors compared 2,610 counties in 45 states and the District of Columbia. They estimated that the presenter's support was responsible for 1,015,559 votes for Barack Obama, with a range of likely values from about 423,000 to about 1,597,000. His lead over Hillary Clinton in the states studied was 278,966 votes. The number of magazine subscribers showed no clear relation with the vote for his party in earlier Senate elections, which supports the method.
+
+### 109. An oil company accepted the science of climate change in its research papers and expressed doubt about it in its newspaper advertisements
+
+Researchers read 187 documents about climate change that the oil company ExxonMobil and
+the companies it grew from had produced between 1977 and 2014. Among the company's
+scientific papers and internal documents that took a position, about 8 in 10 accepted that
+the climate is changing and that people are the cause. Among its paid opinion
+advertisements in a leading American newspaper that took a position, about 1 in 10
+accepted this and about 8 in 10 expressed doubt. The authors counted this after allowing
+for doubt that was reasonable at the time. The authors estimated that the scientific
+papers had tens to hundreds of readers and the advertisements millions. A second study
+examined 164 American organisations that opposed action on climate change. Those that had
+received money from the same oil company or from one family's foundations held more
+central places among these organisations, and wrote about different themes.
+
+**In the story:** A company with money can say one thing where few people read and another
+where millions read. In the second study, organisations that had received such money held
+more central places, but the study cannot show that the money was the reason. A reader
+would accept a rich interest that knows one thing in its own papers and pays for adverts
+that spread doubt about it. Imagine a firm whose own engineers warn in the yearly
+technical report that a bridge is weakening, while the firm's advertisements ask whether
+anyone can really know.
+
+**Hard to believe:** A reader would doubt a company that fools the whole public for
+decades and leaves no written trace of what it knew.
+
+**When it may not happen:** Neither study measures what the public came to believe. The
+first rests on the authors' own reading of each document, which they call subjective, and
+it covers only documents that were public. Its authors conclude that the company misled
+the public and give no opinion on whether a law was broken. The second study cannot say
+whether the money caused the writing or whether the funders chose organisations that
+already wrote in that way.
+
+**Research:** Two studies of the debate on climate change in the United States.
+
+- [Assessing ExxonMobil's climate change communications (1977-2014)](https://doi.org/10.1088/1748-9326/aa815f) (Supran and Oreskes, *Environmental Research Letters*, 2017). Among the documents that took a position on whether climate change is real and caused by people, 83 per cent of the company's scientific papers and 80 per cent of its internal documents accepted it. Only 12 per cent of the advertisements that took a position accepted it, and 81 per cent expressed doubt. On whether climate change can be solved, 64 per cent of 36 advertisements expressed doubt, against 3 per cent of 72 scientific papers.
+- [Corporate funding and ideological polarization about climate change](https://doi.org/10.1073/pnas.1509433112) (Farrell, *PNAS*, 2016). The author collected 40,785 texts written from 1993 to 2013 by 164 organisations. Funding was recorded only as present or absent. Organisations with the funding were more likely to have written texts meant to divide the debate on climate change. The author says that the data cannot show whether the funding caused the writing.
+
+### 110. American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them
+
+Researchers studied how 115 American daily newspapers reported the safety recalls of nine
+car makers from 2000 to 2014. A recall is a public notice that a car has a fault and must
+be brought in for repair. In an average month, a newspaper wrote about a given car maker's
+recall about 7 times in 100. When the car maker had doubled its advertising in that
+newspaper over the two years before, the newspaper wrote about the recall less often, by
+0.2 to 0.7 percentage points. The effect was stronger for serious and large recalls. It
+was weaker where newspapers competed with each other, and stronger where a free website
+for small advertisements had taken away part of the newspapers' income.
+
+**In the story:** In this study of car makers, newspapers reported a company's recalls a
+little less often when that company had advertised more in them. The effect is small, and
+it grows when the news service is short of money. A reader would accept news that goes a
+little soft on large advertisers, whether or not anyone is seen to give an order. Imagine
+an editor who is a little more likely to leave out news of a faulty engine when its maker
+has been a large advertiser for two years.
+
+**Hard to believe:** A reader would doubt a newspaper that prints nothing at all against
+any company that advertises in it.
+
+**When it may not happen:** We read the working paper of October 2017 and not the printed
+article of 2021, so the figures may differ. The study found articles by searching for
+words and did not measure the tone of the articles in a systematic way, and the working
+paper version had not been checked by other researchers for a journal. It covers one
+industry in one country. Principle 97 says that in France an extra local newspaper went
+with thinner papers, while this study found that competition between newspapers reduced
+the effect of advertising, so competition does not pull in one direction only.
+
+**Research:** One study of American newspapers.
+
+- [Advertising Spending and Media Bias: Evidence from News Coverage of Car Safety Recalls](https://doi.org/10.1287/mnsc.2019.3567) (Beattie, Durante, Knight and Sen, *Management Science*, 2021). We read the working paper of October 2017. The data covered more than 1,800 recalls and about 13,600 newspaper articles. The fall of 0.2 to 0.7 percentage points is 3 to 10 per cent of the average chance that a recall was reported. The authors found signs, which they call suggestive, that more reporting of recalls went with fewer road deaths.
+
+### 111. In an American experiment in 2020, changing the order of posts on Facebook and Instagram changed what people saw and did not detectably change their opinions
+
+A social media platform decides which posts each user sees first. Facebook and Instagram
+normally use a computer program that ranks the posts. In the three months around the
+American election of 2020, researchers working with the company that owns both platforms
+changed this for some users who had agreed to take part, chosen by lot. In one experiment
+with about 23,000 Facebook users and 21,000 Instagram users, a part chosen by lot saw
+posts in order of time, newest first, and the rest kept the usual ranking. Another group
+of Facebook users no longer saw posts that other people had passed on. Both changes
+altered what people saw. With the newest posts first, people spent less time on the
+platforms, saw fewer uncivil posts and fewer posts from like-minded sources, and saw more
+posts from sources rated as untrustworthy. Without passed-on posts, people saw much less
+political news. In neither group did the researchers detect a change in how far people's
+opinions lay apart or in how much they disliked the other political side.
+
+**In the story:** In this experiment, the design of the feed strongly shaped what people
+saw and how long they stayed, and three months of a different design did not detectably
+move their political opinions. A reader would accept a system whose ordering rules change
+what people look at without quickly changing what they think. Imagine a newsstand that
+moves the angriest paper from the front row to the back, and customers who walk away
+sooner and argue just as before.
+
+**Hard to believe:** A reader would doubt a population whose opinions turn around within
+weeks because the order of their posts was changed.
+
+**When it may not happen:** The experiment covers one country, one election period and
+three months, and only people who agreed to take part. It changed the feed of single
+users, so it does not show what would happen if everyone's feed changed at once. The
+company paid for the work and some of the authors were its employees. For the study of the
+order of posts we read a version that is older than two corrections that the journal has
+since published, and we did not read those corrections. Other researchers have argued in
+the same journal that emergency changes to the company's ranking in that period affected
+the comparison, the original authors have replied, and we did not read that exchange.
+
+**Research:** Two experiments from one research project with the company Meta.
+
+- [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). From 24 September to 23 December 2020, 23,391 Facebook users and 21,373 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook the share of posts from sources rated untrustworthy rose from 2.6 to 4.4 per cent, the share of uncivil posts fell from 3.2 to 1.8 per cent, and the share from like-minded sources fell from 53.7 to 48.1 per cent. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023.
+- [Reshares on social media amplify political news but do not detectably affect beliefs or opinions](https://doi.org/10.1126/science.add8424) (Guess and others, *Science*, 2023). In the same period, posts passed on by others were removed from the Facebook feeds of a group of users chosen by lot, in a study with 23,402 survey participants. The share of political news in their feeds fell from 6.2 to 2.5 per cent, and the share of posts from untrustworthy sources fell from 2.6 to 1.8 per cent. The authors found no detectable effect on dislike of the other side or on how far opinions lay apart. Knowledge of the news fell slightly among the participants, and that fall was no longer statistically clear when the authors weighted the sample to represent all users.
+
+### 112. On Twitter, ranking spread posts by legislators of the mainstream right further than posts by the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side
+
+One study found that ranking treated the political right and left differently, and another
+found that ranking favoured news that agreed with each user's own side. Twitter had kept 1
+in 100 users, chosen by lot, on a timeline with the newest posts first. Researchers at the
+company compared how far the posts of 3,634 elected legislators in seven countries
+travelled with ranking and without it. In six of the seven countries, ranking spread the
+posts of the mainstream right more than those of the mainstream left. It did not spread
+parties of the far left or far right more than mainstream parties. In a separate American
+experiment, a researcher asked Facebook users, chosen by lot, to subscribe to news pages
+of the left or of the right. Facebook's ranking then showed users fewer posts from the
+pages that opposed their own side than from pages that agreed with it. Compared with users
+offered pages of their own side, users offered pages of the other side showed no
+detectable difference in political opinions and slightly less dislike of the other party.
+
+**In the story:** A ranking system was found to favour one side, and the Twitter study
+does not explain why or say that anyone had decided it should. The Facebook experiment
+adds that offering people news from the other side changed which news websites they
+visited and slightly softened their dislike, without detectably changing their political
+opinions. A reader would accept a system that gives one camp more reach for reasons that
+have not been explained. Imagine a town crier who is found to repeat one party's speeches
+more often than the other's, while nobody can yet say why.
+
+**Hard to believe:** A reader would doubt a ranking system that treats every side exactly
+alike without anyone checking it, or one that pushes the most extreme voices above
+everyone else in every country.
+
+**When it may not happen:** The Twitter study measured how far posts reached and did not
+measure any change in opinions or votes. Its authors worked at or with Twitter, and they
+say that the figures are not clean measures of cause, because users on the two kinds of
+timeline affect each other. For the Facebook experiment we read a conference draft of July
+2020, which may differ from the printed article. Fewer than half of the people who
+completed its first survey completed the second. The author also estimates that a feed
+which showed both sides equally would reduce dislike of the other party, but this is a
+calculation and not a measured result.
+
+**Research:** One company study of seven countries and one American experiment.
+
+- [Algorithmic amplification of politics on Twitter](https://doi.org/10.1073/pnas.2025334119) (Huszár, Ktena, O'Brien, Belli, Schlaikjer and Hardt, *PNAS*, 2022). The comparison covered 58 million accounts, of which 11.6 million had the timeline with the newest posts first. The seven countries were Canada, France, Germany, Japan, Spain, the United Kingdom and the United States, and Germany was the exception, where the difference could be due to chance. In Canada the authors' measure of extra reach was 43 per cent for legislators of the Liberal party and 167 per cent for those of the Conservative party. In the United Kingdom it was 112 per cent for Labour and 176 per cent for the Conservatives.
+- [Social Media, News Consumption, and Polarization: Evidence from a Field Experiment](https://doi.org/10.1257/aer.20191777) (Levy, *American Economic Review*, 2021). We read a conference draft of July 2020. In February and March 2018 the author asked American Facebook users, chosen by lot, to subscribe to four news pages of the left, four of the right, or none. In total 37,494 people completed the first survey and 17,635 a second survey about two months later. Visits to the websites of outlets that opposed the user's own side rose by 79 per cent from a low level. The author found no effect on political opinions. Users offered pages of the other side showed slightly less dislike of the other party than users offered pages of their own side.
+
+### 113. Americans who were paid to stay off Facebook for some weeks before an election knew less about the news afterwards, and their turnout did not detectably change
+
+Two American experiments paid people, chosen by lot, to switch off their Facebook accounts
+before an election. In 2018, 580 people stayed off Facebook for four weeks and were
+compared with 1,081 who did not. In 2020, in a study with about 19,900 Facebook users and
+15,600 Instagram users, one group stayed off for six weeks and a comparison group for one
+week. In both experiments the people who stayed off Facebook knew less about current news
+afterwards. In neither did turnout change detectably. In 2018 an overall measure of how
+divided people's political views were fell slightly, and people reported feeling slightly
+better. In 2020 neither dislike of the other side nor the distance between opinions
+changed clearly, and people who stayed off Facebook took less part in politics, mostly
+online.
+
+**In the story:** In these experiments Facebook was a source of news for its users, and
+leaving it for some weeks made them less informed without making them much less divided. A
+reader would accept a character who leaves the common feed, feels a little better and no
+longer knows what happened last week. Imagine a villager who stops going to the market
+square and is calmer, and who learns of the flood a day after everyone else.
+
+**Hard to believe:** A reader would doubt a society whose quarrels end as soon as people
+switch off one platform for a month.
+
+**When it may not happen:** Both experiments measure one person leaving while everyone
+else stays, which differs from everyone leaving. The people who took part had agreed to do
+so, and in 2018 they were younger, more educated and further to the left than users in
+general. Many measures are the participants' own reports. For the 2018 study we read the
+authors' version of November 2019, which may differ from the printed article. In the 2020
+study, employees of the company were among the authors. The study's estimate that staying
+off Facebook slightly lowered the number of people who reported voting for one candidate
+did not pass the statistical test that the authors had fixed in advance.
+
+**Research:** Two American experiments in which chance decided who left the platform.
+
+- [The Welfare Effects of Social Media](https://doi.org/10.1257/aer.20190658) (Allcott, Braghieri, Eichmeyer and Gentzkow, *American Economic Review*, 2020). The authors paid American Facebook users 102 dollars to switch off their accounts for the four weeks before the election of November 2018. Staying off freed about 60 minutes a day for the average person. Knowledge of the news fell, and an overall measure of political division fell, while dislike of the other party did not fall clearly. An overall measure of well-being improved by an amount that the authors put at about 25 to 40 per cent of the effect of psychological therapies.
+- [The effects of Facebook and Instagram on the 2020 election: A deactivation experiment](https://doi.org/10.1073/pnas.2321584121) (Allcott and others, *PNAS*, 2024). The study covered 19,857 Facebook users and 15,585 Instagram users in the United States. The authors found no detectable effect on turnout and rule out effects larger than about 1.6 percentage points. Staying off Facebook lowered knowledge of the news and lowered the political activity that people reported. We also read the published correction, which adds a research grant that one reviewer had not declared and leaves the results unchanged.
+
+### 114. On the day of an American election in 2010, a Facebook message that urged people to vote raised turnout detectably only when it showed which of the user's friends had said that they had voted
+
+On the day of the American congressional election of 2010, Facebook showed about 60
+million users a message that urged them to vote and that carried the pictures of friends
+who had clicked a button saying that they had voted. About 600,000 users, chosen by lot,
+saw the same message without friends' pictures, and about 600,000 saw no message. The
+researchers then checked public voting records for about 6.3 million users. People who saw
+their friends' pictures were 0.39 percentage points more likely to vote than people who
+saw no message. For the message without friends' pictures, the researchers detected no
+difference.
+
+**In the story:** In this experiment the information alone had no detectable effect on
+turnout. What moved people was seeing that people they knew had acted. The effect on each
+person was very small, and a platform that reaches tens of millions can still add many
+votes with it. A reader would accept a system that moves people by showing them what their
+friends did, and that moves each of them only a little. Imagine a notice on a village door
+that says "vote today" and is ignored, and the same notice with the names of five
+neighbours who have already been, which sends a few more people out.
+
+**Hard to believe:** A reader would doubt a single message that sends half of a population
+to the polls.
+
+**When it may not happen:** The experiment covers one election day, one country and one
+message. It measured whether people voted and not what they thought or whom they chose.
+The measured effect has a wide margin of error. The authors' estimate that the message
+brought about 60,000 extra votes directly and about 280,000 more through friends is a
+calculation, and the second part is much less certain than the first. Several authors
+worked for Facebook. We read the authors' manuscript and not the printed article.
+
+**Research:** One experiment on Facebook in the United States.
+
+- [A 61-million-person experiment in social influence and political mobilization](https://doi.org/10.1038/nature11421) (Bond, Fariss, Jones, Kramer, Marlow, Settle and Fowler, *Nature*, 2012). On 2 November 2010, 60,055,176 users saw the message with friends' pictures, 611,044 saw the message without them and 613,096 saw no message. Among the users whose voting records were checked, the message with friends raised turnout by 0.39 percentage points and the message without friends by 0.00 points. The authors estimated the total at about 340,000 extra votes, which is about 0.14 per cent of the Americans old enough to vote.
+
+### 115. Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns
+
+Three studies compared places where a social network had more or fewer users. None could
+decide by lot where people used the network, so the American and Russian studies used
+accidents in how it first spread, and the German study compared weeks and towns, including
+times when the internet or Facebook was down. In the United States, counties where Twitter
+caught on early gave Donald Trump a slightly smaller share of the vote in 2016 and 2020.
+In Russia, cities where the social network VK spread early were more likely to see a
+protest against election fraud in December 2011. In Germany, in weeks when a right-wing
+party posted more about refugees on its Facebook page, attacks on refugees rose more in
+towns where more people used Facebook, and this link disappeared during internet and
+Facebook outages.
+
+**In the story:** In these studies a social network was linked to street protest in one
+country and to violence against refugees in another, and in the third country to the way
+some people voted. The Russian study concludes that the network helped people to
+coordinate, and not that it spread criticism of the government. The American study found
+no advantage for a populist candidate of the right. A reader would accept a network that
+can feed both a march and an attack. Imagine one notice board in a town hall that fills a
+public meeting one week and, in a week of angry notices about newcomers, is followed by
+broken windows.
+
+**Hard to believe:** A reader would doubt a social network that creates attacks out of
+nothing in a town with no hostility at all. The authors of the German study say that they
+do not claim this.
+
+**When it may not happen:** All three studies rest on assumptions that cannot be fully
+tested, because chance did not decide which places had more users. In the Russian study
+the statistical tool that the authors used is weak, so the size of the effect is very
+uncertain. The Russian protests were unexpected, and its authors say that the result may
+not hold where a government is prepared. For the German study we read the working paper of
+May 2018 and not the printed article of 2021, which may differ in data and figures. The
+authors also calculate how many attacks would not have happened with less Facebook use,
+but this is only a rough projection. Each study covers one network, one country and one
+period.
+
+**Research:** One study each of the United States, Russia and Germany.
+
+- [The Effect of Social Media on Elections: Evidence from the United States](https://doi.org/10.1093/jeea/jvad058) (Fujiwara, Müller and Schwarz, *Journal of the European Economic Association*, 2024). The authors studied 3,065 American counties and used the uneven early spread of Twitter after a festival in 2007. They estimated that 10 per cent more Twitter users in a county lowered Donald Trump's share of the vote by about 0.2 percentage points in 2016 and in 2020. They found no significant effect on presidential elections from 2000 to 2012 or on elections to Congress. Survey data indicated that the change came from voters without a party and from moderates.
+- [Social Media and Protest Participation: Evidence from Russia](https://doi.org/10.3982/ECTA14281) (Enikolopov, Makarin and Petrova, *Econometrica*, 2020). The authors studied 625 Russian cities, without Moscow and Saint Petersburg, and used the fact that VK spread early to the home cities of the university classmates of its founder. They estimated that 10 per cent more VK users in a city raised the chance of a protest by about 4.6 percentage points, from an average of 13.4 per cent. They found that use of VK also raised support for the government, and they found no evidence that it made opinions more divided.
+- [Fanning the Flames of Hate: Social Media and Hate Crime](https://doi.org/10.1093/jeea/jvaa045) (Müller and Schwarz, *Journal of the European Economic Association*, 2021). We read the working paper of May 2018. The authors studied 3,335 incidents against refugees in 4,466 German municipalities from January 2015 to February 2017. The link with the party's posts held for violent crimes such as arson and assault and was not statistically clear for demonstrations. The authors say that local hostility and public attention to immigrants also drive such crimes.
 
 ---
 
@@ -3234,6 +3914,25 @@ is normal, and it can be a good source of conflict in a story.
   little less religious than the generation that arrived. In one Dutch study, religious
   identity and ethnic identity went together somewhat more closely in the second
   generation.
+- **Personal data can reveal which camp a person belongs to, but messages fitted to
+  personal details did not reliably persuade better.** Principle 98 says that a computer
+  told a Democrat from a Republican from the pages that each had liked. Principle 100 says
+  that, in American experiments, political messages chosen to fit each person did not
+  reliably beat the single best message shown to everyone.
+- **The design of a feed changed what people saw, and it did not detectably change what
+  they thought.** Principle 111 says that three months with a changed feed did not
+  detectably change opinions. Principle 115 says that Russian cities where a social
+  network spread early saw more protest, and that in Germany weeks of posting against
+  refugees were followed by more attacks in towns with more Facebook users. Our own
+  reasoning is that a network may change what people do more easily than it changes what
+  each of them believes.
+- **Political adverts had small or undetected effects, while signals from friends or a
+  famous person had effects that researchers could detect, although the studies measured
+  different things and cannot be ranked.** Principle 101 says that one political advert
+  moved voting intention by less than one percentage point. Principle 114 says that a
+  message urging people to vote had a detectable effect only when it showed which friends
+  had said that they had voted, and principle 108 says that one very famous presenter's
+  support was estimated to have won a candidate about a million votes.
 
 ## How far to trust this page
 

@@ -519,7 +519,9 @@ changes over generations, and what happens when great powers race to build a tec
 It also covers how a government is divided into levels, and how quickly the opinions of
 a person and of a society change. It covers who informs the majority when news comes
 from individuals and platforms, whether wealth steers the law, and how religion changes
-in groups that hold it as part of their ancestry.
+in groups that hold it as part of their ancestry. It also covers who steers the public
+debate online: what personal data reveals, what targeted political messages achieve, what
+governments and fake accounts do, and what the design of a platform changes.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -573,6 +575,27 @@ in groups that hold it as part of their ancestry.
   read it in full.
 - Does a legal limit on how much of the news one owner may hold change what is reported?
   Principle 97 holds the one study we could read, and it could not show an effect.
+- Did the work of Cambridge Analytica change any vote? Principle 99 holds the British
+  regulator's letter, which describes what the company did and measures no effect. We did
+  not read the regulator's longer report of 2018 or the decision of the American trade
+  regulator of 2019.
+- Does a computer judge a person's character better than the person's friends do? A study
+  exists (Youyou, Kosinski and Stillwell, *PNAS*, 2015), but we could not read it in full.
+- How much does any contact from a political campaign persuade voters in a general
+  election? A study that combines many experiments exists (Kalla and Broockman, *American
+  Political Science Review*, 2018), but we could not read it in full.
+- Does a government's hidden campaign on social media change what people believe? The
+  studies in principles 102, 104 and 105 describe such campaigns and could not measure
+  this.
+- Does the mood of the posts that a platform shows a person change that person's mood? A
+  Facebook experiment exists (Kramer, Guillory and Hancock, *PNAS*, 2014), but we could
+  not read it in full.
+- How far apart are the news sources that the political left and right see on Facebook?
+  A study exists (González-Bailón and others, *Science*, 2023), but we could not read it
+  in full.
+- What happens to opinions when the design of a feed changes for everyone at once, or
+  for longer than three months? The experiments in principle 111 changed the feed of
+  single users for three months.
 - Does a media system split into many partisan sources make political camps more
   hostile to each other? No study we could read tests this directly.
 - Do rules that force political donors to be named change anything? Does public money
@@ -611,6 +634,11 @@ in groups that hold it as part of their ancestry.
 - Has hostility between political camps risen in every democracy?
 - Do policy outcomes follow the wishes of the rich more than those of the middle?
 - Does a news outlet owned by a wealthy person change votes?
+- Does a political message written for one person persuade better than one good message
+  for everyone?
+- Do fake accounts run by a foreign state change what people believe?
+- Does the order in which a platform shows posts change political opinions?
+- Does false news spread faster than true news, and how many people see it?
 - Are the children of immigrants less religious than their parents' generation?
 - Do people leave a church after a scandal without losing their belief?
 
@@ -621,6 +649,11 @@ in groups that hold it as part of their ancestry.
 - judicial independence; constitutional review public support; credible commitment
 - sortition citizens' assembly representativeness
 - media capture; newspaper closures accountability; news avoidance
+- political microtargeting persuasion; psychological targeting; digital trace prediction
+- censorship collective action; astroturfing; foreign influence campaign exposure; social
+  bots
+- feed algorithm experiment; platform deactivation experiment; algorithmic amplification;
+  misinformation exposure concentration
 - direct democracy responsiveness; deliberative polling; fact-checking attitudes
 - transparency audits corruption field experiment
 - wisdom of crowds social influence; liquid democracy delegation
