@@ -495,7 +495,10 @@ personal data reveals, what targeted political messages achieve, what government
 accounts do, and what the design of a platform changes. It covers how other people
 judge a person whose body has been changed. It also covers choosing to die: how public
 acceptance of euthanasia has changed, how often people use the laws that allow help to
-die, and how the law treats a suicide attempt.
+die, and how the law treats a suicide attempt. It covers keeping and destroying
+information: which digital files people are reluctant to delete, what they want done with
+their data after death, how they judge the destruction of things that cannot be replaced,
+and how often they ask for information about themselves to be removed.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -587,6 +590,12 @@ die, and how the law treats a suicide attempt.
 - Did acceptance of euthanasia fall in eastern Europe between 1981 and 2008? A study
   exists, but we found no copy that we could read in full.
 - Do younger generations accept euthanasia more than older ones did at the same age?
+- Is the wish to keep information, or the wish to have it deleted, growing over time? We
+  hold surveys from single moments only.
+- What do people think of a program that imitates a dead person from that person's data?
+- How fast are archives of the web and archives of genomes growing?
+- How much money would people give up to prevent the extinction of a species or the loss
+  of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
   helps another to die?
 - How do people actually treat someone whose body has been visibly changed? We hold only
@@ -621,6 +630,8 @@ die, and how the law treats a suicide attempt.
 - Do people leave a church after a scandal without losing their belief?
 - Is public acceptance of euthanasia rising, and in which countries is it not?
 - Does legal assisted dying change the number of other suicides?
+- Do people want their accounts and messages deleted after they die?
+- Do people judge a loss as worse because it cannot be undone?
 - Do people judge someone less favourably after cosmetic surgery or with an artificial
   limb?
 
@@ -645,4 +656,6 @@ die, and how the law treats a suicide attempt.
   military power; compute governance
 - euthanasia acceptance trend values survey; assisted dying incidence; completed life
   death wish older adults; suicide decriminalisation
+- digital hoarding; digital remains after death; right to be forgotten requests; moral
+  judgement destruction heritage; seed bank growth
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

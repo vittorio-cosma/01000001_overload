@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 121 general principles about human behaviour, each built on published
+It contains 126 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 121 principles
+## The 126 principles
 
 **Power**
 
@@ -208,6 +208,14 @@ Each principle has the same three parts:
 119. [Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer](#119-where-assisted-dying-is-legal-its-share-of-all-deaths-has-grown-and-remains-small-and-in-most-places-most-of-the-people-who-choose-it-are-old-and-have-cancer)
 120. [In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives](#120-in-one-large-dutch-survey-about-1-in-80-older-people-had-wished-for-a-year-or-more-to-die-although-they-did-not-regard-themselves-as-seriously-ill-and-few-of-them-wanted-help-to-end-their-lives)
 121. [No study that was reviewed found that legal assisted dying reduced the number of other suicides, and laws that punish a suicide attempt were not clearly linked overall with fewer suicides](#121-no-study-that-was-reviewed-found-that-legal-assisted-dying-reduced-the-number-of-other-suicides-and-laws-that-punish-a-suicide-attempt-were-not-clearly-linked-overall-with-fewer-suicides)
+
+**Keeping and destroying information**
+
+122. [In one survey, people who named pictures and videos as the files they were least likely to delete reported far more attachment to those files than other people reported to their emails or documents, and in two surveys people who used computers at work kept emails mainly because the emails might be needed later](#122-in-one-survey-people-who-named-pictures-and-videos-as-the-files-they-were-least-likely-to-delete-reported-far-more-attachment-to-those-files-than-other-people-reported-to-their-emails-or-documents-and-in-two-surveys-people-who-used-computers-at-work-kept-emails-mainly-because-the-emails-might-be-needed-later)
+123. [When asked what should happen to their data after they die, most people in two surveys wanted their chat records or their whole online presence deleted, and about half in one of them wanted their pictures passed to relatives](#123-when-asked-what-should-happen-to-their-data-after-they-die-most-people-in-two-surveys-wanted-their-chat-records-or-their-whole-online-presence-deleted-and-about-half-in-one-of-them-wanted-their-pictures-passed-to-relatives)
+124. [People judged the destruction of things valued for their own sake as more wrong than the destruction of useful things, yet in one experiment fewer than a quarter judged the loss of the last survivors of humanity to be worse than the far larger loss of life before it](#124-people-judged-the-destruction-of-things-valued-for-their-own-sake-as-more-wrong-than-the-destruction-of-useful-things-yet-in-one-experiment-fewer-than-a-quarter-judged-the-loss-of-the-last-survivors-of-humanity-to-be-worse-than-the-far-larger-loss-of-life-before-it)
+125. [More than twice as many institutions bank the seeds of wild plants as 20 years earlier, and five years after it opened one Arctic vault held seed samples that came originally from 95 in 100 of the member states of the United Nations](#125-more-than-twice-as-many-institutions-bank-the-seeds-of-wild-plants-as-20-years-earlier-and-five-years-after-it-opened-one-arctic-vault-held-seed-samples-that-came-originally-from-95-in-100-of-the-member-states-of-the-united-nations)
+126. [Few people ask a search engine to remove information about themselves, and in one large survey a majority wanted information of public interest to stay available](#126-few-people-ask-a-search-engine-to-remove-information-about-themselves-and-in-one-large-survey-a-majority-wanted-information-of-public-interest-to-stay-available)
 
 ---
 
@@ -2938,7 +2946,10 @@ euthanasia be justified, on a scale from 1 to 10? In twelve western European cou
 average answer rose from 4.06 in 1981 to 4.96 in 1999. A study that pooled such surveys
 from 91 countries found that acceptance rose on average from the 1980s onwards. The rise
 was not universal. In West Germany the average did not change between 1981 and 1999. In
-2008, older people and more religious people accepted euthanasia less than others did.
+2008, older people and more religious people accepted euthanasia less than others did. An
+analysis of 76 national cultures from 1981 to 2022 found that countries grew further apart
+on this question. On a group of seven questions that includes it, acceptance of personal
+choice rose in Europe, the Americas and Oceania and stayed stable in Asia and Africa.
 
 **When it may not happen:** Acceptance remained very low in some countries, for example
 Kosovo, Cyprus and Turkey in 2008. A fall in a country's place in a ranking does not show
@@ -2950,7 +2961,7 @@ question described euthanasia as ending the life of the incurably sick and did n
 that the person had asked for this, so some people may have understood it differently from
 the meaning used here.
 
-**Research:** Three analyses of two large repeated international surveys. They measure
+**Research:** Four analyses of two large repeated international surveys. They measure
 what people say can be justified, and not what people would choose for themselves. We read
 the first source as its first author reproduced it in a university thesis. We could not
 obtain the full text of a study of trends in eastern Europe from 1981 to 2008.
@@ -2958,6 +2969,7 @@ obtain the full text of a study of trends in eastern Europe from 1981 to 2008.
 - [Trends in acceptance of euthanasia among the general public in 12 European countries (1981–1999)](https://doi.org/10.1093/eurpub/ckl042) (Cohen, Marcoux, Bilsen, Deboosere, van der Wal and Deliens, *European Journal of Public Health*, 2006). The European Values Study asked 46,199 people in 12 western European countries in 1981, 1990 and 1999 to rate how far euthanasia could be justified. The average rating rose from 4.06 to 4.96, and it rose in most of the countries, for example from 3.53 to 5.97 in Belgium. In West Germany it stayed almost unchanged, at 4.30 and then 4.23. Age, sex, education, social class, religion and how tolerant people were of other behaviour explained only part of the rise. In 1999 only 56 per cent of the people approached took part.
 - [Public acceptance of euthanasia in Europe: a survey study in 47 countries](https://doi.org/10.1007/s00038-013-0461-6) (Cohen, Van Landeghem, Carpentier and Deliens, *International Journal of Public Health*, 2014). In 2008, 67,786 people in 47 countries rated how far euthanasia, described as ending the life of the incurably sick, could be justified. Average acceptance was highest in Denmark (6.79), Belgium (6.75) and France (6.75), and lowest in Kosovo (1.52), Cyprus (2.00) and Turkey (2.21). Older people and more religious people were less accepting, and people with more education were more accepting. Compared with 1999, Spain, Portugal, Great Britain, Germany and Italy moved furthest up the ranking of 33 countries, and Russia, Ukraine, Greece, Slovakia and Belarus moved furthest down.
 - [Global directions of change in moral norms: a test of the moral argument theory](https://doi.org/10.1098/rsos.241589) (Strimling, Eriksson, Vartanova, Krueger and Hazin, *Royal Society Open Science*, 2025). The authors pooled repeated rounds of the World Values Survey and the European Values Study to see how moral opinions changed within countries from the 1980s onwards. Across 91 countries, the share of people who saw euthanasia as justifiable rose on average, relative to the share who did not, by between about a quarter and a third in each decade, depending on how the data were analysed. Acceptance of suicide, asked about in 93 countries, also rose on average. These are averages, so they do not show which countries stood still, and the estimates for single countries are imprecise.
+- [Worldwide divergence of values](https://doi.org/10.1038/s41467-024-46581-5) (Jackson and Medvedev, *Nature Communications*, 2024). The authors analysed the World Values Survey from 1981 to 2022, with 406,185 people in 76 national cultures and 40 questions about values. Countries grew further apart on many of these values, and the differences between countries in how far people consider euthanasia justifiable rose by 61 in 100. On the seven questions where countries moved apart most, which include euthanasia, countries in Europe, the Americas and Oceania increasingly accepted personal choice, while views in Asian and African countries stayed stable. The authors note that the growing apart has slowed over time.
 
 ### 119. Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer
 
@@ -3045,6 +3057,168 @@ penalty for a person who helps.
 - [Investigating the relationship between euthanasia and/or assisted suicide and rates of non-assisted suicide: systematic review](https://doi.org/10.1192/bjo.2022.71) (Doherty, Axe and Jones, *BJPsych Open*, 2022). The review found six studies published in English up to December 2021. Four of them reported that the total number of self-chosen deaths, counting both assisted deaths and other suicides, rose after assisted dying became available. Increases in suicides without assistance were mostly too uncertain to rule out chance once social differences were taken into account. None of the studies found that legal assisted dying reduced the number of other suicides.
 - [Criminalisation of suicide and suicide rates: an ecological study of 171 countries in the world](https://doi.org/10.1136/bmjopen-2021-049425) (Wu, Cai, Chang, Chang, Yip and Chen, *BMJ Open*, 2022). The authors compared suicide rates in 2012 in 171 countries, according to whether a suicide attempt could be punished by law. An earlier legal review had listed 25 countries with such punishment, and suicide data existed for 23 of them. Across all countries, the laws were not clearly linked with higher or lower suicide rates. Rates were clearly higher for women in countries with such laws, and not for men.
 - [Decriminalizing suicide: the 2017 Mental Healthcare Act and suicide mortality in India, 2001–2020](https://doi.org/10.1017/gmh.2025.10031) (Ganguli, Singh and Das, *Cambridge Prisms: Global Mental Health*, 2025). The authors used police records from 35 Indian states and territories from 2001 to 2020. For the country as a whole they found no clear change in the suicide rate after the law took effect. In 16 less developed states the recorded rate rose, mainly among men. The period after the change was short and overlapped with the COVID pandemic.
+
+---
+
+## Keeping and destroying information
+
+### 122. In one survey, people who named pictures and videos as the files they were least likely to delete reported far more attachment to those files than other people reported to their emails or documents, and in two surveys people who used computers at work kept emails mainly because the emails might be needed later
+
+Many people keep large numbers of digital files and find it hard to delete them. In a
+survey of 282 volunteers, each person named the kind of file that they were least likely
+to delete and answered about that kind only. The people who named pictures and videos
+reported far more emotional attachment to those files than the people who named emails and
+texts, or documents, reported to theirs. In two surveys of people in the United Kingdom
+who used computers at work, emails were the kind of file that people most often kept in
+large numbers. The reasons that these people rated most highly were practical: an email
+might be useful in future, might hold information vital for the job, or might be needed as
+evidence. Fear of deleting something important by accident also counted.
+
+**When it may not happen:** For some people, strong reluctance to delete may be a personal
+difficulty. In the first survey it went together with obsessive and compulsive symptoms
+and with keeping physical objects, although a survey of this kind cannot show cause. The
+questionnaire of the first survey was adapted from one about physical objects, and its
+authors warn that it may overstate the problem.
+
+**Research:** Two papers reporting three surveys, all of them built on what people said
+about themselves. The participants were volunteers and people who used computers at work,
+so the surveys do not show how common the behaviour is among the public. The first survey
+did not count files, and the file counts in the others were the participants' own
+estimates. We read the second paper in the authors' own manuscript, posted in a university
+repository. No study that we have read shows whether reluctance to delete is growing or
+shrinking over time.
+
+- [Exploring aspects of the cognitive behavioural model of physical hoarding in relation to digital hoarding behaviours](https://doi.org/10.1177/2055207619882172) (Thorpe, Bolster and Neave, *Digital Health*, 2019). An online survey asked 282 volunteers aged 15 to 70, about three quarters of them women, about the kind of digital file that they were least likely to delete. The people who named pictures and videos reported far more emotional attachment to those files (average score 32.5) than the people who named emails and texts (18.4) or documents (20.4) reported to theirs. People who scored higher on a questionnaire about reluctance to delete digital files also tended to keep physical objects and to report more obsessive and compulsive symptoms. The authors call the study exploratory.
+- [Digital hoarding behaviours: Measurement and evaluation](https://doi.org/10.1016/j.chb.2019.01.037) (Neave, Briggs, McKellar and Sillence, *Computers in Human Behavior*, 2019). The authors surveyed adults in the United Kingdom who used computers at work, 424 in a first study and 203 in a second. Emails were the kind of file that people most often kept in large numbers. In the second study, the 148 people whose job included protecting data reported more read emails in their inbox (359 against 254) and more files in total (1,857 against 1,331) than the others. The reasons rated most highly for keeping emails were that they might be useful in future, might contain information vital for the job, or might be needed as evidence.
+
+---
+
+### 123. When asked what should happen to their data after they die, most people in two surveys wanted their chat records or their whole online presence deleted, and about half in one of them wanted their pictures passed to relatives
+
+A person who dies today leaves behind accounts, messages and pictures. In a survey of 400
+online workers in several countries, what people wanted depended on the kind of material.
+260 of them wanted their chat records deleted, and 268 wanted their dating profiles
+deleted. Only 59 wanted their pictures deleted, and 198 wanted the pictures passed to
+their closest relatives. In a survey of 396 people in Germany who care for the dying,
+about 60 in 100 wanted their own online presence deleted after death. Few people act on
+such wishes. In the German survey only about 8 in 100 had written a full set of
+instructions for their digital belongings. About 14 in 100 more had written some. One
+estimate found that, if Facebook had taken no new users after 2018, the profiles of the
+dead would outnumber those of the living in about 50 years, and that with continued growth
+this would not happen in this century.
+
+**When it may not happen:** Most of the people in the first survey had never thought about
+the question before, and the survey offered fixed choices, which may have shaped the
+answers. The estimate of profiles of the dead rests on two cases that its authors call
+unrealistic, and it measures no opinions.
+
+**Research:** Two surveys and one projection. Neither survey stands for the public: the
+first paid young online workers, and the second reached people who chose to take part,
+mostly women and mostly over 50. The first survey is a workshop paper. We read the
+projection in the version that its authors posted on arXiv. We found no study of adequate
+size, in a copy that we could read in full, on what people think of a program that
+imitates a dead person from that person's data.
+
+- [Survey on the Fate of Digital Footprints after Death](https://doi.org/10.14722/usec.2014.23049) (Grimm and Chiasson, *Proceedings of the Workshop on Usable Security*, 2014). The authors paid 400 online workers, 100 each from the United States, India, Britain and a group of Asian countries, to say what should happen to their accounts and files after death. Most had never thought about it before. 260 wanted chat records deleted and 268 wanted dating profiles deleted, while 198 wanted their pictures passed to their closest relatives and only 59 wanted the pictures deleted. For social media accounts, 167 chose deletion, 68 chose passing them to relatives and 68 chose leaving them in place.
+- [The digital legacy in end-of-life care: unspectacular and meaningless, or not enough recognized? An online survey on the attitudes and personal experiences of professionals and volunteers](https://doi.org/10.1186/s12904-026-02212-y) (Meißner and Mahaj, *BMC Palliative Care*, 2026). Between December 2023 and February 2024, 396 people in Germany who work or volunteer in care for the dying answered an online survey. About 60 in 100 wanted their own online presence deleted after death, 31 in 100 did not and 9 in 100 were unsure. About 36 in 100 wanted relatives to take care of it. Only about 8 in 100 had a full set of written instructions for their digital belongings.
+- [Are the dead taking over Facebook? A Big Data approach to the future of death online](https://doi.org/10.1177/2053951719842540) (Öhman and Watson, *Big Data & Society*, 2019). The authors estimated how many Facebook users will die this century, from population figures and the company's figures on its users. If nobody had joined after 2018, about 1.4 billion users would die before 2100, and the profiles of the dead would outnumber those of the living in about 50 years. With growth of 13 in 100 each year about 4.9 billion would die, and the dead would not outnumber the living in this century. The authors stress that neither case is a realistic forecast. They argue that these profiles are becoming a shared heritage and that the company should not decide alone what survives.
+
+---
+
+### 124. People judged the destruction of things valued for their own sake as more wrong than the destruction of useful things, yet in one experiment fewer than a quarter judged the loss of the last survivors of humanity to be worse than the far larger loss of life before it
+
+People do not treat every loss alike. In five online studies, people judged how wrong it
+would be to destroy various things. They judged it more wrong to destroy things valued for
+their own sake, such as an old forest, a building from the 16th century or an original
+painting, than to destroy comparable things valued mainly for their use. Things seen as
+beautiful, sacred, rare, old or full of personal meaning drew the strongest judgements.
+Most people did not, however, single out human extinction when they first compared it with
+a disaster that leaves survivors. In an experiment in Britain, only 23 in 100 judged the
+step from most people dead to everyone dead as worse than the much larger loss of life
+before it. When an armed group destroyed heritage and religious sites in several
+countries, among them Syria, Iraq, Yemen and Saudi Arabia, most messages in Arabic on
+Twitter that took a side opposed the group, and roughly one in five supported it.
+
+**When it may not happen:** In the extinction experiment, the share who judged the final
+step as uniquely bad rose to 50 in 100 when people were prompted to think about the long
+term, and to 77 in 100 when the lost future was described as very good. Shares in an
+American repeat of the experiment were somewhat different. The result does not mean that
+people are indifferent: in an earlier study in the same paper, people in the United States
+agreed strongly that human extinction needs to be prevented. Deliberate destruction can
+also win approval: some supporters praised the destruction of heritage as a humiliation of
+the communities that were targeted. Some of the attacks also killed people, so the
+messages were not only about the loss of heritage.
+
+**Research:** Two sets of experiments with online participants, who answered short
+descriptions, and one analysis of about 1.5 million Twitter messages. Twitter users are
+not a random sample of the public. We read the Twitter analysis in the authors' own
+manuscript, posted in a university repository. We found no paper that we could read in
+full on how much money people would give up to prevent the extinction of a species or the
+loss of heritage.
+
+- [The moral significance of protecting environmental and cultural objects](https://doi.org/10.1371/journal.pone.0280393) (Bastian, Crimston, Klebl and van Lange, *PLOS ONE*, 2023). In five online studies, four with about 100 adults each and one with 412, people judged how wrong it would be to destroy various things. Destroying things valued for their own sake, such as an old forest, a building from the 16th century, sacred land, a family ring or an original painting by Picasso, was judged more wrong than destroying comparable things valued mainly for their use. In the first study the average ratings of wrongness were 5.8 and 3.6 on a scale of 1 to 7. Money value and usefulness did not explain the difference.
+- [The Psychology of Existential Risk: Moral Judgments about Human Extinction](https://doi.org/10.1038/s41598-019-50145-9) (Schubert, Caviola and Faber, *Scientific Reports*, 2019). Experiments with 2,507 people in the United States and Britain asked how bad human extinction would be compared with disasters that kill most people and leave survivors. In the plain version of the British study, 50 of 213 people (23 in 100) judged the final step to extinction as worse than the much larger loss of life before it. The share rose to 44 in 100 when the question was about zebras, to 50 in 100 when people were prompted to think about the long term, and to 77 in 100 when the lost future was described as very good. The authors say that these first answers may differ from considered views.
+- [ISIS and heritage destruction: a sentiment analysis](https://doi.org/10.15184/aqy.2018.134) (Cunliffe and Curini, *Antiquity*, 2018). The authors analysed about 1.5 million messages in Arabic on Twitter, written between August 2015 and June 2016, about the group that called itself Islamic State and its destruction of heritage sites. Among messages judged to be for or against the group, about 78 in 100 were against it. The most common reason for opposition was the destruction of Islamic cultural sites (36 in 100 of the negative messages), followed by the view that destroying art is wrong (22 in 100). Only the destruction of cemeteries clearly lowered support for the group.
+
+---
+
+### 125. More than twice as many institutions bank the seeds of wild plants as 20 years earlier, and five years after it opened one Arctic vault held seed samples that came originally from 95 in 100 of the member states of the United Nations
+
+Some institutions store living material so that it cannot be lost for good. A count
+published in 2017 found at least 350 botanic gardens in 74 countries that keep seed banks,
+and more than twice as many institutions banking seed as 20 years earlier. Records shared
+by 65 institutions listed 56,987 kinds of plants stored as seed, including more than 9,000
+kinds threatened with extinction. Five years after a frozen seed vault opened on the
+Arctic islands of Svalbard, it held 774,601 seed samples sent by 53 seed banks. The
+samples came originally from 95 in 100 of the 193 member states of the United Nations.
+
+**When it may not happen:** Coverage is uneven. Some crops and regions were poorly
+represented in the vault, and two thirds of the kinds of plants in the shared records were
+held by one institution only. The authors of the vault study conclude that international
+rules and institutions have an important effect on which samples are sent.
+
+**Research:** Two counts of what institutions hold. They measure activity by institutions
+and not public opinion, so they do not show that people value preservation more than
+before. Part of the recent rise in recorded kinds of plants comes from better reporting.
+The authors of the first source work for the international network of botanic gardens, and
+the authors of the second work for organisations that help to run the vault. We found no
+paper that we could read in full that measures the growth of archives of the web or of
+archives of genomes.
+
+- [The contribution of botanic gardens to ex situ conservation through seed banking](https://doi.org/10.1016/j.pld.2017.11.005) (O'Donnell and Sharrock, *Plant Diversity*, 2017). The authors counted at least 350 botanic gardens in 74 countries that keep seed banks. Records shared by 65 institutions listed 56,987 kinds of plants stored as seed, including more than 9,000 threatened with extinction. The number of recorded kinds had risen by about 18,000 since 2015, and more than twice as many institutions were banking seed as 20 years earlier. Part of the rise comes from better reporting, because the institutions sharing seed records grew from 29 to 65 between 2015 and 2017.
+- [Global Ex-Situ Crop Diversity Conservation and the Svalbard Global Seed Vault: Assessing the Current Status](https://doi.org/10.1371/journal.pone.0064146) (Westengen, Jeppson and Guarino, *PLoS ONE*, 2013). Five years after the seed vault on Svalbard opened, it held 774,601 seed samples sent by 53 seed banks. The samples came originally from places in 95 in 100 of the 193 member states of the United Nations. The authors estimate that the vault held more than a third of the distinct seed samples of 156 groups of crops kept in the world's seed banks. India was a large gap, and China was not taking part.
+
+---
+
+### 126. Few people ask a search engine to remove information about themselves, and in one large survey a majority wanted information of public interest to stay available
+
+European law lets a person ask a search engine to stop showing certain pages when someone
+searches for that person's name. In the first five years, about 503,000 people and
+organisations asked Google to remove about 3.2 million web addresses, and the number of
+new people asking fell year by year after the first rush. In a survey in the Netherlands
+in 2019, only 4 in 100 adults had ever made such a request. When 21,678 people in five
+countries were shown invented cases about reported wrongdoing, such as a report of
+financial corruption that someone wanted hidden, 57 in 100 said that the search engine
+should leave the information available.
+
+**When it may not happen:** About 3 in 10 of the addresses that people asked Google to
+remove were on social media and directory sites, and about 2 in 10 were news or government
+pages, often about a person's past dealings with the law. The survey of five countries
+used cases about reported wrongdoing that were chosen to be difficult, so it does not show
+what people want for purely private information. Low use in the Netherlands cannot be put
+down mainly to not knowing: of the people there who had heard of the law, 83 in 100 knew
+that they could ask a search engine to delete results about their name.
+
+**Research:** One count of requests, one survey matched to the population of one country,
+and one survey experiment in five countries. Employees of Google wrote the first and the
+third, and Google is the company that must carry out the removals. The first is a
+conference paper. Removing a page from searches for a name does not erase the page itself.
+We found no good study that we could read in full on whether the public wants companies to
+collect and keep less data in the first place.
+
+- [Five Years of the Right to be Forgotten](https://doi.org/10.1145/3319535.3354208) (Bertram, Bursztein, Caro, Chao, Chin Feman, Fleischer, Gustafsson, Hemerly, Hibbert, Invernizzi, Kammourieh Donnelly, Ketover, Laefer, Nicholas, Niu, Obhi, Price, Strait, Thomas and Verney, *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security*, 2019). The authors, all employees of Google, counted the requests made to Google from 2014 to 2019. About 503,000 people and organisations asked for about 3.2 million web addresses to be removed from results, and 44.5 in 100 of those addresses met the conditions for removal. Private individuals accounted for 84 in 100 of the requested addresses, and 1,000 frequent requesters, many of them law firms and agencies acting for clients, accounted for 16 in 100. The number of new people asking fell year by year after the first rush.
+- [Data Protection or Data Frustration? Individual Perceptions and Attitudes Towards the GDPR](https://doi.org/10.21552/edpl/2020/3/10) (Strycharz, Ausloos and Helberger, *European Data Protection Law Review*, 2020). In the summer of 2019, a year after the main data protection law of the European Union took effect, 1,288 adults in the Netherlands answered questions about it. The sample was matched to the population by age, sex and education. Eight in ten had heard of the law. Of those, 83 in 100 knew that they could ask a search engine to delete results about their name, and 32 in 100 picked out the right to be forgotten from a list of real and invented rights. Only 4 in 100 had ever asked a search engine to remove results about their name, and 83 in 100 had taken none of the listed actions.
+- [Right to Be Delisted? Attitudes Toward Delisting Public Interest Information](https://doi.org/10.54501/jots.v2i5.225) (Lloyd and Umbach, *Journal of Online Trust and Safety*, 2025). The authors, who work at Google, showed invented cases to 21,678 people in Canada, France, India, Poland and the United States. The participants were not told that Google was involved. The cases concerned information of possible public interest, such as reports of financial corruption or sexual assault, that someone wanted hidden from search results. Overall 57 in 100 said that the search engine should leave the information available, about half in India and 56 to 60 in 100 in the other four countries. The sample in Poland reached only about half of its planned size. About half of the Canadians and Americans had never heard of the right to be forgotten.
 
 ---
 
