@@ -411,13 +411,6 @@ legal because it preserves information. **Jumpers** sometimes choose it after wa
 the solar system, pointing their capsule at a distant body and setting a proximity alarm
 to wake on arrival.
 
-### Principle of Entropic Resistance
-*Also: The First Principle.*
-Recognises the struggle of some forms of matter to self-organise and resist the
-tendency to break, fall apart and uniform. Best expressed in living organisms, but
-respected and protected even at basic levels — e.g. atoms lining up in specific
-geometries as a simple example of matter creating order.
-
 ### Jumpers
 People who send their consciousness as a message across the solar system, travelling as
 data at the speed of light (minutes across the inner system, longer to the outer

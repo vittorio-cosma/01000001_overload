@@ -93,7 +93,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
 - [Pre-speech](glossary.md#pre-speech)
-- [Principle of Entropic Resistance](glossary.md#principle-of-entropic-resistance)
 - [Pupp Bots](glossary.md#pupp-bots)
 - [Puppets](glossary.md#puppets)
 

@@ -87,6 +87,4 @@ building the world this way:
    more than one place at once.
 4. **Information as the highest value.** Why no one is simply killed, and why a running
    mind cannot simply be deleted — it has become a person.
-5. **Resistance to entropy — the First Principle.** Order, life, and meaning held against
-   dissolution.
-6. **Staying human.** What remains of us when the body is optional.
+5. **Staying human.** What remains of us when the body is optional.
