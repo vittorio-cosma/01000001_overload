@@ -39,6 +39,13 @@ mind to health in a fresh body when the flesh fails.
   **two centuries** — the first as flesh, the second as a synthetic — before **emigrating
   off-world** to make room for new generations. The body dies mundanely; the mind persists
   from backup.
+- **New life begins only by birth.** Human reproduction is the only accepted way to create
+  a new person, and the origin of life is still regarded as a mystery. Copying a mind, or
+  altering one, is frowned upon.
+- **There is no army.** Nobody fights wars, because there is nobody to fight against. Each
+  city has a **Defence Cabinet** that runs the police, protects places such as Brainfarms
+  against hacking and attack, and deals with disasters. Police officers are few, and they
+  go where a crime is forecast.
 - **Death is taboo to force.** **Killing a body prematurely is forbidden** — there is no
   "retiring the flesh." Someone who dies *prematurely and by accident* is granted
   **compensation years**: extra time on Earth as recompense.
@@ -50,7 +57,9 @@ body), **Cyborgs / Synths** (transitioned to a human-form synthetic body), and *
 (transitioned to a non-human form — robot, vehicle, even a spacecraft). A non-human form
 is rare on Earth and more common off-world, where it is often more practical; the longer
 someone lives as a synthetic, the less they feel tied to human identity and shape. The
-transition is **the Welding**. Full definitions are in
+transition is **the Welding**. Every Synth was once a Bio, so Bios are simply the young.
+Nobody reveres them and nobody despises them as a group, although some older Synths talk
+down to them and some miss their own biological years. Full definitions are in
 [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
 ## Who watches the Mindframe

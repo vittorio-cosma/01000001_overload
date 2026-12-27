@@ -10,7 +10,7 @@ Central Intelligence System itself.
 
 ## Who he is
 
-Kudras is an **ENTJ** — the commander, the field-marshal — all cold strategic logic and the
+Kudras is an **ENTJ** — the commander, the strategist — all cold strategic logic and the
 easy expectation of being obeyed. He imposes order the way other people breathe, and he is
 accustomed to authority that doesn't get questioned. There is a real mind in there, capable
 of genuine discomfort when the situation demands it; but he is, finally, bound to the thing

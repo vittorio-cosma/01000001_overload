@@ -38,9 +38,9 @@ These are the load-bearing constraints, and the world only holds together while 
   problem, not a spaceflight.**
 - **The link is continuous and hard to break.** It is **not** interrupted by sleep. Only
   **bodily death** or **physical shielding** (a Faraday room, the Temple) breaks it.
-- **Memory alteration is taboo.** Because a mind is read directly, a person can be judged
+- **Memory alteration is frowned upon.** Because a mind is read directly, a person can be judged
   on their memories, and reading a mind for evidence is lawful — but **erasing or altering
-  memory is one of society's deepest taboos.** The System never wipes anyone.
+  memory is frowned upon.** The System never wipes anyone.
 - **The only true death.** A mind dies for good only if its **Core and Virtual Core are
   destroyed simultaneously** — which is why Brainfarms are so heavily guarded.
 - **Layered injection.** Nanodust layers **stack**: a new layer blocks the one beneath and
@@ -50,9 +50,6 @@ These are the load-bearing constraints, and the world only holds together while 
 
 ## Costs & frictions — so power has a price
 
-- **The Welding** (transitioning from a biological to a synthetic body) carries real
-  **social stigma and emotional cost**; a radical change of body unsettles the sense of
-  self.
 - **Going off-grid** — living outside the Mindframe's continuous link — is rare, costly,
   and **detectable**: stepping outside the System leaves a shape where the link should be.
 - **Bodies are not free.** Everyone is given one synthetic body at transition; building a

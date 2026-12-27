@@ -37,7 +37,7 @@ human's. Both Borgs and Bios can modify their bodies, but Borgs can go dramatica
 further.
 
 ### Workbots
-*Also: Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot, Armybot.*
+*Also: Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot.*
 People who transitioned to an artificial body of a **non-human** kind — anything from
 a robot to a spaceship. On Earth it is a rare choice, usually made by those who
 dedicate all their mind, body and resources to a single passion. Off-world a non-human
@@ -48,9 +48,7 @@ a custom body from scratch takes enormous time, planning and money.
 
 ### The Welding
 The solemn transition from a biological body to a synthetic one — literally the
-welding of the **Core** to the chosen body. It can be repeated infinitely but carries
-social stigma: bodily identity has deep repercussions for the sense of self, and for
-most people a radical change of body brings emotional breakdowns.
+welding of the **Core** to the chosen body. It can be repeated infinitely.
 
 ### Mods
 Hardware that can be integrated into a physical body — for synthetic or biological
@@ -64,9 +62,9 @@ Where you can find almost anything: stolen or unauthorised Mods, drugs, maliciou
 bots, personal hackers.
 
 ### Wetware
-Derogatory term for the body of Bios, or for Bios themselves. It once referred to the
-first man–machine interfaces, but lost that meaning now that everyone is connected to
-everything.
+Informal word for a biological body, or for a Bio. It is rude only when a Synth says it
+with contempt. It once referred to the first man–machine interfaces, but lost that
+meaning now that everyone is connected to everything.
 
 ---
 
@@ -320,7 +318,10 @@ time. **Journalists** study the public record of what it reads and report on it.
 
 ### CIS
 *Also: Central Intelligence System.*
-A branch of the Central System devoted to crime prevention and defence.
+A branch of the Central System devoted to crime prevention and defence. There is no army,
+because there is nobody to fight a war against. Defence means police work, the protection
+of places such as Brainfarms against hacking and attack, and help in disasters. In each
+city a **Defence Cabinet** runs this work.
 
 ### Journalists
 People who study the public record of what the Mindframe reads, interview people, and
