@@ -38,6 +38,10 @@ These are the load-bearing constraints, and the world only holds together while 
   problem, not a spaceflight.**
 - **The link is continuous and hard to break.** It is **not** interrupted by sleep. Only
   **bodily death** or **physical shielding** (a Faraday room, the Temple) breaks it.
+- **Answers come as each person has set them.** The link works in both directions all the
+  time. Each person's own settings decide whether an answer comes when they simply think of
+  something, or only when they ask on purpose. It is like one of today's personal
+  assistants, built into how a person reaches the net.
 - **Memory alteration is frowned upon.** Because a mind is read directly, a person can be judged
   on their memories, and reading a mind for evidence is lawful — but **erasing or altering
   memory is frowned upon.** The System never wipes anyone.
