@@ -401,13 +401,16 @@ thoughts and sensations.
 ## 7 · Death, religion & the frontier
 
 ### Death
-Dying is very difficult; it is usually voluntary. **❓ expand.**
+Dying is very difficult, and it is usually voluntary. Most people hold that a mind, like a
+life, cannot be replaced, so the law forbids destroying one. A person may therefore not
+erase themselves for good. The law punishes only those who help, never the person who
+tried. The lawful way to stop living is **Cold Death**.
 
 ### Cold Death
 *Also: Cold Trip.*
 A suspended-animation state: a person has their Core welded to a deep-space capsule and
 their consciousness suspended. Usually chosen by those with no interest in continuing;
-legal because it preserves information. **Jumpers** sometimes choose it after wandering
+legal because the mind is preserved. **Jumpers** sometimes choose it after wandering
 the solar system, pointing their capsule at a distant body and setting a proximity alarm
 to wake on arrival.
 

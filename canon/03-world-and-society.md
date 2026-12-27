@@ -85,6 +85,6 @@ building the world this way:
    struggle to tell what is real.
 3. **The divided self.** What identity means when a mind can be copied, hosted, and run in
    more than one place at once.
-4. **Information as the highest value.** Why no one is simply killed, and why a running
+4. **Minds and lives as the highest value.** Why no one is simply killed, and why a running
    mind cannot simply be deleted — it has become a person.
 5. **Staying human.** What remains of us when the body is optional.
