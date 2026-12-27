@@ -498,7 +498,11 @@ acceptance of euthanasia has changed, how often people use the laws that allow h
 die, and how the law treats a suicide attempt. It covers keeping and destroying
 information: which digital files people are reluctant to delete, what they want done with
 their data after death, how they judge the destruction of things that cannot be replaced,
-and how often they ask for information about themselves to be removed.
+and how often they ask for information about themselves to be removed. It covers work,
+welfare and wealth: how taxes and benefits change inequality, what people do when they
+receive money without working for it, what work gives people besides money, how working
+hours have changed, what machines do to jobs, and how much people care about their place
+in the order of incomes.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -594,6 +598,11 @@ and how often they ask for information about themselves to be removed.
   hold surveys from single moments only.
 - What do people think of a program that imitates a dead person from that person's data?
 - How fast are archives of the web and archives of genomes growing?
+- What happens to work when everyone in a rich country receives, for life, an income
+  large enough to live on? We hold studies of small payments and of lottery prizes only.
+- Would people keep working if they did not need the money?
+- How has public social spending changed over the long run?
+- Who does serious unpaid work, such as a demanding hobby or shared software?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -632,6 +641,8 @@ and how often they ask for information about themselves to be removed.
 - Does legal assisted dying change the number of other suicides?
 - Do people want their accounts and messages deleted after they die?
 - Do people judge a loss as worse because it cannot be undone?
+- Do people work less when they receive money without conditions?
+- Does concern for one's place in the order of incomes fade when basic needs are met?
 - Do people judge someone less favourably after cosmetic surgery or with an artificial
   limb?
 
@@ -658,4 +669,7 @@ and how often they ask for information about themselves to be removed.
   death wish older adults; suicide decriminalisation
 - digital hoarding; digital remains after death; right to be forgotten requests; moral
   judgement destruction heritage; seed bank growth
+- unconditional cash transfer labour supply; lottery winners earnings; unemployment life
+  satisfaction; hours of work long run; robots employment; meaningful work wage; relative
+  income wellbeing; wealth inequality welfare state
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

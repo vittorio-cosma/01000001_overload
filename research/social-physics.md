@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 126 general principles about human behaviour, each built on published
+It contains 134 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 126 principles
+## The 134 principles
 
 **Power**
 
@@ -216,6 +216,17 @@ Each principle has the same three parts:
 124. [People judged the destruction of things valued for their own sake as more wrong than the destruction of useful things, yet in one experiment fewer than a quarter judged the loss of the last survivors of humanity to be worse than the far larger loss of life before it](#124-people-judged-the-destruction-of-things-valued-for-their-own-sake-as-more-wrong-than-the-destruction-of-useful-things-yet-in-one-experiment-fewer-than-a-quarter-judged-the-loss-of-the-last-survivors-of-humanity-to-be-worse-than-the-far-larger-loss-of-life-before-it)
 125. [More than twice as many institutions bank the seeds of wild plants as 20 years earlier, and five years after it opened one Arctic vault held seed samples that came originally from 95 in 100 of the member states of the United Nations](#125-more-than-twice-as-many-institutions-bank-the-seeds-of-wild-plants-as-20-years-earlier-and-five-years-after-it-opened-one-arctic-vault-held-seed-samples-that-came-originally-from-95-in-100-of-the-member-states-of-the-united-nations)
 126. [Few people ask a search engine to remove information about themselves, and in one large survey a majority wanted information of public interest to stay available](#126-few-people-ask-a-search-engine-to-remove-information-about-themselves-and-in-one-large-survey-a-majority-wanted-information-of-public-interest-to-stay-available)
+
+**Work, welfare and wealth**
+
+127. [In 2017 Europe was more equal than the United States mainly because incomes before tax were more equal there, and not because European taxes, benefits and public services moved more to the poorest half](#127-in-2017-europe-was-more-equal-than-the-united-states-mainly-because-incomes-before-tax-were-more-equal-there-and-not-because-european-taxes-benefits-and-public-services-moved-more-to-the-poorest-half)
+128. [In a comparison of 15 rich countries, the country with the most equal incomes had almost the most unequal wealth](#128-in-a-comparison-of-15-rich-countries-the-country-with-the-most-equal-incomes-had-almost-the-most-unequal-wealth)
+129. [People who received money without having to work for it mostly kept working: lottery winners worked somewhat less, and several other studies found no measurable fall in work](#129-people-who-received-money-without-having-to-work-for-it-mostly-kept-working-lottery-winners-worked-somewhat-less-and-several-other-studies-found-no-measurable-fall-in-work)
+130. [People without work reported much lower satisfaction with life than people in work, and in one experiment paid work improved mental health more than the same amount of money given without work](#130-people-without-work-reported-much-lower-satisfaction-with-life-than-people-in-work-and-in-one-experiment-paid-work-improved-mental-health-more-than-the-same-amount-of-money-given-without-work)
+131. [Over the last century and more, the hours that each employed person works fell by between about a third and more than a half in rich countries, yet in the United States the weekly free time of the average person aged 14 and over rose by only about four hours](#131-over-the-last-century-and-more-the-hours-that-each-employed-person-works-fell-by-between-about-a-third-and-more-than-a-half-in-rich-countries-yet-in-the-united-states-the-weekly-free-time-of-the-average-person-aged-14-and-over-rose-by-only-about-four-hours)
+132. [Machines raised what each worker produced, studies disagree on whether robots reduced the number of jobs, and about six in ten jobs in the United States in 2018 had job titles that were added after 1940](#132-machines-raised-what-each-worker-produced-studies-disagree-on-whether-robots-reduced-the-number-of-jobs-and-about-six-in-ten-jobs-in-the-united-states-in-2018-had-job-titles-that-were-added-after-1940)
+133. [In two national surveys fewer than half of the people asked would accept lower pay for a job that helps others, and people without paid work were not the ones who volunteered most](#133-in-two-national-surveys-fewer-than-half-of-the-people-asked-would-accept-lower-pay-for-a-job-that-helps-others-and-people-without-paid-work-were-not-the-ones-who-volunteered-most)
+134. [When people could see what others earned, those who earned less than the people around them became less satisfied, and those who earned more did not become more satisfied at work](#134-when-people-could-see-what-others-earned-those-who-earned-less-than-the-people-around-them-became-less-satisfied-and-those-who-earned-more-did-not-become-more-satisfied-at-work)
 
 ---
 
@@ -3219,6 +3230,275 @@ collect and keep less data in the first place.
 - [Five Years of the Right to be Forgotten](https://doi.org/10.1145/3319535.3354208) (Bertram, Bursztein, Caro, Chao, Chin Feman, Fleischer, Gustafsson, Hemerly, Hibbert, Invernizzi, Kammourieh Donnelly, Ketover, Laefer, Nicholas, Niu, Obhi, Price, Strait, Thomas and Verney, *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security*, 2019). The authors, all employees of Google, counted the requests made to Google from 2014 to 2019. About 503,000 people and organisations asked for about 3.2 million web addresses to be removed from results, and 44.5 in 100 of those addresses met the conditions for removal. Private individuals accounted for 84 in 100 of the requested addresses, and 1,000 frequent requesters, many of them law firms and agencies acting for clients, accounted for 16 in 100. The number of new people asking fell year by year after the first rush.
 - [Data Protection or Data Frustration? Individual Perceptions and Attitudes Towards the GDPR](https://doi.org/10.21552/edpl/2020/3/10) (Strycharz, Ausloos and Helberger, *European Data Protection Law Review*, 2020). In the summer of 2019, a year after the main data protection law of the European Union took effect, 1,288 adults in the Netherlands answered questions about it. The sample was matched to the population by age, sex and education. Eight in ten had heard of the law. Of those, 83 in 100 knew that they could ask a search engine to delete results about their name, and 32 in 100 picked out the right to be forgotten from a list of real and invented rights. Only 4 in 100 had ever asked a search engine to remove results about their name, and 83 in 100 had taken none of the listed actions.
 - [Right to Be Delisted? Attitudes Toward Delisting Public Interest Information](https://doi.org/10.54501/jots.v2i5.225) (Lloyd and Umbach, *Journal of Online Trust and Safety*, 2025). The authors, who work at Google, showed invented cases to 21,678 people in Canada, France, India, Poland and the United States. The participants were not told that Google was involved. The cases concerned information of possible public interest, such as reports of financial corruption or sexual assault, that someone wanted hidden from search results. Overall 57 in 100 said that the search engine should leave the information available, about half in India and 56 to 60 in 100 in the other four countries. The sample in Poland reached only about half of its planned size. About half of the Canadians and Americans had never heard of the right to be forgotten.
+
+---
+
+## Work, welfare and wealth
+
+### 127. In 2017 Europe was more equal than the United States mainly because incomes before tax were more equal there, and not because European taxes, benefits and public services moved more to the poorest half
+
+Europe collects far more in taxes than the United States does. One study of 26 European
+countries and the United States found that from 2007 to 2017 taxes and social
+contributions were about 47 in 100 of national income in Europe and 28 in 100 in the
+United States. The same study found that in 2017 the poorest half of adults received about
+24 in 100 of all income before tax in Northern Europe and about 21 in 100 in Western
+Europe, against 11.7 in 100 in the United States. What the poorest half of adults received
+from taxes, benefits and public services, after what they paid, was about 6 in 100 of
+national income in the United States and about 4 in 100 in Western and Northern Europe.
+The authors conclude that Europe is more equal mainly because wages and other incomes are
+already more equal before the state takes or gives anything.
+
+**When it may not happen:** The authors call their own way of dividing the value of health
+care and other public services between rich and poor unsatisfactory, although dividing it
+equally between all adults did not change their main result. They count pensions as income
+before tax, and leaving pensions out did not change the main result either. They also say
+that taxes and benefits may themselves make incomes before tax more equal, for example
+when high tax rates on top incomes hold down top pay, and that their tests of this are
+exploratory. Older studies built on household surveys gave taxes and benefits a larger
+part.
+
+**Research:** One study that combined surveys, tax records and national accounts. We read
+the authors' working paper of November 2021, which may differ in small ways from the
+journal text, and we did not read the online appendix. We could not obtain long official
+figures on how much each state spends on welfare.
+
+- [Why Is Europe More Equal than the United States?](https://doi.org/10.1257/app.20200703) (Blanchet, Chancel and Gethin, *American Economic Journal: Applied Economics*, 2022). The authors estimated how all national income was shared out in 26 European countries and the United States from 1980 to 2017. The share of income before tax that went to the richest 1 in 100 rose from 8 to 11 in 100 in Europe and from 11 to 21 in 100 in the United States. In 2017 the poorest half of adults received 11.7 in 100 of income before tax in the United States, 24 in 100 in Northern Europe and 21 in 100 in Western Europe. What the poorest half of adults received from taxes, benefits and public services, after what they paid, was about 6 in 100 of national income in the United States, about 4 in 100 in Western and Northern Europe and under 3 in 100 in Eastern Europe.
+
+---
+
+### 128. In a comparison of 15 rich countries, the country with the most equal incomes had almost the most unequal wealth
+
+Income is what a household receives in a year, and wealth is what it owns after debts. The
+two can be shared out very differently. In a comparison of 15 rich countries, Sweden had
+the most equal incomes and yet the second most unequal wealth, after the United States.
+Norway came third. The richest 5 in 100 of households held about 70 in 100 of all wealth
+in the United States, and between 40 and 44 in 100 in Austria, Sweden, Germany and Norway,
+which were the four countries closest to it. Among the 13 countries where this could be
+measured, the differences came mainly from how unequally the value of homes and other
+property, after the debts on them, was spread.
+
+**When it may not happen:** The study did not count rights to a public pension. The
+authors expect that counting them would make wealth look less unequal in countries with
+generous pensions, such as Sweden. Where borrowing is easy, many households have more
+debts than savings, and this alone can make wealth look very unequal.
+
+**Research:** One comparison of data on households, taken from surveys and, for Sweden and
+Norway, from official records, mostly from 2011 to 2014, for households headed by people
+aged 25 to 64. The Swedish figures are from 2005. Household surveys tend to miss the very
+rich, so the true concentration may be higher. Sweden and Norway could not be included in
+the part of the analysis about homes. We read the authors' working paper of December 2020,
+which may differ from the journal text.
+
+- [The Wealth Inequality of Nations](https://doi.org/10.1177/00031224211027800) (Pfeffer and Waitkus, *American Sociological Review*, 2021). The authors compared household wealth in 15 rich countries. On a scale where 0 means that everyone has the same and 1 means that one household has everything, incomes in Sweden scored 0.264, the most equal of the countries studied, while net wealth scored 0.868 in Sweden, 0.813 in Norway and 0.899 in the United States. The richest 5 in 100 of households held about 70 in 100 of wealth in the United States and between 40 and 44 in 100 in Austria, Sweden, Germany and Norway. Differences between countries came mainly from how unequally the value of homes and other property, after the debts on them, was spread.
+
+---
+
+### 129. People who received money without having to work for it mostly kept working: lottery winners worked somewhat less, and several other studies found no measurable fall in work
+
+Several studies have followed people who received money that did not depend on working.
+Since 1982 every resident of Alaska has received a yearly payment from the state's oil
+fund, on average about 1,500 dollars a person. One study found no measurable change in the
+share of residents who had a job, while the share who worked part time rose by 1.8
+percentage points. Swedish lottery winners reduced their yearly earnings before tax by
+about 1.1 in 100 of the prize, for more than ten years. The larger part of that fall came
+from winners who stayed in work, and leaving work accounted for about 40 in 100 of it.
+Lottery winners in the United States reduced their earnings before tax by about 50 cents
+for each extra dollar of yearly income that the prize gave them. Measured for each dollar
+of prize, this is about twice the Swedish response. In seven trials of government payments
+to poor households in six poorer countries, and in a trial in rural Kenya of a large grant
+given once, in three payments over about eight months, no measurable fall in work was
+found.
+
+**When it may not happen:** None of these studies shows what happens when everyone in a
+rich country receives, for life, an income large enough to live on. The Alaskan payment is
+small. Lottery prizes are single events that fall on a few people, and the payments in
+poorer countries were modest or did not recur. The authors of the study in the United
+States calculate, from a model and not from an actual scheme, that a payment of 12,000
+dollars a year to every household would reduce average household earnings by more than
+6,000 dollars. The Alaskan result also depends on the method: one alternative calculation
+in the same paper found a rise in employment.
+
+**Research:** Five studies: one comparison of Alaska with other states, two studies of
+lottery winners matched to tax records, one new analysis of the data from seven randomised
+trials and one randomised trial. We read the study of winners in the United States in the
+authors' version of June 2021 and the new analysis in its authors' manuscript, so figures
+may differ slightly from the journal texts. One author of the Kenyan trial helped to found
+the charity that gave the money, and the paper says so. We could not read the study of the
+basic income trial in Finland, the studies of recent trials in the United States, or any
+first-hand report of the trials of the 1970s.
+
+- [The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund](https://doi.org/10.1257/pol.20190299) (Jones and Marinescu, *American Economic Journal: Economic Policy*, 2022). The authors compared Alaska with a weighted mix of other states, using a national survey from 1977 to 2015. The yearly payment averaged 1,495 dollars a person. It had no detectable effect on the share of people in work: the estimate was a rise of 0.1 of a percentage point, and the range of likely values ran from a fall of 3.0 percentage points to a rise of 3.3. The share of the population working part time rose by 1.8 percentage points. The authors note that another study, which compared groups within Alaska, did find that the money reduced work.
+- [The Effect of Wealth on Individual and Household Labor Supply: Evidence from Swedish Lotteries](https://doi.org/10.1257/aer.20151589) (Cesarini, Lindqvist, Notowidigdo and Östling, *American Economic Review*, 2017). The authors matched Swedish lottery players aged 21 to 64 to tax and employment records, for prizes won from 1986 to 2010. Winners reduced their earnings before tax by about 1.1 in 100 of the prize each year, for more than ten years. A prize of 1 million kronor, about 140,000 dollars, lowered the share still in work by about 2 percentage points and weekly hours by 1.3. The larger part of the response came from people who stayed in work, and leaving work accounted for about 40 in 100 of it over five years, a division that the authors call suggestive. The winners' husbands and wives also cut back.
+- [How Americans Respond to Idiosyncratic and Exogenous Changes in Household Wealth and Unearned Income](https://doi.org/10.1093/qje/qjad053) (Golosov, Graber, Mogstad and Novgorodsky, *The Quarterly Journal of Economics*, 2024). The authors followed 90,731 lottery winners in the United States, aged 21 to 64, who won at least 30,000 dollars between 1999 and 2016, in tax records. On average an extra dollar of income that was not earned reduced earnings before tax by about 50 cents. Households in the lowest quarter of income cut earnings by 31 cents for each dollar and those in the highest quarter by 67 cents. The chance of being employed fell by 3.7 percentage points for every 100,000 dollars won. The authors note that, measured for each dollar of prize, the effect is about twice as large as the one found for Swedish winners.
+- [Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs](https://doi.org/10.1093/wbro/lkx002) (Banerjee, Hanna, Kreindler and Olken, *The World Bank Research Observer*, 2017). The authors analysed again seven randomised trials of government payments to poor households in Honduras, Indonesia, Morocco, Mexico, Nicaragua and the Philippines. None of the programmes had a measurable effect on whether adults worked, and none of the six programmes with figures on hours had a measurable effect on hours. In the five programmes analysed together, the effect on employment was a fall of 0.4 of a percentage point, with a range of likely values from a fall of 1.6 to a rise of 0.9. Most of the programmes attached conditions, such as sending children to school, and the payments were worth between 4 and 20 in 100 of household spending.
+- [General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya](https://doi.org/10.3982/ECTA17945) (Egger, Haushofer, Miguel, Niehaus and Walker, *Econometrica*, 2022). In a randomised trial in 653 villages in rural Kenya, a charity gave more than 10,500 poor households a grant given once, paid in three parts over about eight months and worth about three quarters of a year's spending. The authors write that they did not find that these households worked less. Households that received nothing also spent about 13 in 100 more, and each dollar given raised local economic activity by about 2.5 dollars, while local prices rose by 0.1 in 100 on average. The figure of 2.5 is uncertain: the authors' own measure of its likely error is about 1.4.
+
+---
+
+### 130. People without work reported much lower satisfaction with life than people in work, and in one experiment paid work improved mental health more than the same amount of money given without work
+
+Work gives people more than money. In Switzerland, people without a job were far less
+likely than employed people to report high satisfaction with life, and the gap was larger
+in communities where more voters supported cutting unemployment benefits, which the
+authors used as a sign of a stronger local expectation that people should work. In those
+communities people also found a new job sooner. In an experiment in refugee camps in
+Bangladesh, people who were offered eight weeks of paid work showed a clear improvement in
+mental health. People who were given the same sum with no work showed an improvement too
+small to tell apart from none. After the eight weeks, about two thirds of the workers were
+willing to work a further week without pay.
+
+**When it may not happen:** The refugees were very poor, were not allowed by law to hold a
+job, had little else to do and had lived through extreme violence. The result may not
+carry over to a rich country. There are weak signs that the gain over money was
+concentrated among men, and that women also benefited from money alone. In Switzerland the
+effect of local expectation on finding a job was weaker in larger communities and for
+people who did not speak the local language well.
+
+**Research:** One study of unemployment records and a survey in Switzerland, and one
+randomised experiment with 745 people. A vote is an indirect measure of what a community
+expects, and the Swiss authors cannot fully rule out that personal attitudes, and not
+pressure from others, explain part of the result. We read the Swiss study in the revised
+version accepted by the journal and the experiment in the authors' draft of October 2021,
+in which the share of workers willing to work without pay is given as 66 in 100 in one
+place and 70 in 100 in another. We could not read the other standard studies of
+unemployment and satisfaction, and we read no good study of whether people would keep
+working if they did not need the money.
+
+- [The Role of Social Work Norms in Job Searching and Subjective Well-Being](https://doi.org/10.1162/1542476041423331) (Stutzer and Lalive, *Journal of the European Economic Association*, 2004). The authors followed 76,770 people in 2,550 Swiss communities who became unemployed between October 1997 and March 1998, until May 1999. For satisfaction with life they used 1,397 people in 125 communities, from a survey made from 1992 to 1994. They measured the local expectation to work by the share of voters who supported a cut in unemployment benefits in 1997. Unemployed people were 34.9 percentage points less likely than employed people to give their satisfaction with life a score of 9 or 10 out of 10. Where support for the cut was one standard deviation higher (the usual spread between communities), that chance was lower by about a further 19.9 points for unemployed people (17.1 points when local unemployment is taken into account), and unemployment lasted about 10.9 days less, against a typical length of 140 days.
+- [The Psychosocial Value of Employment: Evidence from a Refugee Camp](https://doi.org/10.1257/aer.20211616) (Hussam, Kelley, Lane and Zahra, *American Economic Review*, 2022). In a randomised experiment lasting two months, 745 Rohingya refugees of working age in camps in Bangladesh received a small fee, a larger payment of money without work, or paid work that paid the same as that larger payment. Work raised a combined score of mental health by 0.21 of a standard deviation (the usual spread of scores between people) compared with the group that received the small fee. Money alone raised it by 0.05, which could not be told apart from no effect. After eight weeks, about two thirds of the workers were willing to give up a payment in order to work a further week for nothing.
+
+---
+
+### 131. Over the last century and more, the hours that each employed person works fell by between about a third and more than a half in rich countries, yet in the United States the weekly free time of the average person aged 14 and over rose by only about four hours
+
+In 1870 a full-time worker in Europe, North America or Australia worked between about
+2,750 and 3,500 hours a year. By 2000 the figure for all workers, including part-time
+ones, was between about 1,350 and 1,900 hours in the same countries. Europe ended with
+much shorter working years than the United States, and the two changed places in the
+middle of the 1970s. The fall for each worker does not mean that people as a whole gained
+as much free time. In the United States, weekly hours for each employed person fell from
+53 in 1900 to under 38 in 2005, but far more women took paid work, so the hours of paid
+work for each person aged 14 and over fell by only about 5 a week. People aged 25 to 54
+did about as much paid work for each person in 2005 as in 1900. Free time over a whole
+life still rose by about 48 in 100, mostly because people lived longer.
+
+**When it may not happen:** The size of the gain in free time depends on what is counted.
+The authors of the study of the United States count schooling, housework and most care of
+children as not free time, although they count playing and talking with children as free
+time. Other researchers who count them differently find larger gains. The early figures
+are very uncertain, especially for housework, for teenagers and for old people.
+
+**Research:** Two historical reconstructions from censuses, surveys of the labour force,
+time diaries and national records. In the comparison of countries, the figures before 1950
+describe full-time production workers and the later figures describe all workers, so
+part-time work affects only the later ones. Neither study says what happened to wellbeing
+as hours fell.
+
+- [The times they are not changin': Days and hours of work in Old and New Worlds, 1870-2000](https://doi.org/10.1016/j.eeh.2007.03.002) (Huberman and Minns, *Explorations in Economic History*, 2007). The authors assembled yearly hours of work for eleven European countries, Australia, Canada and the United States. Between 1870 and 2000 yearly hours fell from 3,284 to 1,463 in Germany, from 3,436 to 1,645 in Sweden, from 3,434 to 1,473 in Denmark, from 2,755 to 1,653 in the United Kingdom and from 3,096 to 1,878 in the United States. The number of days off in a year also rose, with Europe ahead for most of the period.
+- [A Century of Work and Leisure](https://doi.org/10.1257/mac.1.2.189) (Ramey and Francis, *American Economic Journal: Macroeconomics*, 2009). The authors measured how the whole population of the United States used its time from 1900 to 2005. Weekly hours for each employed person fell from 53 to under 38, but hours of paid work for each person aged 14 and over fell by only about 5 a week. Average weekly free time for people aged 14 and over rose by about 4 hours. Free time added up over a whole life rose by about 48 in 100, and as a share of all the hours of a life it went from 24 to 26 in 100.
+
+---
+
+### 132. Machines raised what each worker produced, studies disagree on whether robots reduced the number of jobs, and about six in ten jobs in the United States in 2018 had job titles that were added after 1940
+
+Machines that do the work of people do not simply remove work. A study of 14 industries in
+17 rich countries from 1993 to 2007 found that industrial robots raised output for each
+hour worked and raised wages, with no clear effect on the total hours worked. A study of
+local areas in the United States over almost the same years did find fewer jobs: each
+extra robot for every thousand workers lowered the share of people in work, and the
+authors estimate about 400,000 jobs lost in the country as a whole. Most of the extra
+people without work in these areas were no longer looking for work. Over a longer period
+new kinds of work appear. One study estimates that about 60 in 100 of the jobs held in the
+United States in 2018 had titles that were added after 1940. Inventions that help workers
+in an occupation went together with new job titles and with growth in that occupation, and
+inventions that replace tasks went together with shrinking.
+
+**When it may not happen:** The losses fall on particular people. In the study of local
+areas they fell mostly on routine manual jobs, such as machinists, assemblers and welders,
+and no matching rise in other occupations appeared in the same areas. The study of new
+work found that after 1980 the effect of inventions that replace tasks grew stronger and
+the effect of inventions that help workers grew weaker. Its authors say that they cannot
+tell whether replacement now outweighs the creation of new work.
+
+**Research:** Three studies, two of which reach different results about employment. Those
+two study industrial robots only, and robots were still few in the years studied. The
+figure for the whole United States in the second study depends on a model. None of the
+three can say what newer artificial intelligence will do. We read the first study in the
+authors' discussion paper of 2015, which may differ slightly from the journal text.
+
+- [Robots at Work](https://doi.org/10.1162/rest_a_00754) (Graetz and Michaels, *The Review of Economics and Statistics*, 2018). The authors compared 14 industries in 17 rich countries from 1993 to 2007. The number of industrial robots for each million hours worked rose from 0.58 to 1.48. The authors estimate that this raised the yearly growth of output for each hour worked by about 0.36 of a percentage point. Robots also raised wages and had no significant effect on total hours worked, although there was some sign that they reduced the hours of workers with less training.
+- [Robots and Jobs: Evidence from US Labor Markets](https://doi.org/10.1086/705716) (Acemoglu and Restrepo, *Journal of Political Economy*, 2020). The authors compared 722 local areas of the United States, mainly from 1990 to 2007. In areas more exposed to robots, one more robot for every thousand workers lowered the share of the population in work by 0.39 of a percentage point and hourly wages by 0.77 in 100. For the whole country, after allowing for gains that spread between areas, the authors estimate falls of about 0.2 of a percentage point in employment and 0.42 in 100 in wages, or about 400,000 jobs. About three quarters of the extra people without work were no longer looking for work.
+- [New Frontiers: The Origins and Content of New Work, 1940–2018](https://doi.org/10.1093/qje/qjae008) (Autor, Chin, Salomons and Seegmiller, *The Quarterly Journal of Economics*, 2024). The authors traced job titles in census records of the United States from 1940 to 2018 and linked them to patents. They estimate that about 60 in 100 of employment in 2018 was in job titles added since 1940: 74 in 100 for professionals and 46 in 100 for production workers. Between 1940 and 1980 much new work was in middle-paid production and office jobs. After 1980 it moved to highly paid professional jobs and, to a lesser extent, to low-paid service jobs.
+
+---
+
+### 133. In two national surveys fewer than half of the people asked would accept lower pay for a job that helps others, and people without paid work were not the ones who volunteered most
+
+People work harder when their work seems to matter. In two small experiments, students did
+more of a repeated task for the same pay when their finished work was acknowledged or left
+standing than when it was ignored or taken apart in front of them. The wish for meaningful
+work is weaker when it has a price. In a Dutch survey of a random sample of the population
+and a German online survey that roughly matched the population, people of working age
+named the lowest monthly take-home pay that they would accept for a job, and then for the
+same job if it also helped people in need or the environment. On average they would give
+up 5.4 in 100 of the wage in the Netherlands and 3.0 in 100 in Germany. Fewer than half
+would give up anything, and about 22 in 100 asked for more. Free time does not by itself
+turn into unpaid work either. A review of research on volunteering found that people with
+part-time jobs volunteered more than people with full-time jobs, but that people without
+paid work, such as unemployed people and people who keep house, volunteered least, and
+that retirement did not bring new people into volunteering.
+
+**When it may not happen:** Some people do value meaning highly. In the German survey,
+more flexibility in the job, such as one more day at home each week or a shorter journey
+to work, was worth 11.0 in 100 of the wage, far more than meaning. People who cared
+strongly about fair treatment, judged by the unfair offers that they said they would
+refuse in an imagined game with money, were on average not willing to accept less for
+meaningful work. Among people who already volunteered, retirement went together with more
+hours given.
+
+**Research:** Two laboratory experiments with 144 students in all, two national surveys
+and one review. The choices in the surveys were imagined, and nobody was hired. The
+authors removed extreme and inattentive answers, and kept 84.9 in 100 of the Dutch answers
+and 65.4 in 100 of the German ones. The experiments tested a very thin kind of meaning
+over a short time. The review is from 2000, rests mostly on research in the United States
+and treats many different activities as one. Its finding on people without paid work rests
+on a British study of 1984. We read the surveys in the authors' working paper of August
+2025. We read no peer-reviewed study of serious hobbies or of unpaid work on shared
+software.
+
+- [Work meaning and fair wages](https://doi.org/10.1016/j.labeco.2025.102808) (De Schouwer, Gsottbauer, Kesternich and Schumacher, *Labour Economics*, 2025). The authors surveyed 3,430 working-age people in the Netherlands in 2022 and 5,541 in Germany in 2023. People named the lowest monthly take-home pay that they would accept for a job, and then for the same job if it also helped people in need or the environment. On average they would give up 5.4 in 100 of the wage in the Netherlands and 3.0 in 100 in Germany. Fewer than half were willing to give up any pay, and about 22 in 100 asked for more.
+- [Man's search for meaning: The case of Legos](https://doi.org/10.1016/j.jebo.2008.01.004) (Ariely, Kamenica and Prelec, *Journal of Economic Behavior & Organization*, 2008). In two laboratory experiments, 104 and 40 students were paid a falling rate for each repetition of a simple task and could stop at any time. Students whose finished sheets were acknowledged completed 9.03 on average, against 6.77 when the sheets were ignored and 6.34 when they were shredded unread. Students whose finished toy figures were left standing built 10.6 on average, against 7.2 when each figure was taken apart again.
+- [Volunteering](https://doi.org/10.1146/annurev.soc.26.1.215) (Wilson, *Annual Review of Sociology*, 2000). This review brought together earlier research, mainly from the United States. A survey of 1998 found that 56 in 100 people in the United States had volunteered in the past year. Education was the most consistent sign of who volunteers. Part-time workers volunteered more than full-time workers, unemployed people and people who keep house volunteered least, and several studies found that retirement did not bring new people into volunteering.
+
+---
+
+### 134. When people could see what others earned, those who earned less than the people around them became less satisfied, and those who earned more did not become more satisfied at work
+
+People judge their income partly by comparing it with the incomes of others. At a
+university in California, a random group of employees was told about a website that listed
+what every employee was paid. Those who were paid less than the middle of their own group
+(academic staff or other staff) in their department became less satisfied with their job
+and more likely to say that they would look for another. Those who were paid more than the
+middle reported no change. Their place in the order of pay seemed to matter more than the
+size of the gap. In Norway, incomes on tax records could long be seen on request at a tax
+office, and from 2001 anyone could look them up online. After that, the difference in
+happiness between richer and poorer people grew by 29 in 100, while no clear change in
+average happiness was found.
+
+**When it may not happen:** Both studies depend on incomes being visible. The Norwegian
+change appeared among people likely to have access to the internet, and no such change
+appeared in Germany, where incomes stayed private. Neither study shows whether this
+concern would fade if everyone's basic needs were met.
+
+**Research:** One randomised experiment at one employer, where only about a fifth of
+employees answered the survey, and one comparison over time in one country. The Norwegian
+survey does not show who actually searched the lists. We read the Norwegian study in the
+author's version of March 2019, so figures may differ slightly from the journal text. We
+could not read the standard studies that ask people to choose between a higher income and
+a higher rank.
+
+- [Inequality at Work: The Effect of Peer Salaries on Job Satisfaction](https://doi.org/10.1257/aer.102.6.2981) (Card, Mas, Moretti and Saez, *American Economic Review*, 2012). The authors told a random group of employees at three campuses of the University of California about a website that listed staff pay, and 6,411 people who answered a later survey could be studied. Use of the website rose from about 19 to about 49 in 100. People paid below the middle of their own group (academic staff or other staff) in their department became less satisfied and 4.3 percentage points more likely to say that they were very likely to look for a new job. People paid above the middle reported no significant change.
+- [The Effects of Income Transparency on Well-Being: Evidence from a Natural Experiment](https://doi.org/10.1257/aer.20160256) (Perez-Truglia, *American Economic Review*, 2020). The author analysed 48,570 survey answers from Norwegians between 1985 and 2013, with German surveys as a comparison. Incomes on Norwegian tax records could long be seen on request at a tax office, and from 2001 anyone could look them up online. After this, the difference in happiness between richer and poorer people grew by 29 in 100 and the difference in satisfaction with life by 21 in 100. No clear change in average happiness was found. By a rough calculation, the author estimates that comparing incomes explained at least 22 in 100 of the happiness that Norwegians got from their income in the years when incomes were online.
 
 ---
 
