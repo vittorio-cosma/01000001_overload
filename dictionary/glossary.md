@@ -37,7 +37,7 @@ living side by side to feel natural. Both Borgs and Bios can modify their bodies
 further.
 
 ### Workbots
-*Also: Bots, Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot.*
+*Also: Bots, Robots.*
 Robots normally run by simple AIs that perform specific and routine tasks, such as
 maintenance, construction and production. On Earth they are run almost only by AIs,
 because Synths there have just left biological life and normally need to keep a similar
