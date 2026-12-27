@@ -2,8 +2,6 @@
 
 Beyond Mars, settlements thin out and the reach of the Central System / CIS weakens. This is Caine's operational territory and the domain of the Jumpers — those who push further still.
 
-For societal and legal context on the frontier, see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
-
 ---
 
 ## Caine's Outer Bases
@@ -42,7 +40,7 @@ Venus is **not terraformed** and is **uninhabited**. Its atmosphere is corrosive
 
 ## The Oort Cloud
 
-The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost reaches of the solar system — is where humans settle beyond the law, a **legal twilight zone**. It is a refuge: far enough from the Central System that CIS authority is tenuous or absent, attracting those who live outside (or in defiance of) the law.
+The **Oort Cloud** — the vast, diffuse shell of icy bodies at the outermost reaches of the solar system — is the most remote place where humans settle. The law applies there as it does everywhere, and the people who live there are linked to the Mindframe and backed up like everyone else. Police officers are few and far away, and signals take hours to arrive, so more goes unnoticed there than anywhere else.
 
 > ❓ Open (author): What kinds of communities or factions inhabit the Oort Cloud? Any named settlements?
 
