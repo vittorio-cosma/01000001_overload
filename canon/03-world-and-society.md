@@ -51,13 +51,17 @@ someone lives as a synthetic, the less they feel tied to human identity and shap
 transition is **the Welding**. Full definitions are in
 [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
-## The order: Monks → Elders → Council
+## Who watches the Mindframe
 
-A tech-contemplative order threads through society — **Monks** who teach meditation in
-every school; **Elders**, their senior members, who **alone may dive into the Mindframe**
-and immerse in its data-flow; and the **Council of Elders**, who read the **Collective
-Mind** and report to the public what they see in society's unconscious values. Revered
-with almost religious fervour, their announcements can nudge public opinion.
+No single body watches over the Mindframe. The work is split into four jobs, and different
+people do each one, much as they do today. The **Mindframe** itself measures what people
+want. Published rules, applied by algorithms, check that the measurement is honest.
+**Journalists** tell the public what it does not know about itself. **Religious leaders
+and other moral voices**, spread through society, say what they believe is right.
+
+The combined reading of everyone's values is a **public record that anyone may read**.
+Nobody can see the mind of one single person. A journalist is anyone who does the work of
+studying that record and explaining it, and nobody needs permission to do so.
 
 ## What the world is *about* (the themes)
 

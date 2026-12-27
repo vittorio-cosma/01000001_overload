@@ -17,7 +17,7 @@ Five things come with the world. Keep all five and whatever you write stays reco
 the Mindframe tuned to the collective mind, 
 the Baptism that links every child at eleven, 
 the Welding, 
-the Monks who tend all of it alongside their Council 
+the public record of what the Mindframe reads, and the journalists who report on it 
 (see [`03-world-and-society.md`](03-world-and-society.md)).
 
 - **The words, and the voice.** There's one home for canonical terms, the [`glossary`](../dictionary/glossary.md), and one place that sets the voice and style of this novel, [`style/`](../style/README.md). 

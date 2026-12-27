@@ -33,7 +33,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [Consciousness](glossary.md#consciousness)
 - [Containment Facility](glossary.md#containment-facility)
 - [Core](glossary.md#core)
-- [Council of Elders](glossary.md#council-of-elders)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)
 
@@ -65,6 +64,7 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### J
 
+- [Journalists](glossary.md#journalists)
 - [Jumpers](glossary.md#jumpers)
 
 ### L
@@ -92,7 +92,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
-- [Monks](glossary.md#monks)
 - [Pre-speech](glossary.md#pre-speech)
 - [Principle of Entropic Resistance](glossary.md#principle-of-entropic-resistance)
 - [Pupp Bots](glossary.md#pupp-bots)
@@ -114,7 +113,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [The System](glossary.md#the-system)
 - [The Temple — a place of disconnection and introspection](glossary.md#the-temple--a-place-of-disconnection-and-introspection)
 - [The Welding](glossary.md#the-welding)
-- [Elders](glossary.md#elders)
 
 ### U
 

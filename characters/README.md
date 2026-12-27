@@ -12,7 +12,7 @@ you the person, not the plot.
 |---|-----------|-------------|
 | 01 | [Michael Ward](01-michael-ward.md) | A meticulous virtual-worlds engineer whose ordered, solitary life hides gaps he can't explain |
 | 02 | [Caine](02-caine.md) | The solar system's most dangerous hacker, working from a custom machine body |
-| 03 | [Mina Sarkar](03-mina-sarkar.md) | A centuries-old former Elder, now a quietly disillusioned counsellor on Mars |
+| 03 | [Mina Sarkar](03-mina-sarkar.md) | A centuries-old former journalist, now a quietly disillusioned counsellor on Mars |
 | 04 | [Captain Jack Moses](04-jack-moses.md) | A blunt, brilliant police captain running a case that outpaces him |
 | 05 | [Director George Kudras](05-george-kudras.md) | The imposing head of the Defence Cabinet — a human face on the System itself |
 | 06 | [Lieutenant Hanna Herrera](06-hanna-herrera.md) | A 147-year-old synthetic officer who trusts instinct over procedure |

@@ -153,8 +153,9 @@ The physical infrastructure that powers and shapes the Internet, and the advance
 that runs on it. Through everyone's nanodust link it continuously taps humanity's live
 collective stream of thought and extrapolates the values driving the majority's
 morality and ethics. It runs across **all** networked machines in the solar system yet
-remains a **single, distinguishable software entity** — one that can be identified and,
-by permitted **Elders** alone, *dived into*. It is also the **guardian of every mind's
+remains a **single, distinguishable software entity** — one that can be identified. Its
+combined reading of everyone's values is a **public record that anyone may read**; the
+mind of one single person is never visible. It is also the **guardian of every mind's
 integrity**: it fixes who you are by the one continuous link it holds to you (never by
 comparing snapshots), backs you up without pause, restores a damaged mind to health in a
 fresh body when the flesh fails, and preserves any distinct mind it cannot let go.
@@ -315,38 +316,22 @@ analyses the consciousness of all humanity flowing through the Mindframe every
 instant, assessing public values and the moral compass on every issue, and uses this
 to guide decisions — more a social construct than a political one (no parties, no
 debate). Its decisions are final and reflect the majority; minorities have a hard
-time. A small group, the **Elders**, watch over the decision process.
+time. **Journalists** study the public record of what it reads and report on it.
 
 ### CIS
 *Also: Central Intelligence System.*
 A branch of the Central System devoted to crime prevention and defence.
 
-### Monks
-The monastic contemplative order — *tech-Buddhist monks* who teach meditation in every
-school and wear the mood-colour head tattoo (pale blue = a coherent mind). Their senior
-members are **Elders**; the most senior sit on the **Council of Elders**.
-*(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
-
-### Elders
-Senior monks — the elevated rank within the order (see **Monks**), often deeply spiritual.
-They alone are permitted to **dive into the Mindframe** — to immerse in its data-flow.
+### Journalists
+People who study the public record of what the Mindframe reads, interview people, and
+tell the public what it does not know about itself. Nobody needs permission to do this
+work.
 *(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
 
 ### Collective Mind
 *Also: Inner System, Governing Innernet.*
 The shared unconscious flow of all minds through the Mindframe, from which the System
 derives its regulating principles. **❓ needs a settled short definition here.**
-
-### Council of Elders
-The select body of senior Elders who observe the thought-flow of the Collective Mind
-and report to the public what they see in society's unconscious values and wills.
-Revered with almost religious fervour; their announcements can nudge public opinion.
-
-### Philosophers *(retired 2026-08-21)*
-Former loose synonym (with *Masters, Observers, Guardians*) for the governing caste.
-**Retired** in favour of the plain-word scheme — **Monks** (the order) → **Elders**
-(senior monks who may dive the Mindframe) → **Council of Elders** (the governing body).
-Kept here only to record the retirement.
 
 ### Universal Translation System
 Offers instant understanding of any word in any language, to such a high standard that
@@ -407,8 +392,7 @@ An environment for gestating an embryo outside the body. **❓ needs definition*
 *Also: Deep Thought.*
 The direct connection of two consciousnesses, bypassing higher cortical functions such
 as language. At this level the spoken language doesn't matter — communication is
-directly through thought, or rather through emotion. Only a rare few — the Elders among them
-— can convey precise concepts this way without drowning them in an incoherent flood of
+directly through thought, or rather through emotion. Only a rare few can convey precise concepts this way without drowning them in an incoherent flood of
 thoughts and sensations.
 
 ---
@@ -458,5 +442,5 @@ Multitude**).
 Where individuals go to disconnect from the net, apps and add-ons, left alone with just
 their mind and senses, for introspection and meditation. Likely designed to limit
 external stimuli (like a Faraday cage). For the constantly connected, the disconnection
-can be jarring and unsettling — the sudden silence overwhelming — so the Elders recommend an
-app called **Realitycheck** to stay grounded. (Doctor Wen is the doctor at the Temple.)
+can be jarring and unsettling — the sudden silence overwhelming — so an app called
+**Realitycheck** is recommended to stay grounded. (Doctor Wen is the doctor at the Temple.)

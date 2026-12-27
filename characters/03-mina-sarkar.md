@@ -1,12 +1,13 @@
 # Mina Sarkar
 
-**A centuries-old former Elder of the Council**, now a private counsellor on Mars — brilliant,
+**A centuries-old former journalist**, now a private counsellor on Mars — brilliant,
 spiritually centred, and quietly disillusioned with the System she once helped watch over.
 
 - **Age:** 323.
 - **Lives:** A studio and lab in the city of **Arsia**, on Mars.
-- **Was:** A member of the **Council of Elders** — the order permitted to dive the Mindframe
-  and read the collective mind — until she was expelled, some decades ago.
+- **Was:** A **journalist** who studied the public record of the Mindframe and interviewed
+  people, to tell the public what it did not know about itself — until her outlet dismissed
+  her, some decades ago.
 
 ## Who she is
 
