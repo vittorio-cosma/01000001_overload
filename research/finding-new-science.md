@@ -639,6 +639,8 @@ danger.
 - How many members of a group that refuses blood accept it in an emergency?
 - How many people who start a vegetarian or vegan diet give it up, and how soon?
 - Has public concern for animals risen over time? We read no study that measures it.
+- How many schools teach meditation or mindfulness, and is the number growing?
+- Has the teaching of meditation in state schools been challenged as religious?
 - How do people who eat meat react when they are asked to eat less of it?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
@@ -734,4 +736,6 @@ danger.
 - meat consumption trends by country; vegetarian prevalence survey; carnivore diet survey;
   animal sentience legislation; hunting participation decline; protected area
   effectiveness; conservation action counterfactual; poaching rates
+- school-based mindfulness randomised trial; universal mindfulness programme adolescents;
+  meditation use among children survey; mindfulness home practice pupils
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

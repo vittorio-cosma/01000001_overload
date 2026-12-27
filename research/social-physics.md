@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 180 general principles about human behaviour, each built on published
+It contains 183 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 180 principles
+## The 183 principles
 
 **Power**
 
@@ -291,6 +291,12 @@ Each principle has the same three parts:
 178. [A smaller share of people hunt in the United States than in the 1970s, and fewer hold hunting licences in Portugal and parts of Spain than in 2005, but this is not true of every country](#178-a-smaller-share-of-people-hunt-in-the-united-states-than-in-the-1970s-and-fewer-hold-hunting-licences-in-portugal-and-parts-of-spain-than-in-2005-but-this-is-not-true-of-every-country)
 179. [Protected areas grew in the 2010s and conservation work usually did better than doing nothing, and wild nature kept declining](#179-protected-areas-grew-in-the-2010s-and-conservation-work-usually-did-better-than-doing-nothing-and-wild-nature-kept-declining)
 180. [The illegal killing of African elephants fell after 2011 and did not stop, and it was higher where people were poorer and officials more corrupt](#180-the-illegal-killing-of-african-elephants-fell-after-2011-and-did-not-stop-and-it-was-higher-where-people-were-poorer-and-officials-more-corrupt)
+
+**Children, mindfulness lessons and meditation**
+
+181. [Mindfulness lessons given to whole classes did not improve pupils' mental health in a large British trial, and pooled trials show only small effects on attention and behaviour](#181-mindfulness-lessons-given-to-whole-classes-did-not-improve-pupils-mental-health-in-a-large-british-trial-and-pooled-trials-show-only-small-effects-on-attention-and-behaviour)
+182. [In a large British trial, most pupils who were taught mindfulness at school hardly practised it](#182-in-a-large-british-trial-most-pupils-who-were-taught-mindfulness-at-school-hardly-practised-it)
+183. [In the United States, a small share of children meditated, and the share rose between 2012 and 2017](#183-in-the-united-states-a-small-share-of-children-meditated-and-the-share-rose-between-2012-and-2017)
 
 ---
 
@@ -4941,6 +4947,117 @@ The study describes one animal on one continent.
 **Research:** One study of field records with a statistical model.
 
 - [African elephant poaching rates correlate with local poverty, national corruption and global ivory price](https://doi.org/10.1038/s41467-019-09993-2) (Hauenstein, Kshatriya, Blanc, Dormann and Beale, *Nature Communications*, 2019). The authors modelled carcass records from 53 sites in 29 African countries from 2002 to 2017. When tested on years that had been kept back from it, their model accounted for about half of the differences in the figures.
+
+---
+
+## Children, mindfulness lessons and meditation
+
+### 181. Mindfulness lessons given to whole classes did not improve pupils' mental health in a large British trial, and pooled trials show only small effects on attention and behaviour
+
+Teaching mindfulness to every pupil in a class has not been shown to improve mental
+health. In a trial of 84 secondary schools and 8,376 pupils in the United Kingdom,
+schoolteachers taught ten mindfulness lessons to pupils aged about 11 to 14. After one
+year these pupils were no better than pupils who had the school's usual lessons on social
+and emotional skills, on depression, on emotional and behavioural difficulties and on
+wellbeing. The trial also checked 28 further measures, straight after the course or a year
+later. Five differed, and all five were slightly worse for the pupils taught mindfulness.
+About two years later there was still no difference in depression or in difficulties. The
+earlier small harms had faded, although in one of the two sets of schools the pupils
+taught mindfulness reported slightly more separation anxiety. A review pooled 66
+randomised trials with children and adolescents, 38 of them of programmes given to all
+children. Those programmes had no significant effect on anxiety or stress, on depression
+or on wellbeing. They had small effects on attention, on the mental skills used to plan
+and to control oneself, and on behaviour. In the trials that compared mindfulness with
+another activity, only small effects on anxiety or stress and on mindfulness skills were
+significant. In the trials that measured the children again later, no effect on any
+outcome was significant.
+
+**When it may not happen:** The British trial tested one course of ten lessons, taught by
+schoolteachers, to pupils in a narrow range of ages, and it compared the course with other
+teaching and not with nothing. The pupils reported on themselves and knew which lessons
+they had, and only schools that already taught social and emotional skills adequately took
+part. The authors' cost analysis still judged the course likely to be good value, although
+the main measures showed no difference. The follow-up studied two sets of schools
+separately. In the larger set, only about 40 to 44 in 100 pupils answered. In that set,
+the pupils taught mindfulness scored slightly higher on wellbeing, but this difference was
+no longer significant when the authors counted only pupils with complete answers. The
+pooled review rated most of its evidence as low or very low in quality, judged none of the
+66 trials to be at low risk of bias, and found that trials with more risk of bias reported
+larger effects. An earlier review by partly the same authors, of 33 trials, was more
+positive. Not all pooled trials took place in schools. All four sources come from
+overlapping teams at two British universities. One author directs the Oxford Mindfulness
+Centre and another used to direct it, and both declare royalties. We read no study of
+meditation taught for many years of schooling.
+
+**Research:** The first and second sources are one randomised trial of schools and its
+follow-up. The third and fourth are pooled analyses of randomised trials. The evidence
+that these lessons did not improve mental health is fairly strong for British pupils aged
+11 to 14. The pooled evidence is mostly of low quality.
+
+- [Effectiveness and cost-effectiveness of universal school-based mindfulness training compared with normal school provision in reducing risk of mental health problems and promoting well-being in adolescence: the MYRIAD cluster randomised controlled trial](https://doi.org/10.1136/ebmental-2021-300396) (Kuyken and others, *Evidence-Based Mental Health*, 2022). The authors assigned 85 British secondary schools at random to ten mindfulness lessons or to usual teaching and analysed 84 schools with 8,376 pupils. After one year the two groups did not differ in depression, in emotional and behavioural difficulties or in wellbeing. Five of 28 further measures, taken straight after the course or a year later, were slightly worse in the mindfulness group.
+- [Longer term impact of universal school-based mindfulness training compared with normal school provision on adolescent mental health and well-being, teacher mental health and school climate: results from the 2-year follow-up in the MYRIAD cluster randomised controlled trial](https://doi.org/10.1136/bmjment-2026-303016) (Jones and others, *BMJ Mental Health*, 2026). The authors followed the pupils for about two years, and in the larger set of schools fewer than half answered. They found no difference in the risk of depression or in difficulties, a small and uncertain gain in wellbeing in one set of schools and slightly more separation anxiety in the other. They conclude that this training, as it was delivered, "is not indicated" for pupils aged 11 to 14, which means that they do not recommend it.
+- [Do mindfulness-based programmes improve the cognitive skills, behaviour and mental health of children and adolescents? An updated meta-analysis of randomised controlled trials](https://doi.org/10.1136/ebmental-2022-300464) (Dunning and others, *Evidence-Based Mental Health*, 2022). The authors pooled 66 randomised trials with about 20,000 participants under 19. The 38 programmes given to all children showed no significant effect on anxiety or stress, on depression or on wellbeing, and small effects on attention, on the mental skills used to plan and to control oneself, and on behaviour. At later follow-up no effect was significant.
+- [Research Review: The effects of mindfulness-based interventions on cognition and mental health in children and adolescents – a meta-analysis of randomized controlled trials](https://doi.org/10.1111/jcpp.12980) (Dunning, Griffiths, Kuyken, Crane, Foulkes, Parker and Dalgleish, *Journal of Child Psychology and Psychiatry*, 2019). The authors pooled 33 randomised trials with 3,666 participants aged 18 or under. They found small improvements in depression, in anxiety and stress, in problem behaviour, in mindfulness and in the mental skills used to plan and to control oneself. More than 40 in 100 of the programmes had been tested by the researchers who developed them.
+
+---
+
+### 182. In a large British trial, most pupils who were taught mindfulness at school hardly practised it
+
+Being taught a practice at school does not mean that a pupil takes it up. In the British
+trial of principle 181, the pupils who had the lessons were asked how often they had
+practised being mindful. Of the 3,613 who answered, about 35 in 100 said never, about 23
+in 100 said once and about 18 in 100 said two or three times. Another 18 in 100 practised
+roughly every week, about 4 in 100 several times a week and fewer than 3 in 100 almost
+every day. The pupils rated the course at 4.7 out of 10 on average. Pupils practised more
+when they had attended more lessons and when the teaching was rated better. Girls took to
+the course more than boys did, and pupils at higher risk of mental health problems took to
+it less. Of the 1,329 pupils who wrote fuller answers, about 40 in 100 mentioned noticing
+their bodies and about 20 in 100 mentioned managing their feelings. About 10 in 100
+mentioned feeling more tired, and about 10 in 100 mentioned distress or anxiety.
+
+**When it may not happen:** The pupils reported their own practice. The lessons were given
+to whole classes and not to volunteers, the course was short, and the pupils were aged
+about 11 to 13, so the study cannot say what younger children, older teenagers or
+volunteers would do. Age made no difference within that narrow range. The authors say that
+the analysis can only suggest ideas for later studies, and several of them are linked to
+the Oxford Mindfulness Centre. We read no study of how many pupils still practise years
+after such lessons.
+
+**Research:** The source analyses the 4,232 pupils of 43 schools who were assigned to the
+mindfulness lessons in one randomised trial. This is one study of pupils' own reports, and
+it has no comparison group.
+
+- [Do Adolescents Like School-Based Mindfulness Training? Predictors of Mindfulness Practice and Responsiveness in the MYRIAD Trial](https://doi.org/10.1016/j.jaac.2023.02.016) (Montero-Marin and others, *Journal of the American Academy of Child and Adolescent Psychiatry*, 2023). Among 3,613 pupils with practice data, 35.2 in 100 said that they never practised and 23.2 in 100 that they practised once. The average rating of the course was 4.72 out of 10. A pupil's age made no difference to how much the pupil practised, but pupils who attended more lessons or had better teaching practised more.
+
+---
+
+### 183. In the United States, a small share of children meditated, and the share rose between 2012 and 2017
+
+In the survey years, meditation among children was a minority practice that grew. An
+official household survey of the United States found that 5.4 in 100 children aged 4 to 17
+had used meditation in 2017, which is about 3.1 million children, up from 0.6 in 100 in
+2012. The report counted mantra meditation, mindfulness meditation and spiritual
+meditation, which includes a form of prayer, and it did not count meditation done as part
+of yoga, tai chi or qigong. The share was 6.5 in 100 at ages 12 to 17 and 4.7 in 100 at
+ages 4 to 11. A journal article that used the same survey and also counted meditation done
+as part of yoga, tai chi or qigong gives 7.4 in 100 for 2017. In that article, 4.0 in 100
+of children used spiritual meditation, 1.6 in 100 used mindfulness meditation and 1.0 in
+100 used mantra meditation.
+
+**When it may not happen:** An adult of the household answered for the child and may not
+have known what the child did. The survey does not say where a child learned to meditate,
+so it says nothing about schools. The question was put differently in 2012 and in 2017, so
+in our own judgement the two figures may not be fully comparable. The figures end in 2017
+and cover one country. The first source is an official statistical report and not a
+peer-reviewed article. We read no study that counts how many schools teach meditation or
+mindfulness, in any country.
+
+**Research:** Both sources use the National Health Interview Survey of the United States.
+The first is the official report and the second is a journal article. The figures rest on
+one survey in which adults answered for children.
+
+- [Use of Yoga, Meditation, and Chiropractors Among U.S. Children Aged 4–17 Years](https://www.cdc.gov/nchs/products/databriefs/db324.htm) (Black, Barnes, Clarke, Stussman and Nahin, *NCHS Data Brief*, 2018). This is an official statistical report of the United States government. The share of children aged 4 to 17 who had used meditation rose from 0.6 in 100 in 2012 to 5.4 in 100 in 2017. In 2012 the survey first asked whether the child had ever used meditation, and in 2017 it did not ask that first question.
+- [Prevalence, patterns, and predictors of meditation use among U.S. children: Results from the National Health Interview Survey](https://doi.org/10.1016/j.ctim.2019.02.004) (Wang, Li and Gaylord, *Complementary Therapies in Medicine*, 2019). The authors analysed answers about 6,925 children aged 4 to 17 in the survey of 2017. Counting meditation done within yoga, tai chi or qigong, 7.4 in 100 of children had meditated, which is about 4.3 million children. Spiritual meditation was the most common kind.
 
 ---
 
