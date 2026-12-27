@@ -76,7 +76,6 @@ Terms marked **❓** in the glossary still need a definition.
 ### M
 
 - [Malicious Bots](glossary.md#malicious-bots)
-- [Meditation](glossary.md#meditation)
 - [Mindcoding](glossary.md#mindcoding)
 - [Mindframe](glossary.md#mindframe)
 - [Mods](glossary.md#mods)
@@ -99,7 +98,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### Q
 
-- [Qi](glossary.md#qi)
 
 ### S
 

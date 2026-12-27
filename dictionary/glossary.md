@@ -383,13 +383,6 @@ often down to a few blocks.
 
 ## 6 · Spirit, states & special hardware
 
-### Qi
-Life energy. **❓ needs definition.**
-
-### Meditation
-Central practice taught from childhood; several philosophical currents (incl. Taoism,
-Buddhism). **❓ needs a settled short definition here.**
-
 ### Consciousness
 **❓ needs definition.**
 
