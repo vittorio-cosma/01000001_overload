@@ -2000,10 +2000,7 @@ the printed article.
 ## Wealth and political influence
 
 These three principles concern whether the richest people can steer a system that is meant
-to follow the majority. The evidence is narrower than the public debate suggests. We could
-not read in full the best-known study, by Gilens and Page. According to a later article by
-Bashir, it concluded that average citizens in the United States have little or no
-independent influence. This page reports only what later articles say about it. We found
+to follow the majority. The evidence is narrower than the public debate suggests. We found
 no study that we could read in full on rules that force donors to be named, or on whether
 public money for campaigns changes the laws that are passed.
 
@@ -2383,21 +2380,33 @@ afterwards, and people who watched the news of the commercial channel knew sligh
 A German survey found the same pattern at one moment in time. In a survey of 36 countries,
 a public broadcaster was among the three largest news organisations in 27.
 
-**When it may not happen:** The effects were small. People choose which news to watch, so
-neither study can firmly show that the programme caused the knowledge. In Sweden the
-second public news programme showed a clear link in only one of three rounds, and the
-author concludes that the content and format of a programme matter as well as who owns the
-channel. The German study is a single survey whose sample was more educated than the
-population. In the survey of 36 countries, very few users relied on a public broadcaster
-alone, and its authors conclude that these broadcasters do not mainly reach the people who
-get the least news. The Dutch survey in principle 75 found the opposite: there, the public
-broadcaster was the most important source for the people who followed the least news.
+A comparison of four countries in 2007 points the same way. More people answered questions
+about serious news correctly in Denmark and Finland, where television is mainly a public
+service, than in the United States, where it is mainly a business. The gap in this
+knowledge between people with much and little education was also far wider in the United
+States.
 
-**Research:** One study that followed the same people, and one single survey. Principle 96
-gives the survey of 36 countries.
+**When it may not happen:** The effects in Sweden and Germany were small. People choose
+which news to watch, so neither of these two studies can firmly show that the programme
+caused the knowledge. In Sweden the second public news programme showed a clear link in
+only one of three rounds, and the author concludes that the content and format of a
+programme matter as well as who owns the channel. The German study is a single survey
+whose sample was more educated than the population. The comparison of four countries
+looked at one moment, and countries differ in many ways besides their television. Its
+authors conclude that wider processes in society matter more for what people know than the
+way the media are organised, and that economic inequality is probably the main cause of
+the wide gap in the United States. In the survey of 36 countries, very few users relied on
+a public broadcaster alone, and its authors conclude that these broadcasters do not mainly
+reach the people who get the least news. The Dutch survey in principle 75 found the
+opposite: there, the public broadcaster was the most important source for the people who
+followed the least news.
+
+**Research:** One study that followed the same people, one single survey and one
+comparison of four countries. Principle 96 gives the survey of 36 countries.
 
 - [Does Public Service TV and the Intensity of the Political Information Environment Matter?](https://doi.org/10.1080/1461670x.2015.1133253) (Strömbäck, *Journalism Studies*, 2017). The author followed Swedish adults through four online surveys over about five months around two elections. Each later survey asked six questions about events since the previous one. After age, sex, education, political interest and earlier knowledge were taken into account, watching the public programme *Rapport* went with higher knowledge in all three later surveys. Watching the commercial channel's news went with slightly lower knowledge, clearly so in two of the three. Only a third of the people invited answered all four surveys.
 - [Informed participation? An investigation of the relationship between exposure to different news channels and participation mediated through actual and perceived knowledge](https://doi.org/10.3389/fpsyg.2023.1251379) (Schäfer and Schemer, *Frontiers in Psychology*, 2024). In an online survey of 1,670 people in Germany in December 2019, people who followed the public broadcasters' news more often did better on a test of seven questions about politics, and people who followed commercial television news more often did slightly worse. Using social media for news was not linked to what people knew, but it was linked to feeling well informed.
+- [Media System, Public Knowledge and Democracy: A Comparative Study](https://doi.org/10.1177/0267323108098943) (Curran, Iyengar, Brink Lund and Salovaara-Moring, *European Journal of Communication*, 2009). The authors studied the news in Denmark, Finland, the United Kingdom and the United States in early 2007, and then asked 1,000 people in each country 28 questions in an online survey. On serious international news, the average share of correct answers was 67 per cent in Denmark, 62 in Finland, 59 in the United Kingdom and 40 in the United States. On serious news from home it was 78, 78, 67 and 57. In the United States, people with a high level of education scored about 40 percentage points above people with a low level on serious news. The gap was about 14 points in the United Kingdom and 13 in Finland, and there was none in Denmark. Interest in politics went with knowledge much more strongly than use of the news did. The American sample contained registered voters only.
 
 ### 96. A worst-case measure of an owner's possible sway over an election can be large where the usual measure of market concentration looks low
 
@@ -2441,6 +2450,11 @@ that required a merged publisher to keep its newspapers distinct for five years.
 authors write that the rule worked to some extent, but also that they could not establish
 a real link between their figures and the end of the rule.
 
+A fourth study asked which European countries make news outlets say who owns them. In
+2017, 24 of 31 countries required outlets to tell a public body, and 14 required them to
+tell the public directly. Most of those 14 had penalties in law, but only five countries
+applied them in practice.
+
 **When it may not happen:** The American results on a single owner and on subsidies are
 simulations from a model of 1924, before radio and television, and were not observed. The
 French author stresses that her result does not mean that one newspaper alone is better,
@@ -2448,15 +2462,18 @@ because a single paper can more easily fall under the influence of the powerful.
 United States the first newspaper in a county raised turnout, as principle 91 reports. The
 Belgian study's data begin in the year the rule ended, so it has no earlier period to
 compare with. It covers only two newspapers of one company, during years that include the
-COVID-19 pandemic. We could not read any study of a law that makes news outlets disclose
-their owners.
+COVID-19 pandemic. The study of 31 countries describes laws and practice as national
+experts reported them. It does not measure whether telling the public who owns an outlet
+changes the news, or how much people trust it.
 
-**Research:** One model of American newspapers, one study of France and one study of two
-Belgian newspapers.
+**Research:** One model of American newspapers, one study of France, one study of two
+Belgian newspapers and one comparison of the rules in 31 countries. We read the last in
+the version accepted for publication.
 
 - [Competition and Ideological Diversity: Historical Evidence from US Newspapers](https://doi.org/10.1257/aer.104.10.3073) (Gentzkow, Shapiro and Sinkinson, *American Economic Review*, 2014). The authors used data on 1,338 American daily newspapers in 1924. In their model, removing the effects of competition would halve the political variety of newspapers. In a simulation, one owner for all the papers in each market reduced the number of markets with papers of different politics from 143 to 62. A subsidy for each copy sold raised it from 143 to 704. The authors conclude that the market supplied fewer newspapers and less variety than would be best for society.
 - [Media competition, information provision and political participation: Evidence from French local newspapers and elections, 1944-2014](https://doi.org/10.1016/j.jpubeco.2019.104077) (Cagé, *Journal of Public Economics*, 2020). The author studied 287 local daily newspapers. Each extra newspaper lowered turnout in elections for mayor by about 0.3 percentage points. When a newspaper entered, those already there lost about 20 per cent of their circulation, and also lost revenue and journalists. From 2005 to 2012, one extra newspaper on the market went with 178 fewer articles in each paper, a fall of 42 per cent, and a smaller share of news about politics and public affairs.
 - [Newspaper Ownership, Democracy and News Diversity: A Quantitative Content Homogeneity Study](https://doi.org/10.1080/17512786.2022.2159500) (Hendrickx and Van Remoortere, *Journalism Practice*, 2024). The Belgian competition authority required a publisher formed by a merger in 2013 to protect the variety and editorial independence of its newspapers until October 2018. The authors compared 658,493 news articles in two of its papers from 2018 to mid-2021. The share that was identical or nearly identical in both papers was 4.22 per cent in 2018 and 3.94 per cent in the first half of 2021. The authors write that the rule worked to some extent, but also that they could not establish a real link between these figures and the end of the rule.
+- [Media ownership transparency in Europe: Closing the gap between European aspiration and domestic reality](https://doi.org/10.1177/0267323121999523) (Craufurd Smith, Klimkiewicz and Ostling, *European Journal of Communication*, 2021). The authors used reports by national experts for 2017 on the 28 countries then in the European Union, Serbia, North Macedonia and Turkey. Seven countries had no law on this made specially for the media: the Czech Republic, Denmark, Estonia, Finland, Ireland, the Netherlands and Sweden. In four of these seven, information about owners could still be found, though not always easily. Twelve of the 14 countries that required outlets to inform the public directly had penalties in law. Only five countries applied them, namely Austria, Cyprus, North Macedonia, Lithuania and Portugal, and the action was usually no more than a warning.
 
 ## Who steers the public debate
 
@@ -2470,16 +2487,26 @@ and for a gay man and a straight man in 88 of 100 pairs. It guessed personality 
 well. For most personality traits, the computer's guess agreed only weakly or moderately
 with the person's own answers to a personality questionnaire.
 
-**When it may not happen:** The volunteers all used one Facebook personality application
-in the United States, and they were not a random sample. The figures say how well the
-computer told two people apart, and they do not say how often it would be right about one
-person in a real population where some groups are rare. The study did not test whether
-anyone can be persuaded by using these guesses. One author received income from the
-application that supplied the data.
+A later study by two of the same authors compared the computer with people. Volunteers
+filled in a long personality questionnaire, and a Facebook friend described them on a
+short one. The computer's guesses, made from the pages that the volunteer had liked,
+agreed with the volunteer's own answers slightly better than the friend's description did.
 
-**Research:** One study of American Facebook users.
+**When it may not happen:** In the first study, the volunteers all used one Facebook
+personality application in the United States, and they were not a random sample. Its
+figures say how well the computer told two people apart, and they do not say how often it
+would be right about one person in a real population where some groups are rare. The
+second study counts a guess as accurate when it agrees with what people say about
+themselves, which is not a direct measure of their character. The friends could answer
+only ten questions, and its authors note that friends may know more than that. Neither
+study tested whether anyone can be persuaded by using these guesses. One author of the
+first study received income from the application that supplied the data.
+
+**Research:** One study of American Facebook users, and one study that compares a computer
+with people's friends. We read the main text of the second and not its supplement.
 
 - [Private traits and attributes are predictable from digital records of human behavior](https://doi.org/10.1073/pnas.1218772110) (Kosinski, Stillwell and Graepel, *PNAS*, 2013). The 58,466 volunteers had liked 170 pages each on average. The computer told a gay man from a straight man in 88 per cent of pairs, a Democrat from a Republican in 85 per cent, and a Christian from a Muslim in 82 per cent. Its guess of a person's age agreed closely with the real age. For personality traits and for satisfaction with life, the agreement was weak to moderate, between about 0.17 and 0.43 on a scale where 0 means no agreement and 1 means perfect agreement. Fewer than 5 in 100 of the users labelled as gay had liked a page that was openly about being gay.
+- [Computer-based personality judgments are more accurate than those made by humans](https://doi.org/10.1073/pnas.1418680112) (Youyou, Kosinski and Stillwell, *PNAS*, 2015). The study used 86,220 volunteers who had answered 100 questions about their own personality. On a scale where 0 means no agreement and 1 means perfect agreement, the computer's guesses agreed with those answers at 0.56 for a person with an average number of likes, which was 227. The description by one friend agreed at 0.49, among 17,622 people whom a friend had described. Compared with figures from an earlier review, the computer needed about 10 likes to do better than a work colleague, 70 for a friend or a person sharing the home, 150 for a family member and 300 for a husband or wife. The computer's guesses also predicted 12 of 13 other facts, such as substance use and field of study, better than the friends' descriptions did. The exception was satisfaction with life.
 
 ### 99. The British data regulator found that Cambridge Analytica used mostly ordinary methods and may have exaggerated how much data it held
 
@@ -2823,8 +2850,15 @@ people saw much less political news. In neither group did the researchers detect
 in how far people's opinions lay apart or in how much they disliked the other political
 side.
 
-**When it may not happen:** The experiment covers one country, one election period and
-three months, and only people who agreed to take part. It changed the feed of single
+An older experiment tested the mood of posts. For one week in January 2012, Facebook left
+out some of the cheerful posts, or some of the gloomy posts, that a group of users would
+have seen from their friends. People who saw fewer cheerful posts then used slightly fewer
+positive words in their own posts and slightly more negative ones. People who saw fewer
+gloomy posts did the opposite. The changes were tiny, at about one word in a thousand or
+less.
+
+**When it may not happen:** The project of 2020 covers one country, one election period
+and three months, and only people who agreed to take part. It changed the feed of single
 users, so it does not show what would happen if everyone's feed changed at once. The
 company paid for the work and some of the authors were its employees. For the study of the
 order of posts we read a version that is older than two corrections that the journal has
@@ -2833,15 +2867,20 @@ both, so we did not read them, and for that reason we give no exact figure from 
 study. Six other researchers argued in a comment on the journal's site, which we read in
 the copy that they placed on arXiv, that the company made 63 temporary emergency changes
 to the usual ranking after the election in order to slow false claims of voter fraud, and
-that these changes altered the group with which the experiment was compared. They
-conclude that a considerable part of the difference in untrustworthy posts may come from
-those changes. They do not show that the finding about opinions changes. The original
-authors have replied, and we could not read their reply.
+that these changes altered the group with which the experiment was compared. They conclude
+that a considerable part of the difference in untrustworthy posts may come from those
+changes. They do not show that the finding about opinions changes. The original authors
+have replied, and we could not read their reply. The experiment of 2012 counted words with
+a computer program and did not measure what people felt. The journal later published a
+statement of concern, because Facebook's way of collecting the data may not have been
+fully consistent with asking people for informed consent and letting them refuse.
 
-**Research:** Two experiments from one research project with the company Meta.
+**Research:** Two experiments from one research project with the company Meta, and one
+older experiment by Facebook and Cornell University.
 
 - [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). For three months around the American election of 2020, more than 23,000 Facebook users and more than 21,000 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook, users with the newest posts first saw a larger share of posts from sources rated untrustworthy, and smaller shares of uncivil posts and of posts from like-minded sources. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023, which is older than the two corrections, and we therefore give no exact figure.
 - [Reshares on social media amplify political news but do not detectably affect beliefs or opinions](https://doi.org/10.1126/science.add8424) (Guess and others, *Science*, 2023). In the same period, posts passed on by others were removed from the Facebook feeds of a group of users chosen by lot, in a study with 23,402 survey participants. The share of political news in their feeds fell from 6.2 to 2.5 per cent, and the share of posts from untrustworthy sources fell from 2.6 to 1.8 per cent. The authors found no detectable effect on dislike of the other side or on how far opinions lay apart. Knowledge of the news fell slightly among the participants, and that fall was no longer statistically clear when the authors weighted the sample to represent all users.
+- [Experimental evidence of massive-scale emotional contagion through social networks](https://doi.org/10.1073/pnas.1320040111) (Kramer, Guillory and Hancock, *PNAS*, 2014). The experiment covered 689,003 people who used Facebook in English, chosen at random, from 11 to 18 January 2012. When positive posts were reduced, the share of positive words in people's own posts fell by 0.1 percentage points and the share of negative words rose by 0.04 points. When negative posts were reduced, the share of negative words fell by 0.07 points and the share of positive words rose by 0.06 points. People also wrote slightly fewer words after either kind of post was reduced. The authors conclude that emotions can spread through a network without direct contact between people. One author worked at Facebook. We also read the journal's statement of concern and its correction of an author's affiliation, both of 2014.
 
 ### 112. On Twitter, ranking added more to the reach of posts by legislators of the mainstream right than to that of the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side than from those of their own side
 
@@ -4237,7 +4276,6 @@ studies included women, and the review did not test whether using the tools to m
 people reduces violence.
 
 **Research:** One specialist review that pools 73 samples, read in the published version.
-We could not read a study by Kuziemko on how prisoners should be released.
 
 - [Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: systematic review and meta-analysis](https://doi.org/10.1136/bmj.e4692) (Fazel, Singh, Doll and Grann, *BMJ*, 2012). The authors pooled tests of nine tools on 73 samples from 13 countries, followed for about four years on average. Of people rated a moderate or high risk of violence, a median of 41 in 100 offended violently. For sexual offending the figure was 23 in 100, and for any offending 52 in 100. Of people rated a low risk of violence, 91 in 100 did not offend violently. The tools for violence rated as low risk only 36 in 100 of the people who did not offend.
 
@@ -4318,7 +4356,7 @@ of each group ended up with the other arrangement. It is unclear whether any ben
 order comes from the compulsion or from the closer care that goes with it.
 
 **Research:** Two specialist reviews. We read the main text of the second and not its
-appendices. We could not read one of its three trials, called OCTET, directly.
+appendices.
 
 - [The effectiveness of compulsory drug treatment: A systematic review](https://doi.org/10.1016/j.drugpo.2015.12.005) (Werb, Kamarulzaman, Meacham and others, *International Journal of Drug Policy*, 2016). The authors reviewed nine studies with 10,699 people, from China, the United States, Sweden, Thailand and other places, and gave no pooled figure. Three found no reliable difference from the comparison treatment, two had unclear results, two found more reoffending after compulsory treatment, and two found a benefit. In one Chinese study, 98 in 100 people relapsed within a year after voluntary and after forced detoxification alike. Eight of the nine studies dealt poorly with other differences between the groups.
 - [Compulsory community and involuntary outpatient treatment for people with severe mental disorders](https://doi.org/10.1002/14651858.CD004408.pub5) (Kisely, Campbell and O'Reilly, *Cochrane Database of Systematic Reviews*, 2017). The authors pooled three randomised trials with 749 people, two in the United States and one in England. Readmission to hospital within a year did not differ, at 0.98 times the rate of the comparison group, and arrest did not differ, at 0.97 times. The authors calculate that 142 orders would be needed to prevent one readmission. In one trial, 15.6 in 100 people under an order were victims of crime, against 31.1 in 100 of the others.
@@ -4370,23 +4408,31 @@ that those who had been in solitary confinement were more likely to die in the f
 after release, including by suicide and by homicide. Those held alone for more than 14
 days were at higher risk of death and of return to prison.
 
+A study in Denmark compared prisoners who were punished with time alone in a cell with
+similar prisoners who were punished in other ways, such as a fine or a warning. In the
+three years after release, those who had been held alone were more often convicted of a
+new crime and less often had a job.
+
 **When it may not happen:** None of these studies assigned prisoners at random, so they
 cannot show that solitary confinement caused the harm. Prisoners who are already unwell or
 violent may be placed alone more often. Several studies in the review found no difference
 in symptoms, and one found that prisoners in solitary confinement improved over two months
 as other prisoners did. When the review pooled two studies of death after release, the
-rise was not statistically reliable. Almost all the prisoners studied were in the United
-States.
+rise was not statistically reliable. Almost all the prisoners in the review were in the
+United States. In Denmark, time alone in a cell was short, mostly under two weeks, so that
+study says nothing about long isolation. The Danish study found no reliable difference in
+later contact with mental health care outside prison, which is only a rough sign of a
+person's mental health.
 
-**Research:** One pooled review and one study of prison records, which is also one of the
-studies in the review. We did not read the supplementary files of either. The second study
-gives two different figures for return to prison in different places, so we give no figure
-for how much more often prisoners who had been in solitary confinement returned to prison.
-We could not read a study of solitary confinement by Wildeman and Andersen or an earlier
-pooled analysis of segregation in prison.
+**Research:** One pooled review, one study of American prison records, which is also one
+of the studies in the review, and one study of Danish records. We did not read the
+supplementary files of any of them. The American study of records gives two different
+figures for return to prison in different places, so we give no figure for how much more
+often prisoners who had been in solitary confinement returned to prison.
 
 - [Shedding Light on "the Hole": A Systematic Review and Meta-Analysis on Adverse Psychological Effects and Mortality Following Solitary Confinement in Correctional Settings](https://doi.org/10.3389/fpsyt.2020.00840) (Luigi, Dellazizzo, Giguère and others, *Frontiers in Psychiatry*, 2020). The authors reviewed 13 comparison studies with 382,440 prisoners, 96 in 100 of them in the United States. In the five studies that could be pooled, with 4,517 people, prisoners who had been in solitary confinement had more mental health symptoms. The difference was 0.45 on a scale on which 0.2 is usually called small and 0.5 medium. Self-harm was between 1.56 and 6.89 times as likely in two studies. The pooled rise in deaths after release, from two studies, was not statistically reliable.
 - [Association of Restrictive Housing During Incarceration With Mortality After Release](https://doi.org/10.1001/jamanetworkopen.2019.12516) (Brinkley-Rubinstein, Sivaraman, Rosen and others, *JAMA Network Open*, 2019). The authors followed 229,274 people released from state prisons in North Carolina from 2000 to 2015. Compared with prisoners never placed in solitary confinement, those placed there died at 1.24 times the rate in the first year after release, died by suicide at 1.78 times the rate and by homicide at 1.54 times. More than 14 days in solitary confinement went with 1.34 times the risk of death and 1.72 times the risk of return to prison. Death from an overdose of opioid drugs was 2.27 times as likely in the first two weeks after release, and not clearly higher over the whole first year.
+- [Long-term consequences of being placed in disciplinary segregation](https://doi.org/10.1111/1745-9125.12241) (Wildeman and Andersen, *Criminology*, 2020). The authors used Danish national records on prison stays from 2006 to 2013. They compared 4,120 stays in which the prisoner was punished with time alone in a cell with 12,483 stays in which the prisoner was punished in another way, after matching them on many characteristics. Time alone in a cell went with a risk of a new conviction within three years of release that was 5.0 to 7.5 percentage points higher, where about half of the comparison group were convicted again. It also went with employment that was 2.0 to 4.5 points lower. The result for employment was not statistically reliable for closed prisons and local jails taken separately. The authors warn that placement was not random, and that Danish prisons differ from American ones.
 
 ---
 
