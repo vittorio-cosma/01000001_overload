@@ -82,6 +82,10 @@ else to go.
   small minority eats almost only meat. Animals are farmed and killed for food under
   strict welfare laws, and cruelty to an animal is a crime. Large protected areas exist.
   Hunting is rare and needs a licence, and poaching still happens.
+- **Synths and food.** A Synth does not need food. An android body can eat and drink at
+  a real table for company, and a workbot body cannot. Any linked person can also eat a
+  virtual meal, which tastes the same as a real one. Real food is still grown, farmed
+  and transported for Bios.
 - **Population.** About **5 billion** biological people and about **5 billion** synthetic
   people live on Earth, out of roughly 100 billion people in all. Before the Mindframe,
   Earth's population reached a peak of about 10 billion and then fell, because women had
