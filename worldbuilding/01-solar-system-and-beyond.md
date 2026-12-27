@@ -7,7 +7,7 @@
 ## Humanity's Reach
 
 For the core population and civilisation statistics — roughly 100 billion people, one solar
-system, seven inhabited bodies, and so on — see `../chapters/00-front-matter.md`.
+system, seven inhabited bodies, and so on — see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
 
 The solar system is humanity's home and its outer limit. **There is no foreseeable technology
 that can carry humanity beyond it**, so all of civilisation is bounded by the Sun's family.
