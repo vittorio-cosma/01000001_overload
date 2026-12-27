@@ -1,11 +1,10 @@
-<!-- Copy one block per paper into the relevant axes/*.md file. ALWAYS lead with the linked
-     title so the paper is one click away. Delete this comment when you paste. -->
+<!-- Copy this form once for each paper, into the matching file in papers/. The title of
+     the paper is always the link. Write every answer as a full sentence. Store a paper only
+     after you have confirmed that it exists and have read all of it. Delete this comment
+     when you paste. -->
 
-### [<exact paper title>](<DOI link, e.g. https://doi.org/10.xxxx — or a stable URL>)
+### [<exact title of the paper>](<DOI link such as https://doi.org/10.xxxx, or another permanent link>)
 
-**<lead author> et al. · <journal / venue> · <year>** — status: verified ✅ | ⚠ unverified
+<Authors>. *<Journal or conference>*, <year>. Verified ✅
 
-- **Grounds:** <public world mechanic / canon page / dictionary term this informs>
-- **Finding (one line):** <the single result that matters to us>
-- **Why it matters here:** <how it anchors — or challenges — the fiction>
-- **Divergence from canon (if any):** <where we deliberately depart from the science, and why>
+- **What the paper found:** <the one result that matters to us>

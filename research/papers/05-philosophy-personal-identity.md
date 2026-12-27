@@ -1,0 +1,57 @@
+# Philosophy of personal identity
+
+This file holds the papers on the philosophy of personal identity.
+It is subject 5 of the eight in the
+[research folder](../README.md). The questions used to find these papers are in section 5
+of the [starting searches](../finding-new-science.md#5-philosophy-of-personal-identity).
+
+## What these papers cover
+
+The papers below are about what identity means when a mind could be copied or divided, and
+about digital imitations of a person. They show which views philosophers defend today. We
+hold no paper which argues that continuity carries identity and content does not, and no
+paper which argues that a copy of a person is itself a person: the two papers on digital
+duplicates protect the person who was copied, the users and other people, and never the
+duplicate.
+
+## Questions these papers should answer
+
+- [x] Which theory of identity is closest to the view that continuity carries identity,
+  and where does that view come under strain? The candidates were Parfit's psychological
+  continuity and Nozick's closest-continuer theory. Answered in part: the closest family
+  is the continuity theories, which Lee examines without defending them. The strain is
+  that the strict version seems to rule out one person becoming two. See the paper below.
+- [x] What does the philosophy of fission, in which one self becomes many, say about
+  whether the original survives? Answered: one view, which its author calls neglected, on
+  which the original survives a division but no longer as a person. See the paper below.
+- [ ] What is the moral status of a perfect copy? Not answered yet. The two papers below
+  on digital duplicates are about digital imitations of a person, and neither argues that
+  an imitation is itself a person.
+
+## Papers
+
+**Verified ✅** means that we confirmed the paper exists with this title, these authors
+and this year, that the link opens it, and that we read the paper in full and checked
+every statement in the note against its text.
+
+Philosophy is argued and not measured. These papers record views for and against the idea that continuity carries identity. They do not report an agreed
+result.
+
+### [Continuity theories reimagined](https://doi.org/10.1007/s11229-026-05631-9)
+
+Lee. *Synthese*, 2026. Verified ✅
+
+- **What the paper found:** Lee argues that theories of personal continuity can be understood, first of all, as rival answers to the question of what a person is. On the main version that Lee examines, to be a person is to be mentally continuous with oneself and with nobody else. Lee shows that this strict version seems to rule out one person becoming two, and describes looser versions that might allow it. Lee calls the paper exploratory and does not claim that any of these theories is true.
+
+### [Fission, Fusion, and Survival Through Parts](https://doi.org/10.1111/phpr.70136)
+
+Lloyd. *Philosophy and Phenomenological Research*, 2026. Verified ✅
+
+- **What the paper found:** Lloyd considers a thought experiment in which the two halves of one brain are transplanted into two different bodies. Lloyd argues that the original individual survives this division, but no longer as a person. The original becomes a scattered object whose separate parts are the two new persons, and it is identical to neither of them. Lloyd presents this as a neglected view that deserves more attention, and not as a settled answer.
+
+### [The ethics of personalised digital duplicates: a minimally viable permissibility principle](https://doi.org/10.1007/s43681-024-00513-7)
+
+Danaher & Nyholm. *AI and Ethics*, 2024. Verified ✅
+
+- **What the paper found:** Danaher and Nyholm discuss digital duplicates, which they define as partial digital recreations of real people that can act with some independence. They argue that making and using such a duplicate is acceptable when the person copied has given informed consent, the duplicate has some value, everyone knows that it is a duplicate, the risks are suitably reduced, and nothing requires the real person to be there instead. They add that the person copied may withdraw consent at any time, and they mention a "kill" switch as a possible safeguard.
+- **See also:** [Ethics of 'digital duplicates' or AI simulations of real people: towards an international consensus](https://doi.org/10.1136/jmepb-2025-000054). Hurshman et al. *JME Practical Bioethics*, 2026. Verified ✅ A group of 23 scholars argue that a digital imitation of a real person should be treated as a tool for one defined purpose, and not as a general stand-in for that person. The harms that they weigh are harms to the person imitated, to users and to other people. They describe their view as a provisional agreement among some of the scholars in this field.
