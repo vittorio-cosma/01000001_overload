@@ -634,6 +634,9 @@ danger.
 - Does openness of government change trust among the general public, and not only among
   students?
 - Do laws that protect a journalist's sources change what gets reported?
+- What does the law say when an adult refuses a treatment that would save their life? We
+  read no study that sets this out.
+- How many members of a group that refuses blood accept it in an emergency?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -722,4 +725,7 @@ danger.
 - freedom of information law corruption; transparency trust in government experiment;
   night-time lights reported growth; Benford's law official statistics; manipulation of
   official statistics; journalist killings democracies
+- Jehovah's Witnesses maternal mortality; bloodless medicine outcomes; advance directive
+  blood refusal; guardians declining transfusion; measles orthodox Protestant; Amish
+  retention fertility
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

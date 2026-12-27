@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 166 general principles about human behaviour, each built on published
+It contains 172 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 166 principles
+## The 172 principles
 
 **Power**
 
@@ -271,6 +271,15 @@ Each principle has the same three parts:
 164. [Less free countries reported more economic growth for the same growth in night-time light, and Chinese provinces reported growth further ahead of electricity use in years when their leaders changed](#164-less-free-countries-reported-more-economic-growth-for-the-same-growth-in-night-time-light-and-chinese-provinces-reported-growth-further-ahead-of-electricity-use-in-years-when-their-leaders-changed)
 165. [Trade and payment figures from groups of countries under financial pressure showed an unusual pattern of first digits, and in three known scandals governments more often bent the rules of counting than invented numbers](#165-trade-and-payment-figures-from-groups-of-countries-under-financial-pressure-showed-an-unusual-pattern-of-first-digits-and-in-three-known-scandals-governments-more-often-bent-the-rules-of-counting-than-invented-numbers)
 166. [Among democracies, a journalist was more often killed in countries where local governments were elected and where judges were more corrupt](#166-among-democracies-a-journalist-was-more-often-killed-in-countries-where-local-governments-were-elected-and-where-judges-were-more-corrupt)
+
+**People who refuse a treatment on grounds of belief**
+
+167. [In the Netherlands, women of one religious group that refuses blood transfusion died of bleeding in childbirth far more often than other women](#167-in-the-netherlands-women-of-one-religious-group-that-refuses-blood-transfusion-died-of-bleeding-in-childbirth-far-more-often-than-other-women)
+168. [In two hospital studies, patients who refused donor blood and were treated did not die more often than matched patients](#168-in-two-hospital-studies-patients-who-refused-donor-blood-and-were-treated-did-not-die-more-often-than-matched-patients)
+169. [Forms at one centre showed a complete refusal of the main parts of blood, and other studies record a few patients who accepted blood after all](#169-forms-at-one-centre-showed-a-complete-refusal-of-the-main-parts-of-blood-and-other-studies-record-a-few-patients-who-accepted-blood-after-all)
+170. [At one American children's hospital, when guardians declined a transfusion for a child with cancer, some later consented and the hospital took legal steps for others, and every child for whom it took legal steps was transfused](#170-at-one-american-childrens-hospital-when-guardians-declined-a-transfusion-for-a-child-with-cancer-some-later-consented-and-the-hospital-took-legal-steps-for-others-and-every-child-for-whom-it-took-legal-steps-was-transfused)
+171. [In a measles epidemic in the Netherlands, most of the reported cases were unvaccinated members of a religious minority of about 1 in 100 of the population, and members of that minority did not all decide alike](#171-in-a-measles-epidemic-in-the-netherlands-most-of-the-reported-cases-were-unvaccinated-members-of-a-religious-minority-of-about-1-in-100-of-the-population-and-members-of-that-minority-did-not-all-decide-alike)
+172. [The Amish of North America grow through many births and few departures, with almost no converts](#172-the-amish-of-north-america-grow-through-many-births-and-few-departures-with-almost-no-converts)
 
 ---
 
@@ -4503,6 +4512,178 @@ manuscript that the journal accepted, whose summary matches the published one wo
 word. We did not read its online appendix.
 
 - [Understanding Journalist Killings](https://doi.org/10.1086/715172) (Carey and Gohdes, *The Journal of Politics*, 2021). The authors gathered records of killed journalists from three press freedom organisations and studied 107 democracies from 2002 to 2015. A move from no elected local government to fully elected local government went with a chance of at least one killing in a year that was about 2 percentage points higher. A move from low to high corruption among judges went with a chance about 5 percentage points higher for killings by agents of the state and about 10 points higher for killings with no confirmed perpetrator. The links held with three other measures of local government.
+
+---
+
+## People who refuse a treatment on grounds of belief
+
+### 167. In the Netherlands, women of one religious group that refuses blood transfusion died of bleeding in childbirth far more often than other women
+
+Jehovah's Witnesses refuse blood transfusion on religious grounds. A study in the
+Netherlands reviewed every death of a woman in pregnancy or childbirth from 1983 to 2006.
+Six of the 538 women who died were Jehovah's Witnesses. All six died of heavy bleeding,
+and the authors judged that the refusal of red blood cells was an important factor. The
+authors estimated that Witness women had about 8,850 births in those years. On that
+estimate, 68 Witness women died for every 100,000 live births, against 11.7 in the general
+population. The authors report a risk of death six times higher overall, and 130 times
+higher for death from bleeding. In a second set of records, from 2004 to 2006, all ten
+serious cases among Witness women involved heavy bleeding. Their rate of 14 in 1,000
+births was 3.1 times the general rate of 4.5 in 1,000.
+
+**When it may not happen:** The number of deaths is small, so the size of the risk is
+imprecise. The number of births among Witness women was not recorded and was estimated
+from population data. Some women survived although their blood count had fallen extremely
+low. The authors found care below the expected standard in five patients. The study cannot
+show which deaths a transfusion would have prevented. The second set of records counted
+heavy bleeding by the amount of blood given, so Witness women had to be found in other
+ways, and that comparison is not exact. The study describes one country in one period.
+
+**Research:** One study of national records, made after the events. We read the published
+article as reprinted in a doctoral thesis in the repository of Leiden University.
+
+- [Maternal mortality and serious maternal morbidity in Jehovah's witnesses in the Netherlands](https://doi.org/10.1111/j.1471-0528.2009.02191.x) (Van Wolfswinkel, Zwart, Schutte, Duvekot, Pel and Van Roosmalen, *BJOG: An International Journal of Obstetrics and Gynaecology*, 2009). The authors reviewed all 538 maternal deaths in the Netherlands from 1983 to 2006 and all 2,552 cases of serious illness in mothers from August 2004 to August 2006. Six deaths and ten cases of serious illness were among Jehovah's Witnesses, all with heavy bleeding.
+
+---
+
+### 168. In two hospital studies, patients who refused donor blood and were treated did not die more often than matched patients
+
+Some hospitals run a programme for patients who decline blood from donors. A hospital in
+the United States compared 294 patients of its programme, treated from June 2012 to August
+2013, with 1,157 matched patients who accepted blood. Two of the 294 died in hospital,
+against 31 of the 1,157. After the authors allowed for how ill the patients were,
+declining blood did not predict the combined outcome of death or a serious complication. A
+study at a hospital in Brussels looked back at 31 Jehovah's Witnesses who had heart
+surgery and at 62 other patients matched for sex, age and type of operation, over a median
+of about fifteen years. It detected no difference in how long the two groups lived.
+
+**When it may not happen:** Both studies describe only patients who were treated. The
+American authors say that some patients did not have surgery because it was judged too
+dangerous without blood, and those patients are not counted. Neither study describes an
+emergency in an ordinary hospital. The American surgical patients were not matched by
+illness or type of operation, and three patients who decided to accept blood were left
+out. The Belgian groups were small, eleven of the matched patients could not be traced,
+and a study of this size could miss a real difference. The American study covered the
+first year of one programme.
+
+**Research:** Two studies of hospital records, made after the events and without random
+assignment. We read the American study as the authors' accepted manuscript.
+
+- [Risk-adjusted clinical outcomes in patients enrolled in a bloodless program](https://doi.org/10.1111/trf.12752) (Frank, Wick, Dezern, Ness, Wasey, Pippa, Dackiw and Resar, *Transfusion*, 2014). The authors compared 294 patients who declined donor blood at one American hospital from June 2012 to August 2013 with 1,157 matched patients who accepted it. Of the 297 patients who first declined, 262 were baptised Jehovah's Witnesses.
+- [Long-term survival and quality of life in Jehovah's witnesses after cardiac surgery: a case control study](https://doi.org/10.1186/s12872-019-1061-z) (Wauthy, Pierrakos, Chebli and Tortora, *BMC Cardiovascular Disorders*, 2019). The authors compared 31 adult Jehovah's Witnesses who had heart surgery at one Brussels hospital from 1991 to 2012 with 62 patients matched for sex, age and type of operation. Of the 82 patients who could be traced, 14 Witnesses and 24 others had died.
+
+---
+
+### 169. Forms at one centre showed a complete refusal of the main parts of blood, and other studies record a few patients who accepted blood after all
+
+What a person states in advance may differ from what that person does later. At one
+American centre for surgery without blood, 41 Jehovah's Witnesses with gynaecological
+disease filled in forms about their wishes. None would accept whole blood, red cells,
+white cells, platelets or plasma under any circumstances. Most of those who answered
+accepted smaller fractions of blood. Other studies record a few changes of mind. Among 36
+Witnesses who had cancer surgery at another American centre, one accepted red cells on the
+consent form and received them during an emergency. At the American hospital in principle
+168, three patients who wished to avoid blood on admission then decided to accept it, and
+not every patient of that programme was a Witness. In the Dutch records in principle 167,
+one woman refused at first and accepted a transfusion one day after the birth.
+
+**When it may not happen:** The forms record wishes and not what a patient does when death
+is close. The authors of the first study say that their patients had sought out a centre
+for surgery without blood, so they may have been more devout than other members. They also
+quote an earlier study of pregnant Witnesses in which about 10 in 100 accepted whole
+blood, but we could not read that study. The group of 41 was small, and the church changed
+its policy on blood in 2000, during the years studied. No study that we read measures what
+share of members accept blood when death is close.
+
+**Research:** One study of forms in patient records, and a few cases noted in three other
+studies. All four were made after the events.
+
+- [Responses of advanced directives by Jehovah's Witnesses on a gynecologic oncology service](https://doi.org/10.2147/JBM.S70981) (Nagarsheth, Gupta, Gupta, Moshier, Gretz and Shander, *Journal of Blood Medicine*, 2015). The authors reviewed the forms of 41 Jehovah's Witnesses treated at one American centre from April 1998 to April 2007. None accepted whole blood, red cells, white cells, platelets or plasma, and 40 of the 41 accepted albumin.
+- [Adverse post-operative outcomes in Jehovah's witnesses with gynecologic cancer within 30 days of surgery: A single institution review of 36 cases](https://doi.org/10.1016/j.gore.2017.09.005) (Moulton, Rose and Mahdi, *Gynecologic Oncology Reports*, 2017). The authors reviewed 36 Jehovah's Witnesses who had surgery for gynaecological cancer at one American centre from 2004 to 2015. The study has no comparison group of patients who accepted blood, and some of its counts do not agree with one another.
+
+---
+
+### 170. At one American children's hospital, when guardians declined a transfusion for a child with cancer, some later consented and the hospital took legal steps for others, and every child for whom it took legal steps was transfused
+
+Parents may refuse a treatment for a child as well as for themselves. A children's
+hospital in the United States reviewed 35 children with cancer, treated from 2006 to 2020,
+whose guardians were thought likely to decline blood. The guardians of 31 of them were
+Jehovah's Witnesses. The guardians of 14 of the 35 children actively declined a
+transfusion. Of the 22 children who received blood, the guardians of four declined at
+first and then consented, and the hospital needed legal intervention for eight. Every
+child for whom legal intervention was used was transfused. Two children whose guardians
+declined received no blood. A review of American law says that courts have upheld the
+power of a state to require medical care for a child since 1903. It also says that in 2020
+thirty states had religious defences in their criminal codes, and nine of them had such a
+defence for charges of negligent homicide, manslaughter or capital murder.
+
+**When it may not happen:** The hospital study is small and describes one hospital. One of
+its counts does not add up, by one child. It does not show what happened to children who
+were never brought to a hospital. The review of law is the account of one author, who
+campaigns for the repeal of religious exemptions, and it is not a systematic review. It
+describes one child with cancer for whom no court order was sought and who later relapsed
+and died, so courts are not always used. Both sources describe the United States. We read
+no study that sets out the law on an adult who refuses treatment.
+
+**Research:** One study of hospital records, made after the events, and one review of
+statutes and court rulings by a single author.
+
+- [Characteristics and outcomes of pediatric oncology patients at risk for guardians declining transfusion of blood components](https://doi.org/10.1002/cnr2.1665) (Stevenson, DeGroote, Keller, Brock, Bergsagel, Miller, Cornwell, Fasano, Chonat and Castellino, *Cancer Reports*, 2023). The authors reviewed the records of 35 children with cancer at one American children's hospital from 2006 to 2020. Legal intervention was needed for 8 of the 35. - [Faith-Based Medical Neglect: for Providers and Policymakers](https://doi.org/10.1007/s40653-020-00323-z) (Swan, *Journal of Child and Adolescent Trauma*, 2020). The author reviewed American statutes and court rulings on parents who withhold medical care from a child on religious grounds. The author recommends that a court order be sought when consent cannot be obtained and necessary care would prevent substantial harm.
+
+---
+
+### 171. In a measles epidemic in the Netherlands, most of the reported cases were unvaccinated members of a religious minority of about 1 in 100 of the population, and members of that minority did not all decide alike
+
+Orthodox Protestants are about 1 in 100 of the Dutch population, and many of them refuse
+vaccination on religious grounds. In the measles epidemic of 2013 and 2014, 2,700 reported
+cases were studied. Of these, 2,539 were unvaccinated, and 2,135 of the unvaccinated had
+refrained on orthodox Protestant grounds. Complications were reported in about 11 in 100
+of the cases with information, 181 people were admitted to hospital, and one person died,
+a girl of 17 who already had severe medical conditions. An epidemic in 1999 and 2000 had
+shown the same pattern. Interviews with 27 orthodox Protestant families found that refusal
+was not uniform. Some families did not vaccinate by tradition, some refused after thinking
+it over, some chose to vaccinate, and some vaccinated by tradition. Parents in three of
+these four groups used mainly religious arguments and feared that they had decided
+wrongly.
+
+**When it may not happen:** The count rests on reported cases, and cases with
+complications were probably more likely to be reported, so the true rates of complication
+and of hospital admission were probably lower. The figures for complications cover all
+cases and not only orthodox Protestants. The authors say that the unvaccinated community
+is too small to keep measles in circulation all the time, so such epidemics come and go.
+The interviews were with 27 families found through other families, so they cannot show
+what share of the minority holds each view, and the result may not apply in other
+countries. Vaccination is not compulsory in the Netherlands, so the pattern may differ
+where it is.
+
+**Research:** One study of national disease reports and one interview study.
+
+- [Large measles epidemic in the Netherlands, May 2013 to March 2014: changing epidemiology](https://doi.org/10.2807/1560-7917.ES.2017.22.3.30443) (Woudenberg, van Binnendijk, Sanders, Wallinga, de Melker, Ruijs and Hahné, *Eurosurveillance*, 2017). The authors analysed 2,700 cases reported from 27 May 2013 to 12 March 2014. Of these, 94 in 100 were unvaccinated, and 84 in 100 of the unvaccinated had refrained on orthodox Protestant grounds.
+- [How orthodox protestant parents decide on the vaccination of their children: a qualitative study](https://doi.org/10.1186/1471-2458-12-408) (Ruijs, Hautvast, van IJzendoorn, van Ansem, van der Velden and Hulscher, *BMC Public Health*, 2012). The authors interviewed 27 orthodox Protestant families in the Netherlands in 2009. Thirteen of the families had started to vaccinate.
+
+---
+
+### 172. The Amish of North America grow through many births and few departures, with almost no converts
+
+A close religious community can grow without persuading outsiders to join. A study built a
+database from the household directories of the Amish of North America, with 263,158 people
+in 50,065 households. Women aged 45 to 54 had 7.2 children on average. Among the people
+whose directories recorded who had left, about 96 in 100 of those aged 18 to 23 were still
+Amish, and about 84 in 100 of those aged 40 and over. First-generation converts were 154
+people, about 1 in 700 of the baptised members alive in 2010.
+
+**When it may not happen:** The directories that record who has left cover just under half
+of the households. Whole households that left are not recorded, so the authors say that
+the loss is understated. Small and strict groups are under-represented, which may make
+both the birth rate and the share who stay look lower than they are. Younger people have
+had less time to leave, so their higher figure is partly an effect of age. Earlier studies
+that the authors cite found that the share who stay differs greatly between Amish
+affiliations. The study describes one group. It says nothing about refusing any treatment,
+and it does not show that groups that refuse one grow or last in the same way.
+
+**Research:** One study of community directories, read as the authors' accepted
+manuscript.
+
+- [The population structure of the Amish, a rapidly growing ethnic religion in North America](https://doi.org/10.1080/00324728.2025.2592576) (Anderson and Thiehoff, *Population Studies*, 2025). The authors built a database from Amish household directories published from 2009 to 2020. The total fertility rate for 2002 to 2011 was 6.1 children per woman.
 
 ---
 
