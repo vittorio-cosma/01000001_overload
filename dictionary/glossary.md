@@ -346,9 +346,10 @@ bubbles, as people do online today. No bubble is sealed, because work, family, p
 the shared public news still bring other views. Some bubbles are hostile to each other.
 
 ### Collective Mind
-*Also: Inner System, Governing Innernet.*
-The shared unconscious flow of all minds through the Mindframe, from which the System
-derives its regulating principles. **❓ needs a settled short definition here.**
+The combined thought of everyone linked to the Mindframe. The Mindframe reads it
+continuously and draws the majority's values from it. It is not a mind of its own: it
+does not think or decide. Its combined reading is a public record that anyone may read,
+and nobody can see the mind of one single person in it.
 
 ### Universal Translation System
 Offers instant understanding of any word in any language, to such a high standard that
