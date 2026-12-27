@@ -11,7 +11,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [Aftermarket](glossary.md#aftermarket)
 - [Alien Life](glossary.md#alien-life)
 - [Apps](glossary.md#apps)
-- [Artificial Womb](glossary.md#artificial-womb)
 - [Augmented Mind](glossary.md#augmented-mind)
 - [Avatar](glossary.md#avatar)
 

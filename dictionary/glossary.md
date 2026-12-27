@@ -401,9 +401,6 @@ There is no instantaneous or interstellar communication in this world. All
 communication travels at light-speed and is bounded by the solar system — minutes
 across the inner system, longer to the outer reaches. *(See [`../canon/01-whats-out.md`](../canon/01-whats-out.md).)*
 
-### Artificial Womb
-An environment for gestating an embryo outside the body. **❓ needs definition.**
-
 ### Deep Stream
 *Also: Deep Thought.*
 The direct connection of two consciousnesses, bypassing higher cortical functions such
