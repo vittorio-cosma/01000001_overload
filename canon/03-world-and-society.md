@@ -46,6 +46,11 @@ of humanity believes that a rule holds for everyone, as most people today believ
 killing is wrong, then it holds for everyone. If most of humanity believes that a matter
 belongs to a place or a community, it is decided there.
 
+Hostility between camps exists and is loud. Most disputes are defused because each
+community decides for itself. The conflicts that cannot be overcome are about the few
+rules that most of humanity holds for everyone: there a minority loses and has nowhere
+else to go.
+
 > **The quiet argument of the whole world:** even a System faithfully tuned to the
 > majority still **fails the minority.** The failure is **political and human, not a
 > defect in the alignment.** Keep this in mind and the world's conflicts make sense.
