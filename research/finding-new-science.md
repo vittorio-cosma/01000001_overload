@@ -492,17 +492,19 @@ society change. It covers who informs the majority when news comes from individu
 platforms, whether wealth steers the law, and how religion changes in groups that hold it
 as part of their ancestry. It also covers who steers the public debate online: what
 personal data reveals, what targeted political messages achieve, what governments and fake
-accounts do, and what the design of a platform changes. It covers how other people
-judge a person whose body has been changed. It also covers choosing to die: how public
-acceptance of euthanasia has changed, how often people use the laws that allow help to
-die, and how the law treats a suicide attempt. It covers keeping and destroying
-information: which digital files people are reluctant to delete, what they want done with
-their data after death, how they judge the destruction of things that cannot be replaced,
-and how often they ask for information about themselves to be removed. It covers work,
-welfare and wealth: how taxes and benefits change inequality, what people do when they
-receive money without working for it, what work gives people besides money, how working
-hours have changed, what machines do to jobs, and how much people care about their place
-in the order of incomes.
+accounts do, and what the design of a platform changes. It covers how other people judge a
+person whose body has been changed. It also covers choosing to die: how public acceptance
+of euthanasia has changed, how often people use the laws that allow help to die, and how
+the law treats a suicide attempt. It covers keeping and destroying information: which
+digital files people are reluctant to delete, what they want done with their data after
+death, how they judge the destruction of things that cannot be replaced, and how often
+they ask for information about themselves to be removed. It covers work, welfare and
+wealth: how taxes and benefits change inequality, what people do when they receive money
+without working for it, what work gives people besides money, how working hours have
+changed, what machines do to jobs, and how much people care about their place in the order
+of incomes. It covers population: when world population is expected to peak, why people
+have fewer children, whether the number of children rises again, what follows if it does
+not, and how many people the Earth can feed.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -603,6 +605,9 @@ in the order of incomes.
 - Would people keep working if they did not need the money?
 - How has public social spending changed over the long run?
 - Who does serious unpaid work, such as a demanding hobby or shared software?
+- Do people who expect a much longer life have children later, or have fewer of them?
+- How many people can the Earth support? We hold one calculation about food only.
+- What does the latest projection of the United Nations say in full?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -643,6 +648,7 @@ in the order of incomes.
 - Do people judge a loss as worse because it cannot be undone?
 - Do people work less when they receive money without conditions?
 - Does concern for one's place in the order of incomes fade when basic needs are met?
+- Does fertility rise again in the richest countries?
 - Do people judge someone less favourably after cosmetic surgery or with an artificial
   limb?
 
@@ -672,4 +678,7 @@ in the order of incomes.
 - unconditional cash transfer labour supply; lottery winners earnings; unemployment life
   satisfaction; hours of work long run; robots employment; meaningful work wage; relative
   income wellbeing; wealth inequality welfare state
+- world population projection peak; fertility decline education contraception; sustained
+  low fertility long range scenarios; fertility rebound development; postponement first
+  birth; carrying capacity food planetary boundaries
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

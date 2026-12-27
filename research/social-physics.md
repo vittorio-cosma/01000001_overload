@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 134 general principles about human behaviour, each built on published
+It contains 140 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 134 principles
+## The 140 principles
 
 **Power**
 
@@ -227,6 +227,15 @@ Each principle has the same three parts:
 132. [Machines raised what each worker produced, studies disagree on whether robots reduced the number of jobs, and about six in ten jobs in the United States in 2018 had job titles that were added after 1940](#132-machines-raised-what-each-worker-produced-studies-disagree-on-whether-robots-reduced-the-number-of-jobs-and-about-six-in-ten-jobs-in-the-united-states-in-2018-had-job-titles-that-were-added-after-1940)
 133. [In two national surveys fewer than half of the people asked would accept lower pay for a job that helps others, and people without paid work were not the ones who volunteered most](#133-in-two-national-surveys-fewer-than-half-of-the-people-asked-would-accept-lower-pay-for-a-job-that-helps-others-and-people-without-paid-work-were-not-the-ones-who-volunteered-most)
 134. [When people could see what others earned, those who earned less than the people around them became less satisfied, and those who earned more did not become more satisfied at work](#134-when-people-could-see-what-others-earned-those-who-earned-less-than-the-people-around-them-became-less-satisfied-and-those-who-earned-more-did-not-become-more-satisfied-at-work)
+
+**Population**
+
+135. [The studies we read put the highest world population, or the population in 2100, between about 9.4 and 10.9 billion, and they disagree on whether growth will end in this century](#135-the-studies-we-read-put-the-highest-world-population-or-the-population-in-2100-between-about-94-and-109-billion-and-they-disagree-on-whether-growth-will-end-in-this-century)
+136. [The number of children per woman fell by more than half across the world between 1950 and 2021, and since 1970 it has fallen faster from high levels where women's schooling and the use of modern contraception spread faster](#136-the-number-of-children-per-woman-fell-by-more-than-half-across-the-world-between-1950-and-2021-and-since-1970-it-has-fallen-faster-from-high-levels-where-womens-schooling-and-the-use-of-modern-contraception-spread-faster)
+137. [Where the number of children per woman has fallen well below two, it has so far almost never risen back, and there is little evidence that further development will bring it back by itself](#137-where-the-number-of-children-per-woman-has-fallen-well-below-two-it-has-so-far-almost-never-risen-back-and-there-is-little-evidence-that-further-development-will-bring-it-back-by-itself)
+138. [If women keep having clearly fewer than two children each, the population does not level off but keeps falling in long-range calculations](#138-if-women-keep-having-clearly-fewer-than-two-children-each-the-population-does-not-level-off-but-keeps-falling-in-long-range-calculations)
+139. [In Britain and France in the 1980s and 1990s, women had their first child later mainly because they stayed longer in education](#139-in-britain-and-france-in-the-1980s-and-1990s-women-had-their-first-child-later-mainly-because-they-stayed-longer-in-education)
+140. [One calculation found that the Earth could feed about 10 billion people without breaking four environmental limits, but only if several large changes in farming and diet were all made together](#140-one-calculation-found-that-the-earth-could-feed-about-10-billion-people-without-breaking-four-environmental-limits-but-only-if-several-large-changes-in-farming-and-diet-were-all-made-together)
 
 ---
 
@@ -3499,6 +3508,180 @@ a higher rank.
 
 - [Inequality at Work: The Effect of Peer Salaries on Job Satisfaction](https://doi.org/10.1257/aer.102.6.2981) (Card, Mas, Moretti and Saez, *American Economic Review*, 2012). The authors told a random group of employees at three campuses of the University of California about a website that listed staff pay, and 6,411 people who answered a later survey could be studied. Use of the website rose from about 19 to about 49 in 100. People paid below the middle of their own group (academic staff or other staff) in their department became less satisfied and 4.3 percentage points more likely to say that they were very likely to look for a new job. People paid above the middle reported no significant change.
 - [The Effects of Income Transparency on Well-Being: Evidence from a Natural Experiment](https://doi.org/10.1257/aer.20160256) (Perez-Truglia, *American Economic Review*, 2020). The author analysed 48,570 survey answers from Norwegians between 1985 and 2013, with German surveys as a comparison. Incomes on Norwegian tax records could long be seen on request at a tax office, and from 2001 anyone could look them up online. After this, the difference in happiness between richer and poorer people grew by 29 in 100 and the difference in satisfaction with life by 21 in 100. No clear change in average happiness was found. By a rough calculation, the author estimates that comparing incomes explained at least 22 in 100 of the happiness that Norwegians got from their income in the years when incomes were online.
+
+---
+
+## Population
+
+### 135. The studies we read put the highest world population, or the population in 2100, between about 9.4 and 10.9 billion, and they disagree on whether growth will end in this century
+
+The forecasts differ on when growth stops and at what number. One forecast puts the peak
+at 9.73 billion in 2064, followed by a fall to 8.79 billion in 2100. A set of scenarios
+puts the peak of its middle case at about 9.4 billion in the 2070s. An older forecast for
+the United Nations gave a middle figure of 10.9 billion in 2100, with population still
+growing, and its authors gave only 30 chances in 100 that growth would end before 2100.
+Much of the difference comes from what each group assumes about how fast the number of
+children per woman will fall in Africa, and about where it settles in countries where it
+is already low.
+
+**When it may not happen:** Every forecast has a wide range. The forecast with a peak in
+2064 gives a range from 6.83 to 11.8 billion for 2100, and its authors calculate that if
+countries with low fertility settle one tenth of a child per woman higher or lower, the
+figure for 2100 changes by about 528 million. The scenarios run from 6.9 to 12.6 billion
+in 2100. The two forecasts leave out climate change and food supply.
+
+**Research:** Two forecasts and one set of scenarios. The scenarios are not forecasts:
+their authors chose the assumptions, including that low fertility settles at about 1.75
+children per woman. We read one of the forecasts in the authors' manuscript. We did not
+read the online appendices. We do not hold the latest projection of the United Nations,
+because we read only its summary.
+
+- [Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study](https://doi.org/10.1016/S0140-6736(20)30677-2) (Vollset and others, *The Lancet*, 2020). The authors forecast population for 195 countries from the number of children that women have by the age of 50, which they predicted from women's education and access to contraception. In their main forecast world population peaks in 2064 at 9.73 billion, with a range from 8.84 to 10.9 billion, and falls to 8.79 billion in 2100, with a range from 6.83 to 11.8 billion. In 23 countries, including Japan, Thailand and Spain, population falls by more than half between 2017 and 2100. If education and contraception spread as fast as the development goals of the United Nations intend, the figure for 2100 is 6.29 billion. The Gates Foundation funded the study.
+- [World population stabilization unlikely this century](https://doi.org/10.1126/science.1257469) (Gerland, Raftery, Ševčíková and others, *Science*, 2014). Starting from 7.2 billion people, the authors' middle forecast is 9.6 billion in 2050 and 10.9 billion in 2100. They give 80 chances in 100 that the figure for 2100 lies between 9.6 and 12.3 billion, and only 30 chances in 100 that growth ends in this century. Africa grows from about 1 billion to a middle figure of 4.2 billion in 2100. Fertility in Africa was falling at about a quarter of the pace seen in Asia and Latin America in the 1970s.
+- [The human core of the shared socioeconomic pathways: Population scenarios by age, sex and level of education for all countries to 2100](https://doi.org/10.1016/j.gloenvcha.2014.06.004) (KC and Lutz, *Global Environmental Change*, 2017). The authors built scenarios for 195 countries from assumptions about education, fertility and death rates. In the middle scenario world population is 9.17 billion in 2050, peaks at about 9.4 billion in the 2070s and is 9.0 billion in 2100. The scenarios of fast and slow development give 6.9 billion and 12.6 billion in 2100. Death rates make little difference to the total but a large difference to the number of old people.
+
+---
+
+### 136. The number of children per woman fell by more than half across the world between 1950 and 2021, and since 1970 it has fallen faster from high levels where women's schooling and the use of modern contraception spread faster
+
+In 1950 women across the world had on average 4.84 children each. In 2021 the figure was
+2.23. A population stays level in the long run at about 2.1 children per woman. A study of
+121 countries during the fall from high fertility found that the fall was faster in
+periods when the share of women with some secondary education rose faster and when the use
+of modern contraception among married women spread faster. The same fall has been slower
+in Africa south of the Sahara, where women in surveys named 4.6 children as the ideal size
+of a family, so that contraception for everyone who wanted it would still have left
+families large.
+
+**When it may not happen:** The studies disagree about the part played by deaths. One
+study of up to 118 countries found that fertility fell about ten years after children's
+deaths fell and lives grew longer, and that income had only a small effect. Another found
+no reliable effect of children's deaths once the existing trend was allowed for. All of
+these studies compare countries over time, so other causes that were not measured may be
+at work.
+
+**Research:** Four studies of many countries. One is a forecast that also describes the
+past. We read the study of deaths and fertility in the author's working paper of 2008 and
+not in the journal text. The data on contraception cover married women only. We did not
+read the online appendices.
+
+- [Global fertility in 204 countries and territories, 1950-2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/S0140-6736(24)00550-6) (GBD 2021 Fertility and Forecasting Collaborators, *The Lancet*, 2024). The average number of children per woman across the world fell from 4.84 in 1950 to 2.23 in 2021. The authors forecast 1.83 in 2050 and 1.59 in 2100, with a range for 2100 from 1.25 to 1.96. The number of births in a year peaked in 2016 at 142 million. The authors forecast that only 6 of 204 countries will be above the level that keeps a population steady in 2100. They name education and contraception as the two main causes.
+- [How Do Education and Family Planning Accelerate Fertility Decline?](https://doi.org/10.1111/padr.12347) (Liu and Raftery, *Population and Development Review*, 2020). The authors studied 121 countries in five-year periods from 1970 to 2015, during the fall from high fertility. Faster gains in the secondary education of women and in the use of modern contraception both made fertility fall faster. Once the existing trend was allowed for, falling deaths among children had no reliable effect. Both effects were weaker in Africa south of the Sahara.
+- [Fertility Transition: Is sub-Saharan Africa Different?](https://doi.org/10.1111/j.1728-4457.2013.00557.x) (Bongaarts and Casterline, *Population and Development Review*, 2013). United Nations estimates show that women had 5.1 children on average in Africa south of the Sahara from 2005 to 2010, against 2.3 in Asia and Latin America. Using household surveys, the authors found that African fertility was falling by a typical 0.03 births a year, against 0.12 and 0.13 in Asia and Latin America in the 1970s. The typical ideal size of a family in Africa was 4.6 children.
+- [Demographic transitions: analyzing the effects of mortality on fertility](https://doi.org/10.1007/s00148-009-0255-6) (Angeles, *Journal of Population Economics*, 2010). The author followed up to 118 countries from 1960 to 2000 and allowed for education, income and life in cities. Fewer deaths among children and longer lives were followed by lower fertility after about ten years, and the effect of longer lives was still felt twenty years later. The effect of income was small and often not reliable, and the effect of education was larger. The author warned that income might still matter indirectly, for example by reducing deaths.
+
+---
+
+### 137. Where the number of children per woman has fallen well below two, it has so far almost never risen back, and there is little evidence that further development will bring it back by itself
+
+Once the number of children per woman has fallen below the level that keeps a population
+steady, it has rarely returned. Of the countries that fell below that level and later had
+some higher years, only three climbed back above it. Another study found 27 countries in
+one database where women born since 1950 had on average fewer than 1.9 children, and in
+none of them has the figure so far risen back to 2. A well-known finding of 2009 said that
+fertility rises again in the most developed countries. A later test with 158 countries
+found that this result did not hold up well when a revised measure of development was
+used: in the original group of countries the rise was no longer reliable, and in larger
+groups it sometimes began at implausibly low levels of development. The authors of the
+worldwide study of fertility listed under principle 136 judge that policies to encourage
+births add no more than about 0.2 children per woman.
+
+**When it may not happen:** Rich countries differ. A review reports that, among the
+countries it compares, the five where men do the largest share of care and housework have
+at least 1.8 children per woman, and the five where men do the smallest share have fewer
+than 1.5. The same review reports that the old pattern, in which countries where more
+women worked had fewer children, turned round among rich countries after 1980. The authors
+conclude that what matters now is whether a career and a family can be combined. None of
+this shows a return to two children.
+
+**Research:** One forecast that also describes the past, one set of scenarios that also
+reports past birth records, one test of an earlier finding and one specialist review. The
+first two are listed under principles 136 and 138. The review is mainly about theory and
+about rich countries, and we read it in the authors' discussion paper of April 2022 and
+not in the published chapter. We could not read the study of 2009 that the test examines.
+
+- [A Reversal in the Relationship of Human Development With Fertility?](https://doi.org/10.1007/s13524-013-0252-y) (Harttgen and Vollmer, *Demography*, 2014). The authors tested again, with 158 countries from 1980 to 2009, an earlier finding that fertility rises again at very high levels of development. With the old measure of development the rise appeared again. With the revised measure the rise was no longer reliable in the original group of countries. It remained in larger groups, but the level at which it began moved widely, from implausibly low to high. The separate parts of the measure gave no consistent result.
+- [The Economics of Fertility: A New Era](https://doi.org/10.1016/bs.hefam.2023.01.003) (Doepke, Hannusch, Kindermann and Tertilt, *Handbook of the Economics of the Family*, 2023). This review, which is a chapter of that handbook, explains the historical fall by parents choosing fewer children with more schooling each, and by the growing cost of children in women's working time. Among rich countries, the link between women's employment and fertility changed from negative in 1980 to positive a decade later and stayed positive. The authors stress public childcare, fathers who share the work, supportive customs and flexible jobs. They say that the evidence on parental leave is mixed.
+
+---
+
+### 138. If women keep having clearly fewer than two children each, the population does not level off but keeps falling in long-range calculations
+
+A peak is not a plateau unless fertility returns to about two children per woman. Two
+studies calculated what follows if it does not. With 1.5 children per woman for ever,
+world population is about 7 billion in 2100, below 3 billion in 2200 and below 1 billion
+in 2300. With 1.75 it is about 5.6 billion in 2200 and about 3.2 billion in 2300. With
+2.0, and lives to 100 on average, it stays near 10 billion. With 2.5 it reaches about 77
+billion in 2300. The second study found that with 1.2 children per woman the population
+halves about every 40 years. With 1.5 children per woman, the length of life matters far
+less than the number of children: the figure for 2200 is 2.34 billion if people live to 90
+on average and 2.93 billion if they live to 120.
+
+**When it may not happen:** These are calculations of what would follow from a fixed
+assumption, and not forecasts. Their authors call them hypothetical. The second study also
+calculated that a return to two children per woman beginning in 2125 would level world
+population at about 8 billion, and that a return beginning in 2175 would level it at about
+2 to 4 billion if fertility had first fallen to a low level. Nobody knows how people would
+behave in a very small or a shrinking world population.
+
+**Research:** Two studies that calculate scenarios over several centuries. The longest
+average lives that the two studies assume are between 100 and 120 years. We read no study
+of what lives without any limit would do to the number of children that people choose to
+have.
+
+- [Very long range global population scenarios to 2300 and the implications of sustained low fertility](https://doi.org/10.4054/DemRes.2013.28.39) (Basten, Lutz and Scherbov, *Demographic Research*, 2013). The authors held the number of children per woman at chosen levels after the middle of this century and calculated world population to 2300, assuming that people come to live to 100 on average. With 1.5 children per woman the figures are 6.89 billion in 2100, 2.67 billion in 2200 and 0.87 billion in 2300. With 1.75 they are 8.47, 5.57 and 3.17 billion. With 2.0 they are 10.36, 10.86 and 10.17 billion. With 2.5 they are 15.20, 35.59 and 77.46 billion. With 1.5 children, the figure for 2200 is 2.34 billion if lives reach 90 on average and 2.93 billion if they reach 120.
+- [Long-term population projections: Scenarios of low or rebounding fertility](https://doi.org/10.1371/journal.pone.0298190) (Spears, Vyas, Weston and Geruso, *PLOS ONE*, 2024). The authors followed the projection of the United Nations to 2100 and then let every country move towards one chosen level of fertility, with lives rising to 100 years on average. With 1.2 children per woman world population is below 1 billion by 2340 and halves about every 40 years. If fertility stays below the steady level for ever, the number of people ever born never exceeds about 150 billion, of whom about 120 billion have been born already. A return to the steady level beginning in 2125 would level population at about 8 billion. In 27 countries in one database, women born since 1950 had on average fewer than 1.9 children, and in none of them has the figure so far risen back to 2.
+
+---
+
+### 139. In Britain and France in the 1980s and 1990s, women had their first child later mainly because they stayed longer in education
+
+Between the early 1980s and the late 1990s the average age at which women had their first
+child rose from 25.5 to 26.9 in Britain and from 25.1 to 27.5 in France. The time between
+leaving education and the first birth rose by only about half a year in each country.
+Assuming that the cause runs mainly from schooling to later births, the authors calculate
+that longer schooling explains 57 in 100 of the delay in Britain and 79 in 100 in France.
+A separate review notes that later first births may mean fewer births in all, both because
+births then fall in the best-paid working years and because the risk of being unable to
+have a child rises.
+
+**When it may not happen:** The study covers first births, women and two countries only.
+Its authors report that some studies in the United States, and one comparison of seven
+countries, did not find education to be the main cause. It says nothing about what a much
+longer life would do to the age at which people have children.
+
+**Research:** One study of survey data from two countries. We could not read any study
+that tests directly whether people who expect a longer life have children later or have
+fewer of them in countries where fertility is already low.
+
+- [Fertility postponement is largely due to rising educational enrolment](https://doi.org/10.1080/00324728.2012.697569) (Ní Bhrolcháin and Beaujouan, *Population Studies*, 2012). Between the periods 1980 to 1984 and 1995 to 1999 the average age of women at their first birth rose from 25.5 to 26.9 in Britain and from 25.1 to 27.5 in France. The time from leaving education to the first birth rose by only 0.6 and 0.5 years. Longer schooling explains 57 in 100 of the delay in Britain and 79 in 100 in France, and the authors call the link almost certainly one of cause.
+
+---
+
+### 140. One calculation found that the Earth could feed about 10 billion people without breaking four environmental limits, but only if several large changes in farming and diet were all made together
+
+How many people the Earth can feed depends on how food is grown and eaten. One study
+calculated food production under four limits: on the loss of wildlife and natural
+habitats, on the clearing of land, on the use of fresh water and on nitrogen from
+fertiliser. About half of food production, measured for the year 2005, depended on
+breaking those limits. With the methods of that time, keeping strictly within them would
+feed 3.4 billion people. With all the changes that the authors propose, the figure is 10.2
+billion, or between 9.6 and 10.9 billion if the food needed by each person is set
+continent by continent. The changes are moving crops to different land and adding
+cropland, irrigation and fertiliser where the limits allow, managing water and nutrients
+better, halving the loss and waste of food, and limiting animal protein from farming to a
+quarter of all protein in the diet.
+
+**When it may not happen:** The figure holds only if all the changes are made together.
+The study leaves out climate change and phosphorus and does not model trade. It finds that
+even with all the changes, many regions would still need food from elsewhere or new
+inventions that the study does not count. It is a figure for food under stated conditions,
+and not a full estimate of how many people the Earth can support.
+
+**Research:** One modelling study, which we read in the authors' manuscript. We could not
+read any review of the many estimates of how many people the Earth can support.
+
+- [Feeding ten billion people is possible within four terrestrial planetary boundaries](https://doi.org/10.1038/s41893-019-0465-1) (Gerten, Heck, Jägermeyr and others, *Nature Sustainability*, 2020). The authors modelled world food production under limits on the loss of wildlife and habitats, the clearing of land, the use of fresh water and nitrogen. About 48.6 in 100 of present food production depends on breaking those limits, and present methods kept within them would feed 3.4 billion people at 2,355 kilocalories a day. If crops are moved and expanded where the limits allow, water and fertiliser are managed better, the loss and waste of food is halved and less animal protein is eaten, the figure is 10.2 billion, or between 9.6 and 10.9 billion if the food needed by each person is set continent by continent.
 
 ---
 
