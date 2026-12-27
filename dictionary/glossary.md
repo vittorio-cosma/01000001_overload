@@ -69,7 +69,7 @@ bots, personal hackers.
 ### Wetware
 Informal word for a biological body, or for a Bio. It is rude only when a Synth says it
 with contempt. It once referred to the first man–machine interfaces, but lost that
-meaning now that everyone is connected to everything.
+meaning now that almost everyone is connected to everything.
 
 ---
 
@@ -258,8 +258,10 @@ visitors as fairies, trolls or elves, usually customised to taste.
 
 ### Baptism
 *Also: Immersion.*
-The first connection to the Mindframe. A child's rite of passage into cyber-society
-(see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
+The first connection to the Mindframe, at eleven. A child's rite of passage into
+cyber-society (see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
+A few families refuse it on grounds of belief. A child is not linked if the parents have
+signed the right papers, and nobody forces the link on an adult who has signed them.
 **❓ needs a settled short definition here.**
 
 ### Virtual Reality
@@ -413,6 +415,9 @@ Dying is very difficult, and it is usually voluntary. Most people hold that a mi
 life, cannot be replaced, so the law forbids destroying one. A person may therefore not
 erase themselves for good. The law punishes only those who help, never the person who
 tried. The lawful way to stop living is **Cold Death**.
+
+The one exception is a person who was never linked. A few people refuse the link on
+grounds of belief (see **Baptism**). They have no backup, and they die for good.
 
 ### Cold Death
 *Also: Cold Trip.*
