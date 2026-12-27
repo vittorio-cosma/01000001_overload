@@ -516,12 +516,8 @@ danger.
   reported?
 - What happens to law that follows a continuous measure of opinion? No such system has
   been studied.
-- Does direct democracy change how much a government spends? A study of Swiss cantons
-  exists (Funk and Gathmann, *The Economic Journal*, 2011), but we could read only an early
-  draft.
+- Does direct democracy change how much a government spends?
 - Does telling people the true number of immigrants change their opinion on immigration?
-  A study exists (Hopkins, Sides and Citrin, *The Journal of Politics*, 2019), but we could
-  read only an early draft.
 - Does an arms race between states make an accident with artificial intelligence more
   likely? The published sources are mathematical models and case histories, and no study
   measures it.
@@ -571,8 +567,6 @@ danger.
   Facebook experiment exists (Kramer, Guillory and Hancock, *PNAS*, 2014), but we could
   not read it in full.
 - How far apart are the news sources that the political left and right see on Facebook?
-  A study exists (González-Bailón and others, *Science*, 2023), but we could not read it
-  in full.
 - What happens to opinions when the design of a feed changes for everyone at once, or
   for longer than three months? The experiments in principle 111 changed the feed of
   single users for three months.
