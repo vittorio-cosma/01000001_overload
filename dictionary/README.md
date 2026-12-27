@@ -27,6 +27,7 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 - [CIS](glossary.md#cis)
 - [Cold Death](glossary.md#cold-death)
 - [Collective Mind](glossary.md#collective-mind)
+- [Cookies](glossary.md#cookies)
 - [Core](glossary.md#core)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)

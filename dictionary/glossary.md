@@ -122,6 +122,12 @@ online today. Each machine shows who owns it, as a vehicle shows a registration 
 today. A person may keep the profile hidden, and a body that shows nothing is taken for a
 machine.
 
+### Cookies
+The record that a service keeps of what a person allowed it to record, as a website keeps
+one today. A service sees what a person asks or looks at through the link, and never the
+mind itself. Accepting or refusing takes no longer than a thought, and a person can set
+their link to always accept or always refuse. Some companies do not follow the rules.
+
 ### Smart Dust
 *Also: Neural Dust, Nanobots, nanodust.*
 Nano-robots that treat biological bodies and connect them to the Mindframe.

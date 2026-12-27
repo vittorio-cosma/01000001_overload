@@ -143,6 +143,12 @@ shows a profile online today. Each machine shows who owns it, as a vehicle shows
 registration plate today. A person may keep the profile hidden, and a body that shows
 nothing is taken for a machine.
 
+A service sees what a person asks or looks at through the link, and never the mind itself.
+Each service asks a person what it may record and keeps the answer as a **cookie**, as a
+website does today. Accepting or refusing takes no longer than a thought, and a person can
+set their link to always accept or always refuse. Advertisers use what the services
+record. Some companies do not follow the rules and keep testing how far they can go.
+
 People change virtual body freely, and most of them are not affected for long. A physical
 body is changed rarely, because it is costly. A person who is distressed about their body
 is not cured by a new one.
