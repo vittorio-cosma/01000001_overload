@@ -3,8 +3,6 @@
 The worldbuilding lexicon for *01000001 Overload*. Full definitions, grouped
 by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup.
 
-Terms marked **❓** in the glossary still need a definition.
-
 
 ### A
 
@@ -29,7 +27,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [CIS](glossary.md#cis)
 - [Cold Death](glossary.md#cold-death)
 - [Collective Mind](glossary.md#collective-mind)
-- [Consciousness](glossary.md#consciousness)
 - [Core](glossary.md#core)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)
@@ -83,8 +80,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### N
 
-- [Nanoneurons](glossary.md#nanoneurons)
-- [Neuromorphic Circuits](glossary.md#neuromorphic-circuits)
 
 ### P
 
@@ -101,7 +96,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### S
 
-- [Semantic Code / Visual Code](glossary.md#semantic-code--visual-code)
 - [Skin](glossary.md#skin)
 - [Smart Dust](glossary.md#smart-dust)
 

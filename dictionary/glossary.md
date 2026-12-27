@@ -1,9 +1,7 @@
 # Overload · Glossary of Terms
 
 The canonical worldbuilding lexicon for *01000001 Overload*. Terms are grouped by
-theme; use the **[A–Z index](README.md)** for quick lookup. Where the source note
-left a term undefined, it is kept as a stub marked **❓ needs definition** so nothing
-is silently invented.
+theme; use the **[A–Z index](README.md)** for quick lookup.
 
 > Currency symbol: **Ŧ** (Terras). Consciousness-and-mind terms use British spelling.
 
@@ -115,12 +113,8 @@ and normally lives entirely outside the human body.
 
 ### Identity Code
 *Also: Identity Array, Array.*
-A person's unique identifying signature on the net. **❓ needs definition** (mechanics
-not detailed in source).
-
-### Nanoneurons
-Nano-scale neuromorphic components. **❓ needs definition** (source note is
-incomplete: "Nanoneurons are…"; ref: neuromorphic chips).
+The unique code that identifies a person on the net, like an identity number or an
+account today.
 
 ### Smart Dust
 *Also: Neural Dust, Nanobots, nanodust.*
@@ -148,8 +142,8 @@ surrounding environment.
 ## 3 · The net, the Mindframe & bots
 
 ### Internet
-The connected substrate of this world. **❓ needs definition** (used throughout;
-see **Mindframe**).
+The worldwide network of computers, as today. People reach it through their link (see
+**Mindframe**).
 
 ### Mindframe
 The physical infrastructure that powers and shapes the Internet, and the advanced AI
@@ -185,9 +179,6 @@ the police watch it as they can.
 ### Internet Navigation
 There are no physical interfaces to reach or navigate the net: people simply think and
 surf.
-
-### Neuromorphic Circuits
-*Also: Neurochips.* **❓ needs definition.**
 
 ### Apps
 Add functionality on top of a virtual mind's basic features; temporary or permanent,
@@ -237,9 +228,6 @@ It doesn't always end well — there's a general mistrust across the Darknet.
 Commands delivered through thought itself. Most often thought summons a set of
 candidate commands, and a vocal or physical gesture confirms or selects the right one
 — a little like texting logograms (e.g. Chinese characters) on a keyboard.
-
-### Semantic Code / Visual Code
-**❓ needs definition.**
 
 ### Currency
 The currency is the **Terras**, symbol **Ŧ**.
@@ -381,9 +369,6 @@ often down to a few blocks.
 ---
 
 ## 6 · Spirit, states & special hardware
-
-### Consciousness
-**❓ needs definition.**
 
 ### Monolyte
 The small, portable black transmitter (a little black monolith — a *2001* homage)
