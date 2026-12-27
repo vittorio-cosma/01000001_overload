@@ -208,7 +208,8 @@ failed when repeated, so always search for a replication or a meta-analysis as w
 
 This subject covers how fast two people who start out identical grow apart, the confusion
 between the real and the virtual that immersive technology can cause, exceptional memory
-beside deep amnesia, and the feeling of owning an artificial or virtual body.
+beside deep amnesia, the feeling of owning an artificial or virtual body, and what a
+change of body, virtual or real, does to a person's view of themselves.
 
 **Yes-or-no questions**
 
@@ -217,6 +218,10 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - Does prolonged VR use blur people's sense of what is real?
 - Can people experience ownership of a virtual or artificial body?
 - Can an avatar's appearance change a person's real-world behaviour (Proteus effect)?
+- Do experienced users of virtual bodies stop being affected by the body they use?
+- Does cosmetic surgery improve mental health in people who do not have body dysmorphic
+  disorder, a disabling worry about one's looks?
+- Do recipients of a transplanted hand or face come to feel that it is their own?
 
 **Questions about size or speed**
 
@@ -225,6 +230,8 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - Can exceptional memory (savant / hyperthymesia) coexist with severe autobiographical
   amnesia?
 - What psychological effects follow loss of a continuous sense of self?
+- How long do the effects of using a different virtual body last after the session?
+- What happens to the sense of self in people who change avatar very often over years?
 
 **Keywords**
 
@@ -232,12 +239,19 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - depersonalisation derealisation virtual reality
 - full-body ownership illusion / rubber-hand illusion
 - Proteus effect avatar behaviour
+- avatar self-discrepancy wellbeing; long-term social virtual reality users
+- body dysmorphic disorder prevalence; cosmetic surgery psychosocial outcome
+- body integrity dysphoria; amputation body image; face transplant identity
+- regret after gender-affirming surgery
 - presence immersion reality monitoring
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
 
 **We hold no paper on this.** No study that we have read measures how two copies of one
-mind would grow apart.
+mind would grow apart. No study that we have read follows people who change body very
+often over years. We could not obtain the full text of either pooled analysis of the
+Proteus effect, of any review of cosmetic surgery in people without body dysmorphic
+disorder, or of the studies that we tried of how common that disorder is in adults.
 
 ## 3. Political science
 
@@ -478,7 +492,10 @@ society change. It covers who informs the majority when news comes from individu
 platforms, whether wealth steers the law, and how religion changes in groups that hold it
 as part of their ancestry. It also covers who steers the public debate online: what
 personal data reveals, what targeted political messages achieve, what governments and fake
-accounts do, and what the design of a platform changes.
+accounts do, and what the design of a platform changes. It covers how other people
+judge a person whose body has been changed. It also covers choosing to die: how public
+acceptance of euthanasia has changed, how often people use the laws that allow help to
+die, and how the law treats a suicide attempt.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -567,6 +584,13 @@ accounts do, and what the design of a platform changes.
 - Do people trust religious leaders more or less than religious organisations?
 - How many people without a religion believe in luck, fate or a life after death? Studies
   exist, but we found no copy that we could read in full.
+- Did acceptance of euthanasia fall in eastern Europe between 1981 and 2008? A study
+  exists, but we found no copy that we could read in full.
+- Do younger generations accept euthanasia more than older ones did at the same age?
+- How does each country punish a person who attempts suicide, compared with a person who
+  helps another to die?
+- How do people actually treat someone whose body has been visibly changed? We hold only
+  studies of ratings.
 
 **Yes-or-no questions**
 
@@ -595,6 +619,10 @@ accounts do, and what the design of a platform changes.
 - Does false news spread faster than true news, and how many people see it?
 - Are the children of immigrants less religious than their parents' generation?
 - Do people leave a church after a scandal without losing their belief?
+- Is public acceptance of euthanasia rising, and in which countries is it not?
+- Does legal assisted dying change the number of other suicides?
+- Do people judge someone less favourably after cosmetic surgery or with an artificial
+  limb?
 
 **Keywords**
 
@@ -615,3 +643,6 @@ accounts do, and what the design of a platform changes.
   religion
 - AI race dynamics safety; arms control dual-use verification; technology diffusion
   military power; compute governance
+- euthanasia acceptance trend values survey; assisted dying incidence; completed life
+  death wish older adults; suicide decriminalisation
+- stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

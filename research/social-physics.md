@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 116 general principles about human behaviour, each built on published
+It contains 121 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 116 principles
+## The 121 principles
 
 **Power**
 
@@ -197,6 +197,17 @@ Each principle has the same three parts:
 114. [On the day of an American election in 2010, a Facebook message that urged people to vote raised turnout detectably only when it showed which of the user's friends had said that they had voted](#114-on-the-day-of-an-american-election-in-2010-a-facebook-message-that-urged-people-to-vote-raised-turnout-detectably-only-when-it-showed-which-of-the-users-friends-had-said-that-they-had-voted)
 115. [Studies linked Twitter to slightly fewer votes for one American candidate, the Russian network VK to more protest in Russian cities, and Facebook, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-twitter-to-slightly-fewer-votes-for-one-american-candidate-the-russian-network-vk-to-more-protest-in-russian-cities-and-facebook-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
 116. [It is mathematically proved that no rule for turning people's rankings of three or more options into one group ranking can meet all of a short list of fair-seeming conditions](#116-it-is-mathematically-proved-that-no-rule-for-turning-peoples-rankings-of-three-or-more-options-into-one-group-ranking-can-meet-all-of-a-short-list-of-fair-seeming-conditions)
+
+**How people judge a changed body**
+
+117. [In two studies, women who planned plastic surgery were rated slightly less favourably, and people labelled cyborgs were thought to be seen by others as colder than other people](#117-in-two-studies-women-who-planned-plastic-surgery-were-rated-slightly-less-favourably-and-people-labelled-cyborgs-were-thought-to-be-seen-by-others-as-colder-than-other-people)
+
+**Choosing to die**
+
+118. [In surveys repeated since 1981, acceptance of euthanasia rose on average, although not in every country](#118-in-surveys-repeated-since-1981-acceptance-of-euthanasia-rose-on-average-although-not-in-every-country)
+119. [Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer](#119-where-assisted-dying-is-legal-its-share-of-all-deaths-has-grown-and-remains-small-and-in-most-places-most-of-the-people-who-choose-it-are-old-and-have-cancer)
+120. [In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives](#120-in-one-large-dutch-survey-about-1-in-80-older-people-had-wished-for-a-year-or-more-to-die-although-they-did-not-regard-themselves-as-seriously-ill-and-few-of-them-wanted-help-to-end-their-lives)
+121. [No study that was reviewed found that legal assisted dying reduced the number of other suicides, and laws that punish a suicide attempt were not clearly linked overall with fewer suicides](#121-no-study-that-was-reviewed-found-that-legal-assisted-dying-reduced-the-number-of-other-suicides-and-laws-that-punish-a-suicide-attempt-were-not-clearly-linked-overall-with-fewer-suicides)
 
 ---
 
@@ -2884,6 +2895,156 @@ published in the journal.
 
 - [A Difficulty in the Concept of Social Welfare](https://doi.org/10.1086/256963) (Arrow, *Journal of Political Economy*, 1950). The author asked whether any rule can turn individuals' rankings of alternative states of society into a ranking for society that meets five conditions, among them that there is no dictator and that no result is fixed in advance. He proved for two people and three options that no rule meets them all if people may rank the options in any way, and stated that the result holds for any number of people. He noted that a rule may become possible if the rankings that people can hold are restricted.
 - [The Possibility of Social Choice](https://doi.org/10.1257/aer.89.3.349) (Sen, *American Economic Review*, 1999). In this Nobel lecture the author reviews the research that followed the theorem, states it in its later form with four conditions, and argues that it should not lead to despair about democratic decisions. He concludes that using more information, above all comparisons of how well off different people are, can overcome the impossibility.
+
+## How people judge a changed body
+
+### 117. In two studies, women who planned plastic surgery were rated slightly less favourably, and people labelled cyborgs were thought to be seen by others as colder than other people
+
+Two studies asked people to rate others whose bodies had been changed, or were about to
+be. In the first, American adults rated photographs of women. A woman who was said to be
+planning plastic surgery was rated a little less warm, less moral and less competent than
+a woman who was said to be doing an everyday activity. The difference was small and the
+ratings stayed favourable. In the second, people rated how their country sees various
+groups. Disabled people with advanced artificial limbs were seen as much more competent
+than disabled people in general. People who were labelled cyborgs, meaning part human and
+part machine, were seen as much colder than people without disabilities.
+
+**When it may not happen:** Both studies measured ratings and not behaviour, so neither
+shows how anyone treats a person whose body has changed. The first study showed only white
+women and did not say what kind of surgery was planned, and the lower ratings appeared for
+women judged attractive and not for those judged unattractive. In the second, a smaller
+follow-up with photographs found that the level of technology shown made no difference to
+how warm a person was judged to be. Both studies describe people today, for whom such
+changes are unusual. It is our own reasoning, which no source here tests, that judgements
+could differ where a change of body is common.
+
+**Research:** One online experiment with 985 people and one pair of survey studies with
+314 and 87 people. The first author of the second source uses an artificial hand and
+represents its maker, which the paper declares.
+
+- [Under the knife: Unfavorable perceptions of women who seek plastic surgery](https://doi.org/10.1371/journal.pone.0257145) (Bonell, Murphy and Griffiths, *PLOS ONE*, 2021). In an online experiment, 985 American adults saw photographs of white women, each with a short description that said either that she planned to have plastic surgery or that she was doing an everyday activity. Women said to be planning surgery were rated a little less warm, less moral and less competent. The differences were about a tenth of a point on a five-point scale. The study did not observe how anyone actually treats people who have had surgery.
+- [Disabled or Cyborg? How Bionics Affect Stereotypes Toward People With Physical Disabilities](https://doi.org/10.3389/fpsyg.2018.02251) (Meyer and Asbrock, *Frontiers in Psychology*, 2018). In the first study 314 people from Europe and the United States rated how people in their country generally see various groups. Disabled people with advanced artificial limbs were seen as much more competent than disabled people in general, though still somewhat less competent than people without disabilities, and about as warm as people without disabilities. People labelled cyborgs were seen as much colder than people without disabilities. A second study of 87 people found that the level of technology shown in photographs made no difference to judged warmth and little to judged competence.
+
+## Choosing to die
+
+In this section, "euthanasia" means that a doctor gives a drug that ends the life of a
+person who has asked for it. "Assisted suicide" means that the person takes the drug
+themselves after someone has provided it. "Assisted dying" covers both.
+
+### 118. In surveys repeated since 1981, acceptance of euthanasia rose on average, although not in every country
+
+The same question has been put to the public of many countries since 1981: how far can
+euthanasia be justified, on a scale from 1 to 10? In twelve western European countries the
+average answer rose from 4.06 in 1981 to 4.96 in 1999. A study that pooled such surveys
+from 91 countries found that acceptance rose on average from the 1980s onwards. The rise
+was not universal. In West Germany the average did not change between 1981 and 1999. In
+2008, older people and more religious people accepted euthanasia less than others did.
+
+**When it may not happen:** Acceptance remained very low in some countries, for example
+Kosovo, Cyprus and Turkey in 2008. A fall in a country's place in a ranking does not show
+that acceptance fell there, because other countries may simply have risen faster. None of
+these studies separates the effect of growing older from the effect of being born in a
+later generation, so they do not show that the rise will continue. All of them rest on one
+survey question, which people in different countries may have understood differently. The
+question described euthanasia as ending the life of the incurably sick and did not say
+that the person had asked for this, so some people may have understood it differently from
+the meaning used here.
+
+**Research:** Three analyses of two large repeated international surveys. They measure
+what people say can be justified, and not what people would choose for themselves. We read
+the first source as its first author reproduced it in a university thesis. We could not
+obtain the full text of a study of trends in eastern Europe from 1981 to 2008.
+
+- [Trends in acceptance of euthanasia among the general public in 12 European countries (1981–1999)](https://doi.org/10.1093/eurpub/ckl042) (Cohen, Marcoux, Bilsen, Deboosere, van der Wal and Deliens, *European Journal of Public Health*, 2006). The European Values Study asked 46,199 people in 12 western European countries in 1981, 1990 and 1999 to rate how far euthanasia could be justified. The average rating rose from 4.06 to 4.96, and it rose in most of the countries, for example from 3.53 to 5.97 in Belgium. In West Germany it stayed almost unchanged, at 4.30 and then 4.23. Age, sex, education, social class, religion and how tolerant people were of other behaviour explained only part of the rise. In 1999 only 56 per cent of the people approached took part.
+- [Public acceptance of euthanasia in Europe: a survey study in 47 countries](https://doi.org/10.1007/s00038-013-0461-6) (Cohen, Van Landeghem, Carpentier and Deliens, *International Journal of Public Health*, 2014). In 2008, 67,786 people in 47 countries rated how far euthanasia, described as ending the life of the incurably sick, could be justified. Average acceptance was highest in Denmark (6.79), Belgium (6.75) and France (6.75), and lowest in Kosovo (1.52), Cyprus (2.00) and Turkey (2.21). Older people and more religious people were less accepting, and people with more education were more accepting. Compared with 1999, Spain, Portugal, Great Britain, Germany and Italy moved furthest up the ranking of 33 countries, and Russia, Ukraine, Greece, Slovakia and Belarus moved furthest down.
+- [Global directions of change in moral norms: a test of the moral argument theory](https://doi.org/10.1098/rsos.241589) (Strimling, Eriksson, Vartanova, Krueger and Hazin, *Royal Society Open Science*, 2025). The authors pooled repeated rounds of the World Values Survey and the European Values Study to see how moral opinions changed within countries from the 1980s onwards. Across 91 countries, the share of people who saw euthanasia as justifiable rose on average, relative to the share who did not, by between about a quarter and a third in each decade, depending on how the data were analysed. Acceptance of suicide, asked about in 93 countries, also rose on average. These are averages, so they do not show which countries stood still, and the estimates for single countries are imprecise.
+
+### 119. Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer
+
+In early 2020 some form of assisted dying was legal in 18 places, which together held more
+than 200 million people. In the Netherlands, euthanasia accounted for 1.7 per cent of all
+deaths in 1990, 1.7 per cent in 2005 and 4.5 per cent in 2015. In Belgium the number of
+reported cases rose from 236 in 2003 to more than 3,400 in 2023, and changes in the age
+and make-up of the population explained only about a quarter to a third of that rise. In
+the American states of Oregon and Washington, assisted deaths also became a larger share
+of all deaths, and remained under 0.4 per cent in the years up to 2015. In the places for
+which these papers give figures, most people who used the laws were older and had cancer,
+but in Switzerland fewer than half had cancer. In Oregon and Washington, their doctors
+most often recorded that they were concerned about losing control over their own lives, a
+poorer quality of life and the loss of dignity.
+
+**When it may not happen:** The rise was not steady. In the Netherlands the share rose in
+the 1990s, fell back to 1.7 per cent in 2005 and then rose again, and in Belgium the rise
+slowed after 2015. The figures come from a few rich countries and American states. The
+Belgian and American figures count only reported cases, so they may miss some, and the
+Dutch figures are estimates from samples of deaths. In Oregon and Washington, doctors
+wrote down the reasons, which may differ from what the patients felt.
+
+**Research:** One descriptive review by specialists, one series of surveys of Dutch
+doctors, and two analyses of official reports. Apart from the Belgian study's look at
+changes in the population, none of them tests why the numbers rose. We found no study of
+the trend in Canada that we could read in full.
+
+- [Assisted dying around the world: a status quaestionis](https://doi.org/10.21037/apm-20-637) (Mroz, Dierickx, Deliens, Cohen and Chambaere, *Annals of Palliative Medicine*, 2021). This review reported that some form of assisted dying was legal in 18 places with more than 200 million people. The laws usually require a voluntary and repeated request, a serious and incurable condition, a second doctor's opinion and a report to the authorities. In Switzerland the criminal code of 1942 makes helping a suicide an offence only when the helper acts from selfish motives. The share of all deaths that were assisted was about 4.4 per cent in the Netherlands in 2017, 2.4 per cent in Belgium in 2019 and under 0.4 per cent in Oregon and Washington in the years up to 2015.
+- [End-of-Life Decisions in the Netherlands over 25 Years](https://doi.org/10.1056/NEJMc1705630) (van der Heide, van Delden and Onwuteaka-Philipsen, *New England Journal of Medicine*, 2017). Dutch doctors answered questionnaires about samples of deaths roughly every five years from 1990 to 2015. Euthanasia accounted for 1.7 per cent of all deaths in 1990, 1.7 per cent in 2005 and 4.5 per cent in 2015. Cases in which a doctor ended a life without an explicit request fell from 0.8 to 0.3 per cent of deaths. In 2015, 92 per cent of the people helped had a serious physical disease, 14 per cent had an accumulation of the health problems of old age, 3 per cent had early dementia and 3 per cent had a psychiatric condition, and one person could be counted in more than one group.
+- [Incidence and Prevalence of Reported Euthanasia Cases in Belgium, 2002 to 2023](https://doi.org/10.1001/jamanetworkopen.2025.6841) (Wels and Hamarat, *JAMA Network Open*, 2025). The authors analysed 33,580 officially reported cases. The yearly number rose from 236 in 2003 to more than 3,400 in 2023, faster before 2016 than after. Changes in the age and make-up of the population explained about a quarter to a third of the rise. Cancer and other tumours were the reason in 65 per cent of cases, several illnesses together in 15 per cent, psychiatric conditions in 1.3 per cent and dementia in 0.9 per cent.
+- [Trends in Medical Aid in Dying in Oregon and Washington](https://doi.org/10.1001/jamanetworkopen.2019.8648) (Al Rabadi and colleagues, *JAMA Network Open*, 2019). Official reports from Oregon from 1998 to 2017 and from Washington from 2009 to 2017 covered 3,368 prescriptions of lethal drugs and 2,558 deaths from taking them. Most of the people were over 65, and 76 per cent had cancer. Their doctors most often recorded loss of control over their own lives (87 per cent), poorer quality of life (86 per cent) and loss of dignity (69 per cent) as their concerns. Assisted deaths became a larger share of all deaths in both states.
+
+### 120. In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives
+
+Some people wish to die without having a serious illness. In an online survey of 21,294
+Dutch people aged 55 and over, 267 of them, about 1.3 per cent, said that they had wished
+to die for at least a year although they did not regard themselves as seriously ill. Among
+the 267, 29 described their wish as a wish to end their life themselves, 14 as a wish for
+help from a doctor and 8 as a wish for help from another professional or from someone
+close. Those with a lasting wish to die more often lived alone, had no children and had
+worse health than the others. A second study looked at a different group, people who did
+have a serious psychiatric illness. It read the published summaries of 66 Dutch cases in
+which such people received euthanasia or assisted suicide. More than half of them were
+described as lonely or socially isolated.
+
+**When it may not happen:** Both studies come from the Netherlands. The survey used people
+who had signed up to answer surveys online, and their own answers, and its authors say
+that the figures may be too high. It cannot show what caused the wish. The second study
+covers only the cases that the official committees that check each case chose to publish.
+
+**Research:** One survey at one moment and one study of published case summaries. Neither
+follows people over time. We could not obtain the full text of an interview study of older
+people who feel that their life is complete.
+
+- [Prevalence and characteristics of older adults with a persistent death wish without severe illness: a large cross-sectional survey](https://doi.org/10.1186/s12877-020-01735-0) (Hartog and colleagues, *BMC Geriatrics*, 2020). In April 2019, 21,294 Dutch people aged 55 and over completed an online questionnaire. About 1.3 per cent said that they had wished to die for at least a year without regarding themselves as seriously ill, and, counting only those who had thought seriously about suicide or taken steps towards it, 0.17 per cent wished to end their own lives and 0.06 per cent wanted help to do so. Those with a lasting wish to die more often lived alone, had no children, belonged to a lower social class and had worse health. Most of them were younger than 75.
+- [Euthanasia and Assisted Suicide of Patients With Psychiatric Disorders in the Netherlands 2011 to 2014](https://doi.org/10.1001/jamapsychiatry.2015.2887) (Kim, De Vries and Peteet, *JAMA Psychiatry*, 2016). The authors studied 66 case summaries that the official Dutch committees which check each case had published, out of 110 psychiatric cases reported in those years. Seventy per cent of the patients were women, depression was the main diagnosis in 55 per cent of cases, and 56 per cent were described as socially isolated or lonely. More than half had refused at least one treatment. The doctors involved disagreed with one another in 24 per cent of cases.
+
+### 121. No study that was reviewed found that legal assisted dying reduced the number of other suicides, and laws that punish a suicide attempt were not clearly linked overall with fewer suicides
+
+Some people expect that a lawful way to die will reduce the number of other suicides, and
+others expect that it will raise it. A review of six studies, from American states,
+Switzerland, the Netherlands and Belgium, found no study in which legal assisted dying
+reduced the number of other suicides. Rises in other suicides were mostly too uncertain to
+tell apart from chance. A separate question is what happens where the law punishes a
+suicide attempt. A comparison of 171 countries found that laws which punish a suicide
+attempt were not clearly linked with higher or lower suicide rates overall. After India
+largely stopped treating attempted suicide as a crime in 2017, the national suicide rate
+showed no clear change.
+
+**When it may not happen:** In the comparison of countries, suicide rates among women were
+clearly higher where the attempt was punished. In the most developed countries, however,
+rates were lower where it was punished, especially among men. In India the recorded rate
+rose in 16 less developed states, and the authors could not tell a real rise from better
+reporting. None of these studies can show that a law caused a change.
+
+**Research:** One review of six studies of uneven quality, one comparison of countries at
+one moment, and one study of police records in one country. One author of the review
+declared being the director of the Anscombe Bioethics Centre, an institute for the study
+of ethics in medicine. The authors of the comparison state the link between punishment and
+suicide more strongly than their overall result supports. We could not obtain the full
+text of a worldwide review of the legal status of suicide. No paper that we have read
+compares, country by country, the penalty for a person who attempts suicide with the
+penalty for a person who helps.
+
+- [Investigating the relationship between euthanasia and/or assisted suicide and rates of non-assisted suicide: systematic review](https://doi.org/10.1192/bjo.2022.71) (Doherty, Axe and Jones, *BJPsych Open*, 2022). The review found six studies published in English up to December 2021. Four of them reported that the total number of self-chosen deaths, counting both assisted deaths and other suicides, rose after assisted dying became available. Increases in suicides without assistance were mostly too uncertain to rule out chance once social differences were taken into account. None of the studies found that legal assisted dying reduced the number of other suicides.
+- [Criminalisation of suicide and suicide rates: an ecological study of 171 countries in the world](https://doi.org/10.1136/bmjopen-2021-049425) (Wu, Cai, Chang, Chang, Yip and Chen, *BMJ Open*, 2022). The authors compared suicide rates in 2012 in 171 countries, according to whether a suicide attempt could be punished by law. An earlier legal review had listed 25 countries with such punishment, and suicide data existed for 23 of them. Across all countries, the laws were not clearly linked with higher or lower suicide rates. Rates were clearly higher for women in countries with such laws, and not for men.
+- [Decriminalizing suicide: the 2017 Mental Healthcare Act and suicide mortality in India, 2001–2020](https://doi.org/10.1017/gmh.2025.10031) (Ganguli, Singh and Das, *Cambridge Prisms: Global Mental Health*, 2025). The authors used police records from 35 Indian states and territories from 2001 to 2020. For the country as a whole they found no clear change in the suicide rate after the law took effect. In 16 less developed states the recorded rate rose, mainly among men. The period after the change was short and overlapped with the COVID pandemic.
 
 ---
 
