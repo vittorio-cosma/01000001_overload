@@ -79,6 +79,9 @@ else to go.
   city has a **Defence Cabinet** that runs the police, protects places such as Brainfarms
   against hacking and attack, and deals with disasters. Police officers are few, and they
   go where a crime is forecast.
+- **A small illegal trade exists, as it does today.** Some people sell goods and services
+  unlawfully, mostly in remote and thinly policed places and in hidden parts of the net.
+  Sellers ask a high price, because they risk a sentence.
 - **Prison exists to fix a person, not to remove them.** People live almost for ever, so a
   prisoner will one day return to society. A judge sets a sentence with an end date. The
   prisoner spends it on training, on work, on treatment that they agree to and, where both
