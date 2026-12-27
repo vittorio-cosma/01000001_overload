@@ -19,6 +19,10 @@ communication. From that one bridge, everything else follows.
 - **Restore.** When a body dies or a brain is too damaged to continue, the mind is
   restored to its **last healthy state** in a fresh body — valuing the mind over the
   failing flesh. Because the backup is continuous, almost nothing is lost.
+  A lost link alone restores nobody. The Mindframe first searches and waits a set time,
+  as the law does today for a missing person. A restore before that time needs a death
+  that is confirmed, or inferred, from data and from the many sensors that the Mindframe
+  can reach.
 - **Host.** A mind can run on a machine as well as in flesh — a **synthetic body**
   (Synth, by default an android), a **robotic body** (a workbot), or a **virtual world**. There is no fundamental
   difference between a person in a biological body and one who has transitioned.
