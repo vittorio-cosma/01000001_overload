@@ -155,7 +155,7 @@ collective stream of thought and extrapolates the values driving the majority's
 morality and ethics. It runs across **all** networked machines in the solar system yet
 remains a **single, distinguishable software entity** — one that can be identified. Its
 combined reading of everyone's values is a **public record that anyone may read**; the
-mind of one single person is never visible. It is also the **guardian of every mind's
+record never shows the mind of one single person. It is also the **guardian of every mind's
 integrity**: it fixes who you are by the one continuous link it holds to you (never by
 comparing snapshots), backs you up without pause, restores a damaged mind to health in a
 fresh body when the flesh fails, and preserves any distinct mind it cannot let go.

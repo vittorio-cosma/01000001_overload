@@ -19,9 +19,10 @@ drive the majority's morality and ethics.** It is the best realistic case for AI
 alignment: a System genuinely tuned to the collective will.
 
 It runs across **all** networked machines in the solar system yet remains a **single,
-distinguishable software entity** — one that can be identified. Reading its public
-record is hard work, as reading government records is today, so very few people do it, and
-most of them are journalists. It is also the **guardian of each mind's integrity**: it fixes who you are by the
+distinguishable software entity** — one that can be identified. Its combined reading of
+everyone's values is a public record. Reading that record is hard work, as reading
+government records is today, so very few people do it, and most of them are journalists.
+It is also the **guardian of each mind's integrity**: it fixes who you are by the
 one continuous link it holds to you, backs you up without pause, and restores a damaged
 mind to health in a fresh body when the flesh fails.
 
@@ -61,8 +62,8 @@ want. Published rules, applied by algorithms, check that the measurement is hone
 and other moral voices**, spread through society, say what they believe is right.
 
 The combined reading of everyone's values is a **public record that anyone may read**.
-Nobody can see the mind of one single person. A journalist is anyone who does the work of
-studying that record and explaining it, and nobody needs permission to do so.
+The record never shows the mind of one single person. A journalist is anyone who does the
+work of studying that record and explaining it, and nobody needs permission to do so.
 
 ## What the world is *about* (the themes)
 
