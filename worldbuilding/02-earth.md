@@ -1,6 +1,6 @@
 # Earth
 
-Earth is the origin world of humankind and the political centre of the Central System. It remains the most populous and symbolically significant body in the solar system.
+Earth is the origin world of humankind: everyone is born and grows up there, and it is the most symbolically significant body in the solar system. It is not a political centre. Humanity has none, because all of humanity decides the questions that affect everyone, and each planet, region, city and community decides its own matters. The population figures are in [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
 
 For society-level detail on Earth's governance and the role of the CIS, see [`../dictionary/glossary.md`](../dictionary/glossary.md) and [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).
 

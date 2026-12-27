@@ -8,7 +8,7 @@ Earth's moon is a key strategic and infrastructural body. It is divided in chara
 
 ### Fermi Planes — The Brainfarm
 
-The **Fermi Planes** are an expansive, scarcely populated region on the far side of the Moon, characterised by factories and shipyards. It is also the site of a major **Brainfarm** — one of the hardened data centres that hold the population's backed-up minds — and, by the same token, a natural home for the most secure **Containment Facilities**.
+The **Fermi Planes** are an expansive, scarcely populated region on the far side of the Moon, characterised by factories and shipyards. It is also the site of a major **Brainfarm** — one of the hardened data centres that hold the population's backed-up minds — and, by the same token, a natural home for the most secure **prisons**.
 
 The far side's isolation from Earth line-of-sight makes it the natural launch base for interplanetary missions; vessels can depart without direct observation from Earth.
 

@@ -89,14 +89,19 @@ tests that [`social-physics.md`](social-physics.md) uses.
 
 1. **It is original research, or a review of research by specialists.** A news article, a
    blog, an essay or a press release that repeats somebody else's result does not pass.
-   Follow it back to the original and judge that.
+   Follow it back to the original and judge that. There is one exception. An official
+   finding by a regulator or a court passes when it is itself the original record of what
+   an investigation established, and your note must say that it is not a research paper.
 2. **A respected journal, conference or publisher published it.** A preprint passes only
    if its authors are established researchers in the field and your note says that it is a
    preprint.
 3. **It directly discusses the claim.** A paper on a neighbouring subject, which mentions
    the claim in passing, does not pass.
 4. **You have read all of it.** A summary, an abstract or a search result is not enough.
-   Check every statement that you will write against the text of the paper.
+   Check every statement that you will write against the text of the paper. When the
+   publisher refuses the download, a complete copy of the same article from another place
+   passes, for example the Internet Archive or a university page. Say in your note where
+   you read it, and keep the link to the publisher as the link of the paper.
 
 If you cannot obtain the whole text, do not store the paper, and do not store it with a
 warning. Narrow the claim to what the sources you have read can support, or tell the
@@ -168,6 +173,9 @@ cross the solar system, nanofabrication and synthetic bodies.
 - Is whole-brain emulation theoretically feasible?
 - Is mind uploading consistent with the substrate-independence of computation?
 - Can injectable or nanoscale electronics interface with individual neurons?
+- Can an artificial limb be controlled by the nerves and give a sense of touch?
+- Does the body tolerate an implant for decades, or does it keep reacting to it?
+- Do people come to feel an artificial limb as part of their own body?
 
 **Questions about size or speed**
 
@@ -175,6 +183,7 @@ cross the solar system, nanofabrication and synthetic bodies.
 - What spatial and temporal resolution do current brain–machine interfaces achieve?
 - How large is a nanoparticle compared with a neuron, and how many could attach to one?
 - What communication latency does light-speed signalling impose across the solar system?
+- How does today's best artificial limb, organ or sense compare with the natural one?
 
 **Keywords**
 
@@ -187,9 +196,6 @@ cross the solar system, nanofabrication and synthetic bodies.
 - nanorobotics in vivo targeting / neural nanorobots
 - synthetic body teleoperation / avatar embodiment robotics
 
-**We hold no paper on this.** No study that we have read shows that a whole human brain
-can be copied and run on a machine.
-
 ## 2. Psychology
 
 Store the papers in [`papers/02-psychology.md`](papers/02-psychology.md).
@@ -199,7 +205,8 @@ failed when repeated, so always search for a replication or a meta-analysis as w
 
 This subject covers how fast two people who start out identical grow apart, the confusion
 between the real and the virtual that immersive technology can cause, exceptional memory
-beside deep amnesia, and the feeling of owning an artificial or virtual body.
+beside deep amnesia, the feeling of owning an artificial or virtual body, and what a
+change of body, virtual or real, does to a person's view of themselves.
 
 **Yes-or-no questions**
 
@@ -208,6 +215,10 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - Does prolonged VR use blur people's sense of what is real?
 - Can people experience ownership of a virtual or artificial body?
 - Can an avatar's appearance change a person's real-world behaviour (Proteus effect)?
+- Do experienced users of virtual bodies stop being affected by the body they use?
+- Does cosmetic surgery improve mental health in people who do not have body dysmorphic
+  disorder, a disabling worry about one's looks?
+- Do recipients of a transplanted hand or face come to feel that it is their own?
 
 **Questions about size or speed**
 
@@ -216,6 +227,8 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - Can exceptional memory (savant / hyperthymesia) coexist with severe autobiographical
   amnesia?
 - What psychological effects follow loss of a continuous sense of self?
+- How long do the effects of using a different virtual body last after the session?
+- What happens to the sense of self in people who change avatar very often over years?
 
 **Keywords**
 
@@ -223,12 +236,18 @@ beside deep amnesia, and the feeling of owning an artificial or virtual body.
 - depersonalisation derealisation virtual reality
 - full-body ownership illusion / rubber-hand illusion
 - Proteus effect avatar behaviour
+- avatar self-discrepancy wellbeing; long-term social virtual reality users
+- body dysmorphic disorder prevalence; cosmetic surgery psychosocial outcome
+- body integrity dysphoria; amputation body image; face transplant identity
+- regret after gender-affirming surgery
 - presence immersion reality monitoring
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
 
-**We hold no paper on this.** No study that we have read measures how two copies of one
-mind would grow apart.
+**We hold no paper on this.** No study that we have read follows people who change body
+very often over years. We could not obtain the full text of either pooled analysis of the
+Proteus effect, of any review of cosmetic surgery in people without body dysmorphic
+disorder, or of the studies that we tried of how common that disorder is in adults.
 
 ## 3. Political science
 
@@ -335,9 +354,6 @@ questions to find philosophy of mind that draws on experiments.
 - mind uploading survival of the person
 - what we owe to copies / moral status of digital minds
 
-**We hold no paper on this.** No paper that we have read argues that a running copy of a
-person is itself a person who must not be deleted.
-
 ## 6. AI alignment and value learning
 
 Store the papers in
@@ -370,9 +386,9 @@ systems develop a will of their own. It is linked to political science (subject 
 - democratic input to AI / collective preference aggregation
 - reward mis-specification, specification gaming, Goodhart's law
 
-**Still open.** We have no paper that we could read in full on Arrow's theorem and the
-limits of combining many people's preferences into one decision. Researchers call this
-subject "social choice theory".
+**Answered.** Arrow's theorem and the limits of combining many people's preferences into
+one decision are covered by principle 116 of [`social-physics.md`](social-physics.md).
+Researchers call this subject "social choice theory".
 
 ## 7. Neuroscience of memory and consciousness
 
@@ -409,9 +425,6 @@ the cortex holds.
 - default mode network and the sense of self
 - language and thought; thinking without language (aphasia studies)
 - autobiographical memory consolidation hippocampus
-
-**We hold no paper on this.** No study that we have read shows a memory being erased. The
-papers that we keep show only that a memory can be made weaker or harder to reach.
 
 ## 8. Surveillance, privacy and information theory
 
@@ -469,7 +482,29 @@ society change. It covers who informs the majority when news comes from individu
 platforms, whether wealth steers the law, and how religion changes in groups that hold it
 as part of their ancestry. It also covers who steers the public debate online: what
 personal data reveals, what targeted political messages achieve, what governments and fake
-accounts do, and what the design of a platform changes.
+accounts do, and what the design of a platform changes. It covers how other people judge a
+person whose body has been changed. It also covers choosing to die: how public acceptance
+of euthanasia has changed, how often people use the laws that allow help to die, and how
+the law treats a suicide attempt. It covers keeping and destroying information: which
+digital files people are reluctant to delete, what they want done with their data after
+death, how they judge the destruction of things that cannot be replaced, and how often
+they ask for information about themselves to be removed. It covers work, welfare and
+wealth: how taxes and benefits change inequality, what people do when they receive money
+without working for it, what work gives people besides money, how working hours have
+changed, what machines do to jobs, and how much people care about their place in the order
+of incomes. It covers population: when world population is expected to peak, why people
+have fewer children, whether the number of children rises again, what follows if it does
+not, and how many people the Earth can feed. It covers true and false information in
+public: whether corrections change belief, how long the change lasts, whether it changes
+whom people support, what repetition does, why people share what they do not believe, how
+much false news people take in, and whether trust and belief in conspiracies have changed
+over time. It covers what prison and compulsory treatment do to people who broke the law:
+prison compared with other sentences, programmes and conditions in prison, the threat of
+longer sentences, the prediction of danger, detention without a release date, secure
+hospitals, forced treatment, meetings between offender and victim, and solitary
+confinement. It covers what happens when government records are opened to the public,
+whether the figures that governments publish can be trusted, and where journalists are in
+danger.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -558,6 +593,55 @@ accounts do, and what the design of a platform changes.
 - Do people trust religious leaders more or less than religious organisations?
 - How many people without a religion believe in luck, fate or a life after death? Studies
   exist, but we found no copy that we could read in full.
+- Did acceptance of euthanasia fall in eastern Europe between 1981 and 2008? A study
+  exists, but we found no copy that we could read in full.
+- Do younger generations accept euthanasia more than older ones did at the same age?
+- Is the wish to keep information, or the wish to have it deleted, growing over time? We
+  hold surveys from single moments only.
+- What do people think of a program that imitates a dead person from that person's data?
+- How fast are archives of the web and archives of genomes growing?
+- What happens to work when everyone in a rich country receives, for life, an income
+  large enough to live on? We hold studies of small payments and of lottery prizes only.
+- Would people keep working if they did not need the money?
+- How has public social spending changed over the long run?
+- Who does serious unpaid work, such as a demanding hobby or shared software?
+- Do people who expect a much longer life have children later, or have fewer of them?
+- How many people can the Earth support? We hold one calculation about food only.
+- What does the latest projection of the United Nations say in full?
+- Does publishing a true finding change what people later do, and not only what they say
+  they believe?
+- How long does a correction last when it is repeated over months or years?
+- Do deepfakes make people trust real video less?
+- Does a longer stay in a secure hospital reduce reoffending?
+- What does detention without a release date do to a person, separately from who is given
+  it?
+- Do education and work in prison reduce reoffending? We read this only in working papers.
+- Does release on parole reduce reoffending?
+- Do meetings between offender and victim reduce reoffending, according to reviewers who
+  did not run the trials?
+- Does a law on access to government records reduce corruption itself, and not only raise
+  convictions?
+- Does openness of government change trust among the general public, and not only among
+  students?
+- Do laws that protect a journalist's sources change what gets reported?
+- What does the law say when an adult refuses a treatment that would save their life? We
+  read no study that sets this out.
+- How many members of a group that refuses blood accept it in an emergency?
+- How many people who start a vegetarian or vegan diet give it up, and how soon?
+- Has public concern for animals risen over time? We read no study that measures it.
+- How many schools teach meditation or mindfulness, and is the number growing?
+- Has the teaching of meditation in state schools been challenged as religious?
+- When a website lets people pay to avoid tracking, how many pay?
+- What share of people allow tracking when a telephone asks them, in real use?
+- What did data protection laws do to the income of websites and to the number of
+  companies that track people?
+- How do people who eat meat react when they are asked to eat less of it?
+- How much money would people give up to prevent the extinction of a species or the loss
+  of heritage? Studies exist, but we found no copy that we could read in full.
+- How does each country punish a person who attempts suicide, compared with a person who
+  helps another to die?
+- How do people actually treat someone whose body has been visibly changed? We hold only
+  studies of ratings.
 
 **Yes-or-no questions**
 
@@ -586,6 +670,19 @@ accounts do, and what the design of a platform changes.
 - Does false news spread faster than true news, and how many people see it?
 - Are the children of immigrants less religious than their parents' generation?
 - Do people leave a church after a scandal without losing their belief?
+- Is public acceptance of euthanasia rising, and in which countries is it not?
+- Does legal assisted dying change the number of other suicides?
+- Do people want their accounts and messages deleted after they die?
+- Do people judge a loss as worse because it cannot be undone?
+- Do people work less when they receive money without conditions?
+- Does concern for one's place in the order of incomes fade when basic needs are met?
+- Does fertility rise again in the richest countries?
+- Does a correction ever make a false belief stronger?
+- Do people who trust the news less believe more false claims?
+- Does a prison that stresses training reduce reoffending more than an ordinary one?
+- Can anyone predict which person will be violent?
+- Do people judge someone less favourably after cosmetic surgery or with an artificial
+  limb?
 
 **Keywords**
 
@@ -606,3 +703,36 @@ accounts do, and what the design of a platform changes.
   religion
 - AI race dynamics safety; arms control dual-use verification; technology diffusion
   military power; compute governance
+- euthanasia acceptance trend values survey; assisted dying incidence; completed life
+  death wish older adults; suicide decriminalisation
+- digital hoarding; digital remains after death; right to be forgotten requests; moral
+  judgement destruction heritage; seed bank growth
+- unconditional cash transfer labour supply; lottery winners earnings; unemployment life
+  satisfaction; hours of work long run; robots employment; meaningful work wage; relative
+  income wellbeing; wealth inequality welfare state
+- world population projection peak; fertility decline education contraception; sustained
+  low fertility long range scenarios; fertility rebound development; postponement first
+  birth; carrying capacity food planetary boundaries
+- fact-check correction belief experiment; backfire effect; continued influence effect;
+  illusory truth repetition; accuracy prompt sharing; motivated reasoning; fake news
+  exposure share; conspiracy belief trend; institutional trust trend; inoculation
+  prebunking; deepfake credibility
+- custodial sanction reoffending; judge random assignment incarceration; prison programme
+  randomised trial recidivism; prison conditions recidivism; deterrence sentence length;
+  violence risk assessment accuracy; preventive detention; forensic psychiatric discharge;
+  compulsory treatment; restorative justice conference; solitary confinement
+- freedom of information law corruption; transparency trust in government experiment;
+  night-time lights reported growth; Benford's law official statistics; manipulation of
+  official statistics; journalist killings democracies
+- Jehovah's Witnesses maternal mortality; bloodless medicine outcomes; advance directive
+  blood refusal; guardians declining transfusion; measles orthodox Protestant; Amish
+  retention fertility
+- meat consumption trends by country; vegetarian prevalence survey; carnivore diet survey;
+  animal sentience legislation; hunting participation decline; protected area
+  effectiveness; conservation action counterfactual; poaching rates
+- school-based mindfulness randomised trial; universal mindfulness programme adolescents;
+  meditation use among children survey; mindfulness home practice pupils
+- cookie consent notice field experiment; consent banner compliance measurement;
+  third-party cookies publisher revenue experiment; pay or consent cookie wall;
+  willingness to pay for privacy; reading of privacy policies
+- stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

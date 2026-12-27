@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 115 general principles about human behaviour, each built on published
+It contains 189 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 115 principles
+## The 189 principles
 
 **Power**
 
@@ -187,15 +187,125 @@ Each principle has the same three parts:
 104. [Two American studies could not detect any effect of Russian fake accounts on the political attitudes of Twitter users, and the one that looked at voting detected no effect there either](#104-two-american-studies-could-not-detect-any-effect-of-russian-fake-accounts-on-the-political-attitudes-of-twitter-users-and-the-one-that-looked-at-voting-detected-no-effect-there-either)
 105. [Automated accounts that favoured the Russian government posted more when the opposition was active, and a secret campaign by South Korea's intelligence service wrote only a small part of the Korean posts that were studied](#105-automated-accounts-that-favoured-the-russian-government-posted-more-when-the-opposition-was-active-and-a-secret-campaign-by-south-koreas-intelligence-service-wrote-only-a-small-part-of-the-korean-posts-that-were-studied)
 106. [On Twitter, false stories travelled faster than true ones, and yet a very small share of users received and shared most of the false news](#106-on-twitter-false-stories-travelled-faster-than-true-ones-and-yet-a-very-small-share-of-users-received-and-shared-most-of-the-false-news)
-107. [Studies disagree about how much automated accounts matter, and during a referendum in Spain and street protests in France automated accounts that Twitter had not verified drew much less attention than verified accounts](#107-studies-disagree-about-how-much-automated-accounts-matter-and-during-a-referendum-in-spain-and-street-protests-in-france-automated-accounts-that-twitter-had-not-verified-drew-much-less-attention-than-verified-accounts)
-108. [On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes](#108-on-twitter-members-of-the-american-congress-followed-the-subjects-that-the-public-was-discussing-more-than-they-led-them-and-one-very-famous-presenters-support-was-estimated-to-have-won-a-candidate-about-a-million-votes)
+107. [In one study of Twitter, a small share of accounts, classed as automated, posted many of the links to unreliable websites, but during a referendum in Spain and street protests in France, automated accounts that Twitter had not verified drew much less attention than verified accounts](#107-in-one-study-of-twitter-a-small-share-of-accounts-classed-as-automated-posted-many-of-the-links-to-unreliable-websites-but-during-a-referendum-in-spain-and-street-protests-in-france-automated-accounts-that-twitter-had-not-verified-drew-much-less-attention-than-verified-accounts)
+108. [On Twitter, members of the American Congress followed the subjects that their own party's supporters were discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes](#108-on-twitter-members-of-the-american-congress-followed-the-subjects-that-their-own-partys-supporters-were-discussing-more-than-they-led-them-and-one-very-famous-presenters-support-was-estimated-to-have-won-a-candidate-about-a-million-votes)
 109. [An oil company accepted the science of climate change in its research papers and expressed doubt about it in its newspaper advertisements](#109-an-oil-company-accepted-the-science-of-climate-change-in-its-research-papers-and-expressed-doubt-about-it-in-its-newspaper-advertisements)
 110. [American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them](#110-american-newspapers-reported-a-car-makers-safety-recalls-slightly-less-often-when-that-car-maker-advertised-more-in-them)
 111. [In an American experiment in 2020, changing the order of posts on Facebook and Instagram changed what people saw and did not detectably change their opinions](#111-in-an-american-experiment-in-2020-changing-the-order-of-posts-on-facebook-and-instagram-changed-what-people-saw-and-did-not-detectably-change-their-opinions)
 112. [On Twitter, ranking added more to the reach of posts by legislators of the mainstream right than to that of the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side than from those of their own side](#112-on-twitter-ranking-added-more-to-the-reach-of-posts-by-legislators-of-the-mainstream-right-than-to-that-of-the-mainstream-left-in-six-of-seven-countries-and-on-facebook-ranking-showed-american-users-fewer-posts-from-newly-followed-news-outlets-of-the-other-side-than-from-those-of-their-own-side)
 113. [Americans who were paid to stay off Facebook for some weeks before an election knew less about the news afterwards, and their turnout did not detectably change](#113-americans-who-were-paid-to-stay-off-facebook-for-some-weeks-before-an-election-knew-less-about-the-news-afterwards-and-their-turnout-did-not-detectably-change)
 114. [On the day of an American election in 2010, a Facebook message that urged people to vote raised turnout detectably only when it showed which of the user's friends had said that they had voted](#114-on-the-day-of-an-american-election-in-2010-a-facebook-message-that-urged-people-to-vote-raised-turnout-detectably-only-when-it-showed-which-of-the-users-friends-had-said-that-they-had-voted)
-115. [Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-a-social-network-to-slightly-fewer-votes-for-one-american-candidate-to-more-protest-in-russian-cities-and-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
+115. [Studies linked Twitter to slightly fewer votes for one American candidate, the Russian network VK to more protest in Russian cities, and Facebook, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-twitter-to-slightly-fewer-votes-for-one-american-candidate-the-russian-network-vk-to-more-protest-in-russian-cities-and-facebook-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
+116. [It is mathematically proved that no rule for turning people's rankings of three or more options into one group ranking can meet all of a short list of fair-seeming conditions](#116-it-is-mathematically-proved-that-no-rule-for-turning-peoples-rankings-of-three-or-more-options-into-one-group-ranking-can-meet-all-of-a-short-list-of-fair-seeming-conditions)
+
+**How people judge a changed body**
+
+117. [In two studies, women who planned plastic surgery were rated slightly less favourably, and people labelled cyborgs were thought to be seen by others as colder than other people](#117-in-two-studies-women-who-planned-plastic-surgery-were-rated-slightly-less-favourably-and-people-labelled-cyborgs-were-thought-to-be-seen-by-others-as-colder-than-other-people)
+
+**Choosing to die**
+
+118. [In surveys repeated since 1981, acceptance of euthanasia rose on average, although not in every country](#118-in-surveys-repeated-since-1981-acceptance-of-euthanasia-rose-on-average-although-not-in-every-country)
+119. [Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer](#119-where-assisted-dying-is-legal-its-share-of-all-deaths-has-grown-and-remains-small-and-in-most-places-most-of-the-people-who-choose-it-are-old-and-have-cancer)
+120. [In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives](#120-in-one-large-dutch-survey-about-1-in-80-older-people-had-wished-for-a-year-or-more-to-die-although-they-did-not-regard-themselves-as-seriously-ill-and-few-of-them-wanted-help-to-end-their-lives)
+121. [No study that was reviewed found that legal assisted dying reduced the number of other suicides, and laws that punish a suicide attempt were not clearly linked overall with fewer suicides](#121-no-study-that-was-reviewed-found-that-legal-assisted-dying-reduced-the-number-of-other-suicides-and-laws-that-punish-a-suicide-attempt-were-not-clearly-linked-overall-with-fewer-suicides)
+
+**Keeping and destroying information**
+
+122. [In one survey, people who named pictures and videos as the files they were least likely to delete reported far more attachment to those files than other people reported to their emails or documents, and in two surveys people who used computers at work kept emails mainly because the emails might be needed later](#122-in-one-survey-people-who-named-pictures-and-videos-as-the-files-they-were-least-likely-to-delete-reported-far-more-attachment-to-those-files-than-other-people-reported-to-their-emails-or-documents-and-in-two-surveys-people-who-used-computers-at-work-kept-emails-mainly-because-the-emails-might-be-needed-later)
+123. [When asked what should happen to their data after they die, most people in two surveys wanted their chat records or their whole online presence deleted, and about half in one of them wanted their pictures passed to relatives](#123-when-asked-what-should-happen-to-their-data-after-they-die-most-people-in-two-surveys-wanted-their-chat-records-or-their-whole-online-presence-deleted-and-about-half-in-one-of-them-wanted-their-pictures-passed-to-relatives)
+124. [People judged the destruction of things valued for their own sake as more wrong than the destruction of useful things, yet in one experiment fewer than a quarter judged the loss of the last survivors of humanity to be worse than the far larger loss of life before it](#124-people-judged-the-destruction-of-things-valued-for-their-own-sake-as-more-wrong-than-the-destruction-of-useful-things-yet-in-one-experiment-fewer-than-a-quarter-judged-the-loss-of-the-last-survivors-of-humanity-to-be-worse-than-the-far-larger-loss-of-life-before-it)
+125. [More than twice as many institutions bank the seeds of wild plants as 20 years earlier, and five years after it opened one Arctic vault held seed samples that came originally from 95 in 100 of the member states of the United Nations](#125-more-than-twice-as-many-institutions-bank-the-seeds-of-wild-plants-as-20-years-earlier-and-five-years-after-it-opened-one-arctic-vault-held-seed-samples-that-came-originally-from-95-in-100-of-the-member-states-of-the-united-nations)
+126. [Few people ask a search engine to remove information about themselves, and in one large survey a majority wanted information of public interest to stay available](#126-few-people-ask-a-search-engine-to-remove-information-about-themselves-and-in-one-large-survey-a-majority-wanted-information-of-public-interest-to-stay-available)
+
+**Work, welfare and wealth**
+
+127. [In 2017 Europe was more equal than the United States mainly because incomes before tax were more equal there, and not because European taxes, benefits and public services moved more to the poorest half](#127-in-2017-europe-was-more-equal-than-the-united-states-mainly-because-incomes-before-tax-were-more-equal-there-and-not-because-european-taxes-benefits-and-public-services-moved-more-to-the-poorest-half)
+128. [In a comparison of 15 rich countries, the country with the most equal incomes had almost the most unequal wealth](#128-in-a-comparison-of-15-rich-countries-the-country-with-the-most-equal-incomes-had-almost-the-most-unequal-wealth)
+129. [People who received money without having to work for it mostly kept working: lottery winners worked somewhat less, and several other studies found no measurable fall in work](#129-people-who-received-money-without-having-to-work-for-it-mostly-kept-working-lottery-winners-worked-somewhat-less-and-several-other-studies-found-no-measurable-fall-in-work)
+130. [People without work reported much lower satisfaction with life than people in work, and in one experiment paid work improved mental health more than the same amount of money given without work](#130-people-without-work-reported-much-lower-satisfaction-with-life-than-people-in-work-and-in-one-experiment-paid-work-improved-mental-health-more-than-the-same-amount-of-money-given-without-work)
+131. [Over the last century and more, the hours that each employed person works fell by between about a third and more than a half in rich countries, yet in the United States the weekly free time of the average person aged 14 and over rose by only about four hours](#131-over-the-last-century-and-more-the-hours-that-each-employed-person-works-fell-by-between-about-a-third-and-more-than-a-half-in-rich-countries-yet-in-the-united-states-the-weekly-free-time-of-the-average-person-aged-14-and-over-rose-by-only-about-four-hours)
+132. [Machines raised what each worker produced, studies disagree on whether robots reduced the number of jobs, and about six in ten jobs in the United States in 2018 had job titles that were added after 1940](#132-machines-raised-what-each-worker-produced-studies-disagree-on-whether-robots-reduced-the-number-of-jobs-and-about-six-in-ten-jobs-in-the-united-states-in-2018-had-job-titles-that-were-added-after-1940)
+133. [In two national surveys fewer than half of the people asked would accept lower pay for a job that helps others, and people without paid work were not the ones who volunteered most](#133-in-two-national-surveys-fewer-than-half-of-the-people-asked-would-accept-lower-pay-for-a-job-that-helps-others-and-people-without-paid-work-were-not-the-ones-who-volunteered-most)
+134. [When people could see what others earned, those who earned less than the people around them became less satisfied, and those who earned more did not become more satisfied at work](#134-when-people-could-see-what-others-earned-those-who-earned-less-than-the-people-around-them-became-less-satisfied-and-those-who-earned-more-did-not-become-more-satisfied-at-work)
+
+**Population**
+
+135. [The studies we read put the highest world population, or the population in 2100, between about 9.4 and 10.9 billion, and they disagree on whether growth will end in this century](#135-the-studies-we-read-put-the-highest-world-population-or-the-population-in-2100-between-about-94-and-109-billion-and-they-disagree-on-whether-growth-will-end-in-this-century)
+136. [The number of children per woman fell by more than half across the world between 1950 and 2021, and since 1970 it has fallen faster from high levels where women's schooling and the use of modern contraception spread faster](#136-the-number-of-children-per-woman-fell-by-more-than-half-across-the-world-between-1950-and-2021-and-since-1970-it-has-fallen-faster-from-high-levels-where-womens-schooling-and-the-use-of-modern-contraception-spread-faster)
+137. [Where the number of children per woman has fallen well below two, it has so far almost never risen back, and there is little evidence that further development will bring it back by itself](#137-where-the-number-of-children-per-woman-has-fallen-well-below-two-it-has-so-far-almost-never-risen-back-and-there-is-little-evidence-that-further-development-will-bring-it-back-by-itself)
+138. [If women keep having clearly fewer than two children each, the population does not level off but keeps falling in long-range calculations](#138-if-women-keep-having-clearly-fewer-than-two-children-each-the-population-does-not-level-off-but-keeps-falling-in-long-range-calculations)
+139. [In Britain and France in the 1980s and 1990s, women had their first child later mainly because they stayed longer in education](#139-in-britain-and-france-in-the-1980s-and-1990s-women-had-their-first-child-later-mainly-because-they-stayed-longer-in-education)
+140. [One calculation found that the Earth could feed about 10 billion people without breaking four environmental limits, but only if several large changes in farming and diet were all made together](#140-one-calculation-found-that-the-earth-could-feed-about-10-billion-people-without-breaking-four-environmental-limits-but-only-if-several-large-changes-in-farming-and-diet-were-all-made-together)
+
+**True and false information in public**
+
+141. [In survey experiments in several countries, reading a fact-check moved people's stated beliefs towards the facts, and a correction that made the false belief stronger was rare](#141-in-survey-experiments-in-several-countries-reading-a-fact-check-moved-peoples-stated-beliefs-towards-the-facts-and-a-correction-that-made-the-false-belief-stronger-was-rare)
+142. [In several experiments the effect of a correction could no longer be detected a week or a few weeks later, and in one study a second fact-check added no reliable effect](#142-in-several-experiments-the-effect-of-a-correction-could-no-longer-be-detected-a-week-or-a-few-weeks-later-and-in-one-study-a-second-fact-check-added-no-reliable-effect)
+143. [In experiments in the United States and France, corrected facts about a politician's claims improved what people knew and did not lower their support for the politician](#143-in-experiments-in-the-united-states-and-france-corrected-facts-about-a-politicians-claims-improved-what-people-knew-and-did-not-lower-their-support-for-the-politician)
+144. [A statement that people have seen once before seems more true to them, even when it is a false headline or contradicts something they know](#144-a-statement-that-people-have-seen-once-before-seems-more-true-to-them-even-when-it-is-a-false-headline-or-contradicts-something-they-know)
+145. [In online experiments, people said they would share false headlines that they would not have rated as accurate, and a prompt to think about accuracy slightly improved what they shared](#145-in-online-experiments-people-said-they-would-share-false-headlines-that-they-would-not-have-rated-as-accurate-and-a-prompt-to-think-about-accuracy-slightly-improved-what-they-shared)
+146. [People rate the same evidence as stronger when it favours their own side, and studies disagree on whether loyalty to a group or earlier belief is the cause](#146-people-rate-the-same-evidence-as-stronger-when-it-favours-their-own-side-and-studies-disagree-on-whether-loyalty-to-a-group-or-earlier-belief-is-the-cause)
+147. [In the United States from 2016 to 2018, news took up a small part of the time people spent on media, and websites judged fake, deceptive, of low quality or strongly partisan took up 0.15 in 100](#147-in-the-united-states-from-2016-to-2018-news-took-up-a-small-part-of-the-time-people-spent-on-media-and-websites-judged-fake-deceptive-of-low-quality-or-strongly-partisan-took-up-015-in-100)
+148. [Opinion polls in the United States and six European countries do not show that belief in conspiracy theories has risen over time](#148-opinion-polls-in-the-united-states-and-six-european-countries-do-not-show-that-belief-in-conspiracy-theories-has-risen-over-time)
+149. [Since 1990, trust in parliaments and governments has fallen on average across democracies, while trust in the police, the civil service and the legal system has risen](#149-since-1990-trust-in-parliaments-and-governments-has-fallen-on-average-across-democracies-while-trust-in-the-police-the-civil-service-and-the-legal-system-has-risen)
+150. [Short videos that warn about tricks of manipulation helped viewers to spot those tricks a little, and two games with the same aim mainly made players call more news fake](#150-short-videos-that-warn-about-tricks-of-manipulation-helped-viewers-to-spot-those-tricks-a-little-and-two-games-with-the-same-aim-mainly-made-players-call-more-news-fake)
+151. [A fake video of a politician was believed no more than the same false story told in text or sound, and people often judged real footage to be fake when it went against their side](#151-a-fake-video-of-a-politician-was-believed-no-more-than-the-same-false-story-told-in-text-or-sound-and-people-often-judged-real-footage-to-be-fake-when-it-went-against-their-side)
+
+**Prison, treatment and release**
+
+152. [Across many studies, people sentenced to prison reoffended slightly more than people sentenced outside it, yet in Norway prison lowered reoffending in borderline cases, mainly among people who had been out of work](#152-across-many-studies-people-sentenced-to-prison-reoffended-slightly-more-than-people-sentenced-outside-it-yet-in-norway-prison-lowered-reoffending-in-borderline-cases-mainly-among-people-who-had-been-out-of-work)
+153. [In randomised trials, psychological programmes in prison did not clearly reduce reoffending once small trials were set aside](#153-in-randomised-trials-psychological-programmes-in-prison-did-not-clearly-reduce-reoffending-once-small-trials-were-set-aside)
+154. [In two natural experiments, harsher prison conditions did not lower reoffending, and in one of them they were followed by more of it](#154-in-two-natural-experiments-harsher-prison-conditions-did-not-lower-reoffending-and-in-one-of-them-they-were-followed-by-more-of-it)
+155. [Among prisoners released early by a pardon in Italy, those who faced a longer sentence if they offended again offended less](#155-among-prisoners-released-early-by-a-pardon-in-italy-those-who-faced-a-longer-sentence-if-they-offended-again-offended-less)
+156. [Of the people whom widely used tools rated as a moderate or high risk of violence, about 41 in 100 went on to offend violently](#156-of-the-people-whom-widely-used-tools-rated-as-a-moderate-or-high-risk-of-violence-about-41-in-100-went-on-to-offend-violently)
+157. [In Norway, almost all the people held in prison without a fixed release date had a mental health diagnosis](#157-in-norway-almost-all-the-people-held-in-prison-without-a-fixed-release-date-had-a-mental-health-diagnosis)
+158. [About 4 or 5 in every 100 patients discharged from secure psychiatric hospitals reoffended in a year, fewer than released prisoners, and we found no study that showed whether longer stays reduce reoffending](#158-about-4-or-5-in-every-100-patients-discharged-from-secure-psychiatric-hospitals-reoffended-in-a-year-fewer-than-released-prisoners-and-we-found-no-study-that-showed-whether-longer-stays-reduce-reoffending)
+159. [Reviews found no overall benefit from drug treatment that people are forced to take, and no clear effect of compulsory psychiatric treatment in the community on readmission or arrest](#159-reviews-found-no-overall-benefit-from-drug-treatment-that-people-are-forced-to-take-and-no-clear-effect-of-compulsory-psychiatric-treatment-in-the-community-on-readmission-or-arrest)
+160. [In trials in Australia and England, a meeting between offender and victim was followed by somewhat less reoffending after violent crime, and studies of victims report less fear and anger](#160-in-trials-in-australia-and-england-a-meeting-between-offender-and-victim-was-followed-by-somewhat-less-reoffending-after-violent-crime-and-studies-of-victims-report-less-fear-and-anger)
+161. [Prisoners who had been held in solitary confinement had more mental health symptoms than other prisoners and died at a higher rate in the year after release](#161-prisoners-who-had-been-held-in-solitary-confinement-had-more-mental-health-symptoms-than-other-prisoners-and-died-at-a-higher-rate-in-the-year-after-release)
+
+**Government records, official figures and journalists**
+
+162. [In twelve American states, a stronger law on access to government records was followed for some years by more corruption convictions of local officials](#162-in-twelve-american-states-a-stronger-law-on-access-to-government-records-was-followed-for-some-years-by-more-corruption-convictions-of-local-officials)
+163. [In experiments with students in the Netherlands and South Korea, showing more government information did not raise trust in government, and in South Korea it lowered ratings of the government's competence](#163-in-experiments-with-students-in-the-netherlands-and-south-korea-showing-more-government-information-did-not-raise-trust-in-government-and-in-south-korea-it-lowered-ratings-of-the-governments-competence)
+164. [Less free countries reported more economic growth for the same growth in night-time light, and Chinese provinces reported growth further ahead of electricity use in years when their leaders changed](#164-less-free-countries-reported-more-economic-growth-for-the-same-growth-in-night-time-light-and-chinese-provinces-reported-growth-further-ahead-of-electricity-use-in-years-when-their-leaders-changed)
+165. [Trade and payment figures from groups of countries under financial pressure showed an unusual pattern of first digits, and in three known scandals governments more often bent the rules of counting than invented numbers](#165-trade-and-payment-figures-from-groups-of-countries-under-financial-pressure-showed-an-unusual-pattern-of-first-digits-and-in-three-known-scandals-governments-more-often-bent-the-rules-of-counting-than-invented-numbers)
+166. [Among democracies, a journalist was more often killed in countries where local governments were elected and where judges were more corrupt](#166-among-democracies-a-journalist-was-more-often-killed-in-countries-where-local-governments-were-elected-and-where-judges-were-more-corrupt)
+
+**People who refuse a treatment on grounds of belief**
+
+167. [In the Netherlands, women of one religious group that refuses blood transfusion died of bleeding in childbirth far more often than other women](#167-in-the-netherlands-women-of-one-religious-group-that-refuses-blood-transfusion-died-of-bleeding-in-childbirth-far-more-often-than-other-women)
+168. [In two hospital studies, patients who refused donor blood and were treated did not die more often than matched patients](#168-in-two-hospital-studies-patients-who-refused-donor-blood-and-were-treated-did-not-die-more-often-than-matched-patients)
+169. [Forms at one centre showed a complete refusal of the main parts of blood, and other studies record a few patients who accepted blood after all](#169-forms-at-one-centre-showed-a-complete-refusal-of-the-main-parts-of-blood-and-other-studies-record-a-few-patients-who-accepted-blood-after-all)
+170. [At one American children's hospital, when guardians declined a transfusion for a child with cancer, some later consented and the hospital took legal steps for others, and every child for whom it took legal steps was transfused](#170-at-one-american-childrens-hospital-when-guardians-declined-a-transfusion-for-a-child-with-cancer-some-later-consented-and-the-hospital-took-legal-steps-for-others-and-every-child-for-whom-it-took-legal-steps-was-transfused)
+171. [In a measles epidemic in the Netherlands, most of the reported cases were unvaccinated members of a religious minority of about 1 in 100 of the population, and members of that minority did not all decide alike](#171-in-a-measles-epidemic-in-the-netherlands-most-of-the-reported-cases-were-unvaccinated-members-of-a-religious-minority-of-about-1-in-100-of-the-population-and-members-of-that-minority-did-not-all-decide-alike)
+172. [The Amish of North America grow through many births and few departures, with almost no converts](#172-the-amish-of-north-america-grow-through-many-births-and-few-departures-with-almost-no-converts)
+
+**How people treat animals and wild nature**
+
+173. [The meat available per person rose this century in most of the countries studied, and countries with higher incomes tend to have more of it](#173-the-meat-available-per-person-rose-this-century-in-most-of-the-countries-studied-and-countries-with-higher-incomes-tend-to-have-more-of-it)
+174. [In the United Kingdom and Finland, people reported eating less red meat over about ten years, but it is less certain that the British eat less meat overall](#174-in-the-united-kingdom-and-finland-people-reported-eating-less-red-meat-over-about-ten-years-but-it-is-less-certain-that-the-british-eat-less-meat-overall)
+175. [In Geneva and Finland, vegetarians were a small but growing minority, and the number found depends on how people are counted](#175-in-geneva-and-finland-vegetarians-were-a-small-but-growing-minority-and-the-number-found-depends-on-how-people-are-counted)
+176. [Some people eat mostly animal food or say that plenty of meat matters to them, and we read no study that counts how common a diet of mostly animal food is](#176-some-people-eat-mostly-animal-food-or-say-that-plenty-of-meat-matters-to-them-and-we-read-no-study-that-counts-how-common-a-diet-of-mostly-animal-food-is)
+177. [From the 1990s onwards, many countries passed laws that recognise that animals can feel or have worth of their own](#177-from-the-1990s-onwards-many-countries-passed-laws-that-recognise-that-animals-can-feel-or-have-worth-of-their-own)
+178. [A smaller share of people hunt in the United States than in the 1970s, and fewer hold hunting licences in Portugal and parts of Spain than in 2005, but this is not true of every country](#178-a-smaller-share-of-people-hunt-in-the-united-states-than-in-the-1970s-and-fewer-hold-hunting-licences-in-portugal-and-parts-of-spain-than-in-2005-but-this-is-not-true-of-every-country)
+179. [Protected areas grew in the 2010s and conservation work usually did better than doing nothing, and wild nature kept declining](#179-protected-areas-grew-in-the-2010s-and-conservation-work-usually-did-better-than-doing-nothing-and-wild-nature-kept-declining)
+180. [The illegal killing of African elephants fell after 2011 and did not stop, and it was higher where people were poorer and officials more corrupt](#180-the-illegal-killing-of-african-elephants-fell-after-2011-and-did-not-stop-and-it-was-higher-where-people-were-poorer-and-officials-more-corrupt)
+
+**Children, mindfulness lessons and meditation**
+
+181. [Mindfulness lessons given to whole classes did not improve pupils' mental health in a large British trial, and pooled trials show only small effects on attention and behaviour](#181-mindfulness-lessons-given-to-whole-classes-did-not-improve-pupils-mental-health-in-a-large-british-trial-and-pooled-trials-show-only-small-effects-on-attention-and-behaviour)
+182. [In a large British trial, most pupils who were taught mindfulness at school hardly practised it](#182-in-a-large-british-trial-most-pupils-who-were-taught-mindfulness-at-school-hardly-practised-it)
+183. [In the United States, a small share of children meditated, and the share rose between 2012 and 2017](#183-in-the-united-states-a-small-share-of-children-meditated-and-the-share-rose-between-2012-and-2017)
+
+**Tracking, consent and advertising online**
+
+184. [In experiments with cookie notices, the design of the notice changed how many people agreed, and most people answered within seconds or did not answer](#184-in-experiments-with-cookie-notices-the-design-of-the-notice-changed-how-many-people-agreed-and-most-people-answered-within-seconds-or-did-not-answer)
+185. [In 2019, most consent requests that researchers examined on British and other European websites failed, or were suspected of failing, what the law requires, and a telephone maker's rule against tracking removed one identifier and left the tracking software in place](#185-in-2019-most-consent-requests-that-researchers-examined-on-british-and-other-european-websites-failed-or-were-suspected-of-failing-what-the-law-requires-and-a-telephone-makers-rule-against-tracking-removed-one-identifier-and-left-the-tracking-software-in-place)
+186. [In two studies of American students, almost all accepted online terms and most did not really read them, and in one survey most people misunderstood what a privacy policy promises](#186-in-two-studies-of-american-students-almost-all-accepted-online-terms-and-most-did-not-really-read-them-and-in-one-survey-most-people-misunderstood-what-a-privacy-policy-promises)
+187. [In one American experiment, about five times as large a share of shoppers kept an anonymous gift card as switched to it, although the choice was the same](#187-in-one-american-experiment-about-five-times-as-large-a-share-of-shoppers-kept-an-anonymous-gift-card-as-switched-to-it-although-the-choice-was-the-same)
+188. [In one large experiment in 2024, when the browser Chrome switched off tracking cookies, websites earned about three tenths less from each banner advertisement, and some websites ask visitors to accept tracking or pay](#188-in-one-large-experiment-in-2024-when-the-browser-chrome-switched-off-tracking-cookies-websites-earned-about-three-tenths-less-from-each-banner-advertisement-and-some-websites-ask-visitors-to-accept-tracking-or-pay)
+189. [In one five-day test, advertisements matched to a person's interests were clicked more often, and advertisements that also named personal details lost most or all of that gain, and a review found that most people appear sceptical of such advertising](#189-in-one-five-day-test-advertisements-matched-to-a-persons-interests-were-clicked-more-often-and-advertisements-that-also-named-personal-details-lost-most-or-all-of-that-gain-and-a-review-found-that-most-people-appear-sceptical-of-such-advertising)
 
 ---
 
@@ -1080,7 +1190,8 @@ survey at one moment and shows no cause.
 second covers only people who use the internet and who look at news at least once a month.
 We read it in the version accepted for publication, which its authors placed in a
 university archive, and not in the printed article. The study cannot separate the effect
-of press freedom from that of political freedom.
+of press freedom from that of political freedom. We read the first source in a complete
+scan of the printed article on a university course page.
 
 - [News vs. Entertainment: How Increasing Media Choice Widens Gaps in Political Knowledge and Turnout](https://doi.org/10.1111/j.1540-5907.2005.00143.x) (Prior, *American Journal of Political Science*, 2005). The author surveyed 2,358 residents of the United States and interviewed 1,650 of them a second time. Among people who had both cable television and the internet, the gap in political knowledge between those who most preferred entertainment and those who least preferred it was about 27 per cent. That was three times the gap between the most and the least educated people. In the author's model, people who liked news were more likely to vote if they had access to these media, and people who were indifferent to news were less likely to vote. About half of those surveyed were indifferent to news.
 - [All the News That's Fit to Ignore: How the Information Environment Does and Does Not Shape News Avoidance](https://doi.org/10.1093/poq/nfaa016) (Toff and Kalogeropoulos, *Public Opinion Quarterly*, 2020). The authors analysed a 2017 survey of 67,245 internet users in 35 countries, which asked people whether they actively avoided the news. Low trust in the news and a preference for lighter news were the strongest personal predictors of avoiding it. People avoided the news less in countries with more press freedom and more political stability. The authors say that their countries do not include the most repressive governments, so the finding may not extend to them.
@@ -1164,8 +1275,8 @@ voters did not, on average, change how they voted.
 **When it may not happen:** The audit study measured the corruption that later auditors
 detected, so officials may have learned to hide it better. The voter study tested
 information given privately to individual voters. Its authors cannot rule out an effect
-from efforts on a much larger scale. In the studies that tested it, good news given in
-public did raise support, although one study drove that result.
+from efforts on a much larger scale. In the three studies that tested it, good news given
+in public did raise support, although one study drove that result.
 
 **Research:** The first source used audits assigned by lottery, which is strong evidence
 for its main result. The second combines six experiments that were planned together in
@@ -1176,7 +1287,7 @@ and not the printed articles. The figures given for the first study are those in
 summary of the printed article.
 
 - [Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians](https://doi.org/10.1086/699209) (Avis, Ferraz and Finan, *Journal of Political Economy*, 2018). Brazil's audit agency chose municipalities by lottery and published its reports, which it also sent to prosecutors, courts and the police. The authors compared municipalities that had been audited before with municipalities audited for the first time. An earlier audit reduced later corruption by 8 per cent. In a separate comparison over many years, an audit made later legal action 20 per cent more likely. The authors estimate that the reduction came mostly from the legal and reputational costs that mayors feared, and less from elections.
-- [Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials](https://doi.org/10.1126/sciadv.aaw2612) (Dunning, Grossman, Humphreys, Hyde, McIntosh, Nellis and others, *Science Advances*, 2019). Six research teams in Benin, Brazil, Burkina Faso, Mexico and Uganda gave voters neutral information about how well their politicians had performed, shortly before an election. The teams agreed their methods in advance, and the combined studies covered 24,007 voters. Good news raised the vote for the politician by 0.62 percentage points and bad news by 0.36 points, and neither figure can be told apart from zero. The studies could have detected a change of about 5 points. On average the information did not change what voters thought of the politician's honesty or effort.
+- [Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials](https://doi.org/10.1126/sciadv.aaw2612) (Dunning, Grossman, Humphreys, Hyde, McIntosh, Nellis and others, *Science Advances*, 2019). Six research teams in Benin, Brazil, Burkina Faso, Mexico and Uganda gave voters neutral information about how well their politicians had performed, shortly before an election. The teams agreed their methods in advance, and the combined studies covered 24,007 voters. Good news raised the vote for the politician by 0.62 percentage points and bad news by 0.36 points, and neither figure can be told apart from zero. The studies could have detected a change of about 5 points. On average the information did not change what voters thought of the politician's honesty or effort. Three of the studies also gave the information in a public setting. When their results were pooled, good news given in this way raised support considerably, although a large effect in one study drove that result, and bad news showed no such effect.
 - [The Effect of Fact-Checking on Elites: A Field Experiment on U.S. State Legislators](https://doi.org/10.1111/ajps.12162) (Nyhan and Reifler, *American Journal of Political Science*, 2015). The authors studied 1,169 legislators in nine American states that had an active fact-checking organisation. Before the 2012 election they sent some of the legislators, chosen at random, letters that reminded them of the harm to their reputation if they were caught making false statements. Legislators who received the letters were less likely to be given a poor rating by the fact-checkers or to have their accuracy questioned in public. The authors conclude that the threat of being checked can make politicians more careful.
 
 ### 48. A crowd is most reliable when its members have separate sources of information
@@ -1314,7 +1425,8 @@ authors do not test whether there is a limit.
 **Research:** The first source gives a theory and supports it with surveys that question
 each person only once, so they show a link and not a cause. It does not study how long
 churches survive. The second source is one historical sample, coded from books about the
-communes. Its authors call the support for their theory mixed.
+communes. Its authors call the support for their theory mixed. We read both articles in
+complete copies kept by the Internet Archive, because the publishers refused the download.
 
 - [Why Strict Churches Are Strong](https://doi.org/10.1086/230409) (Iannaccone, *American Journal of Sociology*, 1994). Iannaccone argues that strict demands make a church stronger because they keep away people who would contribute little and lead those who stay to take part more. In American surveys, experts rated how strict a set of Christian denominations were, Catholics among them, and this rating was correlated at .82 with how often the members of each attended. Members of the strictest groups attended about 48 Sunday services a year, against about 21 in liberal churches, although they were poorer on average. Among American Jews, 54 per cent of the Orthodox attended synagogue regularly, against 9 per cent of Reform Jews. He says that his argument fits Christianity, Islam and Judaism better than Buddhism or Hinduism.
 - [Cooperation and Commune Longevity: A Test of the Costly Signaling Theory of Religion](https://doi.org/10.1177/1069397103037002003) (Sosis and Bressler, *Cross-Cultural Research*, 2003). The authors studied 83 communes founded in the United States in the nineteenth century. The 30 religious communes lasted 35.6 years on average and the 53 secular ones lasted 7.7 years. Religious communes imposed more than twice as many costly rules, such as celibacy, fasting and giving up possessions. Among religious communes, more rules went with longer survival. Among secular communes, costly rules made no difference.
@@ -1507,14 +1619,20 @@ There are two ways to divide government. In the first, a small number of levels 
 each other, each level handles many subjects, and the arrangement is meant to last. In the
 second, many separate bodies each handle one task, their areas may overlap, and many of
 them can be created and closed more easily. The authors describe the two as kinds that can
-exist side by side.
+exist side by side. One study of counties in the United States found that local taxes were
+higher where more single-task bodies with the power to tax covered the same area.
 
-**When it may not happen:** The source describes the two kinds and does not test which
-works better.
+**When it may not happen:** The sorting does not show which kind works better. The study
+of counties covers one country and one year, its author calls his measure of overlap
+imperfect, and he leaves open whether the extra taxing and spending leaves citizens better
+or worse off.
 
-**Research:** The source is a way of sorting forms of government, illustrated with counts.
+**Research:** One article sorts forms of government and illustrates them with counts. A
+second compares counties in the United States and tests one effect of overlapping bodies.
+We read the second in a complete scan of the printed article on a university course page.
 
 - [Unraveling the Central State, but How? Types of Multi-level Governance](https://doi.org/10.1017/S0003055403000649) (Hooghe and Marks, *American Political Science Review*, 2003). The authors distinguish a limited number of general-purpose governments, nested in a few levels and meant to last, from task-specific bodies that may overlap, can be numerous and are more flexible. They report that the number of special districts in the United States rose from 12,340 in 1952 to 35,356 in 2002, and that 91 per cent of them had a single function. The article sorts cases into two kinds and does not test them.
+- [Piling On: Multilevel Government and the Fiscal Common-Pool](https://doi.org/10.1111/j.1540-5907.2008.00344.x) (Berry, *American Journal of Political Science*, 2008). The author compared 2,910 counties in the United States, using the Census of Governments of 2002, to test whether the revenue that local governments raise themselves is higher where more single-task bodies with the power to tax overlap the municipalities. A move from one to four such bodies per municipality went with 137 to 402 dollars more revenue per person, about 10 to 25 per cent of the median. When the author counted only spending on services that nearly every county provides, he put the effect at roughly 5 to 15 per cent. He calls his measure of overlap imperfect and leaves open whether citizens are better or worse off.
 
 ### 64. In a comparison of eleven federations, no highest court clearly took the side of the lower level
 
@@ -1547,11 +1665,15 @@ the benefits have often been modest.
 
 **When it may not happen:** The review reports that some scholars find limited gains in
 recognition and in access to the state, even in the countries where others find almost
-none. The same review also gives positive examples, from Canada and among the Maori.
+none. The same review also gives positive examples, from Canada and among the Maori. A
+second review reports that in Hungary several of the minority self-governments went on to
+set up schools.
 
-**Research:** The only source is a specialist review.
+**Research:** Both sources are specialist reviews, and the second calls its own comparison
+preliminary. The second has no DOI, so its link goes to the copy on its publisher's site.
 
 - [Nonterritorial Autonomy and Minority (Dis)Empowerment: Past, Present, and Future](https://doi.org/10.1017/nps.2019.124) (Prina, *Nationalities Papers*, 2020). This review covers arrangements that give a national minority its own bodies without giving it a territory. It reports that the benefits for minorities are often modest. It also reports that some scholars find limited gains in recognition and access, even in Russia and Estonia. It names legal standing, activity by the community itself and funding as things that matter, and it warns that the state can use such bodies to appear democratic.
+- [Non-Territorial Autonomy and Political Community in Contemporary Central and Eastern Europe](https://www.ecmi.de/fileadmin/downloads/publications/JEMIE/2013/Smith.pdf) (Smith, *Journal on Ethnopolitics and Minority Issues in Europe*, 2013). This preliminary comparison of Hungary, Romania, Estonia and Russia draws on earlier studies and on a first analysis of political debates. It reports that Hungary's law led to at least 1,200 minority self-governments within ten years and that several of them later set up schools, while studies of Hungary and Russia point to the limited powers of such bodies. In Estonia many members of minorities could not take part because they lacked full citizenship, and the author concludes that the law of 1993 seems to lack any real practical relevance. The author says that there has been very little systematic comparison of how such autonomy works in practice.
 
 ### 66. Larger electoral districts have closer contests, and a small town that merges with others can lose public jobs
 
@@ -1851,8 +1973,8 @@ hostility.
 across countries. The third is a systematic review. We read the first in its authors'
 version of August 2021, and not in the printed text.
 
-- [Cross-Country Trends in Affective Polarization](https://doi.org/10.1162/rest_a_01160) (Boxell, Gentzkow and Shapiro, *The Review of Economics and Statistics*, 2024). In 149 surveys from 12 countries of the OECD, the gap between how warmly Americans felt about their own party and about the other party rose from 27.4 points in 1978 to 56.3 in 2020. Some countries rose and others fell, among them Sweden and West Germany. The second study below finds a rise in Germany, which comes from earlier years that it includes and is not clear from 1980 to 2017. Across the countries, the gap did not grow more where the use of the internet or of online news grew more. It grew more where the positions of the parties' politicians moved further apart.
-- [Affective Polarization in Comparative and Longitudinal Perspective](https://doi.org/10.1093/poq/nfad004) (Garzia, Ferreira da Silva and Maye, *Public Opinion Quarterly*, 2023). The authors used 191 election studies from 18 democracies between 1961 and 2020. Among people who identified with a party, the trend of hostility was reported for 17 countries. It pointed up in 11 and down in 6, and only 7 of these trends were clear enough to be told apart from chance. Among all voters, the authors conclude that rising hostility is, "with some minor exceptions, a genuinely American story". Sweden showed a significant fall.
+- [Cross-Country Trends in Affective Polarization](https://doi.org/10.1162/rest_a_01160) (Boxell, Gentzkow and Shapiro, *The Review of Economics and Statistics*, 2024). In 149 surveys from 12 countries of the OECD, the gap between how warmly Americans felt about their own party and about the other party rose from 27.4 points in 1978 to 56.3 in 2020. Some countries rose and others fell, among them Sweden and West Germany. The second study below finds a rise in Germany among all voters, and its authors say that this comes from elections before 1980 and is not clear from 1980 to 2017. Among people who identify with a party, the group measured here, its German trend points slightly down and cannot be told apart from chance. Across the countries, the gap did not grow more where the use of the internet or of online news grew more. It grew more where the positions of the parties' politicians moved further apart.
+- [Affective Polarization in Comparative and Longitudinal Perspective](https://doi.org/10.1093/poq/nfad004) (Garzia, Ferreira da Silva and Maye, *Public Opinion Quarterly*, 2023). The authors used 191 election studies from 18 democracies between 1961 and 2020. Among people who identified with a party, the trend of hostility was reported for 17 countries. It pointed up in 11 and down in 6, and only 7 of these trends were clear enough to be told apart from chance. Among all voters, the authors conclude that rising hostility is, "with some minor exceptions, a genuinely American story". Among all voters, Sweden showed a clear fall and Germany a clear rise. Among party identifiers, neither the Swedish nor the German trend was clear.
 - [A systematic review of worldwide causal and correlational evidence on digital media and democracy](https://doi.org/10.1038/s41562-022-01460-1) (Lorenz-Spreen, Oswald, Lewandowsky and Hertwig, *Nature Human Behaviour*, 2023). The authors reviewed 496 articles. Most of the reported links between digital media use and polarisation, populism and trust were harmful for democracy, while most of the reported links with participation and information were beneficial. Only 24 articles could show cause, and the authors call that evidence "still limited", although it largely pointed the same way as the rest. One exception was a field experiment of two months, in which news from the opposing side on Facebook reduced hostility between camps.
 
 ### 79. In an American experiment, a short message lowered hostility between political camps, but most of the effect had faded about two weeks later
@@ -2284,11 +2406,12 @@ such as television. Two studies counted how much of people's attention to news e
 holds, across television, radio, print and the internet together, and used these shares to
 ask how much an owner could sway an election. In 36 countries in 2017, the largest news
 organisation held about 12 per cent of attention in the average country, and the five
-largest held about a third. The authors then calculated the most that such an owner could
-move an election if its audience believed everything it reported. That ceiling was large
-in the United States, although the usual index, which gives one score for a market and
-counts large companies far more heavily than small ones, showed no worrying concentration
-there.
+largest held about a third. The American study, written by one of the same two authors,
+calculated the most that an owner could move an election if its audience believed
+everything it reported. That ceiling was large in the United States, although the usual
+index, which gives one score for a market and counts large companies far more heavily than
+small ones, showed no worrying concentration in the separate markets for radio, television
+and daily newspapers there.
 
 **When it may not happen:** The election figures are ceilings for the worst case, in which
 voters make no allowance for bias. Their author states that they do not show that any
@@ -2303,8 +2426,8 @@ source was used, not for how long.
 read the first in a manuscript of March 2015, before the printed article, so its figures
 may differ in print.
 
-- [Media Power](https://doi.org/10.1086/698107) (Prat, *Journal of Political Economy*, 2018). The author defines the power of a media organisation as its ability to make voters choose differently from how they would choose with unbiased news. Using American surveys from 2000 to 2012, he found that the three most powerful groups in 2012 were News Corporation, Comcast and Time Warner. In a cautious version of the calculation, where each voter takes in very little of the news and makes no allowance for bias, News Corporation could have reversed an election that would otherwise have been won by up to 22 percentage points. His worst-case figures are higher still. He advises regulators to be very wary of mergers involving large television organisations.
-- [Where Do People Get Their News?](https://doi.org/10.1093/epolic/eiy016) (Kennedy and Prat, *Economic Policy*, 2019). The authors used an online survey of more than 72,000 people in 36 countries in early 2017. Of the 88 organisations that were among the three largest in some country, 72 worked in television, 12 mainly in print and 4 on the internet, and Facebook was among the three largest in 14 countries. A public broadcaster was among the three largest in 27 countries. Fewer than 800 of the 37,203 users of public broadcasters used them as their only source of news. Public broadcasters that were more independent of politics also tended to hold more attention, which is a link and not a proven cause.
+- [Media Power](https://doi.org/10.1086/698107) (Prat, *Journal of Political Economy*, 2018). The author defines the power of a media organisation as its ability to make voters choose differently from how they would choose with unbiased news. Using American surveys from 2000 to 2012, he found that the three most powerful groups in 2012 were News Corporation, Comcast and Time Warner. He notes that the usual index of market concentration, taken from an earlier study of each market separately, was 545 for radio, 253 for television stations and 191 for daily newspapers, all far below the 1,500 under which the American Department of Justice treats a market as not concentrated. In a cautious version of the calculation, where each voter takes in very little of the news and makes no allowance for bias, News Corporation could have reversed an election that would otherwise have been won by up to 22 percentage points. His worst-case figures are higher still. He advises regulators to be very wary of mergers involving large television organisations.
+- [Where Do People Get Their News?](https://doi.org/10.1093/epolic/eiy016) (Kennedy and Prat, *Economic Policy*, 2019). The authors used an online survey of more than 72,000 people in 36 countries in early 2017. In the average country the largest news organisation held about 12 per cent of attention, and the five largest together held about a third. Of the 88 organisations that were among the three largest in some country, 72 worked in television, 12 mainly in print and 4 on the internet, and Facebook was among the three largest in 14 countries. A public broadcaster was among the three largest in 27 countries. Fewer than 800 of the 37,203 users of public broadcasters used them as their only source of news. Public broadcasters that were more independent of politics also tended to hold more attention, which is a link and not a proven cause.
 
 ### 97. More competing newspapers did not always go with higher turnout or fuller news, and the study of the one ownership rule that we read could not settle what the rule achieved
 
@@ -2581,7 +2704,7 @@ repeated false news may still matter.
 - [Exposure to untrustworthy websites in the 2016 US election](https://doi.org/10.1038/s41562-020-0833-x) (Guess, Nyhan and Reifler, *Nature Human Behaviour*, 2020). We read the authors' accepted version, which may differ slightly from the printed article. The authors recorded the web browsing of 2,525 American adults on computers for five weeks around the election. An estimated 44.3 per cent visited at least one article on an untrustworthy site, and such articles were on average 5.9 per cent of the articles that people read on websites about serious news. The fifth of people whose reading was most conservative made 62 per cent of the visits. Of 111 people who read an article for which a matching fact-check existed, only 3 also saw that fact-check.
 - [Social Media and Fake News in the 2016 Election](https://doi.org/10.1257/jep.31.2.211) (Allcott and Gentzkow, *Journal of Economic Perspectives*, 2017). The authors gathered 156 false election stories and surveyed 1,208 adults online. The 115 false stories that favoured Donald Trump were shared 30.3 million times on Facebook and the 41 that favoured Hillary Clinton 7.6 million times. For each false story that they were shown, about 15 per cent of respondents on average said that they recalled seeing it, and about 14 per cent said the same of invented headlines that had never circulated. The authors estimated that the average adult saw and remembered about 1.14 of the stories. Their calculation of an effect on the vote is a rough illustration and not a measurement.
 
-### 107. Studies disagree about how much automated accounts matter, and during a referendum in Spain and street protests in France automated accounts that Twitter had not verified drew much less attention than verified accounts
+### 107. In one study of Twitter, a small share of accounts, classed as automated, posted many of the links to unreliable websites, but during a referendum in Spain and street protests in France, automated accounts that Twitter had not verified drew much less attention than verified accounts
 
 An automated account is one that a computer program runs without a person writing each
 post. Three studies give different pictures of such accounts. In one, about 6 in 100 of
@@ -2608,7 +2731,7 @@ stories in principle 106.
 - [The spread of low-credibility content by social bots](https://doi.org/10.1038/s41467-018-06930-7) (Shao, Ciampaglia, Varol, Yang, Flammini and Menczer, *Nature Communications*, 2018). The authors collected 13.6 million tweets that linked to articles from 120 unreliable websites between May 2016 and March 2017. Among the most active spreaders, 33 per cent were classed as automated. Accounts that were probably automated often addressed users with many followers, and people passed on their posts almost as much as posts by other people. In a simulation, removing the most influential accounts, which were unlikely to be automated, cut unreliable articles the most, and removing the probably automated accounts was the second best way.
 - [Bots are less central than verified accounts during contentious political events](https://doi.org/10.1073/pnas.2013443118) (González-Bailón and De Domenico, *PNAS*, 2021). The authors studied Twitter during the Catalan independence referendum of 2017, with about 630,000 users, and the Yellow Vests protests in France in 2018, with about 880,000 users. About 4 in 10 accounts were unverified and classed as automated, and about 6 in 10 were classed as human. Verified accounts that also behaved partly like automated ones, mostly news organisations, journalists and public figures, were passed on much more than other accounts. The authors say that automated content could still matter for some groups of users.
 
-### 108. On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes
+### 108. On Twitter, members of the American Congress followed the subjects that their own party's supporters were discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes
 
 Researchers sorted the tweets of members of the American Congress, of ordinary users and
 of news outlets during 2013 and 2014 into 46 political subjects. They then looked at who
@@ -2655,10 +2778,11 @@ comparison and not an experiment. Its author argues that the money influenced th
 but cannot rule out for certain that the funders chose organisations that already wrote in
 that way.
 
-**Research:** Two studies of the debate on climate change in the United States.
+**Research:** Two studies of the debate on climate change in the United States. We read the
+second in a complete copy of the printed article kept by the Internet Archive.
 
 - [Assessing ExxonMobil's climate change communications (1977-2014)](https://doi.org/10.1088/1748-9326/aa815f) (Supran and Oreskes, *Environmental Research Letters*, 2017). Among the documents that took a position on whether climate change is real and caused by people, 83 per cent of the company's scientific papers and 80 per cent of its internal documents accepted it. Only 12 per cent of the advertisements that took a position accepted it, and 81 per cent expressed doubt. On whether climate change can be solved, 64 per cent of 36 advertisements expressed doubt, against 3 per cent of 72 scientific papers.
-- [Corporate funding and ideological polarization about climate change](https://doi.org/10.1073/pnas.1509433112) (Farrell, *PNAS*, 2016). The author collected 40,785 texts written from 1993 to 2013 by 164 organisations. Funding was recorded only as present or absent. Organisations with the funding were more likely to have written texts meant to divide the debate on climate change. The author argues that the funding influenced what was written, but says that the data cannot show with certainty whether money led organisations to write more or whether organisations that already wrote attracted the money.
+- [Corporate funding and ideological polarization about climate change](https://doi.org/10.1073/pnas.1509433112) (Farrell, *PNAS*, 2016). The author collected 40,785 texts written from 1993 to 2013 by 164 organisations. Funding was recorded only as present or absent. Organisations with the funding were more likely to have written texts meant to divide the debate on climate change. Organisations that had written texts and received the funding were also more likely to hold central places in the network of these organisations. The funded organisations wrote about different themes from the others, chiefly energy production, the effects of carbon dioxide and doubts about long-term climate change. The author argues that the funding influenced what was written, but says that the data cannot show with certainty whether money led organisations to write more or whether organisations that already wrote attracted the money.
 
 ### 110. American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them
 
@@ -2693,8 +2817,8 @@ with about 23,000 Facebook users and 21,000 Instagram users, a part chosen by lo
 posts in order of time, newest first, and the rest kept the usual ranking. Another group
 of Facebook users no longer saw posts that other people had passed on. Both changes
 altered what people saw. With the newest posts first, people spent less time on both
-platforms and saw more posts from sources rated as untrustworthy. On Facebook they also
-saw fewer uncivil posts and fewer posts from like-minded sources. Without passed-on posts,
+platforms. On Facebook they saw more posts from sources rated as untrustworthy, fewer
+uncivil posts and fewer posts from like-minded sources. Without passed-on posts,
 people saw much less political news. In neither group did the researchers detect a change
 in how far people's opinions lay apart or in how much they disliked the other political
 side.
@@ -2704,13 +2828,19 @@ three months, and only people who agreed to take part. It changed the feed of si
 users, so it does not show what would happen if everyone's feed changed at once. The
 company paid for the work and some of the authors were its employees. For the study of the
 order of posts we read a version that is older than two corrections that the journal has
-since published, and we did not read those corrections. Other researchers have argued in
-the same journal that emergency changes to the company's ranking in that period affected
-the comparison, the original authors have replied, and we did not read that exchange.
+since published, in December 2024 and March 2026. The publisher refused the download of
+both, so we did not read them, and for that reason we give no exact figure from that
+study. Six other researchers argued in a comment on the journal's site, which we read in
+the copy that they placed on arXiv, that the company made 63 temporary emergency changes
+to the usual ranking after the election in order to slow false claims of voter fraud, and
+that these changes altered the group with which the experiment was compared. They
+conclude that a considerable part of the difference in untrustworthy posts may come from
+those changes. They do not show that the finding about opinions changes. The original
+authors have replied, and we could not read their reply.
 
 **Research:** Two experiments from one research project with the company Meta.
 
-- [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). From 24 September to 23 December 2020, 23,391 Facebook users and 21,373 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook the share of posts from sources rated untrustworthy rose from 2.6 to 4.4 per cent, the share of uncivil posts fell from 3.2 to 1.8 per cent, and the share from like-minded sources fell from 53.7 to 48.1 per cent. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023.
+- [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). For three months around the American election of 2020, more than 23,000 Facebook users and more than 21,000 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook, users with the newest posts first saw a larger share of posts from sources rated untrustworthy, and smaller shares of uncivil posts and of posts from like-minded sources. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023, which is older than the two corrections, and we therefore give no exact figure.
 - [Reshares on social media amplify political news but do not detectably affect beliefs or opinions](https://doi.org/10.1126/science.add8424) (Guess and others, *Science*, 2023). In the same period, posts passed on by others were removed from the Facebook feeds of a group of users chosen by lot, in a study with 23,402 survey participants. The share of political news in their feeds fell from 6.2 to 2.5 per cent, and the share of posts from untrustworthy sources fell from 2.6 to 1.8 per cent. The authors found no detectable effect on dislike of the other side or on how far opinions lay apart. Knowledge of the news fell slightly among the participants, and that fall was no longer statistically clear when the authors weighted the sample to represent all users.
 
 ### 112. On Twitter, ranking added more to the reach of posts by legislators of the mainstream right than to that of the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side than from those of their own side
@@ -2796,7 +2926,7 @@ authors worked for Facebook. We read the authors' manuscript and not the printed
 
 - [A 61-million-person experiment in social influence and political mobilization](https://doi.org/10.1038/nature11421) (Bond, Fariss, Jones, Kramer, Marlow, Settle and Fowler, *Nature*, 2012). On 2 November 2010, 60,055,176 users saw the message with friends' pictures, 611,044 saw the message without them and 613,096 saw no message. Among the users whose voting records were checked, the message with friends raised turnout by 0.39 percentage points and the message without friends by 0.00 points. The authors estimated the total at about 340,000 extra votes, which is about 0.14 per cent of the Americans old enough to vote.
 
-### 115. Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns
+### 115. Studies linked Twitter to slightly fewer votes for one American candidate, the Russian network VK to more protest in Russian cities, and Facebook, in weeks of heavy posting against refugees, to more attacks on refugees in German towns
 
 Three studies compared places where a social network had more or fewer users. None could
 decide by lot where people used the network, so the American and Russian studies used
@@ -2824,6 +2954,2333 @@ calculation. Each study covers one network, one country and one period.
 - [The Effect of Social Media on Elections: Evidence from the United States](https://doi.org/10.1093/jeea/jvad058) (Fujiwara, Müller and Schwarz, *Journal of the European Economic Association*, 2024). The authors studied 3,065 American counties and used the uneven early spread of Twitter after a festival in 2007. They estimated that 10 per cent more Twitter users in a county lowered Donald Trump's share of the vote by about 0.2 percentage points in 2016 and in 2020. They found no significant effect on presidential elections from 2000 to 2012 or on elections to Congress. Survey data indicated that the change came from voters without a party and from moderates.
 - [Social Media and Protest Participation: Evidence from Russia](https://doi.org/10.3982/ECTA14281) (Enikolopov, Makarin and Petrova, *Econometrica*, 2020). The authors studied 625 Russian cities, without Moscow and Saint Petersburg, and used the fact that VK spread early to the home cities of the university classmates of its founder. They estimated that 10 per cent more VK users in a city raised the chance of a protest by about 4.6 percentage points, from an average of 13.4 per cent. They found that use of VK also raised support for the government, and they found no evidence that it made opinions more divided.
 - [Fanning the Flames of Hate: Social Media and Hate Crime](https://doi.org/10.1093/jeea/jvaa045) (Müller and Schwarz, *Journal of the European Economic Association*, 2021). We read the working paper of May 2018. The authors studied 3,335 incidents against refugees in 4,466 German municipalities from January 2015 to February 2017. The link with the posts on the party's page held for violent crimes such as arson and assault and was not statistically clear for demonstrations. The authors say that local hostility and public attention to immigrants also drive such crimes.
+
+### 116. It is mathematically proved that no rule for turning people's rankings of three or more options into one group ranking can meet all of a short list of fair-seeming conditions
+
+Three people each rank three plans, A, B and C. The first puts them in the order A, B, C,
+the second B, C, A, and the third C, A, B. Two of the three prefer A to B, two prefer B to
+C, and yet two prefer C to A, so majority voting goes round in a circle. The theorem says
+that the trouble is not special to majority voting. Take a group of two or more people, a
+limited number, choosing among at least three options, and ask four things of the rule.
+It must work for every possible set of personal rankings and always give a full group
+ranking, with ties allowed and no circles. If everyone prefers one option to another, the
+group must prefer it too. The group's choice between two options must depend only on how
+people rank those two. And there must be no dictator, meaning one person whose preference
+becomes the group's whatever everyone else wants.
+
+No rule meets all four at once. This does not show that every vote goes wrong, or that
+democracy cannot work. It shows that each such rule gives up at least one of the four for
+some possible set of rankings.
+
+**When it may not happen:** One way out is that people's rankings are not of every
+possible kind. Majority voting can then give consistent results, although Sen reports that
+the exact conditions for this are still demanding and easily broken. He expects majority
+rule to be thoroughly inconsistent when people divide something up and each cares only
+about their own share, and he suggests that it may be quite consistent when a whole nation
+is outraged, for example by a government's failure to prevent a famine. Another way out is
+to let the rule use more than rankings, namely comparisons between people, such as whether
+one person loses more than another gains. Sen reports that even limited comparisons of
+this kind are enough to escape the theorem. Knowing how strongly each person feels,
+without any way to compare one person with another, is not enough.
+
+**Research:** This is a mathematical proof and not an experiment. It holds wherever its
+conditions hold, and it does not say how often circles arise among real people. The
+explanation above follows the four conditions as the second source states them, which are
+those of a later version of the proof. We read the first source as scanned pages of the
+printed article on a site of the Italian National Research Council, and the second in the
+text of the lecture published by the Nobel Foundation, which says that the same text was
+published in the journal.
+
+- [A Difficulty in the Concept of Social Welfare](https://doi.org/10.1086/256963) (Arrow, *Journal of Political Economy*, 1950). The author asked whether any rule can turn individuals' rankings of alternative states of society into a ranking for society that meets five conditions, among them that there is no dictator and that no result is fixed in advance. He proved for two people and three options that no rule meets them all if people may rank the options in any way, and stated that the result holds for any number of people. He noted that a rule may become possible if the rankings that people can hold are restricted.
+- [The Possibility of Social Choice](https://doi.org/10.1257/aer.89.3.349) (Sen, *American Economic Review*, 1999). In this Nobel lecture the author reviews the research that followed the theorem, states it in its later form with four conditions, and argues that it should not lead to despair about democratic decisions. He concludes that using more information, above all comparisons of how well off different people are, can overcome the impossibility.
+
+## How people judge a changed body
+
+### 117. In two studies, women who planned plastic surgery were rated slightly less favourably, and people labelled cyborgs were thought to be seen by others as colder than other people
+
+Two studies asked people to rate others whose bodies had been changed, or were about to
+be. In the first, American adults rated photographs of women. A woman who was said to be
+planning plastic surgery was rated a little less warm, less moral and less competent than
+a woman who was said to be doing an everyday activity. The difference was small and the
+ratings stayed favourable. In the second, people rated how their country sees various
+groups. Disabled people with advanced artificial limbs were seen as much more competent
+than disabled people in general. People who were labelled cyborgs, meaning part human and
+part machine, were seen as much colder than people without disabilities.
+
+**When it may not happen:** Both studies measured ratings and not behaviour, so neither
+shows how anyone treats a person whose body has changed. The first study showed only white
+women and did not say what kind of surgery was planned, and the lower ratings appeared for
+women judged attractive and not for those judged unattractive. In the second, a smaller
+follow-up with photographs found that the level of technology shown made no difference to
+how warm a person was judged to be. Both studies describe people today, for whom such
+changes are unusual. It is our own reasoning, which no source here tests, that judgements
+could differ where a change of body is common.
+
+**Research:** One online experiment with 985 people and one pair of survey studies with
+314 and 87 people. The first author of the second source uses an artificial hand and
+represents its maker, which the paper declares.
+
+- [Under the knife: Unfavorable perceptions of women who seek plastic surgery](https://doi.org/10.1371/journal.pone.0257145) (Bonell, Murphy and Griffiths, *PLOS ONE*, 2021). In an online experiment, 985 American adults saw photographs of white women, each with a short description that said either that she planned to have plastic surgery or that she was doing an everyday activity. Women said to be planning surgery were rated a little less warm, less moral and less competent. The differences were about a tenth of a point on a five-point scale. The study did not observe how anyone actually treats people who have had surgery.
+- [Disabled or Cyborg? How Bionics Affect Stereotypes Toward People With Physical Disabilities](https://doi.org/10.3389/fpsyg.2018.02251) (Meyer and Asbrock, *Frontiers in Psychology*, 2018). In the first study 314 people from Europe and the United States rated how people in their country generally see various groups. Disabled people with advanced artificial limbs were seen as much more competent than disabled people in general, though still somewhat less competent than people without disabilities, and about as warm as people without disabilities. People labelled cyborgs were seen as much colder than people without disabilities. A second study of 87 people found that the level of technology shown in photographs made no difference to judged warmth and little to judged competence.
+
+## Choosing to die
+
+In this section, "euthanasia" means that a doctor gives a drug that ends the life of a
+person who has asked for it. "Assisted suicide" means that the person takes the drug
+themselves after someone has provided it. "Assisted dying" covers both.
+
+### 118. In surveys repeated since 1981, acceptance of euthanasia rose on average, although not in every country
+
+The same question has been put to the public of many countries since 1981: how far can
+euthanasia be justified, on a scale from 1 to 10? In twelve western European countries the
+average answer rose from 4.06 in 1981 to 4.96 in 1999. A study that pooled such surveys
+from 91 countries found that acceptance rose on average from the 1980s onwards. The rise
+was not universal. In West Germany the average did not change between 1981 and 1999. In
+2008, older people and more religious people accepted euthanasia less than others did. An
+analysis of 76 national cultures from 1981 to 2022 found that countries grew further apart
+on this question. On a group of seven questions that includes it, acceptance of personal
+choice rose in Europe, the Americas and Oceania and stayed stable in Asia and Africa.
+
+**When it may not happen:** Acceptance remained very low in some countries, for example
+Kosovo, Cyprus and Turkey in 2008. A fall in a country's place in a ranking does not show
+that acceptance fell there, because other countries may simply have risen faster. None of
+these studies separates the effect of growing older from the effect of being born in a
+later generation, so they do not show that the rise will continue. All of them rest on one
+survey question, which people in different countries may have understood differently. The
+question described euthanasia as ending the life of the incurably sick and did not say
+that the person had asked for this, so some people may have understood it differently from
+the meaning used here.
+
+**Research:** Four analyses of two large repeated international surveys. They measure
+what people say can be justified, and not what people would choose for themselves. We read
+the first source as its first author reproduced it in a university thesis. We could not
+obtain the full text of a study of trends in eastern Europe from 1981 to 2008.
+
+- [Trends in acceptance of euthanasia among the general public in 12 European countries (1981–1999)](https://doi.org/10.1093/eurpub/ckl042) (Cohen, Marcoux, Bilsen, Deboosere, van der Wal and Deliens, *European Journal of Public Health*, 2006). The European Values Study asked 46,199 people in 12 western European countries in 1981, 1990 and 1999 to rate how far euthanasia could be justified. The average rating rose from 4.06 to 4.96, and it rose in most of the countries, for example from 3.53 to 5.97 in Belgium. In West Germany it stayed almost unchanged, at 4.30 and then 4.23. Age, sex, education, social class, religion and how tolerant people were of other behaviour explained only part of the rise. In 1999 only 56 per cent of the people approached took part.
+- [Public acceptance of euthanasia in Europe: a survey study in 47 countries](https://doi.org/10.1007/s00038-013-0461-6) (Cohen, Van Landeghem, Carpentier and Deliens, *International Journal of Public Health*, 2014). In 2008, 67,786 people in 47 countries rated how far euthanasia, described as ending the life of the incurably sick, could be justified. Average acceptance was highest in Denmark (6.79), Belgium (6.75) and France (6.75), and lowest in Kosovo (1.52), Cyprus (2.00) and Turkey (2.21). Older people and more religious people were less accepting, and people with more education were more accepting. Compared with 1999, Spain, Portugal, Great Britain, Germany and Italy moved furthest up the ranking of 33 countries, and Russia, Ukraine, Greece, Slovakia and Belarus moved furthest down.
+- [Global directions of change in moral norms: a test of the moral argument theory](https://doi.org/10.1098/rsos.241589) (Strimling, Eriksson, Vartanova, Krueger and Hazin, *Royal Society Open Science*, 2025). The authors pooled repeated rounds of the World Values Survey and the European Values Study to see how moral opinions changed within countries from the 1980s onwards. Across 91 countries, the share of people who saw euthanasia as justifiable rose on average, relative to the share who did not, by between about a quarter and a third in each decade, depending on how the data were analysed. Acceptance of suicide, asked about in 93 countries, also rose on average. These are averages, so they do not show which countries stood still, and the estimates for single countries are imprecise.
+- [Worldwide divergence of values](https://doi.org/10.1038/s41467-024-46581-5) (Jackson and Medvedev, *Nature Communications*, 2024). The authors analysed the World Values Survey from 1981 to 2022, with 406,185 people in 76 national cultures and 40 questions about values. Countries grew further apart on many of these values, and the differences between countries in how far people consider euthanasia justifiable rose by 61 in 100. On the seven questions where countries moved apart most, which include euthanasia, countries in Europe, the Americas and Oceania increasingly accepted personal choice, while views in Asian and African countries stayed stable. The authors note that the growing apart has slowed over time.
+
+### 119. Where assisted dying is legal, its share of all deaths has grown and remains small, and in most places most of the people who choose it are old and have cancer
+
+In early 2020 some form of assisted dying was legal in 18 places, which together held more
+than 200 million people. In the Netherlands, euthanasia accounted for 1.7 per cent of all
+deaths in 1990, 1.7 per cent in 2005 and 4.5 per cent in 2015. In Belgium the number of
+reported cases rose from 236 in 2003 to more than 3,400 in 2023, and changes in the age
+and make-up of the population explained only about a quarter to a third of that rise. In
+the American states of Oregon and Washington, assisted deaths also became a larger share
+of all deaths, and remained under 0.4 per cent in the years up to 2015. In the places for
+which these papers give figures, most people who used the laws were older and had cancer,
+but in Switzerland fewer than half had cancer. In Oregon and Washington, their doctors
+most often recorded that they were concerned about losing control over their own lives, a
+poorer quality of life and the loss of dignity. Taking the reports of the two states
+together, up to 2024 for Oregon and 2023 for Washington, concern about being a burden on
+others, about pain and about money was recorded more often as the years passed, and
+concern about the loss of dignity less often, although in Washington alone the rise for
+money was not clear.
+
+**When it may not happen:** The rise was not steady. In the Netherlands the share rose in
+the 1990s, fell back to 1.7 per cent in 2005 and then rose again, and in Belgium the rise
+slowed after 2015. The figures come from a few rich countries and American states. The
+Belgian and American figures count only reported cases, so they may miss some, and the
+Dutch figures are estimates from samples of deaths. In Oregon and Washington, doctors
+wrote down the reasons, which may differ from what the patients felt.
+
+**Research:** One descriptive review by specialists, one series of surveys of Dutch
+doctors, and three analyses of official reports. Apart from the Belgian study's look at
+changes in the population, none of them tests why the numbers rose. The study of recorded
+concerns has no comparison place, so it cannot show that the laws caused the change, and
+we did not read its two supplements. We found no study of the trend in Canada that we
+could read in full.
+
+- [Assisted dying around the world: a status quaestionis](https://doi.org/10.21037/apm-20-637) (Mroz, Dierickx, Deliens, Cohen and Chambaere, *Annals of Palliative Medicine*, 2021). This review reported that some form of assisted dying was legal in 18 places with more than 200 million people. The laws usually require a voluntary and repeated request, a serious and incurable condition, a second doctor's opinion and a report to the authorities. In Switzerland the criminal code of 1942 makes helping a suicide an offence only when the helper acts from selfish motives. The share of all deaths that were assisted was about 4.4 per cent in the Netherlands in 2017, 2.4 per cent in Belgium in 2019 and under 0.4 per cent in Oregon and Washington in the years up to 2015.
+- [End-of-Life Decisions in the Netherlands over 25 Years](https://doi.org/10.1056/NEJMc1705630) (van der Heide, van Delden and Onwuteaka-Philipsen, *New England Journal of Medicine*, 2017). Dutch doctors answered questionnaires about samples of deaths roughly every five years from 1990 to 2015. Euthanasia accounted for 1.7 per cent of all deaths in 1990, 1.7 per cent in 2005 and 4.5 per cent in 2015. Cases in which a doctor ended a life without an explicit request fell from 0.8 to 0.3 per cent of deaths. In 2015, 92 per cent of the people helped had a serious physical disease, 14 per cent had an accumulation of the health problems of old age, 3 per cent had early dementia and 3 per cent had a psychiatric condition, and one person could be counted in more than one group.
+- [Incidence and Prevalence of Reported Euthanasia Cases in Belgium, 2002 to 2023](https://doi.org/10.1001/jamanetworkopen.2025.6841) (Wels and Hamarat, *JAMA Network Open*, 2025). The authors analysed 33,580 officially reported cases. The yearly number rose from 236 in 2003 to more than 3,400 in 2023, faster before 2016 than after. Changes in the age and make-up of the population explained about a quarter to a third of the rise. Cancer and other tumours were the reason in 65 per cent of cases, several illnesses together in 15 per cent, psychiatric conditions in 1.3 per cent and dementia in 0.9 per cent.
+- [Trends in Medical Aid in Dying in Oregon and Washington](https://doi.org/10.1001/jamanetworkopen.2019.8648) (Al Rabadi and colleagues, *JAMA Network Open*, 2019). Official reports from Oregon from 1998 to 2017 and from Washington from 2009 to 2017 covered 3,368 prescriptions of lethal drugs and 2,558 deaths from taking them. Most of the people were over 65, and 76 per cent had cancer. Their doctors most often recorded loss of control over their own lives (87 per cent), poorer quality of life (86 per cent) and loss of dignity (69 per cent) as their concerns. Assisted deaths became a larger share of all deaths in both states.
+- [Trends in Reported End-of-Life Concerns after the Legalization of Physician-Assisted Suicide](https://doi.org/10.14423/smj.0000000000001978) (Jones, Paton and Rutaquio, *Southern Medical Journal*, 2026). The authors analysed the concerns that clinicians recorded in the yearly state reports on 6,853 deaths, in Oregon from 1998 to 2024 and in Washington from 2009 to 2023. Loss of autonomy was recorded for about 90 and 88 per cent of the people in the two states, being a burden on others for about 43 and 51 per cent, pain for 26 and 38 per cent and money for 4 and 8 per cent. Over the years, concern about being a burden, about pain and about money was recorded more often, and concern about loss of dignity and about loss of control of bodily functions less often. Concern about autonomy and about enjoying life showed no common trend. In Washington taken alone, concern about autonomy and about enjoying life fell, and there was no clear trend for loss of control of bodily functions or for money.
+
+### 120. In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives
+
+Some people wish to die without having a serious illness. In an online survey of 21,294
+Dutch people aged 55 and over, 267 of them, about 1.3 per cent, said that they had wished
+to die for at least a year although they did not regard themselves as seriously ill. Among
+the 267, 29 described their wish as a wish to end their life themselves, 14 as a wish for
+help from a doctor and 8 as a wish for help from another professional or from someone
+close. Those with a lasting wish to die more often lived alone, had no children and had
+worse health than the others. A second study looked at a different group, people who did
+have a serious psychiatric illness. It read the published summaries of 66 Dutch cases in
+which such people received euthanasia or assisted suicide. More than half of them were
+described as lonely or socially isolated.
+
+**When it may not happen:** Both studies come from the Netherlands. The survey used people
+who had signed up to answer surveys online, and their own answers, and its authors say
+that the figures may be too high. It cannot show what caused the wish. The second study
+covers only the cases that the official committees that check each case chose to publish.
+
+**Research:** One survey at one moment and one study of published case summaries. Neither
+follows people over time. We could not obtain the full text of an interview study of older
+people who feel that their life is complete.
+
+- [Prevalence and characteristics of older adults with a persistent death wish without severe illness: a large cross-sectional survey](https://doi.org/10.1186/s12877-020-01735-0) (Hartog and colleagues, *BMC Geriatrics*, 2020). In April 2019, 21,294 Dutch people aged 55 and over completed an online questionnaire. About 1.3 per cent said that they had wished to die for at least a year without regarding themselves as seriously ill, and, counting only those who had thought seriously about suicide or taken steps towards it, 0.17 per cent wished to end their own lives and 0.06 per cent wanted help to do so. Those with a lasting wish to die more often lived alone, had no children, belonged to a lower social class and had worse health. Most of them were younger than 75.
+- [Euthanasia and Assisted Suicide of Patients With Psychiatric Disorders in the Netherlands 2011 to 2014](https://doi.org/10.1001/jamapsychiatry.2015.2887) (Kim, De Vries and Peteet, *JAMA Psychiatry*, 2016). The authors studied 66 case summaries that the official Dutch committees which check each case had published, out of 110 psychiatric cases reported in those years. Seventy per cent of the patients were women, depression was the main diagnosis in 55 per cent of cases, and 56 per cent were described as socially isolated or lonely. More than half had refused at least one treatment. The doctors involved disagreed with one another in 24 per cent of cases.
+
+### 121. No study that was reviewed found that legal assisted dying reduced the number of other suicides, and laws that punish a suicide attempt were not clearly linked overall with fewer suicides
+
+Some people expect that a lawful way to die will reduce the number of other suicides, and
+others expect that it will raise it. A review of six studies, from American states,
+Switzerland, the Netherlands and Belgium, found no study in which legal assisted dying
+reduced the number of other suicides. Rises in other suicides were mostly too uncertain to
+tell apart from chance. A separate question is what happens where the law punishes a
+suicide attempt. A comparison of 171 countries found that laws which punish a suicide
+attempt were not clearly linked with higher or lower suicide rates overall. After India
+largely stopped treating attempted suicide as a crime in 2017, the national suicide rate
+showed no clear change.
+
+**When it may not happen:** In the comparison of countries, suicide rates among women were
+clearly higher where the attempt was punished. In the most developed countries, however,
+rates were lower where it was punished, especially among men. In India the recorded rate
+rose in 16 less developed states, and the authors could not tell a real rise from better
+reporting. None of these studies can show that a law caused a change.
+
+**Research:** One review of six studies of uneven quality, one comparison of countries at
+one moment, and one study of police records in one country. One author of the review
+declared being the director of the Anscombe Bioethics Centre, an institute for the study
+of ethics in medicine. The authors of the comparison state the link between punishment and
+suicide more strongly than their overall result supports. We could not obtain the full
+text of a worldwide review of the legal status of suicide. No paper that we have read
+compares, country by country, the penalty for a person who attempts suicide with the
+penalty for a person who helps.
+
+- [Investigating the relationship between euthanasia and/or assisted suicide and rates of non-assisted suicide: systematic review](https://doi.org/10.1192/bjo.2022.71) (Doherty, Axe and Jones, *BJPsych Open*, 2022). The review found six studies published in English up to December 2021. Four of them reported that the total number of self-chosen deaths, counting both assisted deaths and other suicides, rose after assisted dying became available. Increases in suicides without assistance were mostly too uncertain to rule out chance once social differences were taken into account. None of the studies found that legal assisted dying reduced the number of other suicides.
+- [Criminalisation of suicide and suicide rates: an ecological study of 171 countries in the world](https://doi.org/10.1136/bmjopen-2021-049425) (Wu, Cai, Chang, Chang, Yip and Chen, *BMJ Open*, 2022). The authors compared suicide rates in 2012 in 171 countries, according to whether a suicide attempt could be punished by law. An earlier legal review had listed 25 countries with such punishment, and suicide data existed for 23 of them. Across all countries, the laws were not clearly linked with higher or lower suicide rates. Rates were clearly higher for women in countries with such laws, and not for men.
+- [Decriminalizing suicide: the 2017 Mental Healthcare Act and suicide mortality in India, 2001–2020](https://doi.org/10.1017/gmh.2025.10031) (Ganguli, Singh and Das, *Cambridge Prisms: Global Mental Health*, 2025). The authors used police records from 35 Indian states and territories from 2001 to 2020. For the country as a whole they found no clear change in the suicide rate after the law took effect. In 16 less developed states the recorded rate rose, mainly among men. The period after the change was short and overlapped with the COVID pandemic.
+
+---
+
+## Keeping and destroying information
+
+### 122. In one survey, people who named pictures and videos as the files they were least likely to delete reported far more attachment to those files than other people reported to their emails or documents, and in two surveys people who used computers at work kept emails mainly because the emails might be needed later
+
+Many people keep large numbers of digital files and find it hard to delete them. In a
+survey of 282 volunteers, each person named the kind of file that they were least likely
+to delete and answered about that kind only. The people who named pictures and videos
+reported far more emotional attachment to those files than the people who named emails and
+texts, or documents, reported to theirs. In two surveys of people in the United Kingdom
+who used computers at work, emails were the kind of file that people most often kept in
+large numbers. The reasons that these people rated most highly were practical: an email
+might be useful in future, might hold information vital for the job, or might be needed as
+evidence. Fear of deleting something important by accident also counted.
+
+**When it may not happen:** For some people, strong reluctance to delete may be a personal
+difficulty. In the first survey it went together with obsessive and compulsive symptoms
+and with keeping physical objects, although a survey of this kind cannot show cause. The
+questionnaire of the first survey was adapted from one about physical objects, and its
+authors warn that it may overstate the problem.
+
+**Research:** Two papers reporting three surveys, all of them built on what people said
+about themselves. The participants were volunteers and people who used computers at work,
+so the surveys do not show how common the behaviour is among the public. The first survey
+did not count files, and the file counts in the others were the participants' own
+estimates. We read the second paper in the authors' own manuscript, posted in a university
+repository. No study that we have read shows whether reluctance to delete is growing or
+shrinking over time.
+
+- [Exploring aspects of the cognitive behavioural model of physical hoarding in relation to digital hoarding behaviours](https://doi.org/10.1177/2055207619882172) (Thorpe, Bolster and Neave, *Digital Health*, 2019). An online survey asked 282 volunteers aged 15 to 70, about three quarters of them women, about the kind of digital file that they were least likely to delete. The people who named pictures and videos reported far more emotional attachment to those files (average score 32.5) than the people who named emails and texts (18.4) or documents (20.4) reported to theirs. People who scored higher on a questionnaire about reluctance to delete digital files also tended to keep physical objects and to report more obsessive and compulsive symptoms. The authors call the study exploratory.
+- [Digital hoarding behaviours: Measurement and evaluation](https://doi.org/10.1016/j.chb.2019.01.037) (Neave, Briggs, McKellar and Sillence, *Computers in Human Behavior*, 2019). The authors surveyed adults in the United Kingdom who used computers at work, 424 in a first study and 203 in a second. Emails were the kind of file that people most often kept in large numbers. In the second study, the 148 people whose job included protecting data reported more read emails in their inbox (359 against 254) and more files in total (1,857 against 1,331) than the others. The reasons rated most highly for keeping emails were that they might be useful in future, might contain information vital for the job, or might be needed as evidence.
+
+---
+
+### 123. When asked what should happen to their data after they die, most people in two surveys wanted their chat records or their whole online presence deleted, and about half in one of them wanted their pictures passed to relatives
+
+A person who dies today leaves behind accounts, messages and pictures. In a survey of 400
+online workers in several countries, what people wanted depended on the kind of material.
+260 of them wanted their chat records deleted, and 268 wanted their dating profiles
+deleted. Only 59 wanted their pictures deleted, and 198 wanted the pictures passed to
+their closest relatives. In a survey of 396 people in Germany who care for the dying,
+about 60 in 100 wanted their own online presence deleted after death. Few people act on
+such wishes. In the German survey only about 8 in 100 had written a full set of
+instructions for their digital belongings. About 14 in 100 more had written some. One
+estimate found that, if Facebook had taken no new users after 2018, the profiles of the
+dead would outnumber those of the living in about 50 years, and that with continued growth
+this would not happen in this century.
+
+**When it may not happen:** Most of the people in the first survey had never thought about
+the question before, and the survey offered fixed choices, which may have shaped the
+answers. The estimate of profiles of the dead rests on two cases that its authors call
+unrealistic, and it measures no opinions.
+
+**Research:** Two surveys and one projection. Neither survey stands for the public: the
+first paid young online workers, and the second reached people who chose to take part,
+mostly women and mostly over 50. The first survey is a workshop paper. We read the
+projection in the version that its authors posted on arXiv. We found no study of adequate
+size, in a copy that we could read in full, on what people think of a program that
+imitates a dead person from that person's data.
+
+- [Survey on the Fate of Digital Footprints after Death](https://doi.org/10.14722/usec.2014.23049) (Grimm and Chiasson, *Proceedings of the Workshop on Usable Security*, 2014). The authors paid 400 online workers, 100 each from the United States, India, Britain and a group of Asian countries, to say what should happen to their accounts and files after death. Most had never thought about it before. 260 wanted chat records deleted and 268 wanted dating profiles deleted, while 198 wanted their pictures passed to their closest relatives and only 59 wanted the pictures deleted. For social media accounts, 167 chose deletion, 68 chose passing them to relatives and 68 chose leaving them in place.
+- [The digital legacy in end-of-life care: unspectacular and meaningless, or not enough recognized? An online survey on the attitudes and personal experiences of professionals and volunteers](https://doi.org/10.1186/s12904-026-02212-y) (Meißner and Mahaj, *BMC Palliative Care*, 2026). Between December 2023 and February 2024, 396 people in Germany who work or volunteer in care for the dying answered an online survey. About 60 in 100 wanted their own online presence deleted after death, 31 in 100 did not and 9 in 100 were unsure. About 36 in 100 wanted relatives to take care of it. Only about 8 in 100 had a full set of written instructions for their digital belongings.
+- [Are the dead taking over Facebook? A Big Data approach to the future of death online](https://doi.org/10.1177/2053951719842540) (Öhman and Watson, *Big Data & Society*, 2019). The authors estimated how many Facebook users will die this century, from population figures and the company's figures on its users. If nobody had joined after 2018, about 1.4 billion users would die before 2100, and the profiles of the dead would outnumber those of the living in about 50 years. With growth of 13 in 100 each year about 4.9 billion would die, and the dead would not outnumber the living in this century. The authors stress that neither case is a realistic forecast. They argue that these profiles are becoming a shared heritage and that the company should not decide alone what survives.
+
+---
+
+### 124. People judged the destruction of things valued for their own sake as more wrong than the destruction of useful things, yet in one experiment fewer than a quarter judged the loss of the last survivors of humanity to be worse than the far larger loss of life before it
+
+People do not treat every loss alike. In five online studies, people judged how wrong it
+would be to destroy various things. They judged it more wrong to destroy things valued for
+their own sake, such as an old forest, a building from the 16th century or an original
+painting, than to destroy comparable things valued mainly for their use. Things seen as
+beautiful, sacred, rare, old or full of personal meaning drew the strongest judgements.
+Most people did not, however, single out human extinction when they first compared it with
+a disaster that leaves survivors. In an experiment in Britain, only 23 in 100 judged the
+step from most people dead to everyone dead as worse than the much larger loss of life
+before it. When an armed group destroyed heritage and religious sites in several
+countries, among them Syria, Iraq, Yemen and Saudi Arabia, most messages in Arabic on
+Twitter that took a side opposed the group, and roughly one in five supported it.
+
+**When it may not happen:** In the extinction experiment, the share who judged the final
+step as uniquely bad rose to 50 in 100 when people were prompted to think about the long
+term, and to 77 in 100 when the lost future was described as very good. Shares in an
+American repeat of the experiment were somewhat different. The result does not mean that
+people are indifferent: in an earlier study in the same paper, people in the United States
+agreed strongly that human extinction needs to be prevented. Deliberate destruction can
+also win approval: some supporters praised the destruction of heritage as a humiliation of
+the communities that were targeted. Some of the attacks also killed people, so the
+messages were not only about the loss of heritage.
+
+**Research:** Two sets of experiments with online participants, who answered short
+descriptions, and one analysis of about 1.5 million Twitter messages. Twitter users are
+not a random sample of the public. We read the Twitter analysis in the authors' own
+manuscript, posted in a university repository. We found no paper that we could read in
+full on how much money people would give up to prevent the extinction of a species or the
+loss of heritage.
+
+- [The moral significance of protecting environmental and cultural objects](https://doi.org/10.1371/journal.pone.0280393) (Bastian, Crimston, Klebl and van Lange, *PLOS ONE*, 2023). In five online studies, four with about 100 adults each and one with 412, people judged how wrong it would be to destroy various things. Destroying things valued for their own sake, such as an old forest, a building from the 16th century, sacred land, a family ring or an original painting by Picasso, was judged more wrong than destroying comparable things valued mainly for their use. In the first study the average ratings of wrongness were 5.8 and 3.6 on a scale of 1 to 7. Money value and usefulness did not explain the difference.
+- [The Psychology of Existential Risk: Moral Judgments about Human Extinction](https://doi.org/10.1038/s41598-019-50145-9) (Schubert, Caviola and Faber, *Scientific Reports*, 2019). Experiments with 2,507 people in the United States and Britain asked how bad human extinction would be compared with disasters that kill most people and leave survivors. In the plain version of the British study, 50 of 213 people (23 in 100) judged the final step to extinction as worse than the much larger loss of life before it. The share rose to 44 in 100 when the question was about zebras, to 50 in 100 when people were prompted to think about the long term, and to 77 in 100 when the lost future was described as very good. The authors say that these first answers may differ from considered views.
+- [ISIS and heritage destruction: a sentiment analysis](https://doi.org/10.15184/aqy.2018.134) (Cunliffe and Curini, *Antiquity*, 2018). The authors analysed about 1.5 million messages in Arabic on Twitter, written between August 2015 and June 2016, about the group that called itself Islamic State and its destruction of heritage sites. Among messages judged to be for or against the group, about 78 in 100 were against it. The most common reason for opposition was the destruction of Islamic cultural sites (36 in 100 of the negative messages), followed by the view that destroying art is wrong (22 in 100). Only the destruction of cemeteries clearly lowered support for the group.
+
+---
+
+### 125. More than twice as many institutions bank the seeds of wild plants as 20 years earlier, and five years after it opened one Arctic vault held seed samples that came originally from 95 in 100 of the member states of the United Nations
+
+Some institutions store living material so that it cannot be lost for good. A count
+published in 2017 found at least 350 botanic gardens in 74 countries that keep seed banks,
+and more than twice as many institutions banking seed as 20 years earlier. Records shared
+by 65 institutions listed 56,987 kinds of plants stored as seed, including more than 9,000
+kinds threatened with extinction. Five years after a frozen seed vault opened on the
+Arctic islands of Svalbard, it held 774,601 seed samples sent by 53 seed banks. The
+samples came originally from 95 in 100 of the 193 member states of the United Nations.
+
+**When it may not happen:** Coverage is uneven. Some crops and regions were poorly
+represented in the vault, and two thirds of the kinds of plants in the shared records were
+held by one institution only. The authors of the vault study conclude that international
+rules and institutions have an important effect on which samples are sent.
+
+**Research:** Two counts of what institutions hold. They measure activity by institutions
+and not public opinion, so they do not show that people value preservation more than
+before. Part of the recent rise in recorded kinds of plants comes from better reporting.
+The authors of the first source work for the international network of botanic gardens, and
+the authors of the second work for organisations that help to run the vault. We found no
+paper that we could read in full that measures the growth of archives of the web or of
+archives of genomes.
+
+- [The contribution of botanic gardens to ex situ conservation through seed banking](https://doi.org/10.1016/j.pld.2017.11.005) (O'Donnell and Sharrock, *Plant Diversity*, 2017). The authors counted at least 350 botanic gardens in 74 countries that keep seed banks. Records shared by 65 institutions listed 56,987 kinds of plants stored as seed, including more than 9,000 threatened with extinction. The number of recorded kinds had risen by about 18,000 since 2015, and more than twice as many institutions were banking seed as 20 years earlier. Part of the rise comes from better reporting, because the institutions sharing seed records grew from 29 to 65 between 2015 and 2017.
+- [Global Ex-Situ Crop Diversity Conservation and the Svalbard Global Seed Vault: Assessing the Current Status](https://doi.org/10.1371/journal.pone.0064146) (Westengen, Jeppson and Guarino, *PLoS ONE*, 2013). Five years after the seed vault on Svalbard opened, it held 774,601 seed samples sent by 53 seed banks. The samples came originally from places in 95 in 100 of the 193 member states of the United Nations. The authors estimate that the vault held more than a third of the distinct seed samples of 156 groups of crops kept in the world's seed banks. India was a large gap, and China was not taking part.
+
+---
+
+### 126. Few people ask a search engine to remove information about themselves, and in one large survey a majority wanted information of public interest to stay available
+
+European law lets a person ask a search engine to stop showing certain pages when someone
+searches for that person's name. In the first five years, about 503,000 people and
+organisations asked Google to remove about 3.2 million web addresses, and the number of
+new people asking fell year by year after the first rush. In a survey in the Netherlands
+in 2019, only 4 in 100 adults had ever made such a request. When 21,678 people in five
+countries were shown invented cases about reported wrongdoing, such as a report of
+financial corruption that someone wanted hidden, 57 in 100 said that the search engine
+should leave the information available.
+
+**When it may not happen:** About 3 in 10 of the addresses that people asked Google to
+remove were on social media and directory sites, and about 2 in 10 were news or government
+pages, often about a person's past dealings with the law. The survey of five countries
+used cases about reported wrongdoing that were chosen to be difficult, so it does not show
+what people want for purely private information. Low use in the Netherlands cannot be put
+down mainly to not knowing: of the people there who had heard of the law, 83 in 100 knew
+that they could ask a search engine to delete results about their name.
+
+**Research:** One count of requests, one survey matched to the population of one country,
+and one survey experiment in five countries. Employees of Google wrote the first and the
+third, and Google is the company that must carry out the removals. The first is a
+conference paper. Removing a page from searches for a name does not erase the page itself.
+We found no good study that we could read in full on whether the public wants companies to
+collect and keep less data in the first place.
+
+- [Five Years of the Right to be Forgotten](https://doi.org/10.1145/3319535.3354208) (Bertram, Bursztein, Caro, Chao, Chin Feman, Fleischer, Gustafsson, Hemerly, Hibbert, Invernizzi, Kammourieh Donnelly, Ketover, Laefer, Nicholas, Niu, Obhi, Price, Strait, Thomas and Verney, *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security*, 2019). The authors, all employees of Google, counted the requests made to Google from 2014 to 2019. About 503,000 people and organisations asked for about 3.2 million web addresses to be removed from results, and 44.5 in 100 of those addresses met the conditions for removal. Private individuals accounted for 84 in 100 of the requested addresses, and 1,000 frequent requesters, many of them law firms and agencies acting for clients, accounted for 16 in 100. The number of new people asking fell year by year after the first rush.
+- [Data Protection or Data Frustration? Individual Perceptions and Attitudes Towards the GDPR](https://doi.org/10.21552/edpl/2020/3/10) (Strycharz, Ausloos and Helberger, *European Data Protection Law Review*, 2020). In the summer of 2019, a year after the main data protection law of the European Union took effect, 1,288 adults in the Netherlands answered questions about it. The sample was matched to the population by age, sex and education. Eight in ten had heard of the law. Of those, 83 in 100 knew that they could ask a search engine to delete results about their name, and 32 in 100 picked out the right to be forgotten from a list of real and invented rights. Only 4 in 100 had ever asked a search engine to remove results about their name, and 83 in 100 had taken none of the listed actions.
+- [Right to Be Delisted? Attitudes Toward Delisting Public Interest Information](https://doi.org/10.54501/jots.v2i5.225) (Lloyd and Umbach, *Journal of Online Trust and Safety*, 2025). The authors, who work at Google, showed invented cases to 21,678 people in Canada, France, India, Poland and the United States. The participants were not told that Google was involved. The cases concerned information of possible public interest, such as reports of financial corruption or sexual assault, that someone wanted hidden from search results. Overall 57 in 100 said that the search engine should leave the information available, about half in India and 56 to 60 in 100 in the other four countries. The sample in Poland reached only about half of its planned size. About half of the Canadians and Americans had never heard of the right to be forgotten.
+
+---
+
+## Work, welfare and wealth
+
+### 127. In 2017 Europe was more equal than the United States mainly because incomes before tax were more equal there, and not because European taxes, benefits and public services moved more to the poorest half
+
+Europe collects far more in taxes than the United States does. One study of 26 European
+countries and the United States found that from 2007 to 2017 taxes and social
+contributions were about 47 in 100 of national income in Europe and 28 in 100 in the
+United States. The same study found that in 2017 the poorest half of adults received about
+24 in 100 of all income before tax in Northern Europe and about 21 in 100 in Western
+Europe, against 11.7 in 100 in the United States. What the poorest half of adults received
+from taxes, benefits and public services, after what they paid, was about 6 in 100 of
+national income in the United States and about 4 in 100 in Western and Northern Europe.
+The authors conclude that Europe is more equal mainly because wages and other incomes are
+already more equal before the state takes or gives anything.
+
+**When it may not happen:** The authors call their own way of dividing the value of health
+care and other public services between rich and poor unsatisfactory, although dividing it
+equally between all adults did not change their main result. They count pensions as income
+before tax, and leaving pensions out did not change the main result either. They also say
+that taxes and benefits may themselves make incomes before tax more equal, for example
+when high tax rates on top incomes hold down top pay, and that their tests of this are
+exploratory. Older studies built on household surveys gave taxes and benefits a larger
+part.
+
+**Research:** One study that combined surveys, tax records and national accounts. We read
+the authors' working paper of November 2021, which may differ in small ways from the
+journal text, and we did not read the online appendix. We could not obtain long official
+figures on how much each state spends on welfare.
+
+- [Why Is Europe More Equal than the United States?](https://doi.org/10.1257/app.20200703) (Blanchet, Chancel and Gethin, *American Economic Journal: Applied Economics*, 2022). The authors estimated how all national income was shared out in 26 European countries and the United States from 1980 to 2017. The share of income before tax that went to the richest 1 in 100 rose from 8 to 11 in 100 in Europe and from 11 to 21 in 100 in the United States. In 2017 the poorest half of adults received 11.7 in 100 of income before tax in the United States, 24 in 100 in Northern Europe and 21 in 100 in Western Europe. What the poorest half of adults received from taxes, benefits and public services, after what they paid, was about 6 in 100 of national income in the United States, about 4 in 100 in Western and Northern Europe and under 3 in 100 in Eastern Europe.
+
+---
+
+### 128. In a comparison of 15 rich countries, the country with the most equal incomes had almost the most unequal wealth
+
+Income is what a household receives in a year, and wealth is what it owns after debts. The
+two can be shared out very differently. In a comparison of 15 rich countries, Sweden had
+the most equal incomes and yet the second most unequal wealth, after the United States.
+Norway came third. The richest 5 in 100 of households held about 70 in 100 of all wealth
+in the United States, and between 40 and 44 in 100 in Austria, Sweden, Germany and Norway,
+which were the four countries closest to it. Among the 13 countries where this could be
+measured, the differences came mainly from how unequally the value of homes and other
+property, after the debts on them, was spread.
+
+**When it may not happen:** The study did not count rights to a public pension. The
+authors expect that counting them would make wealth look less unequal in countries with
+generous pensions, such as Sweden. Where borrowing is easy, many households have more
+debts than savings, and this alone can make wealth look very unequal.
+
+**Research:** One comparison of data on households, taken from surveys and, for Sweden and
+Norway, from official records, mostly from 2011 to 2014, for households headed by people
+aged 25 to 64. The Swedish figures are from 2005. Household surveys tend to miss the very
+rich, so the true concentration may be higher. Sweden and Norway could not be included in
+the part of the analysis about homes. We read the authors' working paper of December 2020,
+which may differ from the journal text.
+
+- [The Wealth Inequality of Nations](https://doi.org/10.1177/00031224211027800) (Pfeffer and Waitkus, *American Sociological Review*, 2021). The authors compared household wealth in 15 rich countries. On a scale where 0 means that everyone has the same and 1 means that one household has everything, incomes in Sweden scored 0.264, the most equal of the countries studied, while net wealth scored 0.868 in Sweden, 0.813 in Norway and 0.899 in the United States. The richest 5 in 100 of households held about 70 in 100 of wealth in the United States and between 40 and 44 in 100 in Austria, Sweden, Germany and Norway. Differences between countries came mainly from how unequally the value of homes and other property, after the debts on them, was spread.
+
+---
+
+### 129. People who received money without having to work for it mostly kept working: lottery winners worked somewhat less, and several other studies found no measurable fall in work
+
+Several studies have followed people who received money that did not depend on working.
+Since 1982 every resident of Alaska has received a yearly payment from the state's oil
+fund, on average about 1,500 dollars a person. One study found no measurable change in the
+share of residents who had a job, while the share who worked part time rose by 1.8
+percentage points. Swedish lottery winners reduced their yearly earnings before tax by
+about 1.1 in 100 of the prize, for more than ten years. The larger part of that fall came
+from winners who stayed in work, and leaving work accounted for about 40 in 100 of it.
+Lottery winners in the United States reduced their earnings before tax by about 50 cents
+for each extra dollar of yearly income that the prize gave them. Measured for each dollar
+of prize, this is about twice the Swedish response. In seven trials of government payments
+to poor households in six poorer countries, and in a trial in rural Kenya of a large grant
+given once, in three payments over about eight months, no measurable fall in work was
+found.
+
+**When it may not happen:** None of these studies shows what happens when everyone in a
+rich country receives, for life, an income large enough to live on. The Alaskan payment is
+small. Lottery prizes are single events that fall on a few people, and the payments in
+poorer countries were modest or did not recur. The authors of the study in the United
+States calculate, from a model and not from an actual scheme, that a payment of 12,000
+dollars a year to every household would reduce average household earnings by more than
+6,000 dollars. The Alaskan result also depends on the method: one alternative calculation
+in the same paper found a rise in employment.
+
+**Research:** Five studies: one comparison of Alaska with other states, two studies of
+lottery winners matched to tax records, one new analysis of the data from seven randomised
+trials and one randomised trial. We read the study of winners in the United States in the
+authors' version of June 2021 and the new analysis in its authors' manuscript, so figures
+may differ slightly from the journal texts. One author of the Kenyan trial helped to found
+the charity that gave the money, and the paper says so. We could not read the study of the
+basic income trial in Finland, the studies of recent trials in the United States, or any
+first-hand report of the trials of the 1970s.
+
+- [The Labor Market Impacts of Universal and Permanent Cash Transfers: Evidence from the Alaska Permanent Fund](https://doi.org/10.1257/pol.20190299) (Jones and Marinescu, *American Economic Journal: Economic Policy*, 2022). The authors compared Alaska with a weighted mix of other states, using a national survey from 1977 to 2015. The yearly payment averaged 1,495 dollars a person. It had no detectable effect on the share of people in work: the estimate was a rise of 0.1 of a percentage point, and the range of likely values ran from a fall of 3.0 percentage points to a rise of 3.3. The share of the population working part time rose by 1.8 percentage points. The authors note that another study, which compared groups within Alaska, did find that the money reduced work.
+- [The Effect of Wealth on Individual and Household Labor Supply: Evidence from Swedish Lotteries](https://doi.org/10.1257/aer.20151589) (Cesarini, Lindqvist, Notowidigdo and Östling, *American Economic Review*, 2017). The authors matched Swedish lottery players aged 21 to 64 to tax and employment records, for prizes won from 1986 to 2010. Winners reduced their earnings before tax by about 1.1 in 100 of the prize each year, for more than ten years. A prize of 1 million kronor, about 140,000 dollars, lowered the share still in work by about 2 percentage points and weekly hours by 1.3. The larger part of the response came from people who stayed in work, and leaving work accounted for about 40 in 100 of it over five years, a division that the authors call suggestive. The winners' husbands and wives also cut back.
+- [How Americans Respond to Idiosyncratic and Exogenous Changes in Household Wealth and Unearned Income](https://doi.org/10.1093/qje/qjad053) (Golosov, Graber, Mogstad and Novgorodsky, *The Quarterly Journal of Economics*, 2024). The authors followed 90,731 lottery winners in the United States, aged 21 to 64, who won at least 30,000 dollars between 1999 and 2016, in tax records. On average an extra dollar of income that was not earned reduced earnings before tax by about 50 cents. Households in the lowest quarter of income cut earnings by 31 cents for each dollar and those in the highest quarter by 67 cents. The chance of being employed fell by 3.7 percentage points for every 100,000 dollars won. The authors note that, measured for each dollar of prize, the effect is about twice as large as the one found for Swedish winners.
+- [Debunking the Stereotype of the Lazy Welfare Recipient: Evidence from Cash Transfer Programs](https://doi.org/10.1093/wbro/lkx002) (Banerjee, Hanna, Kreindler and Olken, *The World Bank Research Observer*, 2017). The authors analysed again seven randomised trials of government payments to poor households in Honduras, Indonesia, Morocco, Mexico, Nicaragua and the Philippines. None of the programmes had a measurable effect on whether adults worked, and none of the six programmes with figures on hours had a measurable effect on hours. In the five programmes analysed together, the effect on employment was a fall of 0.4 of a percentage point, with a range of likely values from a fall of 1.6 to a rise of 0.9. Most of the programmes attached conditions, such as sending children to school, and the payments were worth between 4 and 20 in 100 of household spending.
+- [General Equilibrium Effects of Cash Transfers: Experimental Evidence From Kenya](https://doi.org/10.3982/ECTA17945) (Egger, Haushofer, Miguel, Niehaus and Walker, *Econometrica*, 2022). In a randomised trial in 653 villages in rural Kenya, a charity gave more than 10,500 poor households a grant given once, paid in three parts over about eight months and worth about three quarters of a year's spending. The authors write that they did not find that these households worked less. Households that received nothing also spent about 13 in 100 more, and each dollar given raised local economic activity by about 2.5 dollars, while local prices rose by 0.1 in 100 on average. The figure of 2.5 is uncertain: the authors' own measure of its likely error is about 1.4.
+
+---
+
+### 130. People without work reported much lower satisfaction with life than people in work, and in one experiment paid work improved mental health more than the same amount of money given without work
+
+Work gives people more than money. In Switzerland, people without a job were far less
+likely than employed people to report high satisfaction with life, and the gap was larger
+in communities where more voters supported cutting unemployment benefits, which the
+authors used as a sign of a stronger local expectation that people should work. In those
+communities people also found a new job sooner. In an experiment in refugee camps in
+Bangladesh, people who were offered eight weeks of paid work showed a clear improvement in
+mental health. People who were given the same sum with no work showed an improvement too
+small to tell apart from none. After the eight weeks, about two thirds of the workers were
+willing to work a further week without pay.
+
+**When it may not happen:** The refugees were very poor, were not allowed by law to hold a
+job, had little else to do and had lived through extreme violence. The result may not
+carry over to a rich country. There are weak signs that the gain over money was
+concentrated among men, and that women also benefited from money alone. In Switzerland the
+effect of local expectation on finding a job was weaker in larger communities and for
+people who did not speak the local language well.
+
+**Research:** One study of unemployment records and a survey in Switzerland, and one
+randomised experiment with 745 people. A vote is an indirect measure of what a community
+expects, and the Swiss authors cannot fully rule out that personal attitudes, and not
+pressure from others, explain part of the result. We read the Swiss study in the revised
+version accepted by the journal and the experiment in the authors' draft of October 2021,
+in which the share of workers willing to work without pay is given as 66 in 100 in one
+place and 70 in 100 in another. We could not read the other standard studies of
+unemployment and satisfaction, and we read no good study of whether people would keep
+working if they did not need the money.
+
+- [The Role of Social Work Norms in Job Searching and Subjective Well-Being](https://doi.org/10.1162/1542476041423331) (Stutzer and Lalive, *Journal of the European Economic Association*, 2004). The authors followed 76,770 people in 2,550 Swiss communities who became unemployed between October 1997 and March 1998, until May 1999. For satisfaction with life they used 1,397 people in 125 communities, from a survey made from 1992 to 1994. They measured the local expectation to work by the share of voters who supported a cut in unemployment benefits in 1997. Unemployed people were 34.9 percentage points less likely than employed people to give their satisfaction with life a score of 9 or 10 out of 10. Where support for the cut was one standard deviation higher (the usual spread between communities), that chance was lower by about a further 19.9 points for unemployed people (17.1 points when local unemployment is taken into account), and unemployment lasted about 10.9 days less, against a typical length of 140 days.
+- [The Psychosocial Value of Employment: Evidence from a Refugee Camp](https://doi.org/10.1257/aer.20211616) (Hussam, Kelley, Lane and Zahra, *American Economic Review*, 2022). In a randomised experiment lasting two months, 745 Rohingya refugees of working age in camps in Bangladesh received a small fee, a larger payment of money without work, or paid work that paid the same as that larger payment. Work raised a combined score of mental health by 0.21 of a standard deviation (the usual spread of scores between people) compared with the group that received the small fee. Money alone raised it by 0.05, which could not be told apart from no effect. After eight weeks, about two thirds of the workers were willing to give up a payment in order to work a further week for nothing.
+
+---
+
+### 131. Over the last century and more, the hours that each employed person works fell by between about a third and more than a half in rich countries, yet in the United States the weekly free time of the average person aged 14 and over rose by only about four hours
+
+In 1870 a full-time worker in Europe, North America or Australia worked between about
+2,750 and 3,500 hours a year. By 2000 the figure for all workers, including part-time
+ones, was between about 1,350 and 1,900 hours in the same countries. Europe ended with
+much shorter working years than the United States, and the two changed places in the
+middle of the 1970s. The fall for each worker does not mean that people as a whole gained
+as much free time. In the United States, weekly hours for each employed person fell from
+53 in 1900 to under 38 in 2005, but far more women took paid work, so the hours of paid
+work for each person aged 14 and over fell by only about 5 a week. People aged 25 to 54
+did about as much paid work for each person in 2005 as in 1900. Free time over a whole
+life still rose by about 48 in 100, mostly because people lived longer.
+
+**When it may not happen:** The size of the gain in free time depends on what is counted.
+The authors of the study of the United States count schooling, housework and most care of
+children as not free time, although they count playing and talking with children as free
+time. Other researchers who count them differently find larger gains. The early figures
+are very uncertain, especially for housework, for teenagers and for old people.
+
+**Research:** Two historical reconstructions from censuses, surveys of the labour force,
+time diaries and national records. In the comparison of countries, the figures before 1950
+describe full-time production workers and the later figures describe all workers, so
+part-time work affects only the later ones. Neither study says what happened to wellbeing
+as hours fell.
+
+- [The times they are not changin': Days and hours of work in Old and New Worlds, 1870-2000](https://doi.org/10.1016/j.eeh.2007.03.002) (Huberman and Minns, *Explorations in Economic History*, 2007). The authors assembled yearly hours of work for eleven European countries, Australia, Canada and the United States. Between 1870 and 2000 yearly hours fell from 3,284 to 1,463 in Germany, from 3,436 to 1,645 in Sweden, from 3,434 to 1,473 in Denmark, from 2,755 to 1,653 in the United Kingdom and from 3,096 to 1,878 in the United States. The number of days off in a year also rose, with Europe ahead for most of the period.
+- [A Century of Work and Leisure](https://doi.org/10.1257/mac.1.2.189) (Ramey and Francis, *American Economic Journal: Macroeconomics*, 2009). The authors measured how the whole population of the United States used its time from 1900 to 2005. Weekly hours for each employed person fell from 53 to under 38, but hours of paid work for each person aged 14 and over fell by only about 5 a week. Average weekly free time for people aged 14 and over rose by about 4 hours. Free time added up over a whole life rose by about 48 in 100, and as a share of all the hours of a life it went from 24 to 26 in 100.
+
+---
+
+### 132. Machines raised what each worker produced, studies disagree on whether robots reduced the number of jobs, and about six in ten jobs in the United States in 2018 had job titles that were added after 1940
+
+Machines that do the work of people do not simply remove work. A study of 14 industries in
+17 rich countries from 1993 to 2007 found that industrial robots raised output for each
+hour worked and raised wages, with no clear effect on the total hours worked. A study of
+local areas in the United States over almost the same years did find fewer jobs: each
+extra robot for every thousand workers lowered the share of people in work, and the
+authors estimate about 400,000 jobs lost in the country as a whole. Most of the extra
+people without work in these areas were no longer looking for work. Over a longer period
+new kinds of work appear. One study estimates that about 60 in 100 of the jobs held in the
+United States in 2018 had titles that were added after 1940. Inventions that help workers
+in an occupation went together with new job titles and with growth in that occupation, and
+inventions that replace tasks went together with shrinking.
+
+**When it may not happen:** The losses fall on particular people. In the study of local
+areas they fell mostly on routine manual jobs, such as machinists, assemblers and welders,
+and no matching rise in other occupations appeared in the same areas. The study of new
+work found that after 1980 the effect of inventions that replace tasks grew stronger and
+the effect of inventions that help workers grew weaker. Its authors say that they cannot
+tell whether replacement now outweighs the creation of new work.
+
+**Research:** Three studies, two of which reach different results about employment. Those
+two study industrial robots only, and robots were still few in the years studied. The
+figure for the whole United States in the second study depends on a model. None of the
+three can say what newer artificial intelligence will do. We read the first study in the
+authors' discussion paper of 2015, which may differ slightly from the journal text.
+
+- [Robots at Work](https://doi.org/10.1162/rest_a_00754) (Graetz and Michaels, *The Review of Economics and Statistics*, 2018). The authors compared 14 industries in 17 rich countries from 1993 to 2007. The number of industrial robots for each million hours worked rose from 0.58 to 1.48. The authors estimate that this raised the yearly growth of output for each hour worked by about 0.36 of a percentage point. Robots also raised wages and had no significant effect on total hours worked, although there was some sign that they reduced the hours of workers with less training.
+- [Robots and Jobs: Evidence from US Labor Markets](https://doi.org/10.1086/705716) (Acemoglu and Restrepo, *Journal of Political Economy*, 2020). The authors compared 722 local areas of the United States, mainly from 1990 to 2007. In areas more exposed to robots, one more robot for every thousand workers lowered the share of the population in work by 0.39 of a percentage point and hourly wages by 0.77 in 100. For the whole country, after allowing for gains that spread between areas, the authors estimate falls of about 0.2 of a percentage point in employment and 0.42 in 100 in wages, or about 400,000 jobs. About three quarters of the extra people without work were no longer looking for work.
+- [New Frontiers: The Origins and Content of New Work, 1940–2018](https://doi.org/10.1093/qje/qjae008) (Autor, Chin, Salomons and Seegmiller, *The Quarterly Journal of Economics*, 2024). The authors traced job titles in census records of the United States from 1940 to 2018 and linked them to patents. They estimate that about 60 in 100 of employment in 2018 was in job titles added since 1940: 74 in 100 for professionals and 46 in 100 for production workers. Between 1940 and 1980 much new work was in middle-paid production and office jobs. After 1980 it moved to highly paid professional jobs and, to a lesser extent, to low-paid service jobs.
+
+---
+
+### 133. In two national surveys fewer than half of the people asked would accept lower pay for a job that helps others, and people without paid work were not the ones who volunteered most
+
+People work harder when their work seems to matter. In two small experiments, students did
+more of a repeated task for the same pay when their finished work was acknowledged or left
+standing than when it was ignored or taken apart in front of them. The wish for meaningful
+work is weaker when it has a price. In a Dutch survey of a random sample of the population
+and a German online survey that roughly matched the population, people of working age
+named the lowest monthly take-home pay that they would accept for a job, and then for the
+same job if it also helped people in need or the environment. On average they would give
+up 5.4 in 100 of the wage in the Netherlands and 3.0 in 100 in Germany. Fewer than half
+would give up anything, and about 22 in 100 asked for more. Free time does not by itself
+turn into unpaid work either. A review of research on volunteering found that people with
+part-time jobs volunteered more than people with full-time jobs, but that people without
+paid work, such as unemployed people and people who keep house, volunteered least, and
+that retirement did not bring new people into volunteering.
+
+**When it may not happen:** Some people do value meaning highly. In the German survey,
+more flexibility in the job, such as one more day at home each week or a shorter journey
+to work, was worth 11.0 in 100 of the wage, far more than meaning. People who cared
+strongly about fair treatment, judged by the unfair offers that they said they would
+refuse in an imagined game with money, were on average not willing to accept less for
+meaningful work. Among people who already volunteered, retirement went together with more
+hours given.
+
+**Research:** Two laboratory experiments with 144 students in all, two national surveys
+and one review. The choices in the surveys were imagined, and nobody was hired. The
+authors removed extreme and inattentive answers, and kept 84.9 in 100 of the Dutch answers
+and 65.4 in 100 of the German ones. The experiments tested a very thin kind of meaning
+over a short time. The review is from 2000, rests mostly on research in the United States
+and treats many different activities as one. Its finding on people without paid work rests
+on a British study of 1984. We read the surveys in the authors' working paper of August
+2025. We read no peer-reviewed study of serious hobbies or of unpaid work on shared
+software.
+
+- [Work meaning and fair wages](https://doi.org/10.1016/j.labeco.2025.102808) (De Schouwer, Gsottbauer, Kesternich and Schumacher, *Labour Economics*, 2025). The authors surveyed 3,430 working-age people in the Netherlands in 2022 and 5,541 in Germany in 2023. People named the lowest monthly take-home pay that they would accept for a job, and then for the same job if it also helped people in need or the environment. On average they would give up 5.4 in 100 of the wage in the Netherlands and 3.0 in 100 in Germany. Fewer than half were willing to give up any pay, and about 22 in 100 asked for more.
+- [Man's search for meaning: The case of Legos](https://doi.org/10.1016/j.jebo.2008.01.004) (Ariely, Kamenica and Prelec, *Journal of Economic Behavior & Organization*, 2008). In two laboratory experiments, 104 and 40 students were paid a falling rate for each repetition of a simple task and could stop at any time. Students whose finished sheets were acknowledged completed 9.03 on average, against 6.77 when the sheets were ignored and 6.34 when they were shredded unread. Students whose finished toy figures were left standing built 10.6 on average, against 7.2 when each figure was taken apart again.
+- [Volunteering](https://doi.org/10.1146/annurev.soc.26.1.215) (Wilson, *Annual Review of Sociology*, 2000). This review brought together earlier research, mainly from the United States. A survey of 1998 found that 56 in 100 people in the United States had volunteered in the past year. Education was the most consistent sign of who volunteers. Part-time workers volunteered more than full-time workers, unemployed people and people who keep house volunteered least, and several studies found that retirement did not bring new people into volunteering.
+
+---
+
+### 134. When people could see what others earned, those who earned less than the people around them became less satisfied, and those who earned more did not become more satisfied at work
+
+People judge their income partly by comparing it with the incomes of others. At a
+university in California, a random group of employees was told about a website that listed
+what every employee was paid. Those who were paid less than the middle of their own group
+(academic staff or other staff) in their department became less satisfied with their job
+and more likely to say that they would look for another. Those who were paid more than the
+middle reported no change. Their place in the order of pay seemed to matter more than the
+size of the gap. In Norway, incomes on tax records could long be seen on request at a tax
+office, and from 2001 anyone could look them up online. After that, the difference in
+happiness between richer and poorer people grew by 29 in 100, while no clear change in
+average happiness was found.
+
+**When it may not happen:** Both studies depend on incomes being visible. The Norwegian
+change appeared among people likely to have access to the internet, and no such change
+appeared in Germany, where incomes stayed private. Neither study shows whether this
+concern would fade if everyone's basic needs were met.
+
+**Research:** One randomised experiment at one employer, where only about a fifth of
+employees answered the survey, and one comparison over time in one country. The Norwegian
+survey does not show who actually searched the lists. We read the Norwegian study in the
+author's version of March 2019, so figures may differ slightly from the journal text. We
+could not read the standard studies that ask people to choose between a higher income and
+a higher rank.
+
+- [Inequality at Work: The Effect of Peer Salaries on Job Satisfaction](https://doi.org/10.1257/aer.102.6.2981) (Card, Mas, Moretti and Saez, *American Economic Review*, 2012). The authors told a random group of employees at three campuses of the University of California about a website that listed staff pay, and 6,411 people who answered a later survey could be studied. Use of the website rose from about 19 to about 49 in 100. People paid below the middle of their own group (academic staff or other staff) in their department became less satisfied and 4.3 percentage points more likely to say that they were very likely to look for a new job. People paid above the middle reported no significant change.
+- [The Effects of Income Transparency on Well-Being: Evidence from a Natural Experiment](https://doi.org/10.1257/aer.20160256) (Perez-Truglia, *American Economic Review*, 2020). The author analysed 48,570 survey answers from Norwegians between 1985 and 2013, with German surveys as a comparison. Incomes on Norwegian tax records could long be seen on request at a tax office, and from 2001 anyone could look them up online. After this, the difference in happiness between richer and poorer people grew by 29 in 100 and the difference in satisfaction with life by 21 in 100. No clear change in average happiness was found. By a rough calculation, the author estimates that comparing incomes explained at least 22 in 100 of the happiness that Norwegians got from their income in the years when incomes were online.
+
+---
+
+## Population
+
+### 135. The studies we read put the highest world population, or the population in 2100, between about 9.4 and 10.9 billion, and they disagree on whether growth will end in this century
+
+The forecasts differ on when growth stops and at what number. One forecast puts the peak
+at 9.73 billion in 2064, followed by a fall to 8.79 billion in 2100. A set of scenarios
+puts the peak of its middle case at about 9.4 billion in the 2070s. An older forecast for
+the United Nations gave a middle figure of 10.9 billion in 2100, with population still
+growing, and its authors gave only 30 chances in 100 that growth would end before 2100.
+Much of the difference comes from what each group assumes about how fast the number of
+children per woman will fall in Africa, and about where it settles in countries where it
+is already low.
+
+**When it may not happen:** Every forecast has a wide range. The forecast with a peak in
+2064 gives a range from 6.83 to 11.8 billion for 2100, and its authors calculate that if
+countries with low fertility settle one tenth of a child per woman higher or lower, the
+figure for 2100 changes by about 528 million. The scenarios run from 6.9 to 12.6 billion
+in 2100. The two forecasts leave out climate change and food supply.
+
+**Research:** Two forecasts and one set of scenarios. The scenarios are not forecasts:
+their authors chose the assumptions, including that low fertility settles at about 1.75
+children per woman. We read one of the forecasts in the authors' manuscript. We did not
+read the online appendices. We do not hold the latest projection of the United Nations,
+because we read only its summary.
+
+- [Fertility, mortality, migration, and population scenarios for 195 countries and territories from 2017 to 2100: a forecasting analysis for the Global Burden of Disease Study](https://doi.org/10.1016/S0140-6736(20)30677-2) (Vollset and others, *The Lancet*, 2020). The authors forecast population for 195 countries from the number of children that women have by the age of 50, which they predicted from women's education and access to contraception. In their main forecast world population peaks in 2064 at 9.73 billion, with a range from 8.84 to 10.9 billion, and falls to 8.79 billion in 2100, with a range from 6.83 to 11.8 billion. In 23 countries, including Japan, Thailand and Spain, population falls by more than half between 2017 and 2100. If education and contraception spread as fast as the development goals of the United Nations intend, the figure for 2100 is 6.29 billion. The Gates Foundation funded the study.
+- [World population stabilization unlikely this century](https://doi.org/10.1126/science.1257469) (Gerland, Raftery, Ševčíková and others, *Science*, 2014). Starting from 7.2 billion people, the authors' middle forecast is 9.6 billion in 2050 and 10.9 billion in 2100. They give 80 chances in 100 that the figure for 2100 lies between 9.6 and 12.3 billion, and only 30 chances in 100 that growth ends in this century. Africa grows from about 1 billion to a middle figure of 4.2 billion in 2100. Fertility in Africa was falling at about a quarter of the pace seen in Asia and Latin America in the 1970s.
+- [The human core of the shared socioeconomic pathways: Population scenarios by age, sex and level of education for all countries to 2100](https://doi.org/10.1016/j.gloenvcha.2014.06.004) (KC and Lutz, *Global Environmental Change*, 2017). The authors built scenarios for 195 countries from assumptions about education, fertility and death rates. In the middle scenario world population is 9.17 billion in 2050, peaks at about 9.4 billion in the 2070s and is 9.0 billion in 2100. The scenarios of fast and slow development give 6.9 billion and 12.6 billion in 2100. Death rates make little difference to the total but a large difference to the number of old people.
+
+---
+
+### 136. The number of children per woman fell by more than half across the world between 1950 and 2021, and since 1970 it has fallen faster from high levels where women's schooling and the use of modern contraception spread faster
+
+In 1950 women across the world had on average 4.84 children each. In 2021 the figure was
+2.23. A population stays level in the long run at about 2.1 children per woman. A study of
+121 countries during the fall from high fertility found that the fall was faster in
+periods when the share of women with some secondary education rose faster and when the use
+of modern contraception among married women spread faster. The same fall has been slower
+in Africa south of the Sahara, where women in surveys named 4.6 children as the ideal size
+of a family, so that contraception for everyone who wanted it would still have left
+families large.
+
+**When it may not happen:** The studies disagree about the part played by deaths. One
+study of up to 118 countries found that fertility fell about ten years after children's
+deaths fell and lives grew longer, and that income had only a small effect. Another found
+no reliable effect of children's deaths once the existing trend was allowed for. All of
+these studies compare countries over time, so other causes that were not measured may be
+at work.
+
+**Research:** Four studies of many countries. One is a forecast that also describes the
+past. We read the study of deaths and fertility in the author's working paper of 2008 and
+not in the journal text. The data on contraception cover married women only. We did not
+read the online appendices.
+
+- [Global fertility in 204 countries and territories, 1950-2021, with forecasts to 2100: a comprehensive demographic analysis for the Global Burden of Disease Study 2021](https://doi.org/10.1016/S0140-6736(24)00550-6) (GBD 2021 Fertility and Forecasting Collaborators, *The Lancet*, 2024). The average number of children per woman across the world fell from 4.84 in 1950 to 2.23 in 2021. The authors forecast 1.83 in 2050 and 1.59 in 2100, with a range for 2100 from 1.25 to 1.96. The number of births in a year peaked in 2016 at 142 million. The authors forecast that only 6 of 204 countries will be above the level that keeps a population steady in 2100. They name education and contraception as the two main causes.
+- [How Do Education and Family Planning Accelerate Fertility Decline?](https://doi.org/10.1111/padr.12347) (Liu and Raftery, *Population and Development Review*, 2020). The authors studied 121 countries in five-year periods from 1970 to 2015, during the fall from high fertility. Faster gains in the secondary education of women and in the use of modern contraception both made fertility fall faster. Once the existing trend was allowed for, falling deaths among children had no reliable effect. Both effects were weaker in Africa south of the Sahara.
+- [Fertility Transition: Is sub-Saharan Africa Different?](https://doi.org/10.1111/j.1728-4457.2013.00557.x) (Bongaarts and Casterline, *Population and Development Review*, 2013). United Nations estimates show that women had 5.1 children on average in Africa south of the Sahara from 2005 to 2010, against 2.3 in Asia and Latin America. Using household surveys, the authors found that African fertility was falling by a typical 0.03 births a year, against 0.12 and 0.13 in Asia and Latin America in the 1970s. The typical ideal size of a family in Africa was 4.6 children.
+- [Demographic transitions: analyzing the effects of mortality on fertility](https://doi.org/10.1007/s00148-009-0255-6) (Angeles, *Journal of Population Economics*, 2010). The author followed up to 118 countries from 1960 to 2000 and allowed for education, income and life in cities. Fewer deaths among children and longer lives were followed by lower fertility after about ten years, and the effect of longer lives was still felt twenty years later. The effect of income was small and often not reliable, and the effect of education was larger. The author warned that income might still matter indirectly, for example by reducing deaths.
+
+---
+
+### 137. Where the number of children per woman has fallen well below two, it has so far almost never risen back, and there is little evidence that further development will bring it back by itself
+
+Once the number of children per woman has fallen below the level that keeps a population
+steady, it has rarely returned. Of the countries that fell below that level and later had
+some higher years, only three climbed back above it. Another study found 27 countries in
+one database where women born since 1950 had on average fewer than 1.9 children, and in
+none of them has the figure so far risen back to 2. A well-known finding of 2009 said that
+fertility rises again in the most developed countries. A later test with 158 countries
+found that this result did not hold up well when a revised measure of development was
+used: in the original group of countries the rise was no longer reliable, and in larger
+groups it sometimes began at implausibly low levels of development. The authors of the
+worldwide study of fertility listed under principle 136 judge that policies to encourage
+births add no more than about 0.2 children per woman.
+
+**When it may not happen:** Rich countries differ. A review reports that, among the
+countries it compares, the five where men do the largest share of care and housework have
+at least 1.8 children per woman, and the five where men do the smallest share have fewer
+than 1.5. The same review reports that the old pattern, in which countries where more
+women worked had fewer children, turned round among rich countries after 1980. The authors
+conclude that what matters now is whether a career and a family can be combined. None of
+this shows a return to two children.
+
+**Research:** One forecast that also describes the past, one set of scenarios that also
+reports past birth records, one test of an earlier finding and one specialist review. The
+first two are listed under principles 136 and 138. The review is mainly about theory and
+about rich countries, and we read it in the authors' discussion paper of April 2022 and
+not in the published chapter. We could not read the study of 2009 that the test examines.
+
+- [A Reversal in the Relationship of Human Development With Fertility?](https://doi.org/10.1007/s13524-013-0252-y) (Harttgen and Vollmer, *Demography*, 2014). The authors tested again, with 158 countries from 1980 to 2009, an earlier finding that fertility rises again at very high levels of development. With the old measure of development the rise appeared again. With the revised measure the rise was no longer reliable in the original group of countries. It remained in larger groups, but the level at which it began moved widely, from implausibly low to high. The separate parts of the measure gave no consistent result.
+- [The Economics of Fertility: A New Era](https://doi.org/10.1016/bs.hefam.2023.01.003) (Doepke, Hannusch, Kindermann and Tertilt, *Handbook of the Economics of the Family*, 2023). This review, which is a chapter of that handbook, explains the historical fall by parents choosing fewer children with more schooling each, and by the growing cost of children in women's working time. Among rich countries, the link between women's employment and fertility changed from negative in 1980 to positive a decade later and stayed positive. The authors stress public childcare, fathers who share the work, supportive customs and flexible jobs. They say that the evidence on parental leave is mixed.
+
+---
+
+### 138. If women keep having clearly fewer than two children each, the population does not level off but keeps falling in long-range calculations
+
+A peak is not a plateau unless fertility returns to about two children per woman. Two
+studies calculated what follows if it does not. With 1.5 children per woman for ever,
+world population is about 7 billion in 2100, below 3 billion in 2200 and below 1 billion
+in 2300. With 1.75 it is about 5.6 billion in 2200 and about 3.2 billion in 2300. With
+2.0, and lives to 100 on average, it stays near 10 billion. With 2.5 it reaches about 77
+billion in 2300. The second study found that with 1.2 children per woman the population
+halves about every 40 years. With 1.5 children per woman, the length of life matters far
+less than the number of children: the figure for 2200 is 2.34 billion if people live to 90
+on average and 2.93 billion if they live to 120.
+
+**When it may not happen:** These are calculations of what would follow from a fixed
+assumption, and not forecasts. Their authors call them hypothetical. The second study also
+calculated that a return to two children per woman beginning in 2125 would level world
+population at about 8 billion, and that a return beginning in 2175 would level it at about
+2 to 4 billion if fertility had first fallen to a low level. Nobody knows how people would
+behave in a very small or a shrinking world population.
+
+**Research:** Two studies that calculate scenarios over several centuries. The longest
+average lives that the two studies assume are between 100 and 120 years. We read no study
+of what lives without any limit would do to the number of children that people choose to
+have.
+
+- [Very long range global population scenarios to 2300 and the implications of sustained low fertility](https://doi.org/10.4054/DemRes.2013.28.39) (Basten, Lutz and Scherbov, *Demographic Research*, 2013). The authors held the number of children per woman at chosen levels after the middle of this century and calculated world population to 2300, assuming that people come to live to 100 on average. With 1.5 children per woman the figures are 6.89 billion in 2100, 2.67 billion in 2200 and 0.87 billion in 2300. With 1.75 they are 8.47, 5.57 and 3.17 billion. With 2.0 they are 10.36, 10.86 and 10.17 billion. With 2.5 they are 15.20, 35.59 and 77.46 billion. With 1.5 children, the figure for 2200 is 2.34 billion if lives reach 90 on average and 2.93 billion if they reach 120.
+- [Long-term population projections: Scenarios of low or rebounding fertility](https://doi.org/10.1371/journal.pone.0298190) (Spears, Vyas, Weston and Geruso, *PLOS ONE*, 2024). The authors followed the projection of the United Nations to 2100 and then let every country move towards one chosen level of fertility, with lives rising to 100 years on average. With 1.2 children per woman world population is below 1 billion by 2340 and halves about every 40 years. If fertility stays below the steady level for ever, the number of people ever born never exceeds about 150 billion, of whom about 120 billion have been born already. A return to the steady level beginning in 2125 would level population at about 8 billion. In 27 countries in one database, women born since 1950 had on average fewer than 1.9 children, and in none of them has the figure so far risen back to 2.
+
+---
+
+### 139. In Britain and France in the 1980s and 1990s, women had their first child later mainly because they stayed longer in education
+
+Between the early 1980s and the late 1990s the average age at which women had their first
+child rose from 25.5 to 26.9 in Britain and from 25.1 to 27.5 in France. The time between
+leaving education and the first birth rose by only about half a year in each country.
+Assuming that the cause runs mainly from schooling to later births, the authors calculate
+that longer schooling explains 57 in 100 of the delay in Britain and 79 in 100 in France.
+A separate review notes that later first births may mean fewer births in all, both because
+births then fall in the best-paid working years and because the risk of being unable to
+have a child rises.
+
+**When it may not happen:** The study covers first births, women and two countries only.
+Its authors report that some studies in the United States, and one comparison of seven
+countries, did not find education to be the main cause. It says nothing about what a much
+longer life would do to the age at which people have children.
+
+**Research:** One study of survey data from two countries. We could not read any study
+that tests directly whether people who expect a longer life have children later or have
+fewer of them in countries where fertility is already low.
+
+- [Fertility postponement is largely due to rising educational enrolment](https://doi.org/10.1080/00324728.2012.697569) (Ní Bhrolcháin and Beaujouan, *Population Studies*, 2012). Between the periods 1980 to 1984 and 1995 to 1999 the average age of women at their first birth rose from 25.5 to 26.9 in Britain and from 25.1 to 27.5 in France. The time from leaving education to the first birth rose by only 0.6 and 0.5 years. Longer schooling explains 57 in 100 of the delay in Britain and 79 in 100 in France, and the authors call the link almost certainly one of cause.
+
+---
+
+### 140. One calculation found that the Earth could feed about 10 billion people without breaking four environmental limits, but only if several large changes in farming and diet were all made together
+
+How many people the Earth can feed depends on how food is grown and eaten. One study
+calculated food production under four limits: on the loss of wildlife and natural
+habitats, on the clearing of land, on the use of fresh water and on nitrogen from
+fertiliser. About half of food production, measured for the year 2005, depended on
+breaking those limits. With the methods of that time, keeping strictly within them would
+feed 3.4 billion people. With all the changes that the authors propose, the figure is 10.2
+billion, or between 9.6 and 10.9 billion if the food needed by each person is set
+continent by continent. The changes are moving crops to different land and adding
+cropland, irrigation and fertiliser where the limits allow, managing water and nutrients
+better, halving the loss and waste of food, and limiting animal protein from farming to a
+quarter of all protein in the diet.
+
+**When it may not happen:** The figure holds only if all the changes are made together.
+The study leaves out climate change and phosphorus and does not model trade. It finds that
+even with all the changes, many regions would still need food from elsewhere or new
+inventions that the study does not count. It is a figure for food under stated conditions,
+and not a full estimate of how many people the Earth can support.
+
+**Research:** One modelling study, which we read in the authors' manuscript. We could not
+read any review of the many estimates of how many people the Earth can support.
+
+- [Feeding ten billion people is possible within four terrestrial planetary boundaries](https://doi.org/10.1038/s41893-019-0465-1) (Gerten, Heck, Jägermeyr and others, *Nature Sustainability*, 2020). The authors modelled world food production under limits on the loss of wildlife and habitats, the clearing of land, the use of fresh water and nitrogen. About 48.6 in 100 of present food production depends on breaking those limits, and present methods kept within them would feed 3.4 billion people at 2,355 kilocalories a day. If crops are moved and expanded where the limits allow, water and fertiliser are managed better, the loss and waste of food is halved and less animal protein is eaten, the figure is 10.2 billion, or between 9.6 and 10.9 billion if the food needed by each person is set continent by continent.
+
+---
+
+## True and false information in public
+
+### 141. In survey experiments in several countries, reading a fact-check moved people's stated beliefs towards the facts, and a correction that made the false belief stronger was rare
+
+A fact-check is a short published text that says whether a claim is true and gives the
+evidence. In 28 experiments in Argentina, Nigeria, South Africa and the United Kingdom,
+people who read a fact-check after a false claim believed the claim less than people who
+read the false claim alone, by 0.59 point on a scale of five steps. In the United States
+in 2016, a fact-check of a claim by a presidential candidate moved the beliefs of that
+candidate's own supporters towards the facts. A review of the research concludes that the
+"backfire effect", in which a correction makes the false belief stronger, is not a
+reliable finding: it appeared mostly in studies that measured belief with a single
+question.
+
+**When it may not happen:** A pooled analysis of 75 reports on false claims about science
+found a large effect of the false claim and no reliable overall effect of correcting it,
+on a strict measure that also counts how far belief stays from that of people who never
+saw the false claim. On the narrower measure of how far a correction moved belief back,
+the same analysis did find a reliable effect. Corrections did worse on subjects that
+divide people politically, but not reliably so once the analysis took into account how
+strongly the false claim had first taken hold. In the first experiment in the United
+States, the candidate's supporters moved less than the other candidate's supporters when
+the fact-check was followed by a denial from his campaign, although this gap did not
+appear in every sample or comparison. They also rated the article that carried the
+fact-check as less fair. The experiments made people read the correction, which nobody is
+made to do in ordinary life, and they measured what people said and not what they did.
+
+**Research:** Two sets of survey experiments, one review and one pooled analysis. Several
+authors appear on more than one of these studies and on the studies under principles 142
+and 143, so the studies are not fully independent of one another. We read the experiments
+in the United States in the authors' manuscript of January 2019 and the pooled analysis in
+the authors' manuscript, which carries the figures of the publisher's correction of 2025.
+We did not read the supplementary material of the experiments in four countries or of the
+pooled analysis. We could not read two earlier studies of the backfire effect, or three
+pooled analyses of debunking, fact-checking and the lasting influence of false
+information.
+
+- [The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom](https://doi.org/10.1073/pnas.2104235118) (Porter and Wood, *Proceedings of the National Academy of Sciences*, 2021). In 28 experiments on 22 fact-checks, run in four countries in 2020, fact-checks lowered belief in false claims by 0.59 point on a scale of five steps. Seeing the false claim alone raised false belief by 0.07 point, which was not a reliable difference. About two weeks later, 9 of 15 effects that were tested in one country only could still be detected. No correction made false belief stronger in any country or political group.
+- [Taking Fact-Checks Literally But Not Seriously? The Effects of Journalistic Fact-Checking on Factual Beliefs and Candidate Favorability](https://doi.org/10.1007/s11109-019-09528-x) (Nyhan, Porter, Reifler and Wood, *Political Behavior*, 2020). In two experiments in the United States during the presidential campaign of 2016, a fact-check of a claim by Donald Trump moved the beliefs of his supporters towards the facts, by between 0.54 and 0.97 point on a scale of five steps. The fact-check did not reliably change how favourably his supporters rated him or, five days later, whether they meant to vote for him. His supporters rated the article with the fact-check as less fair.
+- [Searching for the Backfire Effect: Measurement and Design Considerations](https://doi.org/10.1016/j.jarmac.2020.06.006) (Swire-Thompson, DeGutis and Lazer, *Journal of Applied Research in Memory and Cognition*, 2020). This review concludes that the backfire effect is not a robust and reliable finding. Of the backfire effects that the authors found, 81 in 100 came from studies that measured belief with a single question. The authors add that a corrected claim often keeps some influence, and that belief can drift back over time.
+- [A meta-analysis of correction effects in science-relevant misinformation](https://doi.org/10.1038/s41562-023-01623-8) (Chan and Albarracín, *Nature Human Behaviour*, 2023). The authors pooled 75 reports with 53,320 participants. In the figures of the publisher's correction of 2025, the false information had a large effect and the combined effect of debunking was small and not reliable. Corrections did better on subjects that were not politically divisive and on subjects that people were likely to know already, but neither difference stayed reliable once the analysis took into account how strongly the false claim had first taken hold. Tests for missing unpublished results disagreed with one another.
+
+---
+
+### 142. In several experiments the effect of a correction could no longer be detected a week or a few weeks later, and in one study a second fact-check added no reliable effect
+
+A correction changes what people say they believe at once, but the change often does not
+last. In the United States and Great Britain, fact-checks of four false claims about
+COVID-19 lowered belief straight away, and no effect could be detected at the next survey,
+some weeks later, although in Great Britain a very small lasting effect cannot be ruled
+out. Showing people fact-checks in two surveys did not reliably lower belief more than
+showing them once. In another experiment, belief in a claim that had been corrected was
+back at the level of people who had seen nothing after one week. True statements that were
+confirmed stayed believed over the same week.
+
+**When it may not happen:** The experiments under principle 141, which were followed up in
+three of the four countries, found most effects still present after about two weeks, so
+the studies disagree on how fast the effect fades. The subjects, the countries and the
+times between surveys all differ. None of these studies followed people for longer than
+some months, and none tested a correction that is repeated many times over a long period,
+as a news service might repeat it.
+
+**Research:** Two sets of experiments. We read the first in a publisher's proof. We did
+not read the supplementary material of the first study or open the data files of the
+second. We could not read a pooled analysis of the influence that false information keeps
+after a correction.
+
+- [The ephemeral effects of fact-checks on COVID-19 misperceptions in the United States, Great Britain and Canada](https://doi.org/10.1038/s41562-021-01278-3) (Carey, Guess, Loewen and others, *Nature Human Behaviour*, 2022). In survey experiments in 2020 and 2021, between 7 and 32 in 100 people believed each of four false claims about COVID-19. Fact-checks lowered belief straight away in every sample, by between 0.14 and 0.25 point on a scale of four steps. In the United States and Great Britain no effect could be detected at the following survey, and seeing fact-checks twice added no reliable effect. No behaviour was measured.
+- [Can corrections spread misinformation to new audiences? Testing for the elusive familiarity backfire effect](https://doi.org/10.1186/s41235-020-00241-6) (Ecker, Lewandowsky and Chadwick, *Cognitive Research: Principles and Implications*, 2020). Three online experiments with 1,718 adults in the United States tested whether a correction makes people believe a false claim that they had never heard. One experiment found a small effect of this kind and a larger repeat of it did not. Belief in a corrected claim was 1.92 on a scale from 0 to 10 at once and 3.82 after a week, while belief in confirmed true claims stayed level. When people read only the correction, of a claim that they had not seen before, while their attention was divided, their belief a week later was not reliably lower than that of people who had seen nothing.
+
+---
+
+### 143. In experiments in the United States and France, corrected facts about a politician's claims improved what people knew and did not lower their support for the politician
+
+Knowing the facts better and changing sides are different things. In the United States,
+explanations of true and false statements by a presidential candidate moved belief in the
+right direction among supporters of both parties, and the change in belief had almost no
+link with how people meant to vote. The experiments in the United States under principle
+141 also found no reliable change in how the same candidate's supporters rated him or
+meant to vote. In 2017, in the five regions of France where a candidate's party was
+strongest, people who read a candidate's misleading figures on immigration followed by the
+official figures answered questions about the facts far more accurately, and their stated
+intention to vote for that candidate was as much raised as that of people who read the
+misleading figures alone.
+
+**When it may not happen:** All three studies measured what people said they would do,
+shortly after reading, and not how they voted. The French result is not statistically
+reliable unless past voting is taken into account, and a second method of asking, which
+lets people answer without saying their choice directly, found no difference between the
+groups. The authors suggest that any text about immigration made the subject more
+prominent in readers' minds, which favoured that candidate. One of the experiments in the
+United States found small links between belief and voting intention. Each study concerns
+one politician.
+
+**Research:** Two sets of survey experiments. We did not read the online appendix of the
+French study. None of the studies that we read follows whether a published correction
+changes how people later vote or act.
+
+- [Processing political misinformation: comprehending the Trump phenomenon](https://doi.org/10.1098/rsos.160802) (Swire, Berinsky, Lewandowsky and Ecker, *Royal Society Open Science*, 2017). In two online experiments in the United States in 2015 and 2016, with 1,776 and 960 people, explanations moved belief in the right direction in both parties. In the first, a false statement was believed more by Republican supporters of Donald Trump and less by Democrats when his name was attached to it, and the change in belief faded somewhat over a week without returning to the starting level. In the first experiment only 2 of 48 links between the change in belief and voting intention or feelings were reliable.
+- [Facts, alternative facts, and fact checking in times of post-truth politics](https://doi.org/10.1016/j.jpubeco.2019.104123) (Barrera, Guriev, Henry and Zhuravskaya, *Journal of Public Economics*, 2020). In an online experiment in March 2017 with 2,480 adults in the five regions of France where the Front National was strongest, reading misleading figures on immigration from Marine Le Pen raised the stated intention to vote for her by 4.9 percentage points, from 37.3 in 100. Reading the same figures followed by official facts raised it by 4.8 points, although the share of people who answered a question about refugees correctly rose by 31.2 points. The official facts alone raised the intention by 3.0 points, which was not a reliable difference.
+
+---
+
+### 144. A statement that people have seen once before seems more true to them, even when it is a false headline or contradicts something they know
+
+Repetition makes a statement feel true. In experiments with false news headlines that had
+really circulated, shown in the layout of a social network, headlines that people had seen
+once earlier in the study were rated as more accurate than new ones, and the difference
+was still there a week later. It appeared for headlines that went against the reader's
+politics and for headlines that carried a warning that fact-checkers disputed them. In a
+laboratory study, students rated repeated false statements as more true even when a later
+test showed that they knew the correct answer.
+
+**When it may not happen:** The effect is small, and most false headlines were still not
+believed: between about 15 and 22 in 100 were judged accurate. Repetition did not raise
+belief in statements that were wildly implausible, although a later study, which we did
+not read and which the review under principle 145 cites, reports the effect for
+implausible statements as well. Knowledge still mattered far more than repetition in the
+laboratory study. The experiments under principle 142, which used claims chosen to be new
+to readers, found that one exposure to a false claim raised belief only in some of their
+tests.
+
+**Research:** Two sets of experiments, one of them two small experiments with 40 students
+each at a single university. We read the first study in the authors' manuscript. We did
+not read the supplementary material of either.
+
+- [Prior exposure increases perceived accuracy of fake news](https://doi.org/10.1037/xge0000465) (Pennycook, Cannon and Rand, *Journal of Experimental Psychology: General*, 2018). In three online experiments, false headlines that people had seen once before were rated 1.77 for accuracy on a scale of four steps, against 1.65 for new ones. The number of the 949 participants whose average rating judged the false headlines accurate rose from 38 to 73. The effect was about as large for headlines that carried a warning from fact-checkers, and it was still present a week later. Statements such as "The Earth is a perfect square" did not gain.
+- [Knowledge does not protect against illusory truth](https://doi.org/10.1037/xge0000098) (Fazio, Brashier, Payne and Marsh, *Journal of Experimental Psychology: General*, 2015). In two laboratory experiments with 40 students each, repeated false statements were rated 3.53 for truth on a scale of six steps and new ones 3.26. The difference appeared also for statements that contradicted something the student later showed that they knew. Known falsehoods were still rated far lower than unknown ones, at 2.76 against 4.03.
+
+---
+
+### 145. In online experiments, people said they would share false headlines that they would not have rated as accurate, and a prompt to think about accuracy slightly improved what they shared
+
+Sharing a story and believing it are different acts. When people in the United States were
+asked whether headlines were accurate, they told true from false fairly well. When other
+people were asked whether they would share the same headlines, whether the headline suited
+their politics mattered far more than whether it was true. Yet when they were asked how
+important it was to share only accurate content, the most common answer was "extremely
+important". The authors conclude that people often share without thinking about accuracy
+at all. When people were first asked to rate the accuracy of one unrelated headline, they
+said they would share fewer false headlines. In a field test with users of Twitter who had
+earlier shared links to two untrustworthy news sites, those who received such a request by
+private message shared links to news sites of slightly higher quality during the next day.
+
+**When it may not happen:** The effect in the field test was small, it appeared in posts
+passed on from others and not in posts that users wrote themselves, and it did not appear
+in every way of analysing the data. Sharing in the surveys was a stated intention. The
+studies concern political news in the United States. A separate experiment with video
+clips, under principle 151, found that a reminder about accuracy made people reject more
+real clips as well as more fakes. Researchers who hold that people reason to protect their
+group, under principle 146, give a different account of why people believe what suits
+their side.
+
+**Research:** One set of survey experiments with a field experiment, and one specialist
+review by two of the same authors. We read both in the authors' preprints and not in the
+journal texts. The preprint of the experiments gives the size of its first sample
+differently in different places, so we give no sample sizes for the surveys. One author of
+the experiments has had funding from Facebook, and another has had other research funded
+by Google.
+
+- [Shifting attention to accuracy can reduce misinformation online](https://doi.org/10.1038/s41586-021-03344-2) (Pennycook, Epstein, Mosleh and others, *Nature*, 2021). In survey experiments with people in the United States, true headlines were rated as accurate far more often than false ones, but for sharing, agreement with the reader's politics mattered about three times as much as truth. Rating the accuracy of one neutral headline first lowered the stated sharing of false headlines and left true ones unchanged. A private message with the same request to 5,379 users of Twitter who had shared links to Breitbart or Infowars slightly raised the average quality of the news sites that they shared in the next 24 hours. The effect was in posts passed on from others, and not every analysis found it.
+- [The Psychology of Fake News](https://doi.org/10.1016/j.tics.2021.02.007) (Pennycook and Rand, *Trends in Cognitive Sciences*, 2021). This review, which draws heavily on the authors' own studies in the United States, reports that whether a headline is true affects belief more than whether it suits the reader's politics, and that people who reflect more believe false news less. It reports that warnings from fact-checkers reduce false belief and sharing, and that they are slow, cannot cover everything and can make unmarked false stories seem checked. It says that the effect of false news on votes remains an open question.
+
+---
+
+### 146. People rate the same evidence as stronger when it favours their own side, and studies disagree on whether loyalty to a group or earlier belief is the cause
+
+In an experiment with 1,750 adults in the United States, people rated a test of careful
+thinking as better evidence of an open mind when they were told that people on their own
+side of the dispute about climate change score higher on it. People on the left and on the
+right did this to a similar degree. The author's reading is that people use their
+reasoning to protect the standing of their group. Three later experiments separated two
+things that usually go together: a person's political identity and what the person already
+believed about the subject. In the first of the three, better reasoners were not reliably
+more swayed by identity. In the other two they were, until earlier belief was taken into
+account.
+
+**When it may not happen:** The later authors say that clear evidence for reasoning in
+defence of a group is lacking, and not that the effect has been shown to be absent.
+Earlier beliefs may themselves come from political identity, and identity still had a
+direct effect on judgements in all three of their experiments. In the experiment with
+1,750 adults, the stronger one-sidedness among better reasoners appeared when the message
+favoured people who accept climate change, and not when it favoured those who doubt it.
+All four experiments were single surveys in the United States.
+
+**Research:** One experiment and one set of three experiments that test its reading. We
+read the second in the authors' preprint and did not read its supplement. We could not
+read an earlier experiment on this question, a registered repeat of a related experiment
+that challenges the first reading, or a study that argues that people who believe false
+news are inattentive and not biased.
+
+- [Ideology, motivated reasoning, and cognitive reflection](https://doi.org/10.1017/S1930297500005271) (Kahan, *Judgment and Decision Making*, 2013). In an online experiment with 1,750 adults in the United States, people on the left and on the right both rated a thinking test at 3.0 out of 6 as evidence of an open mind when told nothing more. Told that people who doubt climate change score better, the right rated it 2.4 and the left 3.5. Told the opposite, the right rated it 3.1 and the left 2.6. Political outlook had no reliable link with scores on the test.
+- [Rethinking the link between cognitive sophistication and politically motivated reasoning](https://doi.org/10.1037/xge0000974) (Tappin, Pennycook and Rand, *Journal of Experimental Psychology: General*, 2021). In three experiments in the United States that were registered in advance, with about 1,200, 2,050 and 1,980 people, political identity and earlier belief were measured separately. In the first, better reasoning did not strengthen the effect of identity. In the other two it did when identity was tested alone, and the effect was no longer reliable once earlier belief was in the same analysis. The authors say that their design cannot show what causes the judgements.
+
+---
+
+### 147. In the United States from 2016 to 2018, news took up a small part of the time people spent on media, and websites judged fake, deceptive, of low quality or strongly partisan took up 0.15 in 100
+
+Measurements of what people in the United States watched on television and visited online
+show that most media time does not go to news at all. Adults spent about 460 minutes a day
+on media, and news took at most about 14 in 100 of that time, most of it on television.
+Websites that had been listed as fake, deceptive, of low quality or strongly partisan took
+0.15 in 100. In Brazil during the election of 2022, news made up less than 1 in 100 of the
+links and apps that a group of internet users opened. In that group, people who read more
+news from long-established outlets came to believe fewer false claims about the voting
+system.
+
+**When it may not happen:** How much time people spend on something does not show how much
+it changes them. The authors of the first study say that a minute of false news might
+influence a person more than a minute of other content, and that it could matter greatly
+for particular groups. About 2 in 100 members of their computer panel took in more false
+news than ordinary news. Their list of websites misses false statements from reliable
+outlets and posts on social networks that link to no website. The Brazilian study observed
+people and did not assign anything at random, so it cannot show that the news caused the
+change. Its group was richer, more educated and more interested in politics than Brazil as
+a whole, and the false claims were widely believed: about half the group rated the most
+common one as accurate.
+
+**Research:** One study of media use and one study that observed the same people over four
+months. The second was funded by the journalism project of the company that owns Facebook
+and WhatsApp. We did not read the supplementary material of either. We could not read an
+article of 2024 on mistaken ideas about the harms of false information online.
+
+- [Evaluating the fake news problem at the scale of the information ecosystem](https://doi.org/10.1126/sciadv.aay3539) (Allen, Howland, Mobius and others, *Science Advances*, 2020). The authors combined a television panel of about 100,000 people in the United States with panels of web and mobile use, from 2016 to 2018. Adults spent about 460 minutes a day on media, of which news was at most 14.2 in 100: 54 minutes of television news and 9.7 minutes of online news. Time on 98 websites judged fake, deceptive, of low quality or strongly partisan was 0.15 in 100 of the total. Only 1.97 in 100 members of the computer panel took in more of it than of ordinary news.
+- [The Electoral Misinformation Nexus: How News Consumption, Platform Use, and Trust in News Influence Belief in Electoral Misinformation](https://doi.org/10.1093/poq/nfae019) (Mont'Alverne, Ross Arguedas, Banerjee and others, *Public Opinion Quarterly*, 2024). The authors recorded the web and app use of about 2,200 internet users in Brazil and surveyed them four times around the election of 2022. News was 0.8 in 100 of what they opened, and outlets older than the internet had 96 in 100 of news views. Between 36 and 51 in 100 rated each of four false claims about the voting system as accurate. People who used more news from the older outlets came to believe fewer of the claims. Use of Facebook and WhatsApp showed no link with belief.
+
+---
+
+### 148. Opinion polls in the United States and six European countries do not show that belief in conspiracy theories has risen over time
+
+A conspiracy theory is a belief that a hidden group secretly causes an event. It is often
+said that such beliefs have grown since social networks appeared. A comparison of polls
+that asked the same question at different times does not show this. Of 37 older theories
+that were asked about again in the United States, after between seven months and 55 years,
+belief rose reliably in 6, did not change reliably in 16 and fell reliably in 15. In six
+European countries between 2016 and 2018, belief rose in 1 of 35 comparisons and fell in
+7. A measure of the general tendency to see conspiracies in the United States showed no
+reliable trend between 2012 and 2021.
+
+**When it may not happen:** Some beliefs did rise, for example that governments hide
+contact with aliens. Belief in some theories remains high: about three in ten people in
+the United States said that the coronavirus was created and released on purpose. Only
+theories that had been polled before could be compared, so a new theory cannot show a
+rise. The authors cannot rule out that people who hold such beliefs have become less
+willing to answer polls.
+
+**Research:** One study that compares polls over time. Its concluding section gives a
+count of rising beliefs that does not match its own tables, so we use the tables. We did
+not read the file with the details of each poll.
+
+- [Have beliefs in conspiracy theories increased over time?](https://doi.org/10.1371/journal.pone.0270429) (Uscinski, Enders, Klofstad and others, *PLOS ONE*, 2022). In polls in the United States, belief rose reliably in 6 of 37 older conspiracy theories that were asked about again, did not change reliably in 16 and fell reliably in 15, with an average change of 3.84 percentage points downward. In Germany, Great Britain, Italy, Poland, Portugal and Sweden between 2016 and 2018, belief rose in 1 of 35 comparisons, fell in 7 and did not change reliably in 27. The belief that the coronavirus was deliberately created and released was held by 31 in 100 in March 2020 and 29 in 100 in May 2021.
+
+---
+
+### 149. Since 1990, trust in parliaments and governments has fallen on average across democracies, while trust in the police, the civil service and the legal system has risen
+
+Trust in public institutions has not collapsed as a whole. A study that combined surveys
+of several million people in 89 democracies found that the share who trust their
+parliament fell by about 0.3 percentage points a year after 1990, and the share who trust
+their government by a little less. Over the same years the share who trust the police rose
+by about 0.4 points a year, and trust in the civil service and in the legal system rose
+slightly. The fall concerns the institutions that people elect, and the rise concerns the
+institutions that carry out and apply the rules.
+
+**When it may not happen:** In most single countries, trust in parliament and government
+moves up and down without a clear direction. Trust in parliament fell in about 36
+democracies, including the United States, France, Italy and Brazil, and rose in six,
+including Denmark, Norway, Sweden and Switzerland. In Asia and the Pacific the combined
+figures for parliament and government rose. In Latin America trust in the civil service
+and the legal system fell. The data end in 2019, before the COVID-19 pandemic, and the
+study does not examine causes.
+
+**Research:** One study that combines many existing surveys. We did not read its online
+appendices. We could not read a comparative study of trust in the press or a review of
+research on trust in the news media.
+
+- [A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019](https://doi.org/10.1017/S0007123424000498) (Valgarðsson, Jennings, Stoker and others, *British Journal of Political Science*, 2025). The authors combined 50 survey projects with 5.3 million respondents in 143 countries, and based their results for the world on about 4.3 million respondents in 89 democracies. The average change in a year since 1990 was a fall of 0.29 percentage points in trust in parliament, 0.25 in government and 0.12 in political parties, and a rise of 0.43 in the police, 0.18 in the civil service and 0.07 in the legal system. Trust in parliament was falling in about 36 democracies and rising in six.
+
+---
+
+### 150. Short videos that warn about tricks of manipulation helped viewers to spot those tricks a little, and two games with the same aim mainly made players call more news fake
+
+Some researchers try to protect people before they meet false information, by showing them
+how manipulation works. In seven experiments in the United States, videos of about a
+minute and a half, each explaining one trick such as a false choice between two options,
+made viewers better at recognising that trick in posts they saw afterwards. When the
+videos were shown as advertisements on YouTube, the gain within a day was real but smaller
+than the smallest gain that the authors had decided in advance would matter. A second team
+analysed again the data from five studies of two online games built for the same purpose.
+They found no evidence that the games made players better at telling true news from false.
+This is the result for the five studies taken together: the largest of them showed a small
+gain, and so did a later study in India that the same team analysed. The players had
+become more ready to call any news false.
+
+**When it may not happen:** The two results concern different teaching materials and
+different tests, and the second team did not analyse the videos. The study did not measure
+whether the effect of the videos lasts beyond a day. The test posts were manipulative,
+which is not the same as false. The study of the videos was paid for by a unit of Google,
+and one of its authors works there.
+
+**Research:** One set of seven experiments and one new analysis of five earlier studies,
+which was not registered in advance. We read the second in the accepted manuscript. We did
+not read the supplementary material of either.
+
+- [Psychological inoculation improves resilience against misinformation on social media](https://doi.org/10.1126/sciadv.abo6254) (Roozenbeek, van der Linden, Goldberg and others, *Science Advances*, 2022). In six online experiments with 6,464 people in the United States, five short videos improved the recognition of the manipulation trick that each explained, by between 0.28 and 0.68 of a standard deviation, and 16 of 20 outcomes planned in advance were supported. In a field experiment on YouTube with 22,632 answers, recognition improved by 0.09 of a standard deviation, below the 0.10 that the authors had set as the smallest effect that would matter. Google Jigsaw funded the study.
+- [Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis](https://doi.org/10.1037/xge0001395) (Modirrousta-Galian and Higham, *Journal of Experimental Psychology: General*, 2023). The authors analysed again the data of 17,867 people from five published studies of two online games. Players' ability to tell true from false news did not improve reliably more than that of people who did not play. Their readiness to call any news false rose by 0.41 of a standard deviation more than in the comparison groups.
+
+---
+
+### 151. A fake video of a politician was believed no more than the same false story told in text or sound, and people often judged real footage to be fake when it went against their side
+
+A deepfake is a video made or altered by software to show a person doing something that
+the person did not do. In a survey of 5,724 people in the United States, an invented
+scandal about a politician was found at least somewhat credible by 42 in 100 people who
+saw it as a deepfake video, 44 in 100 who heard it as fake sound and 42 in 100 who read it
+as fake text. Asked to sort eight clips into real and fake, people were right between 52
+and 60 times in 100. A little under a third of the real clips were called fake, and which
+real clips a person doubted depended strongly on the person's party. A separate study of
+72 real clips found that video made people more sure than a written transcript that the
+event had happened, and persuaded them only slightly more.
+
+**When it may not happen:** The invented scandal in the deepfake study concerned one
+politician, the study measured only the first reaction, and its authors say that later
+deepfakes may be more convincing. It asked whether a clip was faked and not whether the
+event happened. The second study used real clips and transcripts that are unlike ordinary
+news articles, so the difference between video and text is probably overstated. Neither
+study tests a fake video that is spread together with other false evidence.
+
+**Research:** Two sets of survey experiments. The second was funded by a unit of Google.
+We did not read the online appendix of either. We could not read an earlier experiment on
+whether political deepfakes deceive people and lower their trust in news.
+
+- [Political Deepfakes Are as Credible as Other Fake Media and (Sometimes) Real Media](https://doi.org/10.1086/732990) (Barari, Lucas and Munger, *The Journal of Politics*, 2025). In a survey of 5,724 people in the United States, invented scandals about Elizabeth Warren were found at least somewhat credible by 42 in 100 as a deepfake video, 44 in 100 as fake sound and 42 in 100 as fake text. Sorting eight clips into real and fake, people were right between 52 and 60 times in 100. Real leaked footage of Barack Obama was judged authentic by 50 in 100 Republicans and 21 in 100 Democrats. A briefing about deepfakes and a reminder about accuracy did not improve the sorting.
+- [The (minimal) persuasive advantage of political video over text](https://doi.org/10.1073/pnas.2114388118) (Wittenberg, Tappin, Berinsky and Rand, *Proceedings of the National Academy of Sciences*, 2021). In two survey experiments with 7,609 people in the United States and 72 real clips, video raised the belief that the event had happened by 0.26 and 0.28 of a standard deviation more than a transcript did. It changed attitudes by 0.08 and 0.11 more, and the wish to share by 0.08 more. Jigsaw, a unit of Google, funded the study.
+
+---
+
+## Prison, treatment and release
+
+### 152. Across many studies, people sentenced to prison reoffended slightly more than people sentenced outside it, yet in Norway prison lowered reoffending in borderline cases, mainly among people who had been out of work
+
+Whether prison makes a person less likely to offend again depends on the prison and on the
+person. A pooled review of 116 studies, with most of its results from the United States,
+found that a sentence served in custody was linked with slightly more reoffending than a
+sentence served outside, such as probation. The link stayed in the same direction in the
+stronger studies. A study in Norway used the fact that criminal cases are given to judges
+at random and that some judges send people to prison more often than others. For people
+whose sentence depended on which judge they got, prison lowered the chance of a new charge
+within five years. The fall was found among people who had not worked in the five years
+before, and their employment rose afterwards.
+
+**When it may not happen:** The two results point in opposite directions, and they concern
+different groups and different prison systems. The Norwegian sentences were short, with a
+median of three months, in prisons that stress preparing prisoners for ordinary life and
+give each prisoner a cell, and the result holds only for people whose sentence depended on
+the judge. For people who had been in work before, the study found no clear effect on
+reoffending, and their employment fell. For people whom judges were very unlikely to send
+to prison, the study found signs of more reoffending, but those figures were very
+uncertain. Its authors report that studies in the United States with the same method find
+no effect or harm. In the pooled review, most studies compared people without assigning
+anyone at random, and an earlier review that it describes found no difference in the
+strongest designs.
+
+**Research:** One pooled review and one natural experiment. We read the review in the
+authors' working paper of 2020 and the Norwegian study in a discussion paper of 2018, so
+some figures may differ from the journal texts. We could not read a second review of this
+question or an earlier pooled review of sentences in and outside prison, and we did not
+read the studies from the United States that use random assignment to judges.
+
+- [Custodial Sanctions and Reoffending: A Meta-Analytic Review](https://doi.org/10.1086/715100) (Petrich, Pratt, Jonson and Cullen, *Crime and Justice*, 2021). The authors pooled 116 studies from 16 countries, which gave 959 estimates. Of the estimates, 78 in 100 came from the United States. Custody was linked with slightly more reoffending than a sentence outside it: the average correlation was 0.080, where 0 means no link, and 0.052 in the stronger studies. Only five trials had assigned people to custody at random, mostly for two weeks or less. Most custody spells of known length were short.
+- [Incarceration, Recidivism, and Employment](https://doi.org/10.1086/705330) (Bhuller, Dahl, Løken and Mogstad, *Journal of Political Economy*, 2020). The authors followed 33,548 criminal cases decided in Norway from 2005 to 2009, which were given at random to 500 judges. For people whose sentence depended on the judge, prison lowered the chance of a new charge within five years by 29 percentage points, from 73 in 100. The fall was also seen after almost all had left prison. It was concentrated among people with no job in the five years before, for whom it was 43 percentage points. An ordinary comparison in the same data showed slightly more reoffending after prison.
+
+---
+
+### 153. In randomised trials, psychological programmes in prison did not clearly reduce reoffending once small trials were set aside
+
+Prisons run programmes that aim to change how prisoners think and behave, such as
+cognitive behavioural therapy, a talking therapy that works on thoughts and habits. A
+review of 29 trials that assigned prisoners to a programme at random found less
+reoffending when all the trials were taken together. When only the 14 larger trials were
+counted, there was no clear effect. Cognitive behavioural therapy showed no effect, and
+programmes of an educational kind showed no clear effect. Therapeutic communities, which
+are live-in units where prisoners help to run the treatment, were followed by less
+reoffending.
+
+**When it may not happen:** The result for therapeutic communities comes from two trials
+only, and both gave prisoners further help after release. Trials that compared a programme
+with a waiting list did show an effect. An earlier review, which also counted weaker
+studies and programmes outside prison, reported that cognitive behavioural therapy reduced
+reoffending by between 20 and 30 in 100. All the trials were in rich countries, most in
+the United States, and only 2 of the 29 were judged unlikely to give a slanted result.
+Small trials with weak results seem to be missing from the published record.
+
+**Research:** One specialist review of randomised trials. We did not read its online
+appendix. We could not read three works on education in prison, and we left out two
+studies of prison programmes and prison work that we read only as working papers.
+
+- [Psychological interventions in prison to reduce recidivism after release: a systematic review and meta-analysis of randomised controlled trials](https://doi.org/10.1016/s2215-0366(21)00170-x) (Beaudry, Yu, Perry and Fazel, *The Lancet Psychiatry*, 2021). The authors pooled 29 randomised trials with 9,443 prisoners in seven rich countries. Across all trials the odds of reoffending, which are the number of people who reoffended for each one who did not, were lower in the programme groups, at 0.72 times those of the comparison groups, where 1 means no difference. In the 14 trials with at least 50 people in the programme group the figure was 0.87, which is not clearly different from 1. Cognitive behavioural therapy gave 1.00. Therapeutic communities gave 0.64, from two trials. Compared with the usual care in prison, programmes gave 0.97.
+
+---
+
+### 154. In two natural experiments, harsher prison conditions did not lower reoffending, and in one of them they were followed by more of it
+
+It is often assumed that a harder time in prison makes people less willing to risk going
+back. Two studies that could compare similar prisoners in different conditions do not
+support this. In Italy, prisoners released together by a pardon in 2006 were no less
+likely to be arrested again if their prison had been more crowded or had seen more deaths,
+and those whose prison was further from the main town of its province were arrested again
+slightly more often. In the federal prisons of the United States, a score decides the
+security level of each prisoner. Prisoners just above a cut-off in the score, who were
+therefore held in harsher conditions, had about twice the chance of being arrested again
+on any given day after release as prisoners just below it.
+
+**When it may not happen:** Both studies measure arrest, not conviction, so closer
+attention from the police to some former prisoners could play a part; the authors of the
+study in the United States think this unlikely but cannot rule it out. The Italian authors
+argue that prisoners were sent to the different prisons almost as if by chance, and this
+is not proven. The Italian study followed people for seven months only, and its distance
+measure may stand for things other than isolation. The study in the United States covers
+950 people released in 1987 and one step in security level; at the higher steps there were
+too few cases to show anything. The authors of the Italian study note that studies of
+whole areas find less crime where prisons are harsher, which may mean that harsh prisons
+deter people who have never been inside.
+
+**Research:** Two natural experiments. We read the first in a discussion paper of 2008 and
+the second in the authors' working paper of 2002, so figures may differ from the journal
+texts. We could not read a later study of whether better prisons reduce reoffending.
+
+- [Prison Conditions and Recidivism](https://doi.org/10.1093/aler/ahq024) (Drago, Galbiati and Vertova, *American Law and Economics Review*, 2011). The authors studied more than 11,000 people released by the Italian collective pardon of August 2006 who had been held outside their home province. More crowding and more deaths in the prison did not reduce re-arrest within seven months: the estimates were tiny and not clearly different from zero. Each 10 kilometres between the prison and the main town of the province went with about 0.3 percentage points more re-arrest, on an average of 11 in 100.
+- [Do Harsher Prison Conditions Reduce Recidivism? A Discontinuity-based Approach](https://doi.org/10.1093/aler/ahm006) (Chen and Shapiro, *American Law and Economics Review*, 2007). The authors studied 950 people released from federal prisons in the United States in the first half of 1987 and followed for three years. Being placed in low security in place of minimum security, because of a cut-off in a score, doubled the daily chance of re-arrest. Among the 645 people whose level was set by the score alone, it nearly tripled it. No such pattern appeared among 211 prisoners housed in medical and administrative units.
+
+---
+
+### 155. Among prisoners released early by a pardon in Italy, those who faced a longer sentence if they offended again offended less
+
+The threat of a longer sentence can deter people from offending again. In August 2006
+Italy released more than 25,000 prisoners early. Anyone who offended again would serve the
+part of the old sentence that had been pardoned, on top of the new one. The pardoned part
+differed from person to person, and the authors used these differences to compare people.
+Each extra month of it lowered the chance of being back in prison within seven months.
+
+**When it may not happen:** This result concerns the threat of a longer sentence, not the
+effect of time actually served. The design cannot separate the longer threatened sentence
+from having served one month less, and the authors' main calculation assumes that time
+served has no effect on later offending. People whose original sentence was longer than 69
+months showed a very small and uncertain response. Individuals were followed for seven
+months only, some crimes were excluded from the pardon, and it is not clear that the
+result applies to people who have never been in prison.
+
+**Research:** One natural experiment, read in the published version. It is by the same
+authors and uses the same pardon as the first study under principle 154.
+
+- [The Deterrent Effects of Prison: Evidence from a Natural Experiment](https://doi.org/10.1086/599286) (Drago, Galbiati and Vertova, *Journal of Political Economy*, 2009). The authors analysed 20,950 of the 25,813 people released by the Italian collective pardon of August 2006. Each extra month of sentence that would be added after a new offence lowered the chance of return to prison within seven months by 0.16 percentage points, on an average of 11.5 in 100. The authors calculate that an expected sentence longer by 10 in 100 goes with about 7.4 in 100 less reoffending. Of all those released, 11 in 100 had offended again after 7 months and 22 in 100 after 17 months.
+
+---
+
+### 156. Of the people whom widely used tools rated as a moderate or high risk of violence, about 41 in 100 went on to offend violently
+
+Courts and parole boards use scoring tools to judge whether a person is likely to be
+violent in future. A review of nine widely used tools, tested on about 24,800 people in 13
+countries, found that the tools are much better at saying who is safe than who is
+dangerous. Of the people rated a low risk of violence, 91 in 100 did not offend violently.
+Of the people rated a moderate or high risk, a median of 41 in 100 did, which means that
+about 59 in 100 did not. The authors conclude that such tools should not be the only basis
+for decisions about detention, sentencing or release.
+
+**When it may not happen:** The tools did identify most of the people who later offended
+violently: they had rated 92 in 100 of them as a moderate or high risk. They rank people
+better than unaided clinical opinion does, and about as well as some medical risk scores.
+When the moderate group was left out, the share of people who did not offend and had been
+rated a low risk rose from 36 to 72 in 100. Results differed greatly between studies, few
+studies included women, and the review did not test whether using the tools to manage
+people reduces violence.
+
+**Research:** One specialist review that pools 73 samples, read in the published version.
+We could not read a study by Kuziemko on how prisoners should be released.
+
+- [Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: systematic review and meta-analysis](https://doi.org/10.1136/bmj.e4692) (Fazel, Singh, Doll and Grann, *BMJ*, 2012). The authors pooled tests of nine tools on 73 samples from 13 countries, followed for about four years on average. Of people rated a moderate or high risk of violence, a median of 41 in 100 offended violently. For sexual offending the figure was 23 in 100, and for any offending 52 in 100. Of people rated a low risk of violence, 91 in 100 did not offend violently. The tools for violence rated as low risk only 36 in 100 of the people who did not offend.
+
+---
+
+### 157. In Norway, almost all the people held in prison without a fixed release date had a mental health diagnosis
+
+Some countries can hold a person in prison with no fixed date of release. Norway calls
+this preventive detention. A study of everyone who was held under it from 2009 to 2022,
+202 people, found that 95 in 100 had at least one mental health diagnosis and about 74 in
+100 had one that the study classed as severe. Among people who served fixed sentences of
+more than three years for serious violent or sexual crimes, about 60 in 100 had a
+diagnosis and about 29 in 100 a severe one.
+
+**When it may not happen:** The study cannot say whether detention without a release date
+makes people ill. The authors think that courts probably choose people with such diagnoses
+for this sentence, that the detention may also worsen their health, and that their data
+cannot separate the two. People in preventive detention may also be watched more closely
+and so be diagnosed more often. The study covers one country and 202 people.
+
+**Research:** One study of national registers, read in the published version without its
+supplement. We found no study that measures what detention without a release date does to
+a person separately from who is given it.
+
+- [Prevalence and patterns of mental health disorders in long-term preventive detention: a 13-year national cohort study](https://doi.org/10.1186/s12888-025-07357-3) (Todd-Kvam, Johnsen, Appleton and others, *BMC Psychiatry*, 2025). The authors compared all 202 people in preventive detention in Norway from 2009 to 2022 with 10,829 people who served fixed sentences of more than three years for serious violent or sexual crimes, and with all 62,834 prisoners. At least one mental health diagnosis was recorded for 95.0 in 100 of those in preventive detention, against 59.8 and 63.2 in 100 in the two other groups. A severe diagnosis was recorded for 73.8 in 100, against 28.7 and 28.3. Personality disorder was recorded for 63.4 in 100, against 13.8 in 100 in a comparison group.
+
+---
+
+### 158. About 4 or 5 in every 100 patients discharged from secure psychiatric hospitals reoffended in a year, fewer than released prisoners, and we found no study that showed whether longer stays reduce reoffending
+
+A secure psychiatric hospital is a locked hospital for mentally ill people, many of whom
+were sent there by a criminal court. A review of 35 studies that followed about 12,000
+discharged patients in ten countries found that roughly 4 or 5 in every 100 reoffended in
+each year after discharge. In the United Kingdom, the United States and Sweden, released
+prisoners reoffended between 1.4 and 7.7 times as often. A second review looked at how
+long patients are held. Average stays ranged from a few months to about 15 years. Stays
+were longer for patients who had killed or tried to kill, for patients under a criminal
+court order with restrictions, and for patients with schizophrenia or related disorders.
+
+**When it may not happen:** The comparison with prisoners does not show that the hospital
+caused the difference. Patients are highly selected and are supervised more closely after
+discharge, and some moved to other hospitals, so their reoffending may be undercounted.
+The patients also died at a high rate, including by suicide. The second review describes
+what goes with a long stay and not what a long stay achieves. It found no factor that
+staff could change, and only 7 of its 28 studies were of good quality. Most of the
+patients in the first review were in England and Wales.
+
+**Research:** Two specialist reviews of studies that observed patients without random
+assignment. We did not read the supplements of either. We found no study that says whether
+a longer stay in a secure hospital reduces reoffending.
+
+- [Patient outcomes following discharge from secure psychiatric hospitals: systematic review and meta-analysis](https://doi.org/10.1192/bjp.bp.114.149997) (Fazel, Fimińska, Cocks and Coid, *The British Journal of Psychiatry*, 2016). The authors pooled 35 studies that followed 12,056 patients discharged in ten countries, of whom 9,684 were in England and Wales. Reoffending was 4,484 for every 100,000 patients followed for a year, readmission 7,208, death from any cause 1,538 and suicide 325. Released prisoners reoffended between 1.4 and 7.7 times as often in comparisons from the United Kingdom, between 1.9 and 4.1 times as often in the United States, and between 2.7 and 5.0 times as often in Sweden. The studies differed enormously from one another.
+- [Factors influencing length of stay in forensic psychiatry: a systematic review](https://doi.org/10.1186/s12913-024-10863-x) (Dima, Wazir, Clark-Castillo and others, *BMC Health Services Research*, 2024). The authors reviewed 28 studies of 10,112 patients, 13 of them from the United Kingdom, and gave no pooled figure. Average stays ranged from 0.32 years in one high security hospital in the United States to 14.95 years in medium and high security in the United Kingdom. Longer stays went with homicide or attempted homicide, a criminal court order with restrictions, disorders of the schizophrenia type and worse daily functioning. Age, sex and ethnicity did not go with longer stays.
+
+---
+
+### 159. Reviews found no overall benefit from drug treatment that people are forced to take, and no clear effect of compulsory psychiatric treatment in the community on readmission or arrest
+
+Treatment can be imposed on a person who has no choice in the matter. A review of nine
+studies of compulsory drug treatment, covering about 10,700 people in several countries,
+found that three showed no difference from other treatment, two showed more reoffending
+afterwards, two were unclear and two showed a benefit, which in one case was small and in
+the other was seen only in the first week after release. A review of three randomised
+trials of compulsory treatment in the community for people with severe mental illness
+found that people under such an order were readmitted to hospital about as often as people
+in the comparison groups, and arrested about as often as people in voluntary care.
+
+**When it may not happen:** Neither review covers drug courts, where the person chooses
+treatment in place of another penalty. The second review concerns people with mental
+illness in the community, and not mainly people who broke the law. One of its trials found
+that people under an order were half as often victims of crime. One study in the drug
+review found more abstinence after a year among people ordered into treatment, with no
+difference after five years, and those people had milder problems to begin with. Eight of
+the nine studies in the drug review dealt poorly with differences between the groups
+compared, and the trials in the second review were small. In its English trial the
+comparison was with a short period of supervised leave from hospital, and about a quarter
+of each group ended up with the other arrangement. It is unclear whether any benefit of an
+order comes from the compulsion or from the closer care that goes with it.
+
+**Research:** Two specialist reviews. We read the main text of the second and not its
+appendices. We could not read one of its three trials, called OCTET, directly.
+
+- [The effectiveness of compulsory drug treatment: A systematic review](https://doi.org/10.1016/j.drugpo.2015.12.005) (Werb, Kamarulzaman, Meacham and others, *International Journal of Drug Policy*, 2016). The authors reviewed nine studies with 10,699 people, from China, the United States, Sweden, Thailand and other places, and gave no pooled figure. Three found no reliable difference from the comparison treatment, two had unclear results, two found more reoffending after compulsory treatment, and two found a benefit. In one Chinese study, 98 in 100 people relapsed within a year after voluntary and after forced detoxification alike. Eight of the nine studies dealt poorly with other differences between the groups.
+- [Compulsory community and involuntary outpatient treatment for people with severe mental disorders](https://doi.org/10.1002/14651858.CD004408.pub5) (Kisely, Campbell and O'Reilly, *Cochrane Database of Systematic Reviews*, 2017). The authors pooled three randomised trials with 749 people, two in the United States and one in England. Readmission to hospital within a year did not differ, at 0.98 times the rate of the comparison group, and arrest did not differ, at 0.97 times. The authors calculate that 142 orders would be needed to prevent one readmission. In one trial, 15.6 in 100 people under an order were victims of crime, against 31.1 in 100 of the others.
+
+---
+
+### 160. In trials in Australia and England, a meeting between offender and victim was followed by somewhat less reoffending after violent crime, and studies of victims report less fear and anger
+
+In a restorative justice conference, an offender meets the victim of the offence, if both
+agree. The researchers who ran twelve randomised trials of such conferences, in Canberra
+and in England, report that offenders who were assigned to a conference offended less
+often afterwards in nine of the ten trials in which there was a personal victim. The fall
+was modest and clear for violent crime, and there was no difference for crimes against
+property only. In Canberra, fewer of the victims who had a conference feared a new attack
+or wanted violent revenge, although some of these figures only compare the same people
+before and after. A separate review of 35 studies of victims reports less fear, anger or
+other negative feelings in 17 of them, and in 21 that the victims' need to be heard or
+informed was met.
+
+**When it may not happen:** The trials were designed, run and reviewed by the same
+researchers, who are advocates of the method, and we could not read any independent pooled
+review. In Canberra there was no overall effect on reoffending after 15 years or more. In
+two of the four Canberra trials, on drink driving and on property crime by young people,
+more of the conference group were convicted again in the first two years. Offenders with a
+medium rate of earlier offending gained little or did worse. These results come from small
+groups and may be due to chance. Offender and victim both had to agree, and in some trials
+few did, so the results describe people who were willing. In the review of victims, most
+studies had no comparison group chosen at random, and its two experiments disagree about
+anxiety.
+
+**Research:** One review of twelve randomised trials by the researchers who ran them, and
+one specialist review of studies of victims. We could not read two further analyses led by
+the same researchers, a review of 2023, a study in the United States of 2024 or a review
+for young offenders.
+
+- [Twelve experiments in restorative justice: the Jerry Lee program of randomized trials of restorative justice conferences](https://doi.org/10.1007/s11292-015-9247-6) (Sherman, Strang, Barnes and others, *Journal of Experimental Criminology*, 2015). The authors review their own twelve trials, four in Canberra and eight in England, run from 1995 to 2004 with more than 2,200 offenders and 1,179 victims. Repeat offending fell in nine of the ten trials with a personal victim. Over the five trials on violent crime the fall was small and statistically reliable, and over the three on property crime there was no difference. In Canberra no overall effect on reoffending remained after 15 years or more. Ten years on, 22 in 100 Canberra victims assigned to a conference were anxious about a new attack, against 44 in 100 of the others.
+- [The Psychological Impact of Restorative Justice Practices on Victims of Crimes: a Systematic Review](https://doi.org/10.1177/15248380221082085) (Nascimento, Andrade and de Castro Rodrigues, *Trauma Violence and Abuse*, 2023). The authors reviewed 35 studies from 11 countries with 4,697 participants, of which four assigned people at random, and gave no pooled figure. Five studies reported fewer symptoms of post-traumatic stress, 17 reported less fear, anger or other negative feelings, and 21 reported that the victims' needs to be heard or informed were met. The studies did not take account of the type of victim, the seriousness of the crime or other psychological care.
+
+---
+
+### 161. Prisoners who had been held in solitary confinement had more mental health symptoms than other prisoners and died at a higher rate in the year after release
+
+Solitary confinement means holding a prisoner alone in a cell for most of the day, apart
+from other prisoners. A review that pooled five studies with about 4,500 prisoners found
+that those who had been in solitary confinement had more symptoms of depression, anxiety,
+psychosis and hostility than other prisoners. The difference was between small and medium
+in size. A study of about 229,000 people released from the prisons of North Carolina found
+that those who had been in solitary confinement were more likely to die in the first year
+after release, including by suicide and by homicide. Those held alone for more than 14
+days were at higher risk of death and of return to prison.
+
+**When it may not happen:** None of these studies assigned prisoners at random, so they
+cannot show that solitary confinement caused the harm. Prisoners who are already unwell or
+violent may be placed alone more often. Several studies in the review found no difference
+in symptoms, and one found that prisoners in solitary confinement improved over two months
+as other prisoners did. When the review pooled two studies of death after release, the
+rise was not statistically reliable. Almost all the prisoners studied were in the United
+States.
+
+**Research:** One pooled review and one study of prison records, which is also one of the
+studies in the review. We did not read the supplementary files of either. The second study
+gives two different figures for return to prison in different places, so we give no figure
+for how much more often prisoners who had been in solitary confinement returned to prison.
+We could not read a study of solitary confinement by Wildeman and Andersen or an earlier
+pooled analysis of segregation in prison.
+
+- [Shedding Light on "the Hole": A Systematic Review and Meta-Analysis on Adverse Psychological Effects and Mortality Following Solitary Confinement in Correctional Settings](https://doi.org/10.3389/fpsyt.2020.00840) (Luigi, Dellazizzo, Giguère and others, *Frontiers in Psychiatry*, 2020). The authors reviewed 13 comparison studies with 382,440 prisoners, 96 in 100 of them in the United States. In the five studies that could be pooled, with 4,517 people, prisoners who had been in solitary confinement had more mental health symptoms. The difference was 0.45 on a scale on which 0.2 is usually called small and 0.5 medium. Self-harm was between 1.56 and 6.89 times as likely in two studies. The pooled rise in deaths after release, from two studies, was not statistically reliable.
+- [Association of Restrictive Housing During Incarceration With Mortality After Release](https://doi.org/10.1001/jamanetworkopen.2019.12516) (Brinkley-Rubinstein, Sivaraman, Rosen and others, *JAMA Network Open*, 2019). The authors followed 229,274 people released from state prisons in North Carolina from 2000 to 2015. Compared with prisoners never placed in solitary confinement, those placed there died at 1.24 times the rate in the first year after release, died by suicide at 1.78 times the rate and by homicide at 1.54 times. More than 14 days in solitary confinement went with 1.34 times the risk of death and 1.72 times the risk of return to prison. Death from an overdose of opioid drugs was 2.27 times as likely in the first two weeks after release, and not clearly higher over the whole first year.
+
+---
+
+## Government records, official figures and journalists
+
+### 162. In twelve American states, a stronger law on access to government records was followed for some years by more corruption convictions of local officials
+
+A freedom of information law gives members of the public the right to ask for the records
+of their government. A study of the 50 American states from 1986 to 2009 followed twelve
+states that moved from a weak law of this kind to a strong one. In the years after the
+change, more officials in those states, mainly local ones, were convicted of corruption in
+federal courts. The authors say that the rate of conviction roughly doubled, although
+their main estimate, set against the average rate in all states, looks more like a rise of
+a half. The rise showed in the first seven years or so and could not be told apart from
+zero later. The authors argue from their model that the laws also reduced the number of
+corrupt acts.
+
+**When it may not happen:** The study counts convictions and never observes corruption
+itself, so the fall in corrupt acts rests on the authors' model. They put it at anywhere
+from about 6 to 22 in 100, if the whole change in convictions is due to how officials
+behaved. The main estimate was statistically reliable only by a loose standard.
+Convictions had started to rise before the laws were passed, so the laws may have followed
+the convictions. Only twelve states changed their law. No effect was found for officials
+of the state governments, as distinct from local ones, or for crimes with low penalties. A
+law on paper is not the same as its use, and officials may learn to hide their acts.
+
+**Research:** One study that observed the states without any random assignment, read in
+the published version. We did not read its online appendix.
+
+- [Sunshine as disinfectant: The effect of state Freedom of Information Act laws on public corruption](https://doi.org/10.1016/j.jpubeco.2014.03.010) (Cordis and Warren, *Journal of Public Economics*, 2014). The authors followed federal corruption convictions of state and local officials in the 50 American states from 1986 to 2009. On average there were 0.12 convictions a year for every 10,000 government employees. After a state moved to a strong records law, there were 0.066 more, an estimate that passes only the loosest usual test of statistical reliability. Convictions of federal officials, whom the state laws do not cover, did not clearly change. The effect came mainly from local officials, from crimes with high penalties and from the parts of the laws that deal with liability.
+
+---
+
+### 163. In experiments with students in the Netherlands and South Korea, showing more government information did not raise trust in government, and in South Korea it lowered ratings of the government's competence
+
+Openness is often expected to make people trust their government more. Researchers ran
+three similar experiments with university students in the Netherlands and in South Korea.
+Some students were shown fuller information about how a decision was made, about a policy,
+or about how well a policy had worked. They then rated the competence, the goodwill and
+the honesty of the government body. In no experiment did more information clearly raise
+any of the three ratings. In South Korea, fuller information about how a decision was made
+or about a policy lowered the rating of competence, and so did news that a policy had
+worked badly. News that it had worked well did not lower it. In the Netherlands, it made
+no clear difference.
+
+**When it may not happen:** The participants were students at leading universities, 381 in
+the Netherlands and 279 in South Korea, and they do not stand for the general public. Only
+effects straight after reading were measured. The two countries were tested on different
+subjects and different levels of government: air pollution and local government in the
+Netherlands, identity theft and central government in South Korea. The study therefore
+cannot show that national culture caused the difference, although the authors argue that
+it did.
+
+**Research:** One set of randomised experiments. We read it as a preprint from the
+repository of Utrecht University, whose summary reports the same main findings as that of
+the journal article. The journal's summary gives no figures, so we could not check them,
+and they may differ from the journal text.
+
+- [The Effect of Transparency on Trust in Government: A Cross-National Comparative Experiment](https://doi.org/10.1111/puar.12047) (Grimmelikhuijsen, Porumbescu, Hong and Im, *Public Administration Review*, 2013). The authors ran three experiments in each country, with 381 Dutch and 279 South Korean university students in total, who rated a government body on scales from 1 to 5. With fuller information on how a decision was made, the rating of competence was 3.28 against 3.38 in the Netherlands, which is no clear difference, and 1.73 against 2.66 in South Korea. Ratings of goodwill and honesty did not clearly change in any experiment. News of a good policy result did not raise the rating of competence, and news of a bad result lowered it in South Korea.
+
+---
+
+### 164. Less free countries reported more economic growth for the same growth in night-time light, and Chinese provinces reported growth further ahead of electricity use in years when their leaders changed
+
+Governments publish their own figures for economic growth, and outsiders can compare them
+with measures that a government does not control. One study compared the growth that 184
+countries reported from 1992 to 2013 with the growth of the light that satellites saw
+there at night. The same growth in light went with more reported growth in countries with
+less political freedom. The author reads this as overstatement of yearly growth by about
+35 in 100 in countries without political freedom, so that a true growth of 2 in 100 would
+be reported as about 2.7. A second study compared the growth that Chinese provinces
+reported with the growth of their electricity use. Reported growth ran about one
+percentage point further ahead of electricity in years when the party secretary or the
+governor of the province changed.
+
+**When it may not happen:** Neither study observes a true figure or shows that any
+particular figure is false. The first assumes that light and output would be linked in the
+same way in free and unfree countries if nobody manipulated the figures. Most other
+measures of democracy gave smaller estimates, of about 10 to 17 in 100, some of them not
+statistically reliable, but one gave 60 in 100, and the estimate fell to about 12 or 13 in
+100 when the capacity of the state was taken into account. In the Chinese study the yearly
+effect was only weakly reliable, electricity is traded between provinces, and a real rise
+in activity around a change of leader could explain the gap.
+
+**Research:** Two studies that observed countries and provinces without random assignment.
+We read the first as a working paper of June 2021, whose headline figure of 35 in 100
+matches the journal's. Its other figures could not be checked and may differ from the
+journal text. We read the second in the published version without its online appendix.
+
+- [How Much Should We Trust the Dictator's GDP Growth Estimates?](https://doi.org/10.1086/720458) (Martínez, *Journal of Political Economy*, 2022). The author compared reported growth of output with growth of night-time light in 184 countries from 1992 to 2013. The main estimate implies that countries under authoritarian rule overstate yearly growth by about 35 in 100. Free countries reported average growth of 3.1 in 100 a year and countries rated not free 4.5 in 100, while their light grew by 5.8 and 6.8 in 100, and that difference in light growth was too uncertain to rule out chance. The overstatement appeared in figures for investment and government spending and not in consumption or trade, and it was larger in years of low growth.
+- [Juking the Stats? Authoritarian Information Problems in China](https://doi.org/10.1017/S0007123414000106) (Wallace, *British Journal of Political Science*, 2016). The author compared reported growth of output with growth of electricity use in Chinese provinces, yearly from 2000 to 2009 and quarterly from 2001 to 2008. In years when the provincial party secretary or governor changed, reported growth was about 0.9 to 1.0 percentage points further ahead of electricity growth in the yearly data, and about 1.2 to 1.6 points in the quarterly data. Three of the four yearly estimates pass only the loosest usual test of statistical reliability.
+
+---
+
+### 165. Trade and payment figures from groups of countries under financial pressure showed an unusual pattern of first digits, and in three known scandals governments more often bent the rules of counting than invented numbers
+
+In many large sets of real figures, the first digit follows a known pattern, called
+Benford's law, in which low digits are more common than high ones. Invented or adjusted
+figures can depart from it, although honest figures sometimes do too. One study tested the
+figures that countries sent to the International Monetary Fund about their trade and
+payments with the rest of the world. The figures as a whole followed the pattern. They
+departed from it in groups of countries that, the authors argue, had most reason to make
+their position look better: countries with a fixed exchange rate, with a deficit in their
+payments, or with large debts abroad. A second study examined three cases in which
+governments were caught: inflation in Argentina, and debt and deficit in Brazil and in
+Greece. Plain invention of numbers was rare. More often the governments made convenient
+guesses, used the room that the methods of counting allow, or used indirect means.
+
+**When it may not happen:** The digit test cannot say which country changed a figure,
+when, or by how much, and it cannot prove that any country falsified anything. Many single
+countries failed the test, among them the United States, France, Switzerland, Japan and
+Canada, while many poorer countries passed. Countries with weak institutions were also
+flagged, and the authors have no explanation for that. When the authors kept only figures
+that change freely over time, the group with large debts abroad was no longer flagged, and
+the evidence against countries with a fixed exchange rate became weaker. The second study
+covers only well-known cases in which a government was caught, so it says nothing about
+how common manipulation is, and Argentina did come close to plain invention.
+
+**Research:** One statistical study and one study of three cases. We read the first in the
+version that its authors submitted to the journal, which they deposited in a French public
+archive, and its summary matches the journal's. We read only part of its additional
+tables. We read the second in the published version.
+
+- [Do Countries Falsify Economic Data Strategically? Some Evidence That They Might](https://doi.org/10.1162/REST_a_00274) (Michalski and Stoltz, *Review of Economics and Statistics*, 2013). The authors tested the first digits of quarterly balance of payments figures from 103 countries from 1989 to 2007, and mainly of 66 countries from 1995 to 2007. The figures as a whole followed the expected pattern. Figures from countries with a fixed exchange rate departed from it, and figures from countries with a floating rate did not. The same was true of countries with a deficit in their current account against those with a surplus. The authors grouped the countries in 13 ways, and in 10 of them their expectation held: the figures of the more exposed group showed unusual first digits.
+- [Many shades of wrong: what governments do when they manipulate statistics](https://doi.org/10.1080/09692290.2020.1769704) (Aragão and Linsi, *Review of International Political Economy*, 2022). The authors studied three scandals from several hundred documents and almost a dozen interviews: inflation in Argentina from 2007 to 2015, debt and deficit in Brazil from 2012 to 2015, and the deficit of Greece in the 2000s. They distinguish outright invention, convenient guessing, opportunistic use of the room in the methods, and indirect means. In 2004 the Greek deficits for 1997 to 2003 were revised from between 1.4 and 4.0 in 100 of yearly output to between 3.4 and 6.6 in 100. In Argentina the official price index parted from the indexes of the provinces from 2007.
+
+---
+
+### 166. Among democracies, a journalist was more often killed in countries where local governments were elected and where judges were more corrupt
+
+Journalists are killed in democracies as well as in dictatorships. A study of 107
+democracies from 2002 to 2015 asked in which of them at least one journalist was killed in
+a year. This happened more often in countries where local governments were elected, and
+more often where the courts were more corrupt. Armed conflict in the country also went
+with more killings by agents of the state as a whole and by local agents of the state, but
+not with more killings by national agents or by people who were never identified.
+
+**When it may not happen:** The study shows a link and cannot show that local elections
+cause killings. The difference linked with local elections was about 2 percentage points
+in the chance of at least one killing in a year. Neither link was clear for killings by
+agents of the national government. When dictatorships were included, local elections no
+longer went with a higher risk. For many killings the person responsible was never
+confirmed, and the authors assume that those cases resemble the ones in which agents of
+the state were responsible. There are no comparable figures on threats or on where
+journalists work.
+
+**Research:** One study that compared countries without random assignment. We read the
+manuscript that the journal accepted, whose summary matches the published one word for
+word. We did not read its online appendix.
+
+- [Understanding Journalist Killings](https://doi.org/10.1086/715172) (Carey and Gohdes, *The Journal of Politics*, 2021). The authors gathered records of killed journalists from three press freedom organisations and studied 107 democracies from 2002 to 2015. A move from no elected local government to fully elected local government went with a chance of at least one killing in a year that was about 2 percentage points higher. A move from low to high corruption among judges went with a chance about 5 percentage points higher for killings by agents of the state and about 10 points higher for killings with no confirmed perpetrator. The links held with three other measures of local government.
+
+---
+
+## People who refuse a treatment on grounds of belief
+
+### 167. In the Netherlands, women of one religious group that refuses blood transfusion died of bleeding in childbirth far more often than other women
+
+Jehovah's Witnesses refuse blood transfusion on religious grounds. A study in the
+Netherlands reviewed every death of a woman in pregnancy or childbirth from 1983 to 2006.
+Six of the 538 women who died were Jehovah's Witnesses. All six died of heavy bleeding,
+and the authors judged that the refusal of red blood cells was an important factor. The
+authors estimated that Witness women had about 8,850 births in those years. On that
+estimate, 68 Witness women died for every 100,000 live births, against 11.7 in the general
+population. The authors report a risk of death six times higher overall, and 130 times
+higher for death from bleeding. In a second set of records, from 2004 to 2006, all ten
+serious cases among Witness women involved heavy bleeding. Their rate of 14 in 1,000
+births was 3.1 times the general rate of 4.5 in 1,000.
+
+**When it may not happen:** The number of deaths is small, so the size of the risk is
+imprecise. The number of births among Witness women was not recorded and was estimated
+from population data. Some women survived although their blood count had fallen extremely
+low. The authors found care below the expected standard in five patients. The study cannot
+show which deaths a transfusion would have prevented. The second set of records counted
+heavy bleeding by the amount of blood given, so Witness women had to be found in other
+ways, and that comparison is not exact. The study describes one country in one period.
+
+**Research:** One study of national records, made after the events. We read the published
+article as reprinted in a doctoral thesis in the repository of Leiden University.
+
+- [Maternal mortality and serious maternal morbidity in Jehovah's witnesses in the Netherlands](https://doi.org/10.1111/j.1471-0528.2009.02191.x) (Van Wolfswinkel, Zwart, Schutte, Duvekot, Pel and Van Roosmalen, *BJOG: An International Journal of Obstetrics and Gynaecology*, 2009). The authors reviewed all 538 maternal deaths in the Netherlands from 1983 to 2006 and all 2,552 cases of serious illness in mothers from August 2004 to August 2006. Six deaths and ten cases of serious illness were among Jehovah's Witnesses, all with heavy bleeding.
+
+---
+
+### 168. In two hospital studies, patients who refused donor blood and were treated did not die more often than matched patients
+
+Some hospitals run a programme for patients who decline blood from donors. A hospital in
+the United States compared 294 patients of its programme, treated from June 2012 to August
+2013, with 1,157 matched patients who accepted blood. Two of the 294 died in hospital,
+against 31 of the 1,157. After the authors allowed for how ill the patients were,
+declining blood did not predict the combined outcome of death or a serious complication. A
+study at a hospital in Brussels looked back at 31 Jehovah's Witnesses who had heart
+surgery and at 62 other patients matched for sex, age and type of operation, over a median
+of about fifteen years. It detected no difference in how long the two groups lived.
+
+**When it may not happen:** Both studies describe only patients who were treated. The
+American authors say that some patients did not have surgery because it was judged too
+dangerous without blood, and those patients are not counted. Neither study describes an
+emergency in an ordinary hospital. The American surgical patients were not matched by
+illness or type of operation, and three patients who decided to accept blood were left
+out. The Belgian groups were small, eleven of the matched patients could not be traced,
+and a study of this size could miss a real difference. The American study covered the
+first year of one programme.
+
+**Research:** Two studies of hospital records, made after the events and without random
+assignment. We read the American study as the authors' accepted manuscript.
+
+- [Risk-adjusted clinical outcomes in patients enrolled in a bloodless program](https://doi.org/10.1111/trf.12752) (Frank, Wick, Dezern, Ness, Wasey, Pippa, Dackiw and Resar, *Transfusion*, 2014). The authors compared 294 patients who declined donor blood at one American hospital from June 2012 to August 2013 with 1,157 matched patients who accepted it. Of the 297 patients who first declined, 262 were baptised Jehovah's Witnesses.
+- [Long-term survival and quality of life in Jehovah's witnesses after cardiac surgery: a case control study](https://doi.org/10.1186/s12872-019-1061-z) (Wauthy, Pierrakos, Chebli and Tortora, *BMC Cardiovascular Disorders*, 2019). The authors compared 31 adult Jehovah's Witnesses who had heart surgery at one Brussels hospital from 1991 to 2012 with 62 patients matched for sex, age and type of operation. Of the 82 patients who could be traced, 14 Witnesses and 24 others had died.
+
+---
+
+### 169. Forms at one centre showed a complete refusal of the main parts of blood, and other studies record a few patients who accepted blood after all
+
+What a person states in advance may differ from what that person does later. At one
+American centre for surgery without blood, 41 Jehovah's Witnesses with gynaecological
+disease filled in forms about their wishes. None would accept whole blood, red cells,
+white cells, platelets or plasma under any circumstances. Most of those who answered
+accepted smaller fractions of blood. Other studies record a few changes of mind. Among 36
+Witnesses who had cancer surgery at another American centre, one accepted red cells on the
+consent form and received them during an emergency. At the American hospital in principle
+168, three patients who wished to avoid blood on admission then decided to accept it, and
+not every patient of that programme was a Witness. In the Dutch records in principle 167,
+one woman refused at first and accepted a transfusion one day after the birth.
+
+**When it may not happen:** The forms record wishes and not what a patient does when death
+is close. The authors of the first study say that their patients had sought out a centre
+for surgery without blood, so they may have been more devout than other members. They also
+quote an earlier study of pregnant Witnesses in which about 10 in 100 accepted whole
+blood, but we could not read that study. The group of 41 was small, and the church changed
+its policy on blood in 2000, during the years studied. No study that we read measures what
+share of members accept blood when death is close.
+
+**Research:** One study of forms in patient records, and a few cases noted in three other
+studies. All four were made after the events.
+
+- [Responses of advanced directives by Jehovah's Witnesses on a gynecologic oncology service](https://doi.org/10.2147/JBM.S70981) (Nagarsheth, Gupta, Gupta, Moshier, Gretz and Shander, *Journal of Blood Medicine*, 2015). The authors reviewed the forms of 41 Jehovah's Witnesses treated at one American centre from April 1998 to April 2007. None accepted whole blood, red cells, white cells, platelets or plasma, and 40 of the 41 accepted albumin.
+- [Adverse post-operative outcomes in Jehovah's witnesses with gynecologic cancer within 30 days of surgery: A single institution review of 36 cases](https://doi.org/10.1016/j.gore.2017.09.005) (Moulton, Rose and Mahdi, *Gynecologic Oncology Reports*, 2017). The authors reviewed 36 Jehovah's Witnesses who had surgery for gynaecological cancer at one American centre from 2004 to 2015. The study has no comparison group of patients who accepted blood, and some of its counts do not agree with one another.
+
+---
+
+### 170. At one American children's hospital, when guardians declined a transfusion for a child with cancer, some later consented and the hospital took legal steps for others, and every child for whom it took legal steps was transfused
+
+Parents may refuse a treatment for a child as well as for themselves. A children's
+hospital in the United States reviewed 35 children with cancer, treated from 2006 to 2020,
+whose guardians were thought likely to decline blood. The guardians of 31 of them were
+Jehovah's Witnesses. The guardians of 14 of the 35 children actively declined a
+transfusion. Of the 22 children who received blood, the guardians of four declined at
+first and then consented, and the hospital needed legal intervention for eight. Every
+child for whom legal intervention was used was transfused. Two children whose guardians
+declined received no blood. A review of American law says that courts have upheld the
+power of a state to require medical care for a child since 1903. It also says that in 2020
+thirty states had religious defences in their criminal codes, and nine of them had such a
+defence for charges of negligent homicide, manslaughter or capital murder.
+
+**When it may not happen:** The hospital study is small and describes one hospital. One of
+its counts does not add up, by one child. It does not show what happened to children who
+were never brought to a hospital. The review of law is the account of one author, who
+campaigns for the repeal of religious exemptions, and it is not a systematic review. It
+describes one child with cancer for whom no court order was sought and who later relapsed
+and died, so courts are not always used. Both sources describe the United States. We read
+no study that sets out the law on an adult who refuses treatment.
+
+**Research:** One study of hospital records, made after the events, and one review of
+statutes and court rulings by a single author.
+
+- [Characteristics and outcomes of pediatric oncology patients at risk for guardians declining transfusion of blood components](https://doi.org/10.1002/cnr2.1665) (Stevenson, DeGroote, Keller, Brock, Bergsagel, Miller, Cornwell, Fasano, Chonat and Castellino, *Cancer Reports*, 2023). The authors reviewed the records of 35 children with cancer at one American children's hospital from 2006 to 2020. Legal intervention was needed for 8 of the 35.
+- [Faith-Based Medical Neglect: for Providers and Policymakers](https://doi.org/10.1007/s40653-020-00323-z) (Swan, *Journal of Child and Adolescent Trauma*, 2020). The author reviewed American statutes and court rulings on parents who withhold medical care from a child on religious grounds. The author recommends that a court order be sought when consent cannot be obtained and necessary care would prevent substantial harm.
+
+---
+
+### 171. In a measles epidemic in the Netherlands, most of the reported cases were unvaccinated members of a religious minority of about 1 in 100 of the population, and members of that minority did not all decide alike
+
+Orthodox Protestants are about 1 in 100 of the Dutch population, and many of them refuse
+vaccination on religious grounds. In the measles epidemic of 2013 and 2014, 2,700 reported
+cases were studied. Of these, 2,539 were unvaccinated, and 2,135 of the unvaccinated had
+refrained on orthodox Protestant grounds. Complications were reported in about 11 in 100
+of the cases with information, 181 people were admitted to hospital, and one person died,
+a girl of 17 who already had severe medical conditions. An epidemic in 1999 and 2000 had
+shown the same pattern. Interviews with 27 orthodox Protestant families found that refusal
+was not uniform. Some families did not vaccinate by tradition, some refused after thinking
+it over, some chose to vaccinate, and some vaccinated by tradition. Parents in three of
+these four groups used mainly religious arguments and feared that they had decided
+wrongly.
+
+**When it may not happen:** The count rests on reported cases, and cases with
+complications were probably more likely to be reported, so the true rates of complication
+and of hospital admission were probably lower. The figures for complications cover all
+cases and not only orthodox Protestants. The authors say that the unvaccinated community
+is too small to keep measles in circulation all the time, so such epidemics come and go.
+The interviews were with 27 families found through other families, so they cannot show
+what share of the minority holds each view, and the result may not apply in other
+countries. Vaccination is not compulsory in the Netherlands, so the pattern may differ
+where it is.
+
+**Research:** One study of national disease reports and one interview study.
+
+- [Large measles epidemic in the Netherlands, May 2013 to March 2014: changing epidemiology](https://doi.org/10.2807/1560-7917.ES.2017.22.3.30443) (Woudenberg, van Binnendijk, Sanders, Wallinga, de Melker, Ruijs and Hahné, *Eurosurveillance*, 2017). The authors analysed 2,700 cases reported from 27 May 2013 to 12 March 2014. Of these, 94 in 100 were unvaccinated, and 84 in 100 of the unvaccinated had refrained on orthodox Protestant grounds.
+- [How orthodox protestant parents decide on the vaccination of their children: a qualitative study](https://doi.org/10.1186/1471-2458-12-408) (Ruijs, Hautvast, van IJzendoorn, van Ansem, van der Velden and Hulscher, *BMC Public Health*, 2012). The authors interviewed 27 orthodox Protestant families in the Netherlands in 2009. Thirteen of the families had started to vaccinate.
+
+---
+
+### 172. The Amish of North America grow through many births and few departures, with almost no converts
+
+A close religious community can grow without persuading outsiders to join. A study built a
+database from the household directories of the Amish of North America, with 263,158 people
+in 50,065 households. Women aged 45 to 54 had 7.2 children on average. Among the people
+whose directories recorded who had left, about 96 in 100 of those aged 18 to 23 were still
+Amish, and about 84 in 100 of those aged 40 and over. First-generation converts were 154
+people, about 1 in 700 of the baptised members alive in 2010.
+
+**When it may not happen:** The directories that record who has left cover just under half
+of the households. Whole households that left are not recorded, so the authors say that
+the loss is understated. Small and strict groups are under-represented, which may make
+both the birth rate and the share who stay look lower than they are. Younger people have
+had less time to leave, so their higher figure is partly an effect of age. Earlier studies
+that the authors cite found that the share who stay differs greatly between Amish
+affiliations. The study describes one group. It says nothing about refusing any treatment,
+and it does not show that groups that refuse one grow or last in the same way.
+
+**Research:** One study of community directories, read as the authors' accepted
+manuscript.
+
+- [The population structure of the Amish, a rapidly growing ethnic religion in North America](https://doi.org/10.1080/00324728.2025.2592576) (Anderson and Thiehoff, *Population Studies*, 2025). The authors built a database from Amish household directories published from 2009 to 2020. The total fertility rate for 2002 to 2011 was 6.1 children per woman.
+
+---
+
+## How people treat animals and wild nature
+
+### 173. The meat available per person rose this century in most of the countries studied, and countries with higher incomes tend to have more of it
+
+Across the world, the supply of meat per person has not fallen. A study of 35 countries
+found that the beef, pig meat, poultry and sheep meat available per person in the world
+rose from 29.5 kilograms in 2000 to 34.0 kilograms in 2019. It rose in 26 of the 35
+countries and fell in a few, among them New Zealand, Paraguay, Canada and Switzerland. The
+kind of meat changed: the share of beef fell from about 23 in 100 to about 19 in 100, and
+the share of poultry rose from 33 in 100 to about 43 in 100. A comparison of more than 120
+countries found that countries with higher incomes and more people living in cities have
+more meat per person, and that countries where meat is dearer, or where more of the
+population is Muslim, have less. A specialist review says that the amount has levelled off
+or may be falling in high-income countries, is rising steeply in middle-income countries
+such as China, is not rising in the same way in India, and remains low in Africa.
+
+**When it may not happen:** These figures count the meat that is available, not the meat
+that people eat, and they leave out fish. The 35 countries do not represent the world. The
+comparison of countries looks at single years, so it cannot show what happens inside one
+country as it grows richer, and it shows that income goes with meat, not that income
+causes it. The authors of the first study suggest that meat stops rising with income once
+a country's income reaches about 40,000 US dollars a year per person, but two of their own
+countries do not fit that pattern. The review dates from 2018, and the forecasts that it
+quotes for 2050 differ widely.
+
+**Research:** Two studies of national supply figures and one specialist review. We read
+the review as the authors' accepted manuscript and the comparison of countries as a
+repository copy.
+
+- [Are We Approaching Peak Meat Consumption? Analysis of Meat Consumption from 2000 to 2019 in 35 Countries and Its Relationship to Gross Domestic Product](https://doi.org/10.3390/ani11123466) (Whitton, Bogueva, Marinova and Phillips, *Animals*, 2021). The authors analysed figures for beef, pig meat, poultry and sheep meat in 35 countries from 2000 to 2019. Beef fell in 15 of the countries.
+- [Drivers of meat consumption](https://doi.org/10.1016/j.appet.2019.06.005) (Milford, Le Mouël, Bodirsky and Rolinski, *Appetite*, 2019). The authors compared the meat supply of 123 countries in 2005 and 137 countries in 2011 with income, prices and other national figures. Their introduction states that meat supply per person rose by three quarters from 1961 to 2011.
+- [Meat consumption, health, and the environment](https://doi.org/10.1126/science.aam5324) (Godfray and others, *Science*, 2018). The authors reviewed research on how much meat people eat, what drives it and what it does to health and the environment. They say that there is little direct evidence on which measures reduce demand.
+
+---
+
+### 174. In the United Kingdom and Finland, people reported eating less red meat over about ten years, but it is less certain that the British eat less meat overall
+
+In some rich countries, people say that they eat less red meat than before. Food diaries
+kept by 15,655 people in the United Kingdom showed that the meat that people reported
+eating fell from 103.7 grams a day in 2008 to 2009 to 86.3 grams a day in 2018 to 2019.
+Red meat and processed meat fell, and white meat rose a little. The share of people who
+ate any meat fell from 96 in 100 to 93 in 100. National health surveys in Finland found
+that the middle amount of red and processed meat fell from 128 grams a day in 2007 to 96
+grams a day in 2017. In yearly surveys in Geneva, by contrast, total meat eaten hardly
+changed from 2005 to 2017, although beef fell and poultry rose.
+
+**When it may not happen:** The British figures rest on what people reported, and they
+probably reported less than they ate. The British authors compared their result with other
+figures. Figures from the meat industry showed a small rise in supply per person, and a
+survey of purchases showed that people bought less meat for the home and more outside it.
+The authors write that this prevents a firm conclusion that people in the United Kingdom
+are eating less meat. The Finnish figure leaves out poultry, and the Finnish surveys
+covered five regions in 2007 and 2012 and the whole country in 2017, which may explain
+part of the change. The Geneva survey describes one city.
+
+**Research:** Three studies of repeated surveys, each asking different people in each
+year.
+
+- [Trends in UK meat consumption: analysis of data from years 1 to 11 (2008-09 to 2018-19) of the National Diet and Nutrition Survey rolling programme](https://doi.org/10.1016/S2542-5196(21)00228-X) (Stewart, Piernas, Cook and Jebb, *Lancet Planetary Health*, 2021). The authors analysed four-day food diaries from 15,655 people in the United Kingdom. Red meat fell by 13.7 grams a day and white meat rose by 3.2 grams a day.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors analysed national health surveys of adults aged 25 to 74 in 2007, 2012 and 2017, with between 4,442 and 4,874 people in each.
+- [Vegetarian, pescatarian and flexitarian diets: sociodemographic determinants and association with cardiovascular risk factors in a Swiss urban population](https://doi.org/10.1017/S0007114520001762) (Wozniak, Larpin, de Mestral, Guessous, Reny and Stringhini, *British Journal of Nutrition*, 2020). The authors analysed yearly surveys of 10,797 adults in Geneva from 2005 to 2017, using a questionnaire about the food eaten in four weeks.
+
+---
+
+### 175. In Geneva and Finland, vegetarians were a small but growing minority, and the number found depends on how people are counted
+
+People who eat no meat remain few, and the number found depends on the method. In Geneva,
+where researchers classified each person's diet from a questionnaire about the food eaten,
+vegetarians were 1.2 in 100 of adults in 2016 and 2017, up from 0.5 in 100 in 2005 to
+2009. In Finland, where a person had to call themselves vegetarian and also report less
+than 100 grams of meat a day, they were 1.8 in 100 in 2017, up from 0.7 in 100 in 2007.
+Vegans were rarer still: 8 people in the Finnish survey of 2017, and fewer than ten in
+thirteen years of the Geneva survey. The number was higher when people were simply asked:
+in the Finnish survey of 2017, 2.3 in 100 called themselves vegetarian, against 1.8 in 100
+after the check on what they ate. Other surveys that simply asked people also found higher
+figures. In Germany in 2018, 5.4 in 100 said that they had deliberately eaten a vegetarian
+or vegan diet for at least two weeks. In the United Kingdom about 5 in 100 described
+themselves as vegetarian or vegan in the latest year of the survey. A larger group eats
+little meat without giving it up: in Geneva, about 16 in 100 ate meat at most once a week,
+and that share did not change. In the German survey, about half of all people agreed that
+vegetarians are made fun of, and about two thirds agreed that vegans are.
+
+**When it may not happen:** The surveys differ in country, year and method, so their
+figures cannot be compared directly. The Geneva and Finnish authors both note that many
+people who call themselves vegetarian eat some meat. The German survey used a lenient
+definition, and fewer than half of the people approached took part. It was made in a
+single year, so it shows no trend. The Geneva and Finnish studies counted few vegetarians,
+which makes their figures imprecise. All four studies describe rich European countries.
+The specialist review in principle 173 quotes a figure that about 35 in 100 people in
+India are vegetarian, which we did not check at its source. We read no study that measures
+how many people who start a vegetarian or vegan diet give it up.
+
+**Research:** Four survey studies, three of them repeated over several years.
+
+- [Vegetarian, pescatarian and flexitarian diets: sociodemographic determinants and association with cardiovascular risk factors in a Swiss urban population](https://doi.org/10.1017/S0007114520001762) (Wozniak, Larpin, de Mestral, Guessous, Reny and Stringhini, *British Journal of Nutrition*, 2020). Only 84 of the 10,797 people surveyed in Geneva were vegetarian.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors counted a person as vegetarian if the person said so and the questionnaire showed less than 100 grams of meat a day.
+- [Prevalence and psychopathology of vegetarians and vegans: results from a representative survey in Germany](https://doi.org/10.1038/s41598-020-63910-y) (Paslakis, Richardson, Nöhre, Brähler, Holzapfel, Hilbert and de Zwaan, *Scientific Reports*, 2020). The authors interviewed 2,449 people in Germany face to face from May to July 2018. About 11 in 100 said that they would consider becoming vegetarian.
+- [Trends in UK meat consumption: analysis of data from years 1 to 11 (2008-09 to 2018-19) of the National Diet and Nutrition Survey rolling programme](https://doi.org/10.1016/S2542-5196(21)00228-X) (Stewart, Piernas, Cook and Jebb, *Lancet Planetary Health*, 2021). Across the eleven years, 2.3 in 100 of the people surveyed described themselves as vegetarian or vegan.
+
+---
+
+### 176. Some people eat mostly animal food or say that plenty of meat matters to them, and we read no study that counts how common a diet of mostly animal food is
+
+While some people give up meat, others eat a great deal of it. An online survey in 2020
+described 2,029 adults who had eaten a diet of mostly animal food for at least six months.
+The middle length of time on the diet was 14 months. About 85 in 100 ate red meat at least
+once a day, and fewer than 10 in 100 ate vegetables, fruit or grains more than once a
+month. Two thirds were men, and about two thirds lived in the United States or Canada.
+Health was a reason for 93 in 100 of them, and ethics was a reason for 9 in 100. In the
+Finnish survey of 2017, 62 in 100 of the people who ate the most red and processed meat
+said that a high meat content was important to them.
+
+**When it may not happen:** The people in the online survey chose to answer after seeing
+it on social media, so the survey cannot show how common the diet is. The survey was
+prepared with people from that community, and a well-known advocate of the diet helped to
+spread it. Nearly all of the participants said that their health had improved, but the
+researchers measured nothing. Among those who reported their level of the harmful kind of
+cholesterol, the middle value was high. One of the authors receives royalties from books
+about diets that change the amount of carbohydrate. The study therefore describes who
+these people are and not what the diet does. We could not rely on any study that looks
+closely at resistance to eating less meat or at hostility towards vegans, apart from the
+single survey question reported in principle 175.
+
+**Research:** One online survey of people who chose to take part, and one finding from a
+national survey.
+
+- [Behavioral Characteristics and Self-Reported Health Status among 2029 Adults Consuming a "Carnivore Diet"](https://doi.org/10.1093/cdn/nzab133) (Lennerz, Mey, Henn and Ludwig, *Current Developments in Nutrition*, 2021). The authors surveyed adults online from March to June 2020 and analysed 2,029 of the 3,883 who responded.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors divided meat eaters into groups by how much red and processed meat they ate and compared what each group said mattered in food.
+
+---
+
+### 177. From the 1990s onwards, many countries passed laws that recognise that animals can feel or have worth of their own
+
+The legal standing of animals has changed in many countries within a few decades. A study
+of the national law of 195 countries from 1972 to 2020 found that 53 countries mention
+animals in their constitutions, and most of them added the words from the 1990s onwards.
+It found that 42 countries have laws that recognise that animals can feel, or that they
+have dignity or worth of their own. Austria was the first, in 1988, and about half of
+these laws were passed in the 2000s. Countries that had ratified more human rights
+treaties were more likely to have such laws, and so were countries with more ties to
+organisations for the protection of animals.
+
+**When it may not happen:** The study counts the words of national law. It does not
+measure whether the laws are applied or whether animals are treated better, and the
+authors say that wording reached by compromise may not improve welfare. Most countries
+have no such law. Some of the study's own figures do not agree with each other, so the
+links with treaties and organisations should be read with caution. We read no study that
+measures how public concern for animals has changed over time.
+
+**Research:** One study of national laws over time.
+
+- [Animals in world society: Constitutional and legislative incorporation, 1972 to 2020](https://doi.org/10.1177/00207152221112850) (Zapp, Frank and Marques, *International Journal of Comparative Sociology*, 2022). The authors recorded, for 195 countries, when a constitution first mentioned animals and when a law first recognised that they can feel or that they have dignity or worth.
+
+---
+
+### 178. A smaller share of people hunt in the United States than in the 1970s, and fewer hold hunting licences in Portugal and parts of Spain than in 2005, but this is not true of every country
+
+Hunting has lost participants in some rich countries. A study of the United States quotes
+official figures in which the share of people who hunt fell from 10 in 100 in 1975 to 4 in
+100 in 2015, and the share who fish fell from 27 in 100 to 14 in 100. The same study
+surveyed 43,949 people in all fifty states. It sorted them by their values: some see wild
+animals as there for human use, and others see them as part of their own community. States
+with higher incomes, more education and more city dwellers had a larger share of the
+second kind. Of the people of the first kind, 38 in 100 had hunted at some time, against 9
+in 100 of the second kind. Licence records from Portugal and six regions of Spain show
+793,683 licensed hunters in 2005 and 583,575 in 2020, a fall of 26 in 100. Of these
+hunters, 41 in 100 were over sixty, and fewer than 1 in 100 were twenty or younger.
+
+**When it may not happen:** The American survey was made once, so it does not measure a
+change in values over time. Its pattern holds between states and not between persons:
+within the survey, people with more education or income were slightly less likely to hold
+the second kind of values. Hunting continues in all the places studied, and in the
+American survey many people still approved of killing wolves in the case that they were
+asked about. The Iberian figures before 2005 and after 2020 are estimates, and a licence
+is not the same as a hunter. The Iberian study's account of its methods says that the
+number of new hunters showed no clear trend, which does not fit well with the steep fall
+that it reports. The Iberian authors cite work that finds the number of hunters stable or
+only slightly falling elsewhere in Europe, and stable or rising in Germany, Hungary and
+Poland.
+
+**Research:** One large survey made once, and one study of licence records.
+
+- [The changing sociocultural context of wildlife conservation](https://doi.org/10.1111/cobi.13493) (Manfredo, Teel, Don Carlos, Sullivan, Bright, Dietsch, Bruskotter and Fulton, *Conservation Biology*, 2020). The authors surveyed 43,949 residents of the fifty United States in 2017 and 2018. In one scenario, 53 in 100 of the people who see wildlife as there for human use agreed with killing wolves, against 14 in 100 of the others.
+- [The demographic collapse of hunting in the Iberian Peninsula](https://doi.org/10.1002/pan3.10770) (Gaspar and others, *People and Nature*, 2025). The authors analysed hunting licences by age for 2005, 2010, 2015 and 2020 in continental Portugal and six Spanish regions. They estimate that the number of new hunters each decade fell by 89 in 100 between the 1970s and the 2010s.
+
+---
+
+### 179. Protected areas grew in the 2010s and conservation work usually did better than doing nothing, and wild nature kept declining
+
+People protect more of nature than before, and the protection works only in part. A review
+found that protected areas grew from 14.1 in 100 to 15.3 in 100 of the land and fresh
+water between 2010 and 2019, and from 2.9 in 100 to 7.5 in 100 of the sea. A combined
+analysis of 186 studies compared what happened to living things where people took
+conservation action with what happened where they did not. The action improved the state
+of living things in about 45 in 100 of the 665 comparisons, which the authors call trials,
+and slowed their decline in about 21 in 100. In about 21 in 100 of the trials, living
+things did worse with the action than without it. In about 12 in 100, living things
+improved with the action but improved more without it, and in about 2 in 100 there was no
+difference. The same authors stress that living things are still declining overall. The
+review found that in 2019 about 78 in 100 of the threatened species assessed were not
+adequately covered by protected areas, and that in one sample of protected areas, 47 in
+100 lacked enough staff and money. A German study weighed the flying insects caught in
+traps in 63 protected places from 1989 to 2016. The weight fell by 76 in 100 over 27
+years.
+
+**When it may not happen:** The evidence on protected areas is mixed inside the review
+itself: some of the studies that it cites find more species and more animals inside
+protected areas than outside, and one finds no effect on human pressure. The review
+measures growth only from 2010 to 2019. About half of the 186 studies come from Western
+Europe, North America, Australia and New Zealand, and all were written in English. The
+German study had no unprotected places to compare with, so it cannot show whether
+protection slowed the loss, and it did not test the cause. Most of its places were sampled
+in one year only, and nearly all were surrounded by farmland.
+
+**Research:** One specialist review with a new analysis, one combined analysis of 186
+studies, and one field study. We read the first two as the authors' accepted manuscripts.
+
+- [Area-based conservation in the twenty-first century](https://doi.org/10.1038/s41586-020-2773-z) (Maxwell and others, *Nature*, 2020). The authors reviewed research on protected areas and measured how their coverage changed from 2010 to 2019. They report that 12,056 threatened species were assessed for coverage.
+- [The positive impact of conservation action](https://doi.org/10.1126/science.adj6598) (Langhammer and others, *Science*, 2024). The authors combined 665 trials from 186 studies that compared conservation action with no action. The control of invasive species showed a larger effect than protected areas did.
+- [More than 75 percent decline over 27 years in total flying insect biomass in protected areas](https://doi.org/10.1371/journal.pone.0185809) (Hallmann and others, *PLoS ONE*, 2017). The authors analysed 1,503 trap samples from 63 places in protected areas in Germany. Weather, land use and habitat did not explain the fall.
+
+---
+
+### 180. The illegal killing of African elephants fell after 2011 and did not stop, and it was higher where people were poorer and officials more corrupt
+
+Bans did not end the illegal killing of African elephants. A study used records of 18,007
+elephant carcasses found at 53 sites in 29 African countries from 2002 to 2017. Of these,
+8,860 had been killed illegally. The authors estimate that the share of elephants killed
+illegally each year fell from about 10 in 100 in 2011 to about 4 in 100 in 2017. The
+killing was higher in years when ivory fetched a higher price, at sites surrounded by
+poorer people, and in countries with more corruption and weaker enforcement of the law.
+
+**When it may not happen:** The study shows what went with the killing and not what caused
+it or what caused the fall. The link with enforcement was weaker than the links with
+poverty and corruption. The count of carcasses can be biased, and the sites cover part of
+the elephants' range. The authors used the price of mammoth ivory to stand for the price
+of elephant ivory. Two of the authors worked for the programme that supplied the records.
+The study describes one animal on one continent.
+
+**Research:** One study of field records with a statistical model.
+
+- [African elephant poaching rates correlate with local poverty, national corruption and global ivory price](https://doi.org/10.1038/s41467-019-09993-2) (Hauenstein, Kshatriya, Blanc, Dormann and Beale, *Nature Communications*, 2019). The authors modelled carcass records from 53 sites in 29 African countries from 2002 to 2017. When tested on years that had been kept back from it, their model accounted for about half of the differences in the figures.
+
+---
+
+## Children, mindfulness lessons and meditation
+
+### 181. Mindfulness lessons given to whole classes did not improve pupils' mental health in a large British trial, and pooled trials show only small effects on attention and behaviour
+
+Teaching mindfulness to every pupil in a class has not been shown to improve mental
+health. In a trial of 84 secondary schools and 8,376 pupils in the United Kingdom,
+schoolteachers taught ten mindfulness lessons to pupils aged about 11 to 14. After one
+year these pupils were no better than pupils who had the school's usual lessons on social
+and emotional skills, on depression, on emotional and behavioural difficulties and on
+wellbeing. The trial also checked 28 further measures, straight after the course or a year
+later. Five differed, and all five were slightly worse for the pupils taught mindfulness.
+About two years later there was still no difference in depression or in difficulties. The
+earlier small harms had faded, although in one of the two sets of schools the pupils
+taught mindfulness reported slightly more separation anxiety. A review pooled 66
+randomised trials with children and adolescents, 38 of them of programmes given to all
+children. Those programmes had no significant effect on anxiety or stress, on depression
+or on wellbeing. They had small effects on attention, on the mental skills used to plan
+and to control oneself, and on behaviour. In the trials that compared mindfulness with
+another activity, only small effects on anxiety or stress and on mindfulness skills were
+significant. In the trials that measured the children again later, no effect on any
+outcome was significant.
+
+**When it may not happen:** The British trial tested one course of ten lessons, taught by
+schoolteachers, to pupils in a narrow range of ages, and it compared the course with other
+teaching and not with nothing. The pupils reported on themselves and knew which lessons
+they had, and only schools that already taught social and emotional skills adequately took
+part. The authors' cost analysis still judged the course likely to be good value, although
+the main measures showed no difference. The follow-up studied two sets of schools
+separately. In the larger set, only about 40 to 44 in 100 pupils answered. In that set,
+the pupils taught mindfulness scored slightly higher on wellbeing, but this difference was
+no longer significant when the authors counted only pupils with complete answers. The
+pooled review rated most of its evidence as low or very low in quality, judged none of the
+66 trials to be at low risk of bias, and found that trials with more risk of bias reported
+larger effects. An earlier review by partly the same authors, of 33 trials, was more
+positive. Not all pooled trials took place in schools. All four sources come from
+overlapping teams at two British universities. One author directs the Oxford Mindfulness
+Centre and another used to direct it, and both declare royalties. We read no study of
+meditation taught for many years of schooling.
+
+**Research:** The first and second sources are one randomised trial of schools and its
+follow-up. The third and fourth are pooled analyses of randomised trials. The evidence
+that these lessons did not improve mental health is fairly strong for British pupils aged
+11 to 14. The pooled evidence is mostly of low quality.
+
+- [Effectiveness and cost-effectiveness of universal school-based mindfulness training compared with normal school provision in reducing risk of mental health problems and promoting well-being in adolescence: the MYRIAD cluster randomised controlled trial](https://doi.org/10.1136/ebmental-2021-300396) (Kuyken and others, *Evidence-Based Mental Health*, 2022). The authors assigned 85 British secondary schools at random to ten mindfulness lessons or to usual teaching and analysed 84 schools with 8,376 pupils. After one year the two groups did not differ in depression, in emotional and behavioural difficulties or in wellbeing. Five of 28 further measures, taken straight after the course or a year later, were slightly worse in the mindfulness group.
+- [Longer term impact of universal school-based mindfulness training compared with normal school provision on adolescent mental health and well-being, teacher mental health and school climate: results from the 2-year follow-up in the MYRIAD cluster randomised controlled trial](https://doi.org/10.1136/bmjment-2026-303016) (Jones and others, *BMJ Mental Health*, 2026). The authors followed the pupils for about two years, and in the larger set of schools fewer than half answered. They found no difference in the risk of depression or in difficulties, a small and uncertain gain in wellbeing in one set of schools and slightly more separation anxiety in the other. They conclude that this training, as it was delivered, "is not indicated" for pupils aged 11 to 14, which means that they do not recommend it.
+- [Do mindfulness-based programmes improve the cognitive skills, behaviour and mental health of children and adolescents? An updated meta-analysis of randomised controlled trials](https://doi.org/10.1136/ebmental-2022-300464) (Dunning and others, *Evidence-Based Mental Health*, 2022). The authors pooled 66 randomised trials with about 20,000 participants under 19. The 38 programmes given to all children showed no significant effect on anxiety or stress, on depression or on wellbeing, and small effects on attention, on the mental skills used to plan and to control oneself, and on behaviour. At later follow-up no effect was significant.
+- [Research Review: The effects of mindfulness-based interventions on cognition and mental health in children and adolescents – a meta-analysis of randomized controlled trials](https://doi.org/10.1111/jcpp.12980) (Dunning, Griffiths, Kuyken, Crane, Foulkes, Parker and Dalgleish, *Journal of Child Psychology and Psychiatry*, 2019). The authors pooled 33 randomised trials with 3,666 participants aged 18 or under. They found small improvements in depression, in anxiety and stress, in problem behaviour, in mindfulness and in the mental skills used to plan and to control oneself. More than 40 in 100 of the programmes had been tested by the researchers who developed them.
+
+---
+
+### 182. In a large British trial, most pupils who were taught mindfulness at school hardly practised it
+
+Being taught a practice at school does not mean that a pupil takes it up. In the British
+trial of principle 181, the pupils who had the lessons were asked how often they had
+practised being mindful. Of the 3,613 who answered, about 35 in 100 said never, about 23
+in 100 said once and about 18 in 100 said two or three times. Another 18 in 100 practised
+roughly every week, about 4 in 100 several times a week and fewer than 3 in 100 almost
+every day. The pupils rated the course at 4.7 out of 10 on average. Pupils practised more
+when they had attended more lessons and when the teaching was rated better. Girls took to
+the course more than boys did, and pupils at higher risk of mental health problems took to
+it less. Of the 1,329 pupils who wrote fuller answers, about 40 in 100 mentioned noticing
+their bodies and about 20 in 100 mentioned managing their feelings. About 10 in 100
+mentioned feeling more tired, and about 10 in 100 mentioned distress or anxiety.
+
+**When it may not happen:** The pupils reported their own practice. The lessons were given
+to whole classes and not to volunteers, the course was short, and the pupils were aged
+about 11 to 13, so the study cannot say what younger children, older teenagers or
+volunteers would do. Age made no difference within that narrow range. The authors say that
+the analysis can only suggest ideas for later studies, and several of them are linked to
+the Oxford Mindfulness Centre. We read no study of how many pupils still practise years
+after such lessons.
+
+**Research:** The source analyses the 4,232 pupils of 43 schools who were assigned to the
+mindfulness lessons in one randomised trial. This is one study of pupils' own reports, and
+it has no comparison group.
+
+- [Do Adolescents Like School-Based Mindfulness Training? Predictors of Mindfulness Practice and Responsiveness in the MYRIAD Trial](https://doi.org/10.1016/j.jaac.2023.02.016) (Montero-Marin and others, *Journal of the American Academy of Child and Adolescent Psychiatry*, 2023). Among 3,613 pupils with practice data, 35.2 in 100 said that they never practised and 23.2 in 100 that they practised once. The average rating of the course was 4.72 out of 10. A pupil's age made no difference to how much the pupil practised, but pupils who attended more lessons or had better teaching practised more.
+
+---
+
+### 183. In the United States, a small share of children meditated, and the share rose between 2012 and 2017
+
+In the survey years, meditation among children was a minority practice that grew. An
+official household survey of the United States found that 5.4 in 100 children aged 4 to 17
+had used meditation in 2017, which is about 3.1 million children, up from 0.6 in 100 in
+2012. The report counted mantra meditation, mindfulness meditation and spiritual
+meditation, which includes a form of prayer, and it did not count meditation done as part
+of yoga, tai chi or qigong. The share was 6.5 in 100 at ages 12 to 17 and 4.7 in 100 at
+ages 4 to 11. A journal article that used the same survey and also counted meditation done
+as part of yoga, tai chi or qigong gives 7.4 in 100 for 2017. In that article, 4.0 in 100
+of children used spiritual meditation, 1.6 in 100 used mindfulness meditation and 1.0 in
+100 used mantra meditation.
+
+**When it may not happen:** An adult of the household answered for the child and may not
+have known what the child did. The survey does not say where a child learned to meditate,
+so it says nothing about schools. The question was put differently in 2012 and in 2017, so
+in our own judgement the two figures may not be fully comparable. The figures end in 2017
+and cover one country. The first source is an official statistical report and not a
+peer-reviewed article. We read no study that counts how many schools teach meditation or
+mindfulness, in any country.
+
+**Research:** Both sources use the National Health Interview Survey of the United States.
+The first is the official report and the second is a journal article. The figures rest on
+one survey in which adults answered for children.
+
+- [Use of Yoga, Meditation, and Chiropractors Among U.S. Children Aged 4–17 Years](https://www.cdc.gov/nchs/products/databriefs/db324.htm) (Black, Barnes, Clarke, Stussman and Nahin, *NCHS Data Brief*, 2018). This is an official statistical report of the United States government. The share of children aged 4 to 17 who had used meditation rose from 0.6 in 100 in 2012 to 5.4 in 100 in 2017. In 2012 the survey first asked whether the child had ever used meditation, and in 2017 it did not ask that first question.
+- [Prevalence, patterns, and predictors of meditation use among U.S. children: Results from the National Health Interview Survey](https://doi.org/10.1016/j.ctim.2019.02.004) (Wang, Li and Gaylord, *Complementary Therapies in Medicine*, 2019). The authors analysed answers about 6,925 children aged 4 to 17 in the survey of 2017. Counting meditation done within yoga, tai chi or qigong, 7.4 in 100 of children had meditated, which is about 4.3 million children. Spiritual meditation was the most common kind.
+
+---
+
+## Tracking, consent and advertising online
+
+### 184. In experiments with cookie notices, the design of the notice changed how many people agreed, and most people answered within seconds or did not answer
+
+When a website asks a visitor to consent to tracking, the way the request is built changes
+the answer. On one German shopping website with 82,890 visitors, a notice with one button
+to accept and one to decline was accepted by 41 in 100 visitors on mobile phones and
+declined by 14 in 100, and 45 in 100 did nothing. When visitors had to tick the kinds of
+tracking themselves, about 1 in 1,000 mobile visitors accepted all of them, and when the
+boxes were ticked in advance, 33 in 100 did. Visitors who answered took a median of four
+to five seconds, and seven to eight seconds when the notice listed kinds of tracking or
+companies. In an experiment with 3,947 adults in France who visited invented shops, 17 in
+100 refused or adjusted a neutral notice. Only 4 in 100 did so when the button to decline
+was moved to a second page, 34 in 100 when that button was highlighted, and 47 in 100 when
+the buttons spelled out that accepting meant being tracked. Highlighting the button to
+accept made no clear difference. After two notices with no visible button to decline,
+fewer people refused a later neutral notice: 10 in 100 against 17 to 19 in 100. Half of
+the people who accepted said that they did so out of habit, and 48 in 100 of those who
+accepted were satisfied with their choice, against 78 in 100 of those who declined. In a
+smaller experiment with 40 people, taking the button to reject everything off the first
+page raised consent by 22 to 23 percentage points.
+
+**When it may not happen:** The German study covers one shop, and its authors say that its
+visitors seemed more inclined to refuse than average. The French participants were paid
+and the shops were invented, and the lasting effect was measured over a few minutes only.
+The experiment with 40 people used young residents of the United States, most of them
+linked to a university. The French result goes against two earlier studies, which found no
+effect of highlighting the button to decline. In a survey of 114 American owners of
+iPhones who were shown mock-ups of the request that Apple requires before an app may track
+a person, the wording of the request did not change the answer: the participants said that
+they preferred not to be tracked whatever the wording. That survey measured what people
+said and not what they did on their own telephones. We read no peer-reviewed study that
+gives the share of people who allow tracking when Apple's real request appears.
+
+**Research:** Two field or online experiments with thousands of people, one small
+experiment and one small survey experiment. The French study was run at the request of the
+French data protection regulator, and employees of the regulator are among its authors.
+The second and fourth sources are conference papers with no DOI.
+
+- [(Un)informed Consent: Studying GDPR Consent Notices in the Field](https://doi.org/10.1145/3319535.3354212) (Utz, Degeling, Fahl, Schaub and Holz, *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security*, 2019). On one German shopping website the authors showed 82,890 visitors notices that differed in position, in the choices offered and in wording, and recorded what the visitors did.
+- [The Effect of Design Patterns on (Present and Future) Cookie Consent Decisions](https://www.usenix.org/conference/usenixsecurity24/presentation/bielova) (Bielova, Litvine, Nguyen, Chammat, Toubiana and Hary, *Proceedings of the 33rd USENIX Security Symposium*, 2024). In 2022 the authors assigned 3,947 adults in France to one of six designs of cookie notice on invented shopping websites and recorded who refused or adjusted the notice.
+- [Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence](https://doi.org/10.1145/3313831.3376321) (Nouwens, Liccardi, Veale, Karger and Kagal, *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*, 2020). In the experiment of this paper, 40 residents of the United States met eight designs of consent request while they browsed, and the authors recorded their answers.
+- [ATTention Please! An Investigation of the App Tracking Transparency Permission](https://www.usenix.org/conference/usenixsecurity24/presentation/mohamed) (Mohamed, Arunasalam, Farrukh, Tong, Bianchi and Celik, *Proceedings of the 33rd USENIX Security Symposium*, 2024). The authors sorted the wording of the tracking request of 4,000 apps for iPhones and asked 114 American users of iPhones how they would answer mock-ups with five kinds of wording.
+
+---
+
+### 185. In 2019, most consent requests that researchers examined on British and other European websites failed, or were suspected of failing, what the law requires, and a telephone maker's rule against tracking removed one identifier and left the tracking software in place
+
+A rule that requires consent does not by itself produce a fair request. In September 2019,
+more than a year after the data protection law of the European Union took effect,
+researchers examined 680 popular British websites that used one of five common tools for
+asking consent. Only about 12 in 100 met the minimum that the law requires, half had no
+button to reject everything, and 56 in 100 had ticked the boxes in advance. A second team
+examined websites that used the advertising industry's own European consent standard. Of
+1,426 such websites, about 10 in 100 recorded a consent before the visitor had chosen
+anything. Of 560 that the team tested by hand, about 7 in 100 offered no way to refuse,
+and 27 of 508 recorded consent to every purpose after the visitor had refused. On 54 in
+100 of the 560 the team found at least one suspected breach. A company's own rule had a
+similar partial effect. Apple requires apps on its telephones to ask before they track a
+person across other companies' apps. In a comparison of 1,685 apps before and after the
+rule, 26 in 100 had sent the telephone's advertising identifier before and none did
+afterwards. The apps contained about as many pieces of tracking software as before, an
+average of 3.7 before and 3.6 after, and nine apps obtained a shared identifier by
+recognising the telephone from its details.
+
+**When it may not happen:** Both studies of websites describe the autumn of 2019 and
+cannot say what has happened since. Each covers only websites that used particular consent
+tools. The second team calls its findings suspected breaches, because only a court can
+decide. The study of apps covers free apps from the British store that already existed
+before the rule, and it watched each app for 30 seconds without using it. It did not
+measure what the rule did to advertising income.
+
+**Research:** Three measurements of what websites and apps did. None of them measures what
+people chose.
+
+- [Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence](https://doi.org/10.1145/3313831.3376321) (Nouwens, Liccardi, Veale, Karger and Kagal, *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*, 2020). In the first part of this paper the authors examined, in September 2019, the consent requests of 680 of the 10,000 most visited websites in the United Kingdom that used one of the five leading tools for asking consent.
+- [Do Cookie Banners Respect my Choice? Measuring Legal Compliance of Banners from IAB Europe's Transparency and Consent Framework](https://doi.org/10.1109/SP40000.2020.00076) (Matte, Bielova and Santos, *2020 IEEE Symposium on Security and Privacy*, 2020). In the autumn of 2019 the authors found 1,426 European websites that used the consent standard of the advertising industry, tested 560 of them by hand, and read the consent that each website recorded.
+- [Goodbye Tracking? Impact of iOS App Tracking Transparency and Privacy Labels](https://doi.org/10.1145/3531146.3533116) (Kollnig, Shuba, Van Kleek, Binns and Shadbolt, *Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency*, 2022). The authors compared the code and the network traffic of free apps from the British App Store in a version from before Apple's tracking rule and a version from after it.
+
+---
+
+### 186. In two studies of American students, almost all accepted online terms and most did not really read them, and in one survey most people misunderstood what a privacy policy promises
+
+People agree to terms that they have not read. In a questionnaire answered by 182 students
+at an American university, more than 80 in 100 said that they did not read online
+agreements at all or did not really read them, and the median student said that they
+accepted 98 in 100 of the agreements they met. In an experiment by the same authors, 257
+students registered on a music website that the researchers had built. Of the 240 whose
+answers were analysed, only 13 declined the terms. A shorter agreement was understood
+better: students answered 69 in 100 of the questions about it correctly, against 57 in 100
+for the long one, where guessing would give about 43 in 100. A review of research on
+privacy reports a survey in which 62 in 100 people wrongly believed that when a website
+has a privacy policy, the website cannot share their data without their permission.
+
+**When it may not happen:** Both studies of students come from one pair of authors and
+concern terms of service, not requests for consent to tracking. A notice that said that
+the terms differed from the usual ones added between about a quarter of a minute and a
+minute of reading, so some reading can be prompted. The review is a narrative review
+without a systematic search, and the survey that it reports was not read by us. We could
+not read in full any study that measures in the field how many people open a privacy
+policy.
+
+**Research:** One questionnaire and one experiment with students, and one review in a
+leading journal.
+
+- [Blind consent? A social psychological investigation of non-readership of click-through agreements](https://doi.org/10.1007/s10979-011-9288-y) (Plaut and Bartlett, *Law and Human Behavior*, 2011). The authors questioned 182 American students about online agreements, and in an experiment had students register on a music website with a long or a short agreement and different notices.
+- [Privacy and human behavior in the age of information](https://doi.org/10.1126/science.aaa1465) (Acquisti, Brandimarte and Loewenstein, *Science*, 2015). This review of research on privacy reports, among other findings, the survey on what people believe a privacy policy promises.
+
+---
+
+### 187. In one American experiment, about five times as large a share of shoppers kept an anonymous gift card as switched to it, although the choice was the same
+
+What people give up for privacy can depend on how the choice reaches them. At a shopping
+centre in the United States, 349 women were offered two gift cards: one worth 10 dollars
+whose purchases would not be linked to their name, and one worth 12 dollars whose
+purchases would be. Of the women who were first given the anonymous card and could swap
+it, 52 in 100 kept it. Of the women who were first given the card worth 12 dollars, only
+about 10 in 100 swapped it for the anonymous card. The two groups faced the same choice. A
+review by the same authors reports further studies. In one, most participants paid about 5
+per cent more to buy from shops that protected privacy better when a search engine showed
+the difference clearly, and most bought at the lowest price when it did not. In another,
+among the users of Facebook who were most worried that strangers might learn their sexual
+orientation, 48 in 100 showed it in public, and among those most worried about their
+political orientation, 47 in 100 showed that.
+
+**When it may not happen:** The experiment took place in one shopping centre, with women
+only, and the difference at stake was two dollars. The purchases would be seen by
+researchers and not by advertisers. The order in which the two cards were listed had a
+weaker effect, which was not clearly distinguishable from chance. The authors of the
+review say that the gap between what people say and what they do may come partly from how
+each is measured, and they doubt that a person has one stable price for privacy. Several
+other studies of this subject could not be read in full and are left out.
+
+**Research:** One field experiment and one narrative review by the same three authors. The
+further studies at the end of the explanation are reported by the review and were not read
+by us.
+
+- [What Is Privacy Worth?](https://doi.org/10.1086/671754) (Acquisti, John and Loewenstein, *The Journal of Legal Studies*, 2013). The authors offered 349 women at an American shopping centre a choice between an anonymous gift card worth 10 dollars and a traceable one worth 12 dollars, and varied which card each woman was given first or saw listed first.
+- [Privacy and human behavior in the age of information](https://doi.org/10.1126/science.aaa1465) (Acquisti, Brandimarte and Loewenstein, *Science*, 2015). This review of research on privacy argues that what people disclose depends on uncertainty, on the setting and on how a choice is designed.
+
+---
+
+### 188. In one large experiment in 2024, when the browser Chrome switched off tracking cookies, websites earned about three tenths less from each banner advertisement, and some websites ask visitors to accept tracking or pay
+
+Tracking is worth money to the websites that carry advertising. In 2024 the browser Chrome
+switched off the cookies that follow a person from one website to another for a random
+share of its users. On more than 5,000 websites that sell advertising through one company,
+the income from each banner advertisement shown fell by 29 in 100 for those users. In the
+European Union the fall was about 50 in 100. A replacement technology that Google had
+built to target advertising without such cookies won back about 4 in 100 of the lost
+income. A study of one large European advertising exchange estimated that over its life an
+average cookie was tied to 2.52 euros of advertising sales and a median cookie to 2 cents,
+and that a legal limit of one year on the life of a cookie would cost the sellers of
+advertising at most about 2 euros a year for each internet user in the European Union.
+Some websites now give visitors a choice between accepting tracking and paying. A count in
+2023 found such a choice on 280 of 45,222 websites and on between 8 and 9 in 100 of the
+1,000 most visited websites in Germany. About 9 in 10 of these websites charged 4 euros a
+month or less. A visitor who accepted on these websites received a median of 43 tracking
+cookies, against 1 on a comparison group of 280 websites with an ordinary notice.
+
+**When it may not happen:** The experiment in Chrome measured the first months of a
+change, on the websites of one advertising company, and its authors say that their
+estimate is smaller than earlier ones. About 22 in 100 of the advertisements shown in
+Chrome already went to browsers without such cookies. Google later withdrew both the plan
+to remove the cookies and the replacement technology. The estimate for the advertising
+exchange uses data from 2014 to 2016, and its authors call the losses upper limits because
+advertisers may move their money elsewhere. The count of websites that ask for payment
+does not say how many visitors pay. We found no peer-reviewed study that does, and we
+could not read in full the main studies of what the data protection law of the European
+Union did to the income of websites.
+
+**Research:** One randomised field experiment, one model built on the records of one
+advertising exchange, and one automated count of websites. One author of the first source
+advised the British competition authority when it examined Google's plan, and another
+declares a family link to Google. An advertising industry body gave financial support.
+
+- [Can privacy technologies replace cookies? Ad revenue in a field experiment](https://doi.org/10.1073/pnas.2603752123) (Gu, Johnson and Kobayashi, *Proceedings of the National Academy of Sciences*, 2026). The authors used an experiment in which Chrome removed cross-site cookies for random groups of users and compared the advertising income of more than 5,000 websites across the groups in August 2024.
+- [Economic consequences of online tracking restrictions: Evidence from cookies](https://doi.org/10.1016/j.ijresmar.2023.10.001) (Miller and Skiera, *International Journal of Research in Marketing*, 2024). The authors followed 54,127 cookies on one large European advertising exchange from 2014 to 2016, estimated how long cookies live and what they earn, and simulated legal limits on their lifetime.
+- [Thou Shalt Not Reject: Analyzing Accept-Or-Pay Cookie Banners on the Web](https://doi.org/10.1145/3618257.3624846) (Rasaii, Gosain and Gasser, *Proceedings of the 2023 ACM Internet Measurement Conference*, 2023). The authors visited 45,222 websites automatically from eight locations in 2023 and recorded which ones made visitors choose between accepting tracking and paying, what they charged and how many cookies they set.
+
+---
+
+### 189. In one five-day test, advertisements matched to a person's interests were clicked more often, and advertisements that also named personal details lost most or all of that gain, and a review found that most people appear sceptical of such advertising
+
+Advertising that uses what is known about a person can work better up to a point. In a
+five-day test on Facebook in the Netherlands, an advertisement for a financial service was
+clicked by 17 in 100,000 of the people who saw it when it was not matched to them, by 77
+in 100,000 when it was matched to an interest, and by 32 in 100,000 when it also named the
+person's age, sex and place. For an advertisement for dog food the figures were 47, 64 and
+33 in 100,000, so naming the details did worse than no matching at all. In an experiment
+by the same authors with invented advertisements, people who had been told that their data
+were collected said that they were more willing to click the more personal advertisement.
+People who had not been told were no more willing, and they reported feeling more exposed.
+A review of 32 studies of advertising based on behaviour found that most consumers appear
+to be sceptical of it and to find it invasive, that some valued its relevance, that
+knowledge of how it works was low, and that the icons meant to disclose it were rarely
+noticed.
+
+**When it may not happen:** The test on Facebook covered two products for five days in one
+country and was not a controlled experiment. The experiments measured what people said
+that they would click on invented advertisements, not what they bought. In them, the more
+personal advertisement shown without disclosure did not clearly lower the wish to click
+compared with the less personal advertisement. The review covers studies up to 2016, most
+of which used invented situations, and none followed people over time. Three other studies
+of how people react to personal advertising could not be read in full and are left out.
+
+**Research:** One paper with two field observations and three experiments, and one
+specialist review.
+
+- [Unraveling the Personalization Paradox: The Effect of Information Collection and Trust-Building Strategies on Online Advertisement Effectiveness](https://doi.org/10.1016/j.jretai.2014.09.005) (Aguirre, Mahr, Grewal, de Ruyter and Wetzels, *Journal of Retailing*, 2015). The authors ran advertisements on Facebook with three degrees of personal matching, and in three experiments showed people invented advertisements with and without disclosure that their data had been collected.
+- [Online Behavioral Advertising: A Literature Review and Research Agenda](https://doi.org/10.1080/00913367.2017.1339368) (Boerman, Kruikemeier and Zuiderveen Borgesius, *Journal of Advertising*, 2017). The authors searched for studies up to September 2016 and reviewed 32 with data on how advertising based on behaviour works and how people see it.
 
 ---
 
@@ -2935,7 +5392,10 @@ is normal.
   research by specialists. It must have been published by a respected journal, conference
   or publisher. It must directly discuss the principle that it supports. We must also have
   read all of it. An essay that repeats somebody else's idea does not pass: find the
-  original instead.
+  original instead. There is one exception: an official finding by a regulator or a court
+  passes when it is itself the original record of what an investigation established, and
+  the "Research" paragraph then says that it is not a research paper. Principle 99 is the
+  only principle that rests on such a source.
 - **Each "Research" paragraph says how far the evidence goes.** Where no source tests a
   part of a principle, the paragraph says so. Those parts are our own reasoning, and they
   may be wrong.

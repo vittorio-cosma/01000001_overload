@@ -46,4 +46,4 @@ Carter, Carter & Schick. *The China Quarterly*, 2024. Verified ✅
 
 ## Related principles of behaviour
 
-- [Social physics](../social-physics.md): principles 1 to 7, 21, 25, 29 to 51, 57 to 66 and 72 to 82 (power, majorities, legitimate authority, hostile tribes, one system or many, bodies that limit power, the press, direct democracy, races between great powers, several layers of government, who informs the majority, and wealth and political influence).
+- [Social physics](../social-physics.md): principles 1 to 7, 21, 25, 29 to 51, 57 to 66, 72 to 82 and 88 to 116 (power, majorities, legitimate authority, hostile tribes, one system or many, bodies that limit power, the press, direct democracy, races between great powers, several layers of government, who informs the majority, wealth and political influence, who owns the news, how public discussion is influenced, and the limits of combining rankings into one decision).

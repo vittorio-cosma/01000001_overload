@@ -2,7 +2,7 @@
 
 Mars is **fully colonised but not terraformed**. Its magnetic field is insufficient to support terraforming, so the surface remains a harsh, unbreathable environment. As a result, Mars is inhabited exclusively by **silicon (synthetic) life** — Synths, Borgs, and Workbots. No biological humans live here.
 
-For the distinction between Bios, Synths/Borgs, Bioborgs, and Workbots, see `../dictionary`.
+For the distinction between Bios, Synths/Borgs, and Workbots, see `../dictionary`.
 
 Reference maps:
 - [NASA Mars Trek — interactive topographic viewer](https://trek.nasa.gov/mars/#v=0.1&x=-122.78320083465532&y=2.8124999475368497&z=3&p=urn%3Aogc%3Adef%3Acrs%3AEPSG%3A%3A104905&d=)

@@ -1,7 +1,7 @@
 # Lieutenant Hanna Herrera
 
-**A 147-year-old synthetic police lieutenant** who still fights on the front line and trusts
-her instinct over the rulebook.
+**A 147-year-old synthetic police lieutenant** who still serves on the front line of police
+work and trusts her instinct over the rulebook.
 
 - **Age:** 147.
 - **Body:** Synthetic; 185 cm; built like a fighter, and image-conscious about it.

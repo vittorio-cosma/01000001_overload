@@ -3,22 +3,17 @@
 The worldbuilding lexicon for *01000001 Overload*. Full definitions, grouped
 by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup.
 
-Terms marked **❓** in the glossary still need a definition.
-
 
 ### A
 
 - [Aftermarket](glossary.md#aftermarket)
 - [Alien Life](glossary.md#alien-life)
 - [Apps](glossary.md#apps)
-- [Artificial Womb](glossary.md#artificial-womb)
 - [Augmented Mind](glossary.md#augmented-mind)
 - [Avatar](glossary.md#avatar)
 
 ### B
 
-- [Baptism](glossary.md#baptism)
-- [Bioborgs](glossary.md#bioborgs)
 - [Biologic Humans](glossary.md#biologic-humans)
 - [Blackmarket](glossary.md#blackmarket)
 - [Bots](glossary.md#bots)
@@ -31,15 +26,15 @@ Terms marked **❓** in the glossary still need a definition.
 - [CIS](glossary.md#cis)
 - [Cold Death](glossary.md#cold-death)
 - [Collective Mind](glossary.md#collective-mind)
-- [Consciousness](glossary.md#consciousness)
-- [Containment Facility](glossary.md#containment-facility)
+- [Communication (no FTL)](glossary.md#communication-no-ftl)
+- [Cookies](glossary.md#cookies)
 - [Core](glossary.md#core)
-- [Council of Elders](glossary.md#council-of-elders)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)
 
 ### D
 
+- [Darknet](glossary.md#darknet)
 - [Death](glossary.md#death)
 - [Decoherence](glossary.md#decoherence)
 - [Deep Stream](glossary.md#deep-stream)
@@ -51,6 +46,7 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### F
 
+- [First link](glossary.md#first-link)
 - [Full Dive](glossary.md#full-dive)
 - [Full Field](glossary.md#full-field)
 
@@ -61,11 +57,13 @@ Terms marked **❓** in the glossary still need a definition.
 ### I
 
 - [Identity Code](glossary.md#identity-code)
+- [Information Bubble](glossary.md#information-bubble)
 - [Internet](glossary.md#internet)
 - [Internet Navigation](glossary.md#internet-navigation)
 
 ### J
 
+- [Journalists](glossary.md#journalists)
 - [Jumpers](glossary.md#jumpers)
 
 ### L
@@ -77,45 +75,38 @@ Terms marked **❓** in the glossary still need a definition.
 ### M
 
 - [Malicious Bots](glossary.md#malicious-bots)
-- [Meditation](glossary.md#meditation)
-- [Mental Worlds](glossary.md#mental-worlds)
 - [Mindcoding](glossary.md#mindcoding)
 - [Mindframe](glossary.md#mindframe)
 - [Mods](glossary.md#mods)
 - [Monolyte](glossary.md#monolyte)
+- [The Multitude](glossary.md#the-multitude)
 
 ### N
 
-- [Nanoneurons](glossary.md#nanoneurons)
-- [Neuromorphic Circuits](glossary.md#neuromorphic-circuits)
+- [Nanodust Layer Stack](glossary.md#nanodust-layer-stack)
 
 ### P
 
+- [Permeation Window](glossary.md#permeation-window)
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
-- [Monks](glossary.md#monks)
 - [Pre-speech](glossary.md#pre-speech)
-- [Principle of Entropic Resistance](glossary.md#principle-of-entropic-resistance)
+- [Prison](glossary.md#prison)
+- [Psychiatric Hospital](glossary.md#psychiatric-hospital)
+- [Public Profile](glossary.md#public-profile)
 - [Pupp Bots](glossary.md#pupp-bots)
 - [Puppets](glossary.md#puppets)
 
-### Q
+### R
 
-- [Qi](glossary.md#qi)
+- [Reintegration](glossary.md#reintegration)
 
 ### S
 
-- [Semantic Code / Visual Code](glossary.md#semantic-code--visual-code)
 - [Skin](glossary.md#skin)
 - [Smart Dust](glossary.md#smart-dust)
-- [Subnet](glossary.md#subnet)
-
-### T
-
+- [Subagents](glossary.md#subagents)
 - [The System](glossary.md#the-system)
-- [The Temple — a place of disconnection and introspection](glossary.md#the-temple--a-place-of-disconnection-and-introspection)
-- [The Welding](glossary.md#the-welding)
-- [Elders](glossary.md#elders)
 
 ### U
 
@@ -132,5 +123,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### W
 
+- [The Welding](glossary.md#the-welding)
 - [Wetware](glossary.md#wetware)
 - [Workbots](glossary.md#workbots)

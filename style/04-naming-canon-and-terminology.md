@@ -47,26 +47,17 @@ spoiler-free [`../characters/`](../characters/README.md) for the cast.
 
 - Spell invented terms exactly as in the **glossary** (`../dictionary/glossary.md`):
   *Mindframe, Core, Brainfarm, Bios, Synths/Borgs, the System, CIS, Cold Death, Monolyte,*
-  etc. Capitalise proper systems/institutions (the System, the Mindframe, the Council of
-  Elders). Rank-names of the contemplative order (**Monks, Elders, Council of Elders**) are
-  plain English — see below.
+  etc. Capitalise proper systems/institutions (the System, the Mindframe).
 - If you coin a new term while drafting, **add it to the glossary** in the same pass so
   canon stays single-sourced.
+- Write **back up** in two words for the verb ("the Mindframe backs up every mind") and
+  **backup** in one word for the noun and the adjective ("a backup", "a backup body").
+  Never write "back-up".
 
-## The contemplative order — canonical names
+## Plain words
 
-Plain words only (author rule: invent as little language as possible). One monastic order,
-ranked:
-
-- **Monks** — the order itself: *tech-Buddhist* meditation-teachers, present in every
-  school; they wear the mood-colour head tattoo (pale blue = a coherent mind).
-- **Elders** — senior monks; the rank licensed to **dive the Mindframe**. Mina is a
-  *former Elder*.
-- **Council of Elders** — the governing body of the most senior Elders; it monitors the
-  Collective Mind and issues the rare statements that can move public opinion.
-
-**Retired — do not use:** *Thera, Philosopher, Observer, Guardian*, and *Master* as a
-rank-name (keep "master" only in its ordinary English sense, e.g. "master of her mind").
+Plain words only (author rule: invent as little language as possible). The people who
+report on the Mindframe are **journalists**. Mina is a *former journalist*.
 
 ## Numbers, units & currency
 

@@ -17,9 +17,9 @@ about whether AI systems develop preferences that nobody programmed.
 - [x] Does combining the preferences of individuals into one goal necessarily cost the
   minority? This concerns Arrow's theorem and social choice theory. Answered in part: one
   paper proves, under simplifying assumptions, that a single score cannot serve a small
-  group with distinctive preferences well. We could not obtain the full text of the review
-  of social choice theory since Arrow, so we removed it, and no paper stored here now
-  examines Arrow's theorem, although Gabriel mentions it briefly.
+  group with distinctive preferences well. Arrow's theorem itself is covered by principle 116
+  of [social physics](../social-physics.md), which rests on Arrow's own article and on a
+  later review by Sen.
 - [x] Do AI systems develop a will of their own, resist correction or exploit their
   rewards? Answered in part: one study finds that large language models have consistent
   preferences that nobody deliberately programmed. It does not test whether a system has a

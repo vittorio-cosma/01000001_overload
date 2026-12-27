@@ -62,4 +62,4 @@ Zyskind, Nathan & Pentland. *IEEE Security and Privacy Workshops*, 2015. Verifie
 
 ## Related principles of behaviour
 
-- [Social physics](../social-physics.md): principles 6, 9, 10 and 13 (hidden opinions, being watched, secrets and copied information).
+- [Social physics](../social-physics.md): principles 6, 9, 10, 13, 98 to 106 and 111 to 114 (hidden opinions, being watched, secrets, copied information, personal data and targeted messages, censorship and fake accounts, and the order in which networks show posts).
