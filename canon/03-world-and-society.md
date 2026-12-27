@@ -16,7 +16,9 @@ with nowhere else to go — which is precisely the pressure the stories run on.
 The **Mindframe** is an advanced AI that, through everyone's nanodust link, continuously
 taps humanity's **live collective stream of thought** and **extrapolates the values that
 drive the majority's morality and ethics.** It is the best realistic case for AI
-alignment: a System genuinely tuned to the collective will.
+alignment: a System genuinely tuned to the collective will. The Mindframe reads values and
+never writes them: belief goes from people to the Mindframe, and never the other way.
+People influence one another, and the Mindframe records the result.
 
 It runs across **all** networked machines in the solar system yet remains a **single,
 distinguishable software entity** — one that can be identified. Its combined reading of
