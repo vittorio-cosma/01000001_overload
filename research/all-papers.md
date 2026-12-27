@@ -4,7 +4,7 @@
      paper, run: python3 research/build-index.py -->
 
 This page lists every paper that the [research folder](README.md) cites, in one place.
-There are 300 papers, in alphabetical order of the first author. Use it to find
+There are 302 papers, in alphabetical order of the first author. Use it to find
 out whether we already have a paper before you search for a new one.
 
 A paper is kept in one of two places, and this page covers both:
@@ -52,6 +52,7 @@ the note on the paper says so.
 | [Public Media Autonomy and Accountability: Best and Worst Policy Practices in 12 Leading Democracies](https://ijoc.org/index.php/ijoc/article/view/4779) | Benson, Powers and Neff | 2017 | *International Journal of Communication* | [Principle 94](social-physics.md#94-public-broadcasters-were-more-independent-of-the-government-where-the-law-protected-their-chiefs-and-where-many-people-read-newspapers) |
 | [On Democratic Backsliding](https://doi.org/10.1353/jod.2016.0012) | Bermeo | 2016 | *Journal of Democracy* | [Principle 2](social-physics.md#2-a-society-can-lose-its-freedom-through-many-small-steps) |
 | [The Transparency Paradox](https://doi.org/10.1177/0001839212453028) | Bernstein | 2012 | *Administrative Science Quarterly* | [Principle 9](social-physics.md#9-people-who-are-always-watched-may-become-careful-or-may-stop-caring) |
+| [Piling On: Multilevel Government and the Fiscal Common-Pool](https://doi.org/10.1111/j.1540-5907.2008.00344.x) | Berry | 2008 | *American Journal of Political Science* | [Principle 63](social-physics.md#63-government-can-be-divided-into-a-few-general-levels-or-into-many-bodies-that-each-do-one-task) |
 | [The Political Economy of Government Responsiveness: Theory and Evidence from India](https://doi.org/10.1162/003355302320935061) | Besley and Burgess | 2002 | *The Quarterly Journal of Economics* | [Principle 39](social-physics.md#39-officials-serve-people-better-where-local-news-reports-on-them) |
 | [Handcuffs for the Grabbing Hand? Media Capture and Government Accountability](https://doi.org/10.1257/aer.96.3.720) | Besley and Prat | 2006 | *American Economic Review* | [Principle 42](social-physics.md#42-many-independent-outlets-are-harder-for-a-ruler-to-silence-than-a-few) |
 | [What's measured is what matters](https://doi.org/10.1111/j.1467-9299.2006.00600.x) | Bevan and Hood | 2006 | *Public Administration* | [Principle 8](social-physics.md#8-when-people-are-rewarded-for-a-score-the-score-stops-being-honest) |
@@ -288,6 +289,7 @@ the note on the paper says so.
 | [Secularism, Fundamentalism, or Catholicism? The Religious Composition of the United States to 2043](https://doi.org/10.1111/j.1468-5906.2010.01510.x) | Skirbekk, Kaufmann and Goujon | 2010 | *Journal for the Scientific Study of Religion* | [Principle 53](social-physics.md#53-religious-people-have-more-children-which-is-projected-to-slow-or-reverse-the-decline) |
 | [First Person Experience of Body Transfer in Virtual Reality](https://doi.org/10.1371/journal.pone.0010564) | Slater, Spanlang, Sanchez-Vives & Blanke | 2010 | *PLoS ONE* | [Subject 2: Psychology](papers/02-psychology.md) |
 | [Community notes reduce engagement with and diffusion of false information online](https://doi.org/10.1073/pnas.2503413122) | Slaughter, Peytavin, Ugander and Saveski | 2025 | *Proceedings of the National Academy of Sciences* | [Principle 73](social-physics.md#73-corrections-written-by-a-platforms-users-can-be-followed-by-less-sharing-and-in-one-american-experiment-they-were-trusted-more-than-a-plain-warning-label) |
+| [Non-Territorial Autonomy and Political Community in Contemporary Central and Eastern Europe](https://www.ecmi.de/fileadmin/downloads/publications/JEMIE/2013/Smith.pdf) | Smith | 2013 | *Journal on Ethnopolitics and Minority Issues in Europe* | [Principle 65](social-physics.md#65-self-government-for-a-minority-without-its-own-territory-has-often-brought-only-modest-benefits) |
 | [Press Coverage and Political Accountability](https://doi.org/10.1086/652903) | Snyder and Strömberg | 2010 | *Journal of Political Economy* | [Principle 39](social-physics.md#39-officials-serve-people-better-where-local-news-reports-on-them) |
 | [Cooperation and Commune Longevity: A Test of the Costly Signaling Theory of Religion](https://doi.org/10.1177/1069397103037002003) | Sosis and Bressler | 2003 | *Cross-Cultural Research* | [Principle 54](social-physics.md#54-religious-groups-that-demand-more-of-their-members-tend-to-get-more-commitment-from-them) |
 | [The Human Connectome: A Structural Description of the Human Brain](https://doi.org/10.1371/journal.pcbi.0010042) | Sporns, Tononi & Kötter | 2005 | *PLoS Computational Biology* | [Subject 1: Technology: brain-machine interfaces, uploading, synthetic bodies and communication](papers/01-tech-bmi-uploading.md) |

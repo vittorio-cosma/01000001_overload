@@ -1509,14 +1509,20 @@ There are two ways to divide government. In the first, a small number of levels 
 each other, each level handles many subjects, and the arrangement is meant to last. In the
 second, many separate bodies each handle one task, their areas may overlap, and many of
 them can be created and closed more easily. The authors describe the two as kinds that can
-exist side by side.
+exist side by side. One study of counties in the United States found that local taxes were
+higher where more single-task bodies with the power to tax covered the same area.
 
-**When it may not happen:** The source describes the two kinds and does not test which
-works better.
+**When it may not happen:** The sorting does not show which kind works better. The study
+of counties covers one country and one year, its author calls his measure of overlap
+imperfect, and he leaves open whether the extra taxing and spending leaves citizens better
+or worse off.
 
-**Research:** The source is a way of sorting forms of government, illustrated with counts.
+**Research:** One article sorts forms of government and illustrates them with counts. A
+second compares counties in the United States and tests one effect of overlapping bodies.
+We read the second in a complete scan of the printed article on a university course page.
 
 - [Unraveling the Central State, but How? Types of Multi-level Governance](https://doi.org/10.1017/S0003055403000649) (Hooghe and Marks, *American Political Science Review*, 2003). The authors distinguish a limited number of general-purpose governments, nested in a few levels and meant to last, from task-specific bodies that may overlap, can be numerous and are more flexible. They report that the number of special districts in the United States rose from 12,340 in 1952 to 35,356 in 2002, and that 91 per cent of them had a single function. The article sorts cases into two kinds and does not test them.
+- [Piling On: Multilevel Government and the Fiscal Common-Pool](https://doi.org/10.1111/j.1540-5907.2008.00344.x) (Berry, *American Journal of Political Science*, 2008). The author compared 2,910 counties in the United States, using the Census of Governments of 2002, to test whether the revenue that local governments raise themselves is higher where more single-task bodies with the power to tax overlap the municipalities. A move from one to four such bodies per municipality went with 137 to 402 dollars more revenue per person, about 10 to 25 per cent of the median. When the author counted only spending on services that nearly every county provides, he put the effect at roughly 5 to 15 per cent. He calls his measure of overlap imperfect and leaves open whether citizens are better or worse off.
 
 ### 64. In a comparison of eleven federations, no highest court clearly took the side of the lower level
 
@@ -1549,11 +1555,15 @@ the benefits have often been modest.
 
 **When it may not happen:** The review reports that some scholars find limited gains in
 recognition and in access to the state, even in the countries where others find almost
-none. The same review also gives positive examples, from Canada and among the Maori.
+none. The same review also gives positive examples, from Canada and among the Maori. A
+second review reports that in Hungary several of the minority self-governments went on to
+set up schools.
 
-**Research:** The only source is a specialist review.
+**Research:** Both sources are specialist reviews, and the second calls its own comparison
+preliminary. The second has no DOI, so its link goes to the copy on its publisher's site.
 
 - [Nonterritorial Autonomy and Minority (Dis)Empowerment: Past, Present, and Future](https://doi.org/10.1017/nps.2019.124) (Prina, *Nationalities Papers*, 2020). This review covers arrangements that give a national minority its own bodies without giving it a territory. It reports that the benefits for minorities are often modest. It also reports that some scholars find limited gains in recognition and access, even in Russia and Estonia. It names legal standing, activity by the community itself and funding as things that matter, and it warns that the state can use such bodies to appear democratic.
+- [Non-Territorial Autonomy and Political Community in Contemporary Central and Eastern Europe](https://www.ecmi.de/fileadmin/downloads/publications/JEMIE/2013/Smith.pdf) (Smith, *Journal on Ethnopolitics and Minority Issues in Europe*, 2013). This preliminary comparison of Hungary, Romania, Estonia and Russia draws on earlier studies and on a first analysis of political debates. It reports that Hungary's law led to at least 1,200 minority self-governments within ten years and that several of them later set up schools, while studies of Hungary and Russia point to the limited powers of such bodies. In Estonia many members of minorities could not take part because they lacked full citizenship, and the author concludes that the law of 1993 seems to lack any real practical relevance. The author says that there has been very little systematic comparison of how such autonomy works in practice.
 
 ### 66. Larger electoral districts have closer contests, and a small town that merges with others can lose public jobs
 
@@ -2695,8 +2705,8 @@ with about 23,000 Facebook users and 21,000 Instagram users, a part chosen by lo
 posts in order of time, newest first, and the rest kept the usual ranking. Another group
 of Facebook users no longer saw posts that other people had passed on. Both changes
 altered what people saw. With the newest posts first, people spent less time on both
-platforms and saw more posts from sources rated as untrustworthy. On Facebook they also
-saw fewer uncivil posts and fewer posts from like-minded sources. Without passed-on posts,
+platforms. On Facebook they saw more posts from sources rated as untrustworthy, fewer
+uncivil posts and fewer posts from like-minded sources. Without passed-on posts,
 people saw much less political news. In neither group did the researchers detect a change
 in how far people's opinions lay apart or in how much they disliked the other political
 side.
@@ -2706,13 +2716,19 @@ three months, and only people who agreed to take part. It changed the feed of si
 users, so it does not show what would happen if everyone's feed changed at once. The
 company paid for the work and some of the authors were its employees. For the study of the
 order of posts we read a version that is older than two corrections that the journal has
-since published, and we did not read those corrections. Other researchers have argued in
-the same journal that emergency changes to the company's ranking in that period affected
-the comparison, the original authors have replied, and we did not read that exchange.
+since published, in December 2024 and March 2026. The publisher refused the download of
+both, so we did not read them, and for that reason we give no exact figure from that
+study. Six other researchers argued in a comment on the journal's site, which we read in
+the copy that they placed on arXiv, that the company made 63 temporary emergency changes
+to the usual ranking after the election in order to slow false claims of voter fraud, and
+that these changes altered the group with which the experiment was compared. They
+conclude that a considerable part of the difference in untrustworthy posts may come from
+those changes. They do not show that the finding about opinions changes. The original
+authors have replied, and we could not read their reply.
 
 **Research:** Two experiments from one research project with the company Meta.
 
-- [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). From 24 September to 23 December 2020, 23,391 Facebook users and 21,373 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook the share of posts from sources rated untrustworthy rose from 2.6 to 4.4 per cent, the share of uncivil posts fell from 3.2 to 1.8 per cent, and the share from like-minded sources fell from 53.7 to 48.1 per cent. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023.
+- [How do social media feed algorithms affect attitudes and behavior in an election campaign?](https://doi.org/10.1126/science.abp9364) (Guess and others, *Science*, 2023). For three months around the American election of 2020, more than 23,000 Facebook users and more than 21,000 Instagram users in the United States were moved by lot to a feed with the newest posts first or kept on the usual ranked feed. On Facebook, users with the newest posts first saw a larger share of posts from sources rated untrustworthy, and smaller shares of uncivil posts and of posts from like-minded sources. The authors found no significant effect on how far opinions lay apart, on dislike of the other side, on political knowledge or on the political activity that people reported. We read the accepted version of March 2023, which is older than the two corrections, and we therefore give no exact figure.
 - [Reshares on social media amplify political news but do not detectably affect beliefs or opinions](https://doi.org/10.1126/science.add8424) (Guess and others, *Science*, 2023). In the same period, posts passed on by others were removed from the Facebook feeds of a group of users chosen by lot, in a study with 23,402 survey participants. The share of political news in their feeds fell from 6.2 to 2.5 per cent, and the share of posts from untrustworthy sources fell from 2.6 to 1.8 per cent. The authors found no detectable effect on dislike of the other side or on how far opinions lay apart. Knowledge of the news fell slightly among the participants, and that fall was no longer statistically clear when the authors weighted the sample to represent all users.
 
 ### 112. On Twitter, ranking added more to the reach of posts by legislators of the mainstream right than to that of the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side than from those of their own side
