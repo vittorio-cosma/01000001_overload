@@ -55,9 +55,9 @@ else to go.
 > majority still **fails the minority.** The failure is **political and human, not a
 > defect in the alignment.** Keep this in mind and the world's conflicts make sense.
 
-## Baptism and the shape of a life
+## The first link and the shape of a life
 
-- **Baptism.** At **eleven**, a child is linked to the Mindframe (the first nanodust
+- **The first link.** At **eleven**, a child is linked to the Mindframe (the first nanodust
   layer). From then the mind is continuously backed up; on bodily death the person is
   restored on machine support. This is the ordinary texture of life, not a secret.
 - **A few people refuse the link.** They refuse on grounds of belief, as some groups today

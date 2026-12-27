@@ -257,10 +257,9 @@ An avatar's appearance, hard-coded or modified per event. Moving between virtual
 worlds, a skin may be altered to that world's rules — e.g. a fantasy world may render
 visitors as fairies, trolls or elves, usually customised to taste.
 
-### Baptism
-*Also: Immersion.*
-The first connection to the Mindframe, at eleven. A child's rite of passage into
-cyber-society (see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
+### First link
+The first connection to the Mindframe, at eleven. It is an injection, and many families
+hold a party for it (see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
 A few families refuse it on grounds of belief. A child is not linked if the parents have
 signed the right papers, and nobody forces the link on an adult who has signed them.
 
@@ -413,7 +412,7 @@ erase themselves for good. The law punishes only those who help, never the perso
 tried. The lawful way to stop living is **Cold Death**.
 
 The one exception is a person who was never linked. A few people refuse the link on
-grounds of belief (see **Baptism**). They have no backup, and they die for good.
+grounds of belief (see **First link**). They have no backup, and they die for good.
 
 ### Cold Death
 *Also: Cold Trip.*

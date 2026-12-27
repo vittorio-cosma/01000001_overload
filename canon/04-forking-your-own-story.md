@@ -15,7 +15,7 @@ Five things come with the world. Keep all five and whatever you write stays reco
 
 - **The society.** The world these rules built has its own fixed furniture: 
 the Mindframe tuned to the collective mind, 
-the Baptism that links every child at eleven, 
+the first link that every child receives at eleven, 
 the Welding, 
 the public record of what the Mindframe reads, and the journalists who report on it 
 (see [`03-world-and-society.md`](03-world-and-society.md)).

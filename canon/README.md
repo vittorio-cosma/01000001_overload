@@ -22,7 +22,7 @@ no matter who is writing in it.
 | 00 | [The Prime Axiom](00-prime-axiom.md) | The single technological grant, the extrapolation law, and the "undefined far future" rule |
 | 01 | [What's Out, and Why](01-whats-out.md) | The impossibilities deliberately left out — the "banned moves" — and why cutting each one matters |
 | 02 | [The Nanodust](02-nanodust-mechanics.md) | The one technology: capabilities, hard limits, costs, failure modes — the system every scene obeys |
-| 03 | [The World & Its Society](03-world-and-society.md) | The Mindframe, Baptism, the Earth lifecycle, who watches the Mindframe, and what the story is *about* |
+| 03 | [The World & Its Society](03-world-and-society.md) | The Mindframe, the first link, the Earth lifecycle, who watches the Mindframe, and what the story is *about* |
 | 04 | [Fork Your Own Story](04-forking-your-own-story.md) | How to write your own story set in this world and publish it with the engine (and how to strike out with a world of your own) |
 
 ### The extended rulebook
