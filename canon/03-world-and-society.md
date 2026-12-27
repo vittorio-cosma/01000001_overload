@@ -56,11 +56,16 @@ mind to health in a fresh body when the flesh fails.
 
 ## Bodies
 
-People are still recognisably human, but far more varied: **Bios** (still in a biological
-body), **Cyborgs / Synths** (transitioned to a human-form synthetic body), and **Workbots**
-(transitioned to a non-human form — robot, vehicle, even a spacecraft). A non-human form
-is rare on Earth and more common off-world, where it is often more practical; the longer
-someone lives as a synthetic, the less they feel tied to human identity and shape. The
+People are still recognisably human, but far more varied. There are two kinds of people:
+**Bios** (still in a biological body) and **Cyborgs / Synths** (people whose body died and
+who transitioned to a synthetic body). A synthetic body is by default an android, a robot
+that looks as similar to a human as possible. A Bio and a Synth can be told apart, but
+they are similar enough for living side by side to feel natural. **Workbots**, or bots,
+are robots normally run by simple AIs that perform routine tasks. On Earth they are run
+almost only by AIs, because Synths there have just left biological life and normally need
+to keep a similar body to ease the transition. Off-world, Synths gradually add and change
+things, especially after many years or centuries: their sense of self is less tied to
+their old biological form, and some of these bodies are more practical there. The
 transition is **the Welding**. Every Synth was once a Bio, so Bios are simply the young.
 Nobody reveres them and nobody despises them as a group, although some older Synths talk
 down to them and some miss their own biological years. Full definitions are in

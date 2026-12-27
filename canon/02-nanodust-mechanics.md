@@ -20,7 +20,7 @@ communication. From that one bridge, everything else follows.
   restored to its **last healthy state** in a fresh body — valuing the mind over the
   failing flesh. Because the backup is continuous, almost nothing is lost.
 - **Host.** A mind can run on a machine as well as in flesh — a **synthetic body**
-  (Synth), a **robotic body** (Workbot), or a **virtual world**. There is no fundamental
+  (Synth, by default an android), a **robotic body** (a workbot), or a **virtual world**. There is no fundamental
   difference between a person in a biological body and one who has transitioned.
 - **Connect.** Everyone is linked to the **Mindframe** and the net. There is no physical
   interface: people **think, and surf.**
@@ -61,7 +61,7 @@ These are the load-bearing constraints, and the world only holds together while 
 - **Going off-grid** — living outside the Mindframe's continuous link — is rare, costly,
   and **detectable**: stepping outside the System leaves a shape where the link should be.
 - **Bodies are not free.** Everyone is given one synthetic body at transition; building a
-  custom body (a Workbot) takes enormous time, planning and money.
+  custom body takes enormous time, planning and money.
 
 ## The shadow side — bots & hacking
 

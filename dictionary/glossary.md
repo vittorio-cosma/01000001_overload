@@ -12,8 +12,8 @@ is silently invented.
 ## 1 · Humans & bodies
 
 Humanity is still recognisably human — lifespans of centuries, death mostly by
-choice — but far more varied than before. Three main categories: **Bios**,
-**Cyborgs**, and **Workbots**.
+choice — but far more varied than before. There are two kinds of people: **Bios** and
+**Synths**. A **Workbot** is a kind of body, normally run by a simple AI.
 
 ### Humans
 Basically identical to the ancestors who walked the Earth hundreds of thousands of
@@ -32,18 +32,23 @@ a healthy part.
 
 ### Cyborgs
 *Also: Androids, Droids, Borgs, Synths, Rubbers, Dummies.*
-People who have transitioned to an artificial body and chose one identical to a
-human's. Both Borgs and Bios can modify their bodies, but Borgs can go dramatically
+People whose biological body died and who transitioned to a synthetic body. A synthetic
+body is by default an android: a robot that looks as similar to a human as possible. A
+Bio and a Synth in an android body can be told apart, but they are similar enough for
+living side by side to feel natural. Both Borgs and Bios can modify their bodies, but Borgs can go dramatically
 further.
 
 ### Workbots
-*Also: Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot.*
-People who transitioned to an artificial body of a **non-human** kind — anything from
-a robot to a spaceship. On Earth it is a rare choice, usually made by those who
-dedicate all their mind, body and resources to a single passion. Off-world a non-human
-body is often more practical, and the choice is more common there. The longer someone
-lives as a synthetic, the less they feel tied to human identity and to the human
-shape. Everyone is given one synthetic body at transition and becomes a Borg; building
+*Also: Bots, Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot.*
+Robots normally run by simple AIs that perform specific and routine tasks, such as
+maintenance, construction and production. On Earth they are run almost only by AIs,
+because Synths there have just left biological life and normally need to keep a similar
+body to ease the transition. On the rare occasions when a person on Earth chooses such a
+body, it is usually someone who dedicates all their mind, body and resources to a single
+passion. Off-world, Synths gradually add and change things, especially those who have
+lived there for many years or even centuries: their sense of self is less tied to their
+old biological form, and some of these bodies are more practical there (lower gravity, no
+oxygen, radiation). Everyone is given one synthetic body at transition and becomes a Borg; building
 a custom body from scratch takes enormous time, planning and money.
 
 ### The Welding
@@ -189,7 +194,8 @@ back end is managed by the company that made it.
 
 ### Bots
 AI agents used in botnets or for a single purpose. The AIs handling single tasks
-inside the Mindframe are bots.
+inside the Mindframe are bots. The word also names the robots that such simple AIs run
+(see **Workbots**).
 
 ### Subagents
 *Also: CIS subagents.*
