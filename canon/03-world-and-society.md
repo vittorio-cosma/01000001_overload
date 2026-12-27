@@ -60,6 +60,11 @@ else to go.
 - **Baptism.** At **eleven**, a child is linked to the Mindframe (the first nanodust
   layer). From then the mind is continuously backed up; on bodily death the person is
   restored on machine support. This is the ordinary texture of life, not a secret.
+- **A few people refuse the link.** They refuse on grounds of belief, as some groups today
+  refuse modern medicine. Nobody forces the nanodust on an adult who has signed the right
+  papers, and a child is not linked at eleven if the parents have done the same. A person
+  who was never linked has no backup and dies for good. Most people find the choice almost
+  unthinkable.
 - **The Earth lifecycle.** Everyone is born biological on Earth and may remain for roughly
   **two centuries** — the first as flesh, the second as a synthetic — before **emigrating
   off-world** to make room for new generations. The body dies mundanely; the mind persists

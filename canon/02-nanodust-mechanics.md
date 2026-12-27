@@ -26,7 +26,7 @@ communication. From that one bridge, everything else follows.
 - **Host.** A mind can run on a machine as well as in flesh — a **synthetic body**
   (Synth, by default an android), a **robotic body** (a workbot), or a **virtual world**. There is no fundamental
   difference between a person in a biological body and one who has transitioned.
-- **Connect.** Everyone is linked to the **Mindframe** and the net. There is no physical
+- **Connect.** Almost everyone is linked to the **Mindframe** and the net. There is no physical
   interface: people **think, and surf.**
 
 ## Hard limits — the rules that constrain every scene
