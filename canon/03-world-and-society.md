@@ -33,6 +33,11 @@ government funds a public news service, and the law protects its chiefs from dis
 Beside it stand privately owned outlets, many with a political line and rich owners, and
 countless individuals who report alone. Independence is real but never complete.
 
+Judges and other public officials are **career civil servants**, as they are in most of
+Europe today. Nobody elects them. They enter by public examination, rise by promotion, and
+can be removed for misconduct. They apply the law that the Mindframe draws from the
+majority, and they do not make it.
+
 Because the law follows what most people believe, whoever shapes belief shapes the law.
 Rich people own outlets and pay for persuasion. This shifts opinion at the margin, which
 matters when a question is close, and it cannot move a settled majority. Limits on how
