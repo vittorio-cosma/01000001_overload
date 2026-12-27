@@ -28,6 +28,13 @@ It is also the **guardian of each mind's integrity**: it fixes who you are by th
 one continuous link it holds to you, backs you up without pause, and restores a damaged
 mind to health in a fresh body when the flesh fails.
 
+There is no single majority and no single minority: each matter has its own. Most matters
+are decided at the level they concern, which may be a world, a city, or a community that
+is local or virtual. The people decide which level that is, through the Mindframe. If most
+of humanity believes that a rule holds for everyone, as most people today believe that
+killing is wrong, then it holds for everyone. If most of humanity believes that a matter
+belongs to a place or a community, it is decided there.
+
 > **The quiet argument of the whole world:** even a System faithfully tuned to the
 > majority still **fails the minority.** The failure is **political and human, not a
 > defect in the alignment.** Keep this in mind and the world's conflicts make sense.
