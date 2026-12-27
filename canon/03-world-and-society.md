@@ -140,6 +140,12 @@ that case. Anyone can also bring it to a public **complaints office**, which rec
 complaints about the machinery of the Mindframe and must answer them. The **police**
 enforce what the courts order.
 
+Most people trust the Mindframe without ever reading its record. A steady minority holds
+rumours and folk beliefs about it, for example that it favours some people or hides
+things. These people do not form one group. They sit in many separate circles, each circle
+believes something different, and the beliefs of one circle often contradict those of
+another. The beliefs are talk and habit, and they rarely turn into opposition.
+
 ## What the world is *about* (the themes)
 
 These are carried by the ecosystem, never stated on the page — but they are the point of
