@@ -173,9 +173,10 @@ briefly overlap (see **Permeation Window**).
 ### The Multitude
 The many divergent copies of a single mind that can arise when a forced reconnection goes
 wrong: re-acquiring a long-off-grid mind, the Mindframe preserves each coherent read it
-cannot match, held apart from one another in a **psychiatric hospital**. A consequence of
-the Mindframe fixing identity by **one continuous link** (see **Mindframe**), never by
-comparing snapshots.
+cannot match, held apart from one another in a **psychiatric hospital**. Each copy lives
+among ordinary patients who are compatible with it, and never meets another copy. A
+consequence of the Mindframe fixing identity by **one continuous link** (see
+**Mindframe**), never by comparing snapshots.
 
 ### Darknet
 The hidden part of the net, which a person reaches only with special software and which
