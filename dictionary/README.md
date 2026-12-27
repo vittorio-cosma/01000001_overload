@@ -58,6 +58,7 @@ Terms marked **❓** in the glossary still need a definition.
 ### I
 
 - [Identity Code](glossary.md#identity-code)
+- [Information Bubble](glossary.md#information-bubble)
 - [Internet](glossary.md#internet)
 - [Internet Navigation](glossary.md#internet-navigation)
 

@@ -339,6 +339,12 @@ tell the public what it does not know about itself. Nobody needs permission to d
 work.
 *(See [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md).)*
 
+### Information Bubble
+A circle of people who think alike and who mostly hear each other: a virtual world, a
+community or the audience of a news source. People spend most of their time inside their
+bubbles, as people do online today. No bubble is sealed, because work, family, place and
+the shared public news still bring other views. Some bubbles are hostile to each other.
+
 ### Collective Mind
 *Also: Inner System, Governing Innernet.*
 The shared unconscious flow of all minds through the Mindframe, from which the System

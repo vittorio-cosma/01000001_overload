@@ -154,6 +154,11 @@ that case. Anyone can also bring it to a public **complaints office**, which rec
 complaints about the machinery of the Mindframe and must answer them. The **police**
 enforce what the courts order.
 
+People spend most of their time with others who think as they do, in their virtual worlds,
+their communities and their news sources, as people do online today. These **information
+bubbles** are never sealed. Work, family, the place where a person lives and the shared
+public news still bring other views. Some bubbles are hostile to each other.
+
 Most people trust the Mindframe without ever reading its record. A steady minority holds
 rumours and folk beliefs about it, for example that it favours some people or hides
 things. These people do not form one group. They sit in many separate circles, each circle
