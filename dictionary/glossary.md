@@ -402,8 +402,7 @@ communication travels at light-speed and is bounded by the solar system — minu
 across the inner system, longer to the outer reaches. *(See [`../canon/01-whats-out.md`](../canon/01-whats-out.md).)*
 
 ### Artificial Womb
-An environment for gestating an embryo outside the body. **❓ needs definition**
-(Kapituleists consider it immoral).
+An environment for gestating an embryo outside the body. **❓ needs definition.**
 
 ### Deep Stream
 *Also: Deep Thought.*
