@@ -173,6 +173,9 @@ cross the solar system, nanofabrication and synthetic bodies.
 - Is whole-brain emulation theoretically feasible?
 - Is mind uploading consistent with the substrate-independence of computation?
 - Can injectable or nanoscale electronics interface with individual neurons?
+- Can an artificial limb be controlled by the nerves and give a sense of touch?
+- Does the body tolerate an implant for decades, or does it keep reacting to it?
+- Do people come to feel an artificial limb as part of their own body?
 
 **Questions about size or speed**
 
@@ -180,6 +183,7 @@ cross the solar system, nanofabrication and synthetic bodies.
 - What spatial and temporal resolution do current brain–machine interfaces achieve?
 - How large is a nanoparticle compared with a neuron, and how many could attach to one?
 - What communication latency does light-speed signalling impose across the solar system?
+- How does today's best artificial limb, organ or sense compare with the natural one?
 
 **Keywords**
 
