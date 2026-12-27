@@ -504,7 +504,11 @@ without working for it, what work gives people besides money, how working hours 
 changed, what machines do to jobs, and how much people care about their place in the order
 of incomes. It covers population: when world population is expected to peak, why people
 have fewer children, whether the number of children rises again, what follows if it does
-not, and how many people the Earth can feed.
+not, and how many people the Earth can feed. It covers true and false information in
+public: whether corrections change belief, how long the change lasts, whether it changes
+whom people support, what repetition does, why people share what they do not believe, how
+much false news people take in, and whether trust and belief in conspiracies have changed
+over time.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -608,6 +612,10 @@ not, and how many people the Earth can feed.
 - Do people who expect a much longer life have children later, or have fewer of them?
 - How many people can the Earth support? We hold one calculation about food only.
 - What does the latest projection of the United Nations say in full?
+- Does publishing a true finding change what people later do, and not only what they say
+  they believe?
+- How long does a correction last when it is repeated over months or years?
+- Do deepfakes make people trust real video less?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -649,6 +657,8 @@ not, and how many people the Earth can feed.
 - Do people work less when they receive money without conditions?
 - Does concern for one's place in the order of incomes fade when basic needs are met?
 - Does fertility rise again in the richest countries?
+- Does a correction ever make a false belief stronger?
+- Do people who trust the news less believe more false claims?
 - Do people judge someone less favourably after cosmetic surgery or with an artificial
   limb?
 
@@ -681,4 +691,8 @@ not, and how many people the Earth can feed.
 - world population projection peak; fertility decline education contraception; sustained
   low fertility long range scenarios; fertility rebound development; postponement first
   birth; carrying capacity food planetary boundaries
+- fact-check correction belief experiment; backfire effect; continued influence effect;
+  illusory truth repetition; accuracy prompt sharing; motivated reasoning; fake news
+  exposure share; conspiracy belief trend; institutional trust trend; inoculation
+  prebunking; deepfake credibility
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

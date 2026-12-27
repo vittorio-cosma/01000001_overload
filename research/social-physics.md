@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 140 general principles about human behaviour, each built on published
+It contains 151 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 140 principles
+## The 151 principles
 
 **Power**
 
@@ -236,6 +236,20 @@ Each principle has the same three parts:
 138. [If women keep having clearly fewer than two children each, the population does not level off but keeps falling in long-range calculations](#138-if-women-keep-having-clearly-fewer-than-two-children-each-the-population-does-not-level-off-but-keeps-falling-in-long-range-calculations)
 139. [In Britain and France in the 1980s and 1990s, women had their first child later mainly because they stayed longer in education](#139-in-britain-and-france-in-the-1980s-and-1990s-women-had-their-first-child-later-mainly-because-they-stayed-longer-in-education)
 140. [One calculation found that the Earth could feed about 10 billion people without breaking four environmental limits, but only if several large changes in farming and diet were all made together](#140-one-calculation-found-that-the-earth-could-feed-about-10-billion-people-without-breaking-four-environmental-limits-but-only-if-several-large-changes-in-farming-and-diet-were-all-made-together)
+
+**True and false information in public**
+
+141. [In survey experiments in several countries, reading a fact-check moved people's stated beliefs towards the facts, and a correction that made the false belief stronger was rare](#141-in-survey-experiments-in-several-countries-reading-a-fact-check-moved-peoples-stated-beliefs-towards-the-facts-and-a-correction-that-made-the-false-belief-stronger-was-rare)
+142. [In several experiments the effect of a correction could no longer be detected a week or a few weeks later, and in one study a second fact-check added no reliable effect](#142-in-several-experiments-the-effect-of-a-correction-could-no-longer-be-detected-a-week-or-a-few-weeks-later-and-in-one-study-a-second-fact-check-added-no-reliable-effect)
+143. [In experiments in the United States and France, corrected facts about a politician's claims improved what people knew and did not lower their support for the politician](#143-in-experiments-in-the-united-states-and-france-corrected-facts-about-a-politicians-claims-improved-what-people-knew-and-did-not-lower-their-support-for-the-politician)
+144. [A statement that people have seen once before seems more true to them, even when it is a false headline or contradicts something they know](#144-a-statement-that-people-have-seen-once-before-seems-more-true-to-them-even-when-it-is-a-false-headline-or-contradicts-something-they-know)
+145. [In online experiments, people said they would share false headlines that they would not have rated as accurate, and a prompt to think about accuracy slightly improved what they shared](#145-in-online-experiments-people-said-they-would-share-false-headlines-that-they-would-not-have-rated-as-accurate-and-a-prompt-to-think-about-accuracy-slightly-improved-what-they-shared)
+146. [People rate the same evidence as stronger when it favours their own side, and studies disagree on whether loyalty to a group or earlier belief is the cause](#146-people-rate-the-same-evidence-as-stronger-when-it-favours-their-own-side-and-studies-disagree-on-whether-loyalty-to-a-group-or-earlier-belief-is-the-cause)
+147. [In the United States from 2016 to 2018, news took up a small part of the time people spent on media, and websites judged fake, deceptive, of low quality or strongly partisan took up 0.15 in 100](#147-in-the-united-states-from-2016-to-2018-news-took-up-a-small-part-of-the-time-people-spent-on-media-and-websites-judged-fake-deceptive-of-low-quality-or-strongly-partisan-took-up-015-in-100)
+148. [Opinion polls in the United States and six European countries do not show that belief in conspiracy theories has risen over time](#148-opinion-polls-in-the-united-states-and-six-european-countries-do-not-show-that-belief-in-conspiracy-theories-has-risen-over-time)
+149. [Since 1990, trust in parliaments and governments has fallen on average across democracies, while trust in the police, the civil service and the legal system has risen](#149-since-1990-trust-in-parliaments-and-governments-has-fallen-on-average-across-democracies-while-trust-in-the-police-the-civil-service-and-the-legal-system-has-risen)
+150. [Short videos that warn about tricks of manipulation helped viewers to spot those tricks a little, and two games with the same aim mainly made players call more news fake](#150-short-videos-that-warn-about-tricks-of-manipulation-helped-viewers-to-spot-those-tricks-a-little-and-two-games-with-the-same-aim-mainly-made-players-call-more-news-fake)
+151. [A fake video of a politician was believed no more than the same false story told in text or sound, and people often judged real footage to be fake when it went against their side](#151-a-fake-video-of-a-politician-was-believed-no-more-than-the-same-false-story-told-in-text-or-sound-and-people-often-judged-real-footage-to-be-fake-when-it-went-against-their-side)
 
 ---
 
@@ -3682,6 +3696,343 @@ and not a full estimate of how many people the Earth can support.
 read any review of the many estimates of how many people the Earth can support.
 
 - [Feeding ten billion people is possible within four terrestrial planetary boundaries](https://doi.org/10.1038/s41893-019-0465-1) (Gerten, Heck, Jägermeyr and others, *Nature Sustainability*, 2020). The authors modelled world food production under limits on the loss of wildlife and habitats, the clearing of land, the use of fresh water and nitrogen. About 48.6 in 100 of present food production depends on breaking those limits, and present methods kept within them would feed 3.4 billion people at 2,355 kilocalories a day. If crops are moved and expanded where the limits allow, water and fertiliser are managed better, the loss and waste of food is halved and less animal protein is eaten, the figure is 10.2 billion, or between 9.6 and 10.9 billion if the food needed by each person is set continent by continent.
+
+---
+
+## True and false information in public
+
+### 141. In survey experiments in several countries, reading a fact-check moved people's stated beliefs towards the facts, and a correction that made the false belief stronger was rare
+
+A fact-check is a short published text that says whether a claim is true and gives the
+evidence. In 28 experiments in Argentina, Nigeria, South Africa and the United Kingdom,
+people who read a fact-check after a false claim believed the claim less than people who
+read the false claim alone, by 0.59 point on a scale of five steps. In the United States
+in 2016, a fact-check of a claim by a presidential candidate moved the beliefs of that
+candidate's own supporters towards the facts. A review of the research concludes that the
+"backfire effect", in which a correction makes the false belief stronger, is not a
+reliable finding: it appeared mostly in studies that measured belief with a single
+question.
+
+**When it may not happen:** A pooled analysis of 75 reports on false claims about science
+found a large effect of the false claim and no reliable overall effect of correcting it,
+on a strict measure that also counts how far belief stays from that of people who never
+saw the false claim. On the narrower measure of how far a correction moved belief back,
+the same analysis did find a reliable effect. Corrections did worse on subjects that
+divide people politically, but not reliably so once the analysis took into account how
+strongly the false claim had first taken hold. In the first experiment in the United
+States, the candidate's supporters moved less than the other candidate's supporters when
+the fact-check was followed by a denial from his campaign, although this gap did not
+appear in every sample or comparison. They also rated the article that carried the
+fact-check as less fair. The experiments made people read the correction, which nobody is
+made to do in ordinary life, and they measured what people said and not what they did.
+
+**Research:** Two sets of survey experiments, one review and one pooled analysis. Several
+authors appear on more than one of these studies and on the studies under principles 142
+and 143, so the studies are not fully independent of one another. We read the experiments
+in the United States in the authors' manuscript of January 2019 and the pooled analysis in
+the authors' manuscript, which carries the figures of the publisher's correction of 2025.
+We did not read the supplementary material of the experiments in four countries or of the
+pooled analysis. We could not read two earlier studies of the backfire effect, or three
+pooled analyses of debunking, fact-checking and the lasting influence of false
+information.
+
+- [The global effectiveness of fact-checking: Evidence from simultaneous experiments in Argentina, Nigeria, South Africa, and the United Kingdom](https://doi.org/10.1073/pnas.2104235118) (Porter and Wood, *Proceedings of the National Academy of Sciences*, 2021). In 28 experiments on 22 fact-checks, run in four countries in 2020, fact-checks lowered belief in false claims by 0.59 point on a scale of five steps. Seeing the false claim alone raised false belief by 0.07 point, which was not a reliable difference. About two weeks later, 9 of 15 effects that were tested in one country only could still be detected. No correction made false belief stronger in any country or political group.
+- [Taking Fact-Checks Literally But Not Seriously? The Effects of Journalistic Fact-Checking on Factual Beliefs and Candidate Favorability](https://doi.org/10.1007/s11109-019-09528-x) (Nyhan, Porter, Reifler and Wood, *Political Behavior*, 2020). In two experiments in the United States during the presidential campaign of 2016, a fact-check of a claim by Donald Trump moved the beliefs of his supporters towards the facts, by between 0.54 and 0.97 point on a scale of five steps. The fact-check did not reliably change how favourably his supporters rated him or, five days later, whether they meant to vote for him. His supporters rated the article with the fact-check as less fair.
+- [Searching for the Backfire Effect: Measurement and Design Considerations](https://doi.org/10.1016/j.jarmac.2020.06.006) (Swire-Thompson, DeGutis and Lazer, *Journal of Applied Research in Memory and Cognition*, 2020). This review concludes that the backfire effect is not a robust and reliable finding. Of the backfire effects that the authors found, 81 in 100 came from studies that measured belief with a single question. The authors add that a corrected claim often keeps some influence, and that belief can drift back over time.
+- [A meta-analysis of correction effects in science-relevant misinformation](https://doi.org/10.1038/s41562-023-01623-8) (Chan and Albarracín, *Nature Human Behaviour*, 2023). The authors pooled 75 reports with 53,320 participants. In the figures of the publisher's correction of 2025, the false information had a large effect and the combined effect of debunking was small and not reliable. Corrections did better on subjects that were not politically divisive and on subjects that people were likely to know already, but neither difference stayed reliable once the analysis took into account how strongly the false claim had first taken hold. Tests for missing unpublished results disagreed with one another.
+
+---
+
+### 142. In several experiments the effect of a correction could no longer be detected a week or a few weeks later, and in one study a second fact-check added no reliable effect
+
+A correction changes what people say they believe at once, but the change often does not
+last. In the United States and Great Britain, fact-checks of four false claims about
+COVID-19 lowered belief straight away, and no effect could be detected at the next survey,
+some weeks later, although in Great Britain a very small lasting effect cannot be ruled
+out. Showing people fact-checks in two surveys did not reliably lower belief more than
+showing them once. In another experiment, belief in a claim that had been corrected was
+back at the level of people who had seen nothing after one week. True statements that were
+confirmed stayed believed over the same week.
+
+**When it may not happen:** The experiments under principle 141, which were followed up in
+three of the four countries, found most effects still present after about two weeks, so
+the studies disagree on how fast the effect fades. The subjects, the countries and the
+times between surveys all differ. None of these studies followed people for longer than
+some months, and none tested a correction that is repeated many times over a long period,
+as a news service might repeat it.
+
+**Research:** Two sets of experiments. We read the first in a publisher's proof. We did
+not read the supplementary material of the first study or open the data files of the
+second. We could not read a pooled analysis of the influence that false information keeps
+after a correction.
+
+- [The ephemeral effects of fact-checks on COVID-19 misperceptions in the United States, Great Britain and Canada](https://doi.org/10.1038/s41562-021-01278-3) (Carey, Guess, Loewen and others, *Nature Human Behaviour*, 2022). In survey experiments in 2020 and 2021, between 7 and 32 in 100 people believed each of four false claims about COVID-19. Fact-checks lowered belief straight away in every sample, by between 0.14 and 0.25 point on a scale of four steps. In the United States and Great Britain no effect could be detected at the following survey, and seeing fact-checks twice added no reliable effect. No behaviour was measured.
+- [Can corrections spread misinformation to new audiences? Testing for the elusive familiarity backfire effect](https://doi.org/10.1186/s41235-020-00241-6) (Ecker, Lewandowsky and Chadwick, *Cognitive Research: Principles and Implications*, 2020). Three online experiments with 1,718 adults in the United States tested whether a correction makes people believe a false claim that they had never heard. One experiment found a small effect of this kind and a larger repeat of it did not. Belief in a corrected claim was 1.92 on a scale from 0 to 10 at once and 3.82 after a week, while belief in confirmed true claims stayed level. When people read only the correction, of a claim that they had not seen before, while their attention was divided, their belief a week later was not reliably lower than that of people who had seen nothing.
+
+---
+
+### 143. In experiments in the United States and France, corrected facts about a politician's claims improved what people knew and did not lower their support for the politician
+
+Knowing the facts better and changing sides are different things. In the United States,
+explanations of true and false statements by a presidential candidate moved belief in the
+right direction among supporters of both parties, and the change in belief had almost no
+link with how people meant to vote. The experiments in the United States under principle
+141 also found no reliable change in how the same candidate's supporters rated him or
+meant to vote. In 2017, in the five regions of France where a candidate's party was
+strongest, people who read a candidate's misleading figures on immigration followed by the
+official figures answered questions about the facts far more accurately, and their stated
+intention to vote for that candidate was as much raised as that of people who read the
+misleading figures alone.
+
+**When it may not happen:** All three studies measured what people said they would do,
+shortly after reading, and not how they voted. The French result is not statistically
+reliable unless past voting is taken into account, and a second method of asking, which
+lets people answer without saying their choice directly, found no difference between the
+groups. The authors suggest that any text about immigration made the subject more
+prominent in readers' minds, which favoured that candidate. One of the experiments in the
+United States found small links between belief and voting intention. Each study concerns
+one politician.
+
+**Research:** Two sets of survey experiments. We did not read the online appendix of the
+French study. None of the studies that we read follows whether a published correction
+changes how people later vote or act.
+
+- [Processing political misinformation: comprehending the Trump phenomenon](https://doi.org/10.1098/rsos.160802) (Swire, Berinsky, Lewandowsky and Ecker, *Royal Society Open Science*, 2017). In two online experiments in the United States in 2015 and 2016, with 1,776 and 960 people, explanations moved belief in the right direction in both parties. In the first, a false statement was believed more by Republican supporters of Donald Trump and less by Democrats when his name was attached to it, and the change in belief faded somewhat over a week without returning to the starting level. In the first experiment only 2 of 48 links between the change in belief and voting intention or feelings were reliable.
+- [Facts, alternative facts, and fact checking in times of post-truth politics](https://doi.org/10.1016/j.jpubeco.2019.104123) (Barrera, Guriev, Henry and Zhuravskaya, *Journal of Public Economics*, 2020). In an online experiment in March 2017 with 2,480 adults in the five regions of France where the Front National was strongest, reading misleading figures on immigration from Marine Le Pen raised the stated intention to vote for her by 4.9 percentage points, from 37.3 in 100. Reading the same figures followed by official facts raised it by 4.8 points, although the share of people who answered a question about refugees correctly rose by 31.2 points. The official facts alone raised the intention by 3.0 points, which was not a reliable difference.
+
+---
+
+### 144. A statement that people have seen once before seems more true to them, even when it is a false headline or contradicts something they know
+
+Repetition makes a statement feel true. In experiments with false news headlines that had
+really circulated, shown in the layout of a social network, headlines that people had seen
+once earlier in the study were rated as more accurate than new ones, and the difference
+was still there a week later. It appeared for headlines that went against the reader's
+politics and for headlines that carried a warning that fact-checkers disputed them. In a
+laboratory study, students rated repeated false statements as more true even when a later
+test showed that they knew the correct answer.
+
+**When it may not happen:** The effect is small, and most false headlines were still not
+believed: between about 15 and 22 in 100 were judged accurate. Repetition did not raise
+belief in statements that were wildly implausible, although a later study, which we did
+not read and which the review under principle 145 cites, reports the effect for
+implausible statements as well. Knowledge still mattered far more than repetition in the
+laboratory study. The experiments under principle 142, which used claims chosen to be new
+to readers, found that one exposure to a false claim raised belief only in some of their
+tests.
+
+**Research:** Two sets of experiments, one of them two small experiments with 40 students
+each at a single university. We read the first study in the authors' manuscript. We did
+not read the supplementary material of either.
+
+- [Prior exposure increases perceived accuracy of fake news](https://doi.org/10.1037/xge0000465) (Pennycook, Cannon and Rand, *Journal of Experimental Psychology: General*, 2018). In three online experiments, false headlines that people had seen once before were rated 1.77 for accuracy on a scale of four steps, against 1.65 for new ones. The number of the 949 participants whose average rating judged the false headlines accurate rose from 38 to 73. The effect was about as large for headlines that carried a warning from fact-checkers, and it was still present a week later. Statements such as "The Earth is a perfect square" did not gain.
+- [Knowledge does not protect against illusory truth](https://doi.org/10.1037/xge0000098) (Fazio, Brashier, Payne and Marsh, *Journal of Experimental Psychology: General*, 2015). In two laboratory experiments with 40 students each, repeated false statements were rated 3.53 for truth on a scale of six steps and new ones 3.26. The difference appeared also for statements that contradicted something the student later showed that they knew. Known falsehoods were still rated far lower than unknown ones, at 2.76 against 4.03.
+
+---
+
+### 145. In online experiments, people said they would share false headlines that they would not have rated as accurate, and a prompt to think about accuracy slightly improved what they shared
+
+Sharing a story and believing it are different acts. When people in the United States were
+asked whether headlines were accurate, they told true from false fairly well. When other
+people were asked whether they would share the same headlines, whether the headline suited
+their politics mattered far more than whether it was true. Yet when they were asked how
+important it was to share only accurate content, the most common answer was "extremely
+important". The authors conclude that people often share without thinking about accuracy
+at all. When people were first asked to rate the accuracy of one unrelated headline, they
+said they would share fewer false headlines. In a field test with users of Twitter who had
+earlier shared links to two untrustworthy news sites, those who received such a request by
+private message shared links to news sites of slightly higher quality during the next day.
+
+**When it may not happen:** The effect in the field test was small, it appeared in posts
+passed on from others and not in posts that users wrote themselves, and it did not appear
+in every way of analysing the data. Sharing in the surveys was a stated intention. The
+studies concern political news in the United States. A separate experiment with video
+clips, under principle 151, found that a reminder about accuracy made people reject more
+real clips as well as more fakes. Researchers who hold that people reason to protect their
+group, under principle 146, give a different account of why people believe what suits
+their side.
+
+**Research:** One set of survey experiments with a field experiment, and one specialist
+review by two of the same authors. We read both in the authors' preprints and not in the
+journal texts. The preprint of the experiments gives the size of its first sample
+differently in different places, so we give no sample sizes for the surveys. One author of
+the experiments has had funding from Facebook, and another has had other research funded
+by Google.
+
+- [Shifting attention to accuracy can reduce misinformation online](https://doi.org/10.1038/s41586-021-03344-2) (Pennycook, Epstein, Mosleh and others, *Nature*, 2021). In survey experiments with people in the United States, true headlines were rated as accurate far more often than false ones, but for sharing, agreement with the reader's politics mattered about three times as much as truth. Rating the accuracy of one neutral headline first lowered the stated sharing of false headlines and left true ones unchanged. A private message with the same request to 5,379 users of Twitter who had shared links to Breitbart or Infowars slightly raised the average quality of the news sites that they shared in the next 24 hours. The effect was in posts passed on from others, and not every analysis found it.
+- [The Psychology of Fake News](https://doi.org/10.1016/j.tics.2021.02.007) (Pennycook and Rand, *Trends in Cognitive Sciences*, 2021). This review, which draws heavily on the authors' own studies in the United States, reports that whether a headline is true affects belief more than whether it suits the reader's politics, and that people who reflect more believe false news less. It reports that warnings from fact-checkers reduce false belief and sharing, and that they are slow, cannot cover everything and can make unmarked false stories seem checked. It says that the effect of false news on votes remains an open question.
+
+---
+
+### 146. People rate the same evidence as stronger when it favours their own side, and studies disagree on whether loyalty to a group or earlier belief is the cause
+
+In an experiment with 1,750 adults in the United States, people rated a test of careful
+thinking as better evidence of an open mind when they were told that people on their own
+side of the dispute about climate change score higher on it. People on the left and on the
+right did this to a similar degree. The author's reading is that people use their
+reasoning to protect the standing of their group. Three later experiments separated two
+things that usually go together: a person's political identity and what the person already
+believed about the subject. In the first of the three, better reasoners were not reliably
+more swayed by identity. In the other two they were, until earlier belief was taken into
+account.
+
+**When it may not happen:** The later authors say that clear evidence for reasoning in
+defence of a group is lacking, and not that the effect has been shown to be absent.
+Earlier beliefs may themselves come from political identity, and identity still had a
+direct effect on judgements in all three of their experiments. In the experiment with
+1,750 adults, the stronger one-sidedness among better reasoners appeared when the message
+favoured people who accept climate change, and not when it favoured those who doubt it.
+All four experiments were single surveys in the United States.
+
+**Research:** One experiment and one set of three experiments that test its reading. We
+read the second in the authors' preprint and did not read its supplement. We could not
+read an earlier experiment on this question, a registered repeat of a related experiment
+that challenges the first reading, or a study that argues that people who believe false
+news are inattentive and not biased.
+
+- [Ideology, motivated reasoning, and cognitive reflection](https://doi.org/10.1017/S1930297500005271) (Kahan, *Judgment and Decision Making*, 2013). In an online experiment with 1,750 adults in the United States, people on the left and on the right both rated a thinking test at 3.0 out of 6 as evidence of an open mind when told nothing more. Told that people who doubt climate change score better, the right rated it 2.4 and the left 3.5. Told the opposite, the right rated it 3.1 and the left 2.6. Political outlook had no reliable link with scores on the test.
+- [Rethinking the link between cognitive sophistication and politically motivated reasoning](https://doi.org/10.1037/xge0000974) (Tappin, Pennycook and Rand, *Journal of Experimental Psychology: General*, 2021). In three experiments in the United States that were registered in advance, with about 1,200, 2,050 and 1,980 people, political identity and earlier belief were measured separately. In the first, better reasoning did not strengthen the effect of identity. In the other two it did when identity was tested alone, and the effect was no longer reliable once earlier belief was in the same analysis. The authors say that their design cannot show what causes the judgements.
+
+---
+
+### 147. In the United States from 2016 to 2018, news took up a small part of the time people spent on media, and websites judged fake, deceptive, of low quality or strongly partisan took up 0.15 in 100
+
+Measurements of what people in the United States watched on television and visited online
+show that most media time does not go to news at all. Adults spent about 460 minutes a day
+on media, and news took at most about 14 in 100 of that time, most of it on television.
+Websites that had been listed as fake, deceptive, of low quality or strongly partisan took
+0.15 in 100. In Brazil during the election of 2022, news made up less than 1 in 100 of the
+links and apps that a group of internet users opened. In that group, people who read more
+news from long-established outlets came to believe fewer false claims about the voting
+system.
+
+**When it may not happen:** How much time people spend on something does not show how much
+it changes them. The authors of the first study say that a minute of false news might
+influence a person more than a minute of other content, and that it could matter greatly
+for particular groups. About 2 in 100 members of their computer panel took in more false
+news than ordinary news. Their list of websites misses false statements from reliable
+outlets and posts on social networks that link to no website. The Brazilian study observed
+people and did not assign anything at random, so it cannot show that the news caused the
+change. Its group was richer, more educated and more interested in politics than Brazil as
+a whole, and the false claims were widely believed: about half the group rated the most
+common one as accurate.
+
+**Research:** One study of media use and one study that observed the same people over four
+months. The second was funded by the journalism project of the company that owns Facebook
+and WhatsApp. We did not read the supplementary material of either. We could not read an
+article of 2024 on mistaken ideas about the harms of false information online.
+
+- [Evaluating the fake news problem at the scale of the information ecosystem](https://doi.org/10.1126/sciadv.aay3539) (Allen, Howland, Mobius and others, *Science Advances*, 2020). The authors combined a television panel of about 100,000 people in the United States with panels of web and mobile use, from 2016 to 2018. Adults spent about 460 minutes a day on media, of which news was at most 14.2 in 100: 54 minutes of television news and 9.7 minutes of online news. Time on 98 websites judged fake, deceptive, of low quality or strongly partisan was 0.15 in 100 of the total. Only 1.97 in 100 members of the computer panel took in more of it than of ordinary news.
+- [The Electoral Misinformation Nexus: How News Consumption, Platform Use, and Trust in News Influence Belief in Electoral Misinformation](https://doi.org/10.1093/poq/nfae019) (Mont'Alverne, Ross Arguedas, Banerjee and others, *Public Opinion Quarterly*, 2024). The authors recorded the web and app use of about 2,200 internet users in Brazil and surveyed them four times around the election of 2022. News was 0.8 in 100 of what they opened, and outlets older than the internet had 96 in 100 of news views. Between 36 and 51 in 100 rated each of four false claims about the voting system as accurate. People who used more news from the older outlets came to believe fewer of the claims. Use of Facebook and WhatsApp showed no link with belief.
+
+---
+
+### 148. Opinion polls in the United States and six European countries do not show that belief in conspiracy theories has risen over time
+
+A conspiracy theory is a belief that a hidden group secretly causes an event. It is often
+said that such beliefs have grown since social networks appeared. A comparison of polls
+that asked the same question at different times does not show this. Of 37 older theories
+that were asked about again in the United States, after between seven months and 55 years,
+belief rose reliably in 6, did not change reliably in 16 and fell reliably in 15. In six
+European countries between 2016 and 2018, belief rose in 1 of 35 comparisons and fell in
+7. A measure of the general tendency to see conspiracies in the United States showed no
+reliable trend between 2012 and 2021.
+
+**When it may not happen:** Some beliefs did rise, for example that governments hide
+contact with aliens. Belief in some theories remains high: about three in ten people in
+the United States said that the coronavirus was created and released on purpose. Only
+theories that had been polled before could be compared, so a new theory cannot show a
+rise. The authors cannot rule out that people who hold such beliefs have become less
+willing to answer polls.
+
+**Research:** One study that compares polls over time. Its concluding section gives a
+count of rising beliefs that does not match its own tables, so we use the tables. We did
+not read the file with the details of each poll.
+
+- [Have beliefs in conspiracy theories increased over time?](https://doi.org/10.1371/journal.pone.0270429) (Uscinski, Enders, Klofstad and others, *PLOS ONE*, 2022). In polls in the United States, belief rose reliably in 6 of 37 older conspiracy theories that were asked about again, did not change reliably in 16 and fell reliably in 15, with an average change of 3.84 percentage points downward. In Germany, Great Britain, Italy, Poland, Portugal and Sweden between 2016 and 2018, belief rose in 1 of 35 comparisons, fell in 7 and did not change reliably in 27. The belief that the coronavirus was deliberately created and released was held by 31 in 100 in March 2020 and 29 in 100 in May 2021.
+
+---
+
+### 149. Since 1990, trust in parliaments and governments has fallen on average across democracies, while trust in the police, the civil service and the legal system has risen
+
+Trust in public institutions has not collapsed as a whole. A study that combined surveys
+of several million people in 89 democracies found that the share who trust their
+parliament fell by about 0.3 percentage points a year after 1990, and the share who trust
+their government by a little less. Over the same years the share who trust the police rose
+by about 0.4 points a year, and trust in the civil service and in the legal system rose
+slightly. The fall concerns the institutions that people elect, and the rise concerns the
+institutions that carry out and apply the rules.
+
+**When it may not happen:** In most single countries, trust in parliament and government
+moves up and down without a clear direction. Trust in parliament fell in about 36
+democracies, including the United States, France, Italy and Brazil, and rose in six,
+including Denmark, Norway, Sweden and Switzerland. In Asia and the Pacific the combined
+figures for parliament and government rose. In Latin America trust in the civil service
+and the legal system fell. The data end in 2019, before the COVID-19 pandemic, and the
+study does not examine causes.
+
+**Research:** One study that combines many existing surveys. We did not read its online
+appendices. We could not read a comparative study of trust in the press or a review of
+research on trust in the news media.
+
+- [A Crisis of Political Trust? Global Trends in Institutional Trust from 1958 to 2019](https://doi.org/10.1017/S0007123424000498) (Valgarðsson, Jennings, Stoker and others, *British Journal of Political Science*, 2025). The authors combined 50 survey projects with 5.3 million respondents in 143 countries, and based their results for the world on about 4.3 million respondents in 89 democracies. The average change in a year since 1990 was a fall of 0.29 percentage points in trust in parliament, 0.25 in government and 0.12 in political parties, and a rise of 0.43 in the police, 0.18 in the civil service and 0.07 in the legal system. Trust in parliament was falling in about 36 democracies and rising in six.
+
+---
+
+### 150. Short videos that warn about tricks of manipulation helped viewers to spot those tricks a little, and two games with the same aim mainly made players call more news fake
+
+Some researchers try to protect people before they meet false information, by showing them
+how manipulation works. In seven experiments in the United States, videos of about a
+minute and a half, each explaining one trick such as a false choice between two options,
+made viewers better at recognising that trick in posts they saw afterwards. When the
+videos were shown as advertisements on YouTube, the gain within a day was real but smaller
+than the smallest gain that the authors had decided in advance would matter. A second team
+analysed again the data from five studies of two online games built for the same purpose.
+They found no evidence that the games made players better at telling true news from false.
+This is the result for the five studies taken together: the largest of them showed a small
+gain, and so did a later study in India that the same team analysed. The players had
+become more ready to call any news false.
+
+**When it may not happen:** The two results concern different teaching materials and
+different tests, and the second team did not analyse the videos. The study did not measure
+whether the effect of the videos lasts beyond a day. The test posts were manipulative,
+which is not the same as false. The study of the videos was paid for by a unit of Google,
+and one of its authors works there.
+
+**Research:** One set of seven experiments and one new analysis of five earlier studies,
+which was not registered in advance. We read the second in the accepted manuscript. We did
+not read the supplementary material of either.
+
+- [Psychological inoculation improves resilience against misinformation on social media](https://doi.org/10.1126/sciadv.abo6254) (Roozenbeek, van der Linden, Goldberg and others, *Science Advances*, 2022). In six online experiments with 6,464 people in the United States, five short videos improved the recognition of the manipulation trick that each explained, by between 0.28 and 0.68 of a standard deviation, and 16 of 20 outcomes planned in advance were supported. In a field experiment on YouTube with 22,632 answers, recognition improved by 0.09 of a standard deviation, below the 0.10 that the authors had set as the smallest effect that would matter. Google Jigsaw funded the study.
+- [Gamified inoculation interventions do not improve discrimination between true and fake news: Reanalyzing existing research with receiver operating characteristic analysis](https://doi.org/10.1037/xge0001395) (Modirrousta-Galian and Higham, *Journal of Experimental Psychology: General*, 2023). The authors analysed again the data of 17,867 people from five published studies of two online games. Players' ability to tell true from false news did not improve reliably more than that of people who did not play. Their readiness to call any news false rose by 0.41 of a standard deviation more than in the comparison groups.
+
+---
+
+### 151. A fake video of a politician was believed no more than the same false story told in text or sound, and people often judged real footage to be fake when it went against their side
+
+A deepfake is a video made or altered by software to show a person doing something that
+the person did not do. In a survey of 5,724 people in the United States, an invented
+scandal about a politician was found at least somewhat credible by 42 in 100 people who
+saw it as a deepfake video, 44 in 100 who heard it as fake sound and 42 in 100 who read it
+as fake text. Asked to sort eight clips into real and fake, people were right between 52
+and 60 times in 100. A little under a third of the real clips were called fake, and which
+real clips a person doubted depended strongly on the person's party. A separate study of
+72 real clips found that video made people more sure than a written transcript that the
+event had happened, and persuaded them only slightly more.
+
+**When it may not happen:** The invented scandal in the deepfake study concerned one
+politician, the study measured only the first reaction, and its authors say that later
+deepfakes may be more convincing. It asked whether a clip was faked and not whether the
+event happened. The second study used real clips and transcripts that are unlike ordinary
+news articles, so the difference between video and text is probably overstated. Neither
+study tests a fake video that is spread together with other false evidence.
+
+**Research:** Two sets of survey experiments. The second was funded by a unit of Google.
+We did not read the online appendix of either. We could not read an earlier experiment on
+whether political deepfakes deceive people and lower their trust in news.
+
+- [Political Deepfakes Are as Credible as Other Fake Media and (Sometimes) Real Media](https://doi.org/10.1086/732990) (Barari, Lucas and Munger, *The Journal of Politics*, 2025). In a survey of 5,724 people in the United States, invented scandals about Elizabeth Warren were found at least somewhat credible by 42 in 100 as a deepfake video, 44 in 100 as fake sound and 42 in 100 as fake text. Sorting eight clips into real and fake, people were right between 52 and 60 times in 100. Real leaked footage of Barack Obama was judged authentic by 50 in 100 Republicans and 21 in 100 Democrats. A briefing about deepfakes and a reminder about accuracy did not improve the sorting.
+- [The (minimal) persuasive advantage of political video over text](https://doi.org/10.1073/pnas.2114388118) (Wittenberg, Tappin, Berinsky and Rand, *Proceedings of the National Academy of Sciences*, 2021). In two survey experiments with 7,609 people in the United States and 72 real clips, video raised the belief that the event had happened by 0.26 and 0.28 of a standard deviation more than a transcript did. It changed attitudes by 0.08 and 0.11 more, and the wish to share by 0.08 more. Jigsaw, a unit of Google, funded the study.
 
 ---
 
