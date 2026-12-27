@@ -62,6 +62,10 @@ Nobody reveres them and nobody despises them as a group, although some older Syn
 down to them and some miss their own biological years. Full definitions are in
 [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
+People change virtual body freely, and most of them are not affected for long. A physical
+body is changed rarely, because it is costly. A person who is distressed about their body
+is not cured by a new one.
+
 ## Who watches the Mindframe
 
 No single body watches over the Mindframe. The work is split into four jobs, and different
