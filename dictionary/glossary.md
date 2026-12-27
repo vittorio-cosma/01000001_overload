@@ -452,10 +452,3 @@ prison. The virtual world inside is real to the minds that live in it and virtua
 everything outside. Patients live together with other patients who are compatible with
 them. Some patients never get better. They are never released, and the hospital manages
 them for as long as they live (see **The Multitude**).
-
-### The Temple — a place of disconnection and introspection
-Where individuals go to disconnect from the net, apps and add-ons, left alone with just
-their mind and senses, for introspection and meditation. Likely designed to limit
-external stimuli (like a Faraday cage). For the constantly connected, the disconnection
-can be jarring and unsettling — the sudden silence overwhelming — so an app called
-**Realitycheck** is recommended to stay grounded. (Doctor Wen is the doctor at the Temple.)

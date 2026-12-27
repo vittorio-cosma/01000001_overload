@@ -41,7 +41,7 @@ These are the load-bearing constraints, and the world only holds together while 
   self-sufficient, *people* flow in freely as data. Rescue across the system is a **data
   problem, not a spaceflight.**
 - **The link is continuous and hard to break.** It is **not** interrupted by sleep. Only
-  **bodily death** or **physical shielding** (a Faraday room, the Temple) breaks it.
+  **bodily death** or **physical shielding** (a Faraday room) breaks it.
 - **Answers come as each person has set them.** The link works in both directions all the
   time. Each person's own settings decide whether an answer comes when they simply think of
   something, or only when they ask on purpose. It is like one of today's personal

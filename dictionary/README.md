@@ -110,7 +110,6 @@ Terms marked **❓** in the glossary still need a definition.
 ### T
 
 - [The System](glossary.md#the-system)
-- [The Temple — a place of disconnection and introspection](glossary.md#the-temple--a-place-of-disconnection-and-introspection)
 - [The Welding](glossary.md#the-welding)
 
 ### U
