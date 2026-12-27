@@ -123,6 +123,13 @@ The combined reading of everyone's values is a **public record that anyone may r
 The record never shows the mind of one single person. A journalist is anyone who does the
 work of studying that record and explaining it, and nobody needs permission to do so.
 
+When a journalist publishes proof of a wrong, three things can follow, as they can today.
+People read it, and their opinion, which the Mindframe gathers, may change the law over
+time. Anyone who was harmed can take the proof to a **judge**, who can order a remedy in
+that case. Anyone can also bring it to a public **complaints office**, which receives
+complaints about the machinery of the Mindframe and must answer them. The **police**
+enforce what the courts order.
+
 ## What the world is *about* (the themes)
 
 These are carried by the ecosystem, never stated on the page — but they are the point of
