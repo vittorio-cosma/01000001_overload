@@ -312,9 +312,10 @@ perceive everything but have little or no control over their actions.
 The complex AI that rules the world; every decision is taken and enforced by it. It
 analyses the consciousness of all humanity flowing through the Mindframe every
 instant, assessing public values and the moral compass on every issue, and uses this
-to guide decisions — more a social construct than a political one (no parties, no
-debate). Its decisions are final and reflect the majority; minorities have a hard
-time. **Journalists** study the public record of what it reads and report on it.
+to guide decisions. It is a bureaucratic machinery more than a political body: there are
+no parties and no vote. People still discuss and argue in the open, and what the majority
+comes to feel becomes the law. Its decisions are final and reflect the majority;
+minorities have a hard time. **Journalists** study the public record of what it reads and report on it.
 
 ### CIS
 *Also: Central Intelligence System.*
