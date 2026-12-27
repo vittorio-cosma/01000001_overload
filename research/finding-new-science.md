@@ -96,7 +96,10 @@ tests that [`social-physics.md`](social-physics.md) uses.
 3. **It directly discusses the claim.** A paper on a neighbouring subject, which mentions
    the claim in passing, does not pass.
 4. **You have read all of it.** A summary, an abstract or a search result is not enough.
-   Check every statement that you will write against the text of the paper.
+   Check every statement that you will write against the text of the paper. When the
+   publisher refuses the download, a complete copy of the same article from another place
+   passes, for example the Internet Archive or a university page. Say in your note where
+   you read it, and keep the link to the publisher as the link of the paper.
 
 If you cannot obtain the whole text, do not store the paper, and do not store it with a
 warning. Narrow the claim to what the sources you have read can support, or tell the
