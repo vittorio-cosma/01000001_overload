@@ -481,9 +481,6 @@ accounts do, and what the design of a platform changes.
   reported?
 - What happens to law that follows a continuous measure of opinion? No such system has
   been studied.
-- Does an independent television channel change votes where the state controls the other
-  channels? A well-known study of Russia exists (Enikolopov, Petrova and Zhuravskaya,
-  *American Economic Review*, 2011), but we could not read the published article.
 - Does direct democracy change how much a government spends? A study of Swiss cantons
   exists (Funk and Gathmann, *The Economic Journal*, 2011), but we could read only an early
   draft.

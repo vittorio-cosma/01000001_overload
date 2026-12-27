@@ -4,7 +4,7 @@
      paper, run: python3 research/build-index.py -->
 
 This page lists every paper that the [research folder](README.md) cites, in one place.
-There are 299 papers, in alphabetical order of the first author. Use it to find
+There are 300 papers, in alphabetical order of the first author. Use it to find
 out whether we already have a paper before you search for a new one.
 
 A paper is kept in one of two places, and this page covers both:
@@ -34,6 +34,7 @@ the note on the paper says so.
 | [The local-ladder effect](https://doi.org/10.1177/0956797611434537) | Anderson, Kraus, Galinsky and Keltner | 2012 | *Psychological Science* | [Principle 18](social-physics.md#18-people-care-about-rank-and-respect-as-well-as-money) |
 | [Changing Owners, Changing Content: Does Who Owns the News Matter for the News?](https://doi.org/10.1080/10584609.2017.1375581) | Archer and Clinton | 2018 | *Political Communication* | [Principle 89](social-physics.md#89-after-two-very-rich-people-took-over-news-outlets-what-those-outlets-put-forward-changed) |
 | [Competing Technologies, Increasing Returns, and Lock-In by Historical Events](https://doi.org/10.2307/2234208) | Arthur | 1989 | *The Economic Journal* | [Principle 3](social-physics.md#3-the-more-people-depend-on-a-system-the-harder-it-becomes-to-leave-it) |
+| Effects of group pressure upon the modification and distortion of judgments | Asch | 1951 | *Groups, Leadership and Men, a book edited by Guetzkow* | [Principle 17](social-physics.md#17-people-often-go-along-with-a-group-that-is-clearly-wrong) |
 | [The Quran and the Sword](https://doi.org/10.1093/jeea/jvad015) | Auriol, Platteau and Verdier | 2023 | *Journal of the European Economic Association* | [Principle 38](social-physics.md#38-a-ruler-who-could-not-defeat-a-revolt-led-by-religious-authorities-may-choose-to-buy-their-support) |
 | [Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians](https://doi.org/10.1086/699209) | Avis, Ferraz and Finan | 2018 | *Journal of Political Economy* | [Principle 47](social-physics.md#47-publishing-findings-can-reduce-wrongdoing-when-legal-or-reputational-costs-may-follow) |
 | [Does Science Advance One Funeral at a Time?](https://doi.org/10.1257/aer.20161574) | Azoulay, Fons-Rosen and Graff Zivin | 2019 | *American Economic Review* | [Principle 23](social-physics.md#23-new-ideas-can-spread-more-easily-after-a-leading-figure-dies) |

@@ -749,8 +749,7 @@ but it cannot prove that isolation is the cause. One experiment has measured the
 company after ten hours alone. The evidence about quarantine comes mostly from small
 studies, and few of them compared people in quarantine with other people. The evidence
 about long isolation comes from carefully selected crews who were isolated together, and
-not from people who were completely alone. Nobody has studied isolation in people whose
-minds are backed up or whose bodies are artificial.
+not from people who were completely alone.
 
 - [Loneliness and Social Isolation as Risk Factors for Mortality](https://doi.org/10.1177/1745691614568352) (Holt-Lunstad and others, *Perspectives on Psychological Science*, 2015). This review combined 70 earlier studies that followed more than three million people for about seven years on average. After allowing for other differences between the people, socially isolated people were 29% more likely to die during that time, lonely people 26% more likely, and people living alone 32% more likely. The studies show a link but cannot prove that isolation causes earlier death.
 - [Acute social isolation evokes midbrain craving responses similar to hunger](https://doi.org/10.1038/s41593-020-00742-z) (Tomova and others, *Nature Neuroscience*, 2020). Forty healthy young adults with active social lives spent ten hours alone, and on another day ten hours without food. After being alone, they felt lonelier and wanted company. In one small area deep in the brain that is involved in wanting things, the response to pictures of people together resembled a hungry person's response to pictures of food, although only some of the researchers' measurements showed this.
@@ -1522,7 +1521,7 @@ works better.
 A system with several levels needs a way to settle who decides a disputed matter. In
 eleven federations that were compared, the author drew on other scholars' studies of each
 country and classed six highest courts as favouring the centre and five as balanced or not
-favouring it, and that none clearly favoured the lower level. In the European Union,
+favouring it. None clearly favoured the lower level. In the European Union,
 national parliaments may object to a central proposal. In five years their objections
 forced a formal review once, and that proposal became law anyway.
 
@@ -1874,7 +1873,7 @@ months or years.
 **Research:** One very large experiment. We read the authors' accepted manuscript and not
 the printed article.
 
-- [Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity](https://doi.org/10.1126/science.adh4764) (Voelkel and colleagues, *Science*, 2024). In an experiment with 32,059 American supporters of the two parties, the 25 treatments reduced hostility toward the other party by 5.0 points on average on a scale of 100. Of the 25, 23 reduced hostility significantly, 6 reduced support for undemocratic practices and 5 reduced support for political violence. The researchers went back about two weeks later for only 10 of the treatments, including the strongest ones. Among the tested treatments that had worked at first, about 32 per cent of the effect on hostility and 7 per cent of the effect on support for undemocratic practices remained. A treatment that lowered hostility more did not reliably lower support for undemocratic practices or for violence more.
+- [Megastudy testing 25 treatments to reduce antidemocratic attitudes and partisan animosity](https://doi.org/10.1126/science.adh4764) (Voelkel and colleagues, *Science*, 2024). In an experiment with 32,059 American supporters of the two parties, the 25 treatments reduced hostility towards the other party by 5.0 points on average on a scale of 100. Of the 25, 23 reduced hostility significantly, 6 reduced support for undemocratic practices and 5 reduced support for political violence. The researchers went back about two weeks later for only 10 of the treatments, including the strongest ones. Among the tested treatments that had worked at first, about 32 per cent of the effect on hostility and 7 per cent of the effect on support for undemocratic practices remained. A treatment that lowered hostility more did not reliably lower support for undemocratic practices or for violence more.
 
 ## Wealth and political influence
 
@@ -1921,8 +1920,8 @@ policy questions from 1981 to 2002. The third is a systematic review.
 A very rich person can buy or found a news outlet and give it a political direction. A
 free daily newspaper that leaned to the right was launched in Israel in 2007, and the
 authors of one study present it as a case of a very rich owner using a newspaper as a
-political investment. Areas where more people read it moved further toward the parties of
-the right, by a few percentage points, and one party gained almost all of the increase.
+political investment. Areas where more people read it moved further towards the parties
+of the right, by a few percentage points, and one party gained almost all of the increase.
 The authors found no evidence that the newspaper changed how many people voted.
 
 **When it may not happen:** This is one newspaper in one country, measured by area and not
@@ -1934,7 +1933,7 @@ outlets are hard for a ruler to silence.
 **Research:** We read the working paper that the authors released in 2021, and every
 figure here comes from that paper and not from the later journal article.
 
-- [How the Ultrarich Use Media Ownership as a Political Investment](https://doi.org/10.1086/719415) (Grossman, Margalit and Mitts, *The Journal of Politics*, 2022). In the working paper, areas with more readers of the free daily Israel Hayom moved more toward the bloc of right-wing parties: by about 2 to 3 percentage points between an area with low readership and an area with high readership. By 2015 its front pages leaned to the right over 27 per cent more than those of the newspaper Yediot Ahronot. The authors found no evidence of an effect on turnout, and the Likud party of Benjamin Netanyahu gained almost all of the increase.
+- [How the Ultrarich Use Media Ownership as a Political Investment](https://doi.org/10.1086/719415) (Grossman, Margalit and Mitts, *The Journal of Politics*, 2022). In the working paper, areas with more readers of the free daily Israel Hayom moved more towards the bloc of right-wing parties: by about 2 to 3 percentage points between an area with low readership and an area with high readership. By 2015 its front pages leaned to the right over 27 per cent more than those of the newspaper Yediot Ahronot. The authors found no evidence of an effect on turnout, and the Likud party of Benjamin Netanyahu gained almost all of the increase.
 
 ### 82. In one city, public vouchers for campaign donations went with more donors and more candidates
 
@@ -2061,9 +2060,8 @@ scandals became public.
 
 ### 87. Non-believers who answered an online survey held definite views about the world and named science most often
 
-Many of the non-believers who answered one online survey held definite convictions. In one
-online survey of non-believers in ten countries, science was the view that they named most
-often, followed by humanism. In one experiment in eight fairly non-religious countries,
+Many of the non-believers who answered one online survey in ten countries held definite
+convictions. Science was the view that they named most often, followed by humanism. In one experiment in eight fairly non-religious countries,
 people were more ready to say that a loss of belief in God had been brought about on
 purpose than a gain of belief, though not clearly in every country. The authors read this
 as a remaining preference for belief.
@@ -2142,9 +2140,8 @@ with little local competition. The measure is a broad average over all subjects.
 authors warn that owners may still steer coverage of the particular subjects where their
 own money is at stake, and that the result may not hold where the state owns the media or
 the press is less free. The owners' politics were estimated from their political
-donations, and much of the difference between newspapers is left unexplained. Principle
-81, and the French case in principle 89, describe owners who seemed willing to give up
-income or audience.
+donations, and much of the difference between newspapers is left unexplained. The French
+case in principle 89 describes an owner who seemed willing to give up audience.
 
 **Research:** One study of American newspapers.
 
