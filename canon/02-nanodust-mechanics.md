@@ -42,6 +42,10 @@ These are the load-bearing constraints, and the world only holds together while 
   time. Each person's own settings decide whether an answer comes when they simply think of
   something, or only when they ask on purpose. It is like one of today's personal
   assistants, built into how a person reaches the net.
+- **One mind is opened only with a judge's permission.** The Mindframe reads values across
+  everyone at once. The police may open one person's mind only when a judge allows it, for
+  a named person and a suspected crime. A person who breaks the law therefore stays hidden
+  until somebody suspects them.
 - **Memory alteration is frowned upon.** Because a mind is read directly, a person can be judged
   on their memories, and reading a mind for evidence is lawful — but **erasing or altering
   memory is frowned upon.** The System never wipes anyone.
