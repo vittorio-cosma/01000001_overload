@@ -641,6 +641,10 @@ danger.
 - Has public concern for animals risen over time? We read no study that measures it.
 - How many schools teach meditation or mindfulness, and is the number growing?
 - Has the teaching of meditation in state schools been challenged as religious?
+- When a website lets people pay to avoid tracking, how many pay?
+- What share of people allow tracking when a telephone asks them, in real use?
+- What did data protection laws do to the income of websites and to the number of
+  companies that track people?
 - How do people who eat meat react when they are asked to eat less of it?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
@@ -738,4 +742,7 @@ danger.
   effectiveness; conservation action counterfactual; poaching rates
 - school-based mindfulness randomised trial; universal mindfulness programme adolescents;
   meditation use among children survey; mindfulness home practice pupils
+- cookie consent notice field experiment; consent banner compliance measurement;
+  third-party cookies publisher revenue experiment; pay or consent cookie wall;
+  willingness to pay for privacy; reading of privacy policies
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence

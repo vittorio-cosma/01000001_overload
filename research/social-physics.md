@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 183 general principles about human behaviour, each built on published
+It contains 189 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 183 principles
+## The 189 principles
 
 **Power**
 
@@ -297,6 +297,15 @@ Each principle has the same three parts:
 181. [Mindfulness lessons given to whole classes did not improve pupils' mental health in a large British trial, and pooled trials show only small effects on attention and behaviour](#181-mindfulness-lessons-given-to-whole-classes-did-not-improve-pupils-mental-health-in-a-large-british-trial-and-pooled-trials-show-only-small-effects-on-attention-and-behaviour)
 182. [In a large British trial, most pupils who were taught mindfulness at school hardly practised it](#182-in-a-large-british-trial-most-pupils-who-were-taught-mindfulness-at-school-hardly-practised-it)
 183. [In the United States, a small share of children meditated, and the share rose between 2012 and 2017](#183-in-the-united-states-a-small-share-of-children-meditated-and-the-share-rose-between-2012-and-2017)
+
+**Tracking, consent and advertising online**
+
+184. [In experiments with cookie notices, the design of the notice changed how many people agreed, and most people answered within seconds or did not answer](#184-in-experiments-with-cookie-notices-the-design-of-the-notice-changed-how-many-people-agreed-and-most-people-answered-within-seconds-or-did-not-answer)
+185. [In 2019, most consent requests that researchers examined on British and other European websites failed, or were suspected of failing, what the law requires, and a telephone maker's rule against tracking removed one identifier and left the tracking software in place](#185-in-2019-most-consent-requests-that-researchers-examined-on-british-and-other-european-websites-failed-or-were-suspected-of-failing-what-the-law-requires-and-a-telephone-makers-rule-against-tracking-removed-one-identifier-and-left-the-tracking-software-in-place)
+186. [In two studies of American students, almost all accepted online terms and most did not really read them, and in one survey most people misunderstood what a privacy policy promises](#186-in-two-studies-of-american-students-almost-all-accepted-online-terms-and-most-did-not-really-read-them-and-in-one-survey-most-people-misunderstood-what-a-privacy-policy-promises)
+187. [In one American experiment, about five times as large a share of shoppers kept an anonymous gift card as switched to it, although the choice was the same](#187-in-one-american-experiment-about-five-times-as-large-a-share-of-shoppers-kept-an-anonymous-gift-card-as-switched-to-it-although-the-choice-was-the-same)
+188. [In one large experiment in 2024, when the browser Chrome switched off tracking cookies, websites earned about three tenths less from each banner advertisement, and some websites ask visitors to accept tracking or pay](#188-in-one-large-experiment-in-2024-when-the-browser-chrome-switched-off-tracking-cookies-websites-earned-about-three-tenths-less-from-each-banner-advertisement-and-some-websites-ask-visitors-to-accept-tracking-or-pay)
+189. [In one five-day test, advertisements matched to a person's interests were clicked more often, and advertisements that also named personal details lost most or all of that gain, and a review found that most people appear sceptical of such advertising](#189-in-one-five-day-test-advertisements-matched-to-a-persons-interests-were-clicked-more-often-and-advertisements-that-also-named-personal-details-lost-most-or-all-of-that-gain-and-a-review-found-that-most-people-appear-sceptical-of-such-advertising)
 
 ---
 
@@ -5058,6 +5067,220 @@ one survey in which adults answered for children.
 
 - [Use of Yoga, Meditation, and Chiropractors Among U.S. Children Aged 4–17 Years](https://www.cdc.gov/nchs/products/databriefs/db324.htm) (Black, Barnes, Clarke, Stussman and Nahin, *NCHS Data Brief*, 2018). This is an official statistical report of the United States government. The share of children aged 4 to 17 who had used meditation rose from 0.6 in 100 in 2012 to 5.4 in 100 in 2017. In 2012 the survey first asked whether the child had ever used meditation, and in 2017 it did not ask that first question.
 - [Prevalence, patterns, and predictors of meditation use among U.S. children: Results from the National Health Interview Survey](https://doi.org/10.1016/j.ctim.2019.02.004) (Wang, Li and Gaylord, *Complementary Therapies in Medicine*, 2019). The authors analysed answers about 6,925 children aged 4 to 17 in the survey of 2017. Counting meditation done within yoga, tai chi or qigong, 7.4 in 100 of children had meditated, which is about 4.3 million children. Spiritual meditation was the most common kind.
+
+---
+
+## Tracking, consent and advertising online
+
+### 184. In experiments with cookie notices, the design of the notice changed how many people agreed, and most people answered within seconds or did not answer
+
+When a website asks a visitor to consent to tracking, the way the request is built changes
+the answer. On one German shopping website with 82,890 visitors, a notice with one button
+to accept and one to decline was accepted by 41 in 100 visitors on mobile phones and
+declined by 14 in 100, and 45 in 100 did nothing. When visitors had to tick the kinds of
+tracking themselves, about 1 in 1,000 mobile visitors accepted all of them, and when the
+boxes were ticked in advance, 33 in 100 did. Visitors who answered took a median of four
+to five seconds, and seven to eight seconds when the notice listed kinds of tracking or
+companies. In an experiment with 3,947 adults in France who visited invented shops, 17 in
+100 refused or adjusted a neutral notice. Only 4 in 100 did so when the button to decline
+was moved to a second page, 34 in 100 when that button was highlighted, and 47 in 100 when
+the buttons spelled out that accepting meant being tracked. Highlighting the button to
+accept made no clear difference. After two notices with no visible button to decline,
+fewer people refused a later neutral notice: 10 in 100 against 17 to 19 in 100. Half of
+the people who accepted said that they did so out of habit, and 48 in 100 of those who
+accepted were satisfied with their choice, against 78 in 100 of those who declined. In a
+smaller experiment with 40 people, taking the button to reject everything off the first
+page raised consent by 22 to 23 percentage points.
+
+**When it may not happen:** The German study covers one shop, and its authors say that its
+visitors seemed more inclined to refuse than average. The French participants were paid
+and the shops were invented, and the lasting effect was measured over a few minutes only.
+The experiment with 40 people used young residents of the United States, most of them
+linked to a university. The French result goes against two earlier studies, which found no
+effect of highlighting the button to decline. In a survey of 114 American owners of
+iPhones who were shown mock-ups of the request that Apple requires before an app may track
+a person, the wording of the request did not change the answer: the participants said that
+they preferred not to be tracked whatever the wording. That survey measured what people
+said and not what they did on their own telephones. We read no peer-reviewed study that
+gives the share of people who allow tracking when Apple's real request appears.
+
+**Research:** Two field or online experiments with thousands of people, one small
+experiment and one small survey experiment. The French study was run at the request of the
+French data protection regulator, and employees of the regulator are among its authors.
+The second and fourth sources are conference papers with no DOI.
+
+- [(Un)informed Consent: Studying GDPR Consent Notices in the Field](https://doi.org/10.1145/3319535.3354212) (Utz, Degeling, Fahl, Schaub and Holz, *Proceedings of the 2019 ACM SIGSAC Conference on Computer and Communications Security*, 2019). On one German shopping website the authors showed 82,890 visitors notices that differed in position, in the choices offered and in wording, and recorded what the visitors did.
+- [The Effect of Design Patterns on (Present and Future) Cookie Consent Decisions](https://www.usenix.org/conference/usenixsecurity24/presentation/bielova) (Bielova, Litvine, Nguyen, Chammat, Toubiana and Hary, *Proceedings of the 33rd USENIX Security Symposium*, 2024). In 2022 the authors assigned 3,947 adults in France to one of six designs of cookie notice on invented shopping websites and recorded who refused or adjusted the notice.
+- [Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence](https://doi.org/10.1145/3313831.3376321) (Nouwens, Liccardi, Veale, Karger and Kagal, *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*, 2020). In the experiment of this paper, 40 residents of the United States met eight designs of consent request while they browsed, and the authors recorded their answers.
+- [ATTention Please! An Investigation of the App Tracking Transparency Permission](https://www.usenix.org/conference/usenixsecurity24/presentation/mohamed) (Mohamed, Arunasalam, Farrukh, Tong, Bianchi and Celik, *Proceedings of the 33rd USENIX Security Symposium*, 2024). The authors sorted the wording of the tracking request of 4,000 apps for iPhones and asked 114 American users of iPhones how they would answer mock-ups with five kinds of wording.
+
+---
+
+### 185. In 2019, most consent requests that researchers examined on British and other European websites failed, or were suspected of failing, what the law requires, and a telephone maker's rule against tracking removed one identifier and left the tracking software in place
+
+A rule that requires consent does not by itself produce a fair request. In September 2019,
+more than a year after the data protection law of the European Union took effect,
+researchers examined 680 popular British websites that used one of five common tools for
+asking consent. Only about 12 in 100 met the minimum that the law requires, half had no
+button to reject everything, and 56 in 100 had ticked the boxes in advance. A second team
+examined websites that used the advertising industry's own European consent standard. Of
+1,426 such websites, about 10 in 100 recorded a consent before the visitor had chosen
+anything. Of 560 that the team tested by hand, about 7 in 100 offered no way to refuse,
+and 27 of 508 recorded consent to every purpose after the visitor had refused. On 54 in
+100 of the 560 the team found at least one suspected breach. A company's own rule had a
+similar partial effect. Apple requires apps on its telephones to ask before they track a
+person across other companies' apps. In a comparison of 1,685 apps before and after the
+rule, 26 in 100 had sent the telephone's advertising identifier before and none did
+afterwards. The apps contained about as many pieces of tracking software as before, an
+average of 3.7 before and 3.6 after, and nine apps obtained a shared identifier by
+recognising the telephone from its details.
+
+**When it may not happen:** Both studies of websites describe the autumn of 2019 and
+cannot say what has happened since. Each covers only websites that used particular consent
+tools. The second team calls its findings suspected breaches, because only a court can
+decide. The study of apps covers free apps from the British store that already existed
+before the rule, and it watched each app for 30 seconds without using it. It did not
+measure what the rule did to advertising income.
+
+**Research:** Three measurements of what websites and apps did. None of them measures what
+people chose.
+
+- [Dark Patterns after the GDPR: Scraping Consent Pop-ups and Demonstrating their Influence](https://doi.org/10.1145/3313831.3376321) (Nouwens, Liccardi, Veale, Karger and Kagal, *Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems*, 2020). In the first part of this paper the authors examined, in September 2019, the consent requests of 680 of the 10,000 most visited websites in the United Kingdom that used one of the five leading tools for asking consent.
+- [Do Cookie Banners Respect my Choice? Measuring Legal Compliance of Banners from IAB Europe's Transparency and Consent Framework](https://doi.org/10.1109/SP40000.2020.00076) (Matte, Bielova and Santos, *2020 IEEE Symposium on Security and Privacy*, 2020). In the autumn of 2019 the authors found 1,426 European websites that used the consent standard of the advertising industry, tested 560 of them by hand, and read the consent that each website recorded.
+- [Goodbye Tracking? Impact of iOS App Tracking Transparency and Privacy Labels](https://doi.org/10.1145/3531146.3533116) (Kollnig, Shuba, Van Kleek, Binns and Shadbolt, *Proceedings of the 2022 ACM Conference on Fairness, Accountability, and Transparency*, 2022). The authors compared the code and the network traffic of free apps from the British App Store in a version from before Apple's tracking rule and a version from after it.
+
+---
+
+### 186. In two studies of American students, almost all accepted online terms and most did not really read them, and in one survey most people misunderstood what a privacy policy promises
+
+People agree to terms that they have not read. In a questionnaire answered by 182 students
+at an American university, more than 80 in 100 said that they did not read online
+agreements at all or did not really read them, and the median student said that they
+accepted 98 in 100 of the agreements they met. In an experiment by the same authors, 257
+students registered on a music website that the researchers had built. Of the 240 whose
+answers were analysed, only 13 declined the terms. A shorter agreement was understood
+better: students answered 69 in 100 of the questions about it correctly, against 57 in 100
+for the long one, where guessing would give about 43 in 100. A review of research on
+privacy reports a survey in which 62 in 100 people wrongly believed that when a website
+has a privacy policy, the website cannot share their data without their permission.
+
+**When it may not happen:** Both studies of students come from one pair of authors and
+concern terms of service, not requests for consent to tracking. A notice that said that
+the terms differed from the usual ones added between about a quarter of a minute and a
+minute of reading, so some reading can be prompted. The review is a narrative review
+without a systematic search, and the survey that it reports was not read by us. We could
+not read in full any study that measures in the field how many people open a privacy
+policy.
+
+**Research:** One questionnaire and one experiment with students, and one review in a
+leading journal.
+
+- [Blind consent? A social psychological investigation of non-readership of click-through agreements](https://doi.org/10.1007/s10979-011-9288-y) (Plaut and Bartlett, *Law and Human Behavior*, 2011). The authors questioned 182 American students about online agreements, and in an experiment had students register on a music website with a long or a short agreement and different notices.
+- [Privacy and human behavior in the age of information](https://doi.org/10.1126/science.aaa1465) (Acquisti, Brandimarte and Loewenstein, *Science*, 2015). This review of research on privacy reports, among other findings, the survey on what people believe a privacy policy promises.
+
+---
+
+### 187. In one American experiment, about five times as large a share of shoppers kept an anonymous gift card as switched to it, although the choice was the same
+
+What people give up for privacy can depend on how the choice reaches them. At a shopping
+centre in the United States, 349 women were offered two gift cards: one worth 10 dollars
+whose purchases would not be linked to their name, and one worth 12 dollars whose
+purchases would be. Of the women who were first given the anonymous card and could swap
+it, 52 in 100 kept it. Of the women who were first given the card worth 12 dollars, only
+about 10 in 100 swapped it for the anonymous card. The two groups faced the same choice. A
+review by the same authors reports further studies. In one, most participants paid about 5
+per cent more to buy from shops that protected privacy better when a search engine showed
+the difference clearly, and most bought at the lowest price when it did not. In another,
+among the users of Facebook who were most worried that strangers might learn their sexual
+orientation, 48 in 100 showed it in public, and among those most worried about their
+political orientation, 47 in 100 showed that.
+
+**When it may not happen:** The experiment took place in one shopping centre, with women
+only, and the difference at stake was two dollars. The purchases would be seen by
+researchers and not by advertisers. The order in which the two cards were listed had a
+weaker effect, which was not clearly distinguishable from chance. The authors of the
+review say that the gap between what people say and what they do may come partly from how
+each is measured, and they doubt that a person has one stable price for privacy. Several
+other studies of this subject could not be read in full and are left out.
+
+**Research:** One field experiment and one narrative review by the same three authors. The
+further studies at the end of the explanation are reported by the review and were not read
+by us.
+
+- [What Is Privacy Worth?](https://doi.org/10.1086/671754) (Acquisti, John and Loewenstein, *The Journal of Legal Studies*, 2013). The authors offered 349 women at an American shopping centre a choice between an anonymous gift card worth 10 dollars and a traceable one worth 12 dollars, and varied which card each woman was given first or saw listed first.
+- [Privacy and human behavior in the age of information](https://doi.org/10.1126/science.aaa1465) (Acquisti, Brandimarte and Loewenstein, *Science*, 2015). This review of research on privacy argues that what people disclose depends on uncertainty, on the setting and on how a choice is designed.
+
+---
+
+### 188. In one large experiment in 2024, when the browser Chrome switched off tracking cookies, websites earned about three tenths less from each banner advertisement, and some websites ask visitors to accept tracking or pay
+
+Tracking is worth money to the websites that carry advertising. In 2024 the browser Chrome
+switched off the cookies that follow a person from one website to another for a random
+share of its users. On more than 5,000 websites that sell advertising through one company,
+the income from each banner advertisement shown fell by 29 in 100 for those users. In the
+European Union the fall was about 50 in 100. A replacement technology that Google had
+built to target advertising without such cookies won back about 4 in 100 of the lost
+income. A study of one large European advertising exchange estimated that over its life an
+average cookie was tied to 2.52 euros of advertising sales and a median cookie to 2 cents,
+and that a legal limit of one year on the life of a cookie would cost the sellers of
+advertising at most about 2 euros a year for each internet user in the European Union.
+Some websites now give visitors a choice between accepting tracking and paying. A count in
+2023 found such a choice on 280 of 45,222 websites and on between 8 and 9 in 100 of the
+1,000 most visited websites in Germany. About 9 in 10 of these websites charged 4 euros a
+month or less. A visitor who accepted on these websites received a median of 43 tracking
+cookies, against 1 on a comparison group of 280 websites with an ordinary notice.
+
+**When it may not happen:** The experiment in Chrome measured the first months of a
+change, on the websites of one advertising company, and its authors say that their
+estimate is smaller than earlier ones. About 22 in 100 of the advertisements shown in
+Chrome already went to browsers without such cookies. Google later withdrew both the plan
+to remove the cookies and the replacement technology. The estimate for the advertising
+exchange uses data from 2014 to 2016, and its authors call the losses upper limits because
+advertisers may move their money elsewhere. The count of websites that ask for payment
+does not say how many visitors pay. We found no peer-reviewed study that does, and we
+could not read in full the main studies of what the data protection law of the European
+Union did to the income of websites.
+
+**Research:** One randomised field experiment, one model built on the records of one
+advertising exchange, and one automated count of websites. One author of the first source
+advised the British competition authority when it examined Google's plan, and another
+declares a family link to Google. An advertising industry body gave financial support.
+
+- [Can privacy technologies replace cookies? Ad revenue in a field experiment](https://doi.org/10.1073/pnas.2603752123) (Gu, Johnson and Kobayashi, *Proceedings of the National Academy of Sciences*, 2026). The authors used an experiment in which Chrome removed cross-site cookies for random groups of users and compared the advertising income of more than 5,000 websites across the groups in August 2024.
+- [Economic consequences of online tracking restrictions: Evidence from cookies](https://doi.org/10.1016/j.ijresmar.2023.10.001) (Miller and Skiera, *International Journal of Research in Marketing*, 2024). The authors followed 54,127 cookies on one large European advertising exchange from 2014 to 2016, estimated how long cookies live and what they earn, and simulated legal limits on their lifetime.
+- [Thou Shalt Not Reject: Analyzing Accept-Or-Pay Cookie Banners on the Web](https://doi.org/10.1145/3618257.3624846) (Rasaii, Gosain and Gasser, *Proceedings of the 2023 ACM Internet Measurement Conference*, 2023). The authors visited 45,222 websites automatically from eight locations in 2023 and recorded which ones made visitors choose between accepting tracking and paying, what they charged and how many cookies they set.
+
+---
+
+### 189. In one five-day test, advertisements matched to a person's interests were clicked more often, and advertisements that also named personal details lost most or all of that gain, and a review found that most people appear sceptical of such advertising
+
+Advertising that uses what is known about a person can work better up to a point. In a
+five-day test on Facebook in the Netherlands, an advertisement for a financial service was
+clicked by 17 in 100,000 of the people who saw it when it was not matched to them, by 77
+in 100,000 when it was matched to an interest, and by 32 in 100,000 when it also named the
+person's age, sex and place. For an advertisement for dog food the figures were 47, 64 and
+33 in 100,000, so naming the details did worse than no matching at all. In an experiment
+by the same authors with invented advertisements, people who had been told that their data
+were collected said that they were more willing to click the more personal advertisement.
+People who had not been told were no more willing, and they reported feeling more exposed.
+A review of 32 studies of advertising based on behaviour found that most consumers appear
+to be sceptical of it and to find it invasive, that some valued its relevance, that
+knowledge of how it works was low, and that the icons meant to disclose it were rarely
+noticed.
+
+**When it may not happen:** The test on Facebook covered two products for five days in one
+country and was not a controlled experiment. The experiments measured what people said
+that they would click on invented advertisements, not what they bought. In them, the more
+personal advertisement shown without disclosure did not clearly lower the wish to click
+compared with the less personal advertisement. The review covers studies up to 2016, most
+of which used invented situations, and none followed people over time. Three other studies
+of how people react to personal advertising could not be read in full and are left out.
+
+**Research:** One paper with two field observations and three experiments, and one
+specialist review.
+
+- [Unraveling the Personalization Paradox: The Effect of Information Collection and Trust-Building Strategies on Online Advertisement Effectiveness](https://doi.org/10.1016/j.jretai.2014.09.005) (Aguirre, Mahr, Grewal, de Ruyter and Wetzels, *Journal of Retailing*, 2015). The authors ran advertisements on Facebook with three degrees of personal matching, and in three experiments showed people invented advertisements with and without disclosure that their data had been collected.
+- [Online Behavioral Advertising: A Literature Review and Research Agenda](https://doi.org/10.1080/00913367.2017.1339368) (Boerman, Kruikemeier and Zuiderveen Borgesius, *Journal of Advertising*, 2017). The authors searched for studies up to September 2016 and reviewed 32 with data on how advertising based on behaviour works and how people see it.
 
 ---
 
