@@ -28,6 +28,11 @@ It is also the **guardian of each mind's integrity**: it fixes who you are by th
 one continuous link it holds to you, backs you up without pause, and restores a damaged
 mind to health in a fresh body when the flesh fails.
 
+Reporting on that record comes from a mixed system, as in Europe today. Each level of
+government funds a public news service, and the law protects its chiefs from dismissal.
+Beside it stand privately owned outlets, many with a political line and rich owners, and
+countless individuals who report alone. Independence is real but never complete.
+
 There is no single majority and no single minority: each matter has its own. Most matters
 are decided at the level they concern, which may be a world, a city, or a community that
 is local or virtual. The people decide which level that is, through the Mindframe. If most
