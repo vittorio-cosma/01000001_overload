@@ -74,6 +74,9 @@ else to go.
 - **New life begins only by birth.** Human reproduction is the only accepted way to create
   a new person, and the origin of life is still regarded as a mystery. Copying a mind, or
   altering one, is frowned upon.
+- **An AI is a tool.** An AI that never was a human is a tool, as software is today. It
+  has no rights, and almost nobody thinks of it as a person. Only a human, or a running
+  copy of a human mind, is a person. A minority argues that advanced AIs deserve rights.
 - **Population.** About **5 billion** biological people and about **5 billion** synthetic
   people live on Earth, out of roughly 100 billion people in all. Before the Mindframe,
   Earth's population reached a peak of about 10 billion and then fell, because women had
