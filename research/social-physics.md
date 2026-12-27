@@ -4627,7 +4627,8 @@ no study that sets out the law on an adult who refuses treatment.
 **Research:** One study of hospital records, made after the events, and one review of
 statutes and court rulings by a single author.
 
-- [Characteristics and outcomes of pediatric oncology patients at risk for guardians declining transfusion of blood components](https://doi.org/10.1002/cnr2.1665) (Stevenson, DeGroote, Keller, Brock, Bergsagel, Miller, Cornwell, Fasano, Chonat and Castellino, *Cancer Reports*, 2023). The authors reviewed the records of 35 children with cancer at one American children's hospital from 2006 to 2020. Legal intervention was needed for 8 of the 35. - [Faith-Based Medical Neglect: for Providers and Policymakers](https://doi.org/10.1007/s40653-020-00323-z) (Swan, *Journal of Child and Adolescent Trauma*, 2020). The author reviewed American statutes and court rulings on parents who withhold medical care from a child on religious grounds. The author recommends that a court order be sought when consent cannot be obtained and necessary care would prevent substantial harm.
+- [Characteristics and outcomes of pediatric oncology patients at risk for guardians declining transfusion of blood components](https://doi.org/10.1002/cnr2.1665) (Stevenson, DeGroote, Keller, Brock, Bergsagel, Miller, Cornwell, Fasano, Chonat and Castellino, *Cancer Reports*, 2023). The authors reviewed the records of 35 children with cancer at one American children's hospital from 2006 to 2020. Legal intervention was needed for 8 of the 35.
+- [Faith-Based Medical Neglect: for Providers and Policymakers](https://doi.org/10.1007/s40653-020-00323-z) (Swan, *Journal of Child and Adolescent Trauma*, 2020). The author reviewed American statutes and court rulings on parents who withhold medical care from a child on religious grounds. The author recommends that a court order be sought when consent cannot be obtained and necessary care would prevent substantial harm.
 
 ---
 
