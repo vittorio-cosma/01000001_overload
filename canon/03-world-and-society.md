@@ -79,6 +79,11 @@ else to go.
   city has a **Defence Cabinet** that runs the police, protects places such as Brainfarms
   against hacking and attack, and deals with disasters. Police officers are few, and they
   go where a crime is forecast.
+- **Prison exists to fix a person, not to remove them.** People live almost for ever, so a
+  prisoner will one day return to society. A judge sets a sentence with an end date. The
+  prisoner spends it on training, on work, on treatment that they agree to and, where both
+  agree, on a meeting with the victim. The prisoner leaves when the sentence ends,
+  whatever anyone predicts about them. A second offence brings a longer sentence.
 - **Death is taboo to force.** **Killing a body prematurely is forbidden** — there is no
   "retiring the flesh." Someone who dies *prematurely and by accident* is granted
   **compensation years**: extra time on Earth as recompense.

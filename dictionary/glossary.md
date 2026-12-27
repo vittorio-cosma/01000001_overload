@@ -433,8 +433,9 @@ No alien life exists in this world.
 
 ### Containment Facility
 *Also: Prison, Jail.*
-Heavily protected data centres that hold consciousnesses. The virtual world inside is
-real for the minds that inhabit it but virtual for everything else.
+Heavily protected data centres that hold consciousnesses. The virtual world inside is real
+for the minds that inhabit it but virtual for everything else. A judge sets each sentence
+with an end date, and the time is spent preparing the prisoner to return to society.
 
 ### Mental Worlds
 A specific kind of Containment Facility, originally for mental patients. Each inhabitant is
