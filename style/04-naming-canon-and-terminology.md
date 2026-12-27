@@ -50,6 +50,9 @@ spoiler-free [`../characters/`](../characters/README.md) for the cast.
   etc. Capitalise proper systems/institutions (the System, the Mindframe).
 - If you coin a new term while drafting, **add it to the glossary** in the same pass so
   canon stays single-sourced.
+- Write **back up** in two words for the verb ("the Mindframe backs up every mind") and
+  **backup** in one word for the noun and the adjective ("a backup", "a backup body").
+  Never write "back-up".
 
 ## Plain words
 
