@@ -6,6 +6,10 @@ This repository holds the **manuscript**, the public **story bible** — the "ru
 game" for the world it's set in — and the **reader engine** that publishes it online at
 **https://01000001-overload.com**.
 
+The book is also a way of exploring a practical question: how could people use AI, and keep
+using it, in a way that works for them and for society at large? The story takes today's
+technology to its extreme and looks for viable paths through what follows.
+
 ## Not quite Hard Sci-Fi
 
 This whole world runs on a single premise: **one** technological leapfrog — a nanodust
