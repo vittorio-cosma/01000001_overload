@@ -58,7 +58,9 @@ These are the load-bearing constraints, and the world only holds together while 
 
 ## Costs & frictions — so power has a price
 
-- **Going off-grid** — living outside the Mindframe's continuous link — is rare, costly,
+- **Going off-grid** — living outside the Mindframe's continuous link — is almost
+  unthinkable. A few people tried it in a distant past, and none of them managed it for
+  long. Today most people would not understand why anyone would want it. It is also costly
   and **detectable**: stepping outside the System leaves a shape where the link should be.
 - **Bodies are not free.** Everyone is given one synthetic body at transition; building a
   custom body takes enormous time, planning and money.
