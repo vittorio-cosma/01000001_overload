@@ -77,6 +77,11 @@ else to go.
 - **An AI is a tool.** An AI that never was a human is a tool, as software is today. It
   has no rights, and almost nobody thinks of it as a person. Only a human, or a running
   copy of a human mind, is a person. A minority argues that advanced AIs deserve rights.
+- **Animals and food.** People eat as differently as they do today. Most people eat meat,
+  less of it than people in rich countries eat today. A large minority eats none, and a
+  small minority eats almost only meat. Animals are farmed and killed for food under
+  strict welfare laws, and cruelty to an animal is a crime. Large protected areas exist.
+  Hunting is rare and needs a licence, and poaching still happens.
 - **Population.** About **5 billion** biological people and about **5 billion** synthetic
   people live on Earth, out of roughly 100 billion people in all. Before the Mindframe,
   Earth's population reached a peak of about 10 billion and then fell, because women had
