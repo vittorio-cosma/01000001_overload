@@ -46,11 +46,12 @@ mind to health in a fresh body when the flesh fails.
 - **New life begins only by birth.** Human reproduction is the only accepted way to create
   a new person, and the origin of life is still regarded as a mystery. Copying a mind, or
   altering one, is frowned upon.
-- **Population.** About **10 billion** biological people and about **10 billion**
-  synthetic people live on Earth, out of roughly 100 billion people in all. The number of
-  births is held steady because society supports parents strongly, with childcare, shared
-  care and money, as European states do today. About as many people leave Earth each year
-  as are born there.
+- **Population.** About **5 billion** biological people and about **5 billion** synthetic
+  people live on Earth, out of roughly 100 billion people in all. Before the Mindframe,
+  Earth's population reached a peak of about 10 billion and then fell, because women had
+  fewer than two children each. The number of births is now held steady because society
+  supports parents strongly, with childcare, shared care and money, as European states do
+  today. About as many people leave Earth each year as are born there.
 - **There is no army.** Nobody fights wars, because there is nobody to fight against. Each
   city has a **Defence Cabinet** that runs the police, protects places such as Brainfarms
   against hacking and attack, and deals with disasters. Police officers are few, and they
