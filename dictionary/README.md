@@ -37,6 +37,7 @@ Terms marked **❓** in the glossary still need a definition.
 
 ### D
 
+- [Darknet](glossary.md#darknet)
 - [Death](glossary.md#death)
 - [Decoherence](glossary.md#decoherence)
 - [Deep Stream](glossary.md#deep-stream)
@@ -106,7 +107,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [Semantic Code / Visual Code](glossary.md#semantic-code--visual-code)
 - [Skin](glossary.md#skin)
 - [Smart Dust](glossary.md#smart-dust)
-- [Subnet](glossary.md#subnet)
 
 ### T
 

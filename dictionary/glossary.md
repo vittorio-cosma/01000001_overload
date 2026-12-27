@@ -177,9 +177,10 @@ cannot match, held apart from one another in a **psychiatric hospital**. A conse
 the Mindframe fixing identity by **one continuous link** (see **Mindframe**), never by
 comparing snapshots.
 
-### Subnet
-*Also: Darknet, Darkernet, Darkweb.*
-The unregulated underside of the net. **❓ needs definition.**
+### Darknet
+The hidden part of the net, which a person reaches only with special software and which
+hides who its users are. The small illegal trade happens here. Most of it is lawful, and
+the police watch it as they can.
 
 ### Internet Navigation
 There are no physical interfaces to reach or navigate the net: people simply think and
@@ -230,7 +231,7 @@ People controlled by a hacker through their central system.
 
 ### Personal Hackers
 Hire-able specialists who craft bots and other illegal programs to a client's needs.
-It doesn't always end well — there's a general mistrust across the Subnet.
+It doesn't always end well — there's a general mistrust across the Darknet.
 
 ### Mindcoding
 Commands delivered through thought itself. Most often thought summons a set of
@@ -262,7 +263,6 @@ The first connection to the Mindframe, at eleven. A child's rite of passage into
 cyber-society (see [`../canon/03-world-and-society.md`](../canon/03-world-and-society.md)).
 A few families refuse it on grounds of belief. A child is not linked if the parents have
 signed the right papers, and nobody forces the link on an adult who has signed them.
-**❓ needs a settled short definition here.**
 
 ### Virtual Reality
 *Also: Alternate/Other Realities, VR.* The layered realities overlaid on or replacing

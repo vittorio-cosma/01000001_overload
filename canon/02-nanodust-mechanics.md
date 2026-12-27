@@ -75,7 +75,7 @@ The same substrate that backs up a mind can be turned against it. **Bots** perfo
 tasks; **malicious bots** are implanted to serve an attacker; **pupp-code** can seize a
 victim's body and speech (a victim under control is a **puppet**, and typically
 experiences it as a **lucid dream** — perceiving everything, controlling little).
-**Personal hackers** build these to order on the Subnet. Tells exist: speech and
+**Personal hackers** build these to order on the Darknet. Tells exist: speech and
 expressions that don't match the words can give a hijack away.
 
 ---
