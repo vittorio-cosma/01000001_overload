@@ -128,6 +128,11 @@ The combined reading of everyone's values is a **public record that anyone may r
 The record never shows the mind of one single person. A journalist is anyone who does the
 work of studying that record and explaining it, and nobody needs permission to do so.
 
+A journalist has no right that another person lacks. Anyone may ask an office for its
+records, and the office must answer within a set time. A person who publishes may refuse
+to tell a court who gave them information, except in grave cases that a judge decides.
+Nobody who reports can force another person to speak.
+
 When a journalist publishes proof of a wrong, three things can follow, as they can today.
 People read it, and their opinion, which the Mindframe gathers, may change the law over
 time. Anyone who was harmed can take the proof to a **judge**, who can order a remedy in
