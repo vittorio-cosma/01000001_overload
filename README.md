@@ -1,14 +1,12 @@
 # 01000001 · Overload
 
-A literary science-fiction novel by **Vittorio Cosma**
+*01000001 · Overload* is a literary science-fiction novel by **Vittorio Cosma**. It takes
+today's technology to its extreme to explore a practical question: how could people use AI,
+and keep using it, in a way that works for them and for society at large?
 
-This repository holds the **manuscript**, the public **story bible** — the "rules of the
-game" for the world it's set in — and the **reader engine** that publishes it online at
+This repository holds the **manuscript**, the **story bible** with the rules of the world
+it's set in, and the **reader engine** that publishes the book at
 **https://01000001-overload.com**.
-
-The book is also a way of exploring a practical question: how could people use AI, and keep
-using it, in a way that works for them and for society at large? The story takes today's
-technology to its extreme and looks for viable paths through what follows.
 
 ## Not quite Hard Sci-Fi
 
