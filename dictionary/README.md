@@ -14,7 +14,6 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 
 ### B
 
-- [First link](glossary.md#first-link)
 - [Biologic Humans](glossary.md#biologic-humans)
 - [Blackmarket](glossary.md#blackmarket)
 - [Bots](glossary.md#bots)
@@ -27,6 +26,7 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 - [CIS](glossary.md#cis)
 - [Cold Death](glossary.md#cold-death)
 - [Collective Mind](glossary.md#collective-mind)
+- [Communication (no FTL)](glossary.md#communication-no-ftl)
 - [Cookies](glossary.md#cookies)
 - [Core](glossary.md#core)
 - [Currency](glossary.md#currency)
@@ -46,6 +46,7 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 
 ### F
 
+- [First link](glossary.md#first-link)
 - [Full Dive](glossary.md#full-dive)
 - [Full Field](glossary.md#full-field)
 
@@ -78,12 +79,15 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 - [Mindframe](glossary.md#mindframe)
 - [Mods](glossary.md#mods)
 - [Monolyte](glossary.md#monolyte)
+- [The Multitude](glossary.md#the-multitude)
 
 ### N
 
+- [Nanodust Layer Stack](glossary.md#nanodust-layer-stack)
 
 ### P
 
+- [Permeation Window](glossary.md#permeation-window)
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
 - [Pre-speech](glossary.md#pre-speech)
@@ -93,18 +97,16 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 - [Pupp Bots](glossary.md#pupp-bots)
 - [Puppets](glossary.md#puppets)
 
-### Q
+### R
 
+- [Reintegration](glossary.md#reintegration)
 
 ### S
 
 - [Skin](glossary.md#skin)
 - [Smart Dust](glossary.md#smart-dust)
-
-### T
-
+- [Subagents](glossary.md#subagents)
 - [The System](glossary.md#the-system)
-- [The Welding](glossary.md#the-welding)
 
 ### U
 
@@ -121,5 +123,6 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 
 ### W
 
+- [The Welding](glossary.md#the-welding)
 - [Wetware](glossary.md#wetware)
 - [Workbots](glossary.md#workbots)

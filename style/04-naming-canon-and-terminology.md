@@ -59,9 +59,6 @@ spoiler-free [`../characters/`](../characters/README.md) for the cast.
 Plain words only (author rule: invent as little language as possible). The people who
 report on the Mindframe are **journalists**. Mina is a *former journalist*.
 
-**Retired — do not use:** *Thera, Philosopher, Observer, Guardian*, and *Master* as a
-title (keep "master" only in its ordinary English sense, e.g. "master of her mind").
-
 ## Numbers, units & currency
 
 - Currency: **Terras**, symbol **Ŧ** (e.g. `20Ŧ`). Colloquial: *Coins, Dolla*.

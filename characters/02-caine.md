@@ -1,6 +1,6 @@
 # Caine
 
-**The solar system's most dangerous personal hacker** — a synthetic consciousness who moves
+**The solar system's most dangerous personal hacker** — a Synth who moves
 unseen across the system from inside a custom-built machine body.
 
 - **Age:** 43.

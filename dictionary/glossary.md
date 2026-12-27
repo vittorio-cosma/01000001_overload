@@ -97,7 +97,7 @@ and bots) — the physical backup of everyone's consciousness. If someone dies �
 biological brain is too damaged to carry on — the system restores the mind to its last
 healthy state in a new Core and body, valuing the **mind over the failing flesh**; because
 the backup is continuous, almost nothing is lost. The only way
-to truly kill someone is to destroy their Core **and** Virtual Core simultaneously —
+to truly kill a linked person is to destroy their Core **and** Virtual Core simultaneously —
 which is why Brainfarms are heavily protected.
 
 ### Central Brain
@@ -318,13 +318,13 @@ perceive everything but have little or no control over their actions.
 
 ### The System
 *Also: Central System, Government.*
-The complex AI that rules the world; every decision is taken and enforced by it. It
+The complex AI that turns what the majority feels into law. It
 analyses the consciousness of all humanity flowing through the Mindframe every
 instant, assessing public values and the moral compass on every issue, and uses this
 to guide decisions. It is a bureaucratic machinery more than a political body: there are
 no parties and no vote. People still discuss and argue in the open, and what the majority
-comes to feel becomes the law. Its decisions are final and reflect the majority;
-minorities have a hard time. **Journalists** study the public record of what it reads and report on it.
+comes to feel becomes the law, and the law changes when that feeling changes. Judges and
+officials apply the law. Minorities have a hard time. **Journalists** study the public record of what it reads and report on it.
 
 ### CIS
 *Also: Central Intelligence System.*

@@ -196,9 +196,6 @@ cross the solar system, nanofabrication and synthetic bodies.
 - nanorobotics in vivo targeting / neural nanorobots
 - synthetic body teleoperation / avatar embodiment robotics
 
-**We hold no paper on this.** No study that we have read shows that a whole human brain
-can be copied and run on a machine.
-
 ## 2. Psychology
 
 Store the papers in [`papers/02-psychology.md`](papers/02-psychology.md).
@@ -247,9 +244,8 @@ change of body, virtual or real, does to a person's view of themselves.
 - dissociation identity continuity trauma
 - savant syndrome memory; hyperthymesia; source-monitoring error
 
-**We hold no paper on this.** No study that we have read measures how two copies of one
-mind would grow apart. No study that we have read follows people who change body very
-often over years. We could not obtain the full text of either pooled analysis of the
+**We hold no paper on this.** No study that we have read follows people who change body
+very often over years. We could not obtain the full text of either pooled analysis of the
 Proteus effect, of any review of cosmetic surgery in people without body dysmorphic
 disorder, or of the studies that we tried of how common that disorder is in adults.
 
@@ -358,9 +354,6 @@ questions to find philosophy of mind that draws on experiments.
 - mind uploading survival of the person
 - what we owe to copies / moral status of digital minds
 
-**We hold no paper on this.** No paper that we have read argues that a running copy of a
-person is itself a person who must not be deleted.
-
 ## 6. AI alignment and value learning
 
 Store the papers in
@@ -432,9 +425,6 @@ the cortex holds.
 - default mode network and the sense of self
 - language and thought; thinking without language (aphasia studies)
 - autobiographical memory consolidation hippocampus
-
-**We hold no paper on this.** No study that we have read shows a memory being erased. The
-papers that we keep show only that a memory can be made weaker or harder to reach.
 
 ## 8. Surveillance, privacy and information theory
 

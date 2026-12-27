@@ -14,9 +14,8 @@ level, in a single synthetic body.
 
 Kudras is an **ENTJ** — the commander, the strategist — all cold strategic logic and the
 easy expectation of being obeyed. He imposes order the way other people breathe, and he is
-accustomed to authority that doesn't get questioned. There is a real mind in there, capable
-of genuine discomfort when the situation demands it; but he is, finally, bound to the thing
-he serves.
+accustomed to authority that doesn't get questioned. He can seem to have a real mind, capable of discomfort when the situation demands it; but
+he is, finally, a tool, bound to the thing he serves.
 
 He is the point where the story's vast, impersonal System puts on a face and a voice — and
 has to answer to people across a table.

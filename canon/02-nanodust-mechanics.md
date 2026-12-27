@@ -53,7 +53,7 @@ These are the load-bearing constraints, and the world only holds together while 
 - **Memory alteration is frowned upon.** Because a mind is read directly, a person can be judged
   on their memories, and reading a mind for evidence is lawful — but **erasing or altering
   memory is frowned upon.** The System never wipes anyone.
-- **The only true death.** A mind dies for good only if its **Core and Virtual Core are
+- **The only true death.** A linked mind dies for good only if its **Core and Virtual Core are
   destroyed simultaneously** — which is why Brainfarms are so heavily guarded.
 - **Layered injection.** Nanodust layers **stack**: a new layer blocks the one beneath and
   **reroutes** the brain's link elsewhere. A freshly injected layer takes a **few minutes
