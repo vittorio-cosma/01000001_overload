@@ -88,6 +88,7 @@ by theme, live in **[glossary.md](glossary.md)**. This is the quick A–Z lookup
 - [Pre-speech](glossary.md#pre-speech)
 - [Prison](glossary.md#prison)
 - [Psychiatric Hospital](glossary.md#psychiatric-hospital)
+- [Public Profile](glossary.md#public-profile)
 - [Pupp Bots](glossary.md#pupp-bots)
 - [Puppets](glossary.md#puppets)
 

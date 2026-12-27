@@ -116,6 +116,12 @@ and normally lives entirely outside the human body.
 The unique code that identifies a person on the net, like an identity number or an
 account today.
 
+### Public Profile
+What a person shows to others, who see it through their link, as a person shows a profile
+online today. Each machine shows who owns it, as a vehicle shows a registration plate
+today. A person may keep the profile hidden, and a body that shows nothing is taken for a
+machine.
+
 ### Smart Dust
 *Also: Neural Dust, Nanobots, nanodust.*
 Nano-robots that treat biological bodies and connect them to the Mindframe.

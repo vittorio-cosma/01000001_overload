@@ -128,6 +128,11 @@ Nobody reveres them and nobody despises them as a group, although some older Syn
 down to them and some miss their own biological years. Full definitions are in
 [`../dictionary/glossary.md`](../dictionary/glossary.md).
 
+Each person shows a **public profile** that others see through their link, as a person
+shows a profile online today. Each machine shows who owns it, as a vehicle shows a
+registration plate today. A person may keep the profile hidden, and a body that shows
+nothing is taken for a machine.
+
 People change virtual body freely, and most of them are not affected for long. A physical
 body is changed rarely, because it is costly. A person who is distressed about their body
 is not cured by a new one.
