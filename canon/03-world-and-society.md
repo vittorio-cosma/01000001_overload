@@ -66,6 +66,13 @@ People change virtual body freely, and most of them are not affected for long. A
 body is changed rarely, because it is costly. A person who is distressed about their body
 is not cured by a new one.
 
+## Money and work
+
+Machines do most of the productive work. The System provides for everyone's basic needs,
+as the European welfare states of today do, taken further. Rich and poor still exist.
+People work to earn more and to raise their standing, and much work is also a vocation,
+closer to what a hobby is today.
+
 ## Who watches the Mindframe
 
 No single body watches over the Mindframe. The work is split into four jobs, and different
