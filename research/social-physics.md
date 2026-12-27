@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 172 general principles about human behaviour, each built on published
+It contains 180 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 172 principles
+## The 180 principles
 
 **Power**
 
@@ -280,6 +280,17 @@ Each principle has the same three parts:
 170. [At one American children's hospital, when guardians declined a transfusion for a child with cancer, some later consented and the hospital took legal steps for others, and every child for whom it took legal steps was transfused](#170-at-one-american-childrens-hospital-when-guardians-declined-a-transfusion-for-a-child-with-cancer-some-later-consented-and-the-hospital-took-legal-steps-for-others-and-every-child-for-whom-it-took-legal-steps-was-transfused)
 171. [In a measles epidemic in the Netherlands, most of the reported cases were unvaccinated members of a religious minority of about 1 in 100 of the population, and members of that minority did not all decide alike](#171-in-a-measles-epidemic-in-the-netherlands-most-of-the-reported-cases-were-unvaccinated-members-of-a-religious-minority-of-about-1-in-100-of-the-population-and-members-of-that-minority-did-not-all-decide-alike)
 172. [The Amish of North America grow through many births and few departures, with almost no converts](#172-the-amish-of-north-america-grow-through-many-births-and-few-departures-with-almost-no-converts)
+
+**How people treat animals and wild nature**
+
+173. [The meat available per person rose this century in most of the countries studied, and countries with higher incomes tend to have more of it](#173-the-meat-available-per-person-rose-this-century-in-most-of-the-countries-studied-and-countries-with-higher-incomes-tend-to-have-more-of-it)
+174. [In the United Kingdom and Finland, people reported eating less red meat over about ten years, but it is less certain that the British eat less meat overall](#174-in-the-united-kingdom-and-finland-people-reported-eating-less-red-meat-over-about-ten-years-but-it-is-less-certain-that-the-british-eat-less-meat-overall)
+175. [In Geneva and Finland, vegetarians were a small but growing minority, and the number found depends on how people are counted](#175-in-geneva-and-finland-vegetarians-were-a-small-but-growing-minority-and-the-number-found-depends-on-how-people-are-counted)
+176. [Some people eat mostly animal food or say that plenty of meat matters to them, and we read no study that counts how common a diet of mostly animal food is](#176-some-people-eat-mostly-animal-food-or-say-that-plenty-of-meat-matters-to-them-and-we-read-no-study-that-counts-how-common-a-diet-of-mostly-animal-food-is)
+177. [From the 1990s onwards, many countries passed laws that recognise that animals can feel or have worth of their own](#177-from-the-1990s-onwards-many-countries-passed-laws-that-recognise-that-animals-can-feel-or-have-worth-of-their-own)
+178. [A smaller share of people hunt in the United States than in the 1970s, and fewer hold hunting licences in Portugal and parts of Spain than in 2005, but this is not true of every country](#178-a-smaller-share-of-people-hunt-in-the-united-states-than-in-the-1970s-and-fewer-hold-hunting-licences-in-portugal-and-parts-of-spain-than-in-2005-but-this-is-not-true-of-every-country)
+179. [Protected areas grew in the 2010s and conservation work usually did better than doing nothing, and wild nature kept declining](#179-protected-areas-grew-in-the-2010s-and-conservation-work-usually-did-better-than-doing-nothing-and-wild-nature-kept-declining)
+180. [The illegal killing of African elephants fell after 2011 and did not stop, and it was higher where people were poorer and officials more corrupt](#180-the-illegal-killing-of-african-elephants-fell-after-2011-and-did-not-stop-and-it-was-higher-where-people-were-poorer-and-officials-more-corrupt)
 
 ---
 
@@ -4685,6 +4696,251 @@ and it does not show that groups that refuse one grow or last in the same way.
 manuscript.
 
 - [The population structure of the Amish, a rapidly growing ethnic religion in North America](https://doi.org/10.1080/00324728.2025.2592576) (Anderson and Thiehoff, *Population Studies*, 2025). The authors built a database from Amish household directories published from 2009 to 2020. The total fertility rate for 2002 to 2011 was 6.1 children per woman.
+
+---
+
+## How people treat animals and wild nature
+
+### 173. The meat available per person rose this century in most of the countries studied, and countries with higher incomes tend to have more of it
+
+Across the world, the supply of meat per person has not fallen. A study of 35 countries
+found that the beef, pig meat, poultry and sheep meat available per person in the world
+rose from 29.5 kilograms in 2000 to 34.0 kilograms in 2019. It rose in 26 of the 35
+countries and fell in a few, among them New Zealand, Paraguay, Canada and Switzerland. The
+kind of meat changed: the share of beef fell from about 23 in 100 to about 19 in 100, and
+the share of poultry rose from 33 in 100 to about 43 in 100. A comparison of more than 120
+countries found that countries with higher incomes and more people living in cities have
+more meat per person, and that countries where meat is dearer, or where more of the
+population is Muslim, have less. A specialist review says that the amount has levelled off
+or may be falling in high-income countries, is rising steeply in middle-income countries
+such as China, is not rising in the same way in India, and remains low in Africa.
+
+**When it may not happen:** These figures count the meat that is available, not the meat
+that people eat, and they leave out fish. The 35 countries do not represent the world. The
+comparison of countries looks at single years, so it cannot show what happens inside one
+country as it grows richer, and it shows that income goes with meat, not that income
+causes it. The authors of the first study suggest that meat stops rising with income once
+a country's income reaches about 40,000 US dollars a year per person, but two of their own
+countries do not fit that pattern. The review dates from 2018, and the forecasts that it
+quotes for 2050 differ widely.
+
+**Research:** Two studies of national supply figures and one specialist review. We read
+the review as the authors' accepted manuscript and the comparison of countries as a
+repository copy.
+
+- [Are We Approaching Peak Meat Consumption? Analysis of Meat Consumption from 2000 to 2019 in 35 Countries and Its Relationship to Gross Domestic Product](https://doi.org/10.3390/ani11123466) (Whitton, Bogueva, Marinova and Phillips, *Animals*, 2021). The authors analysed figures for beef, pig meat, poultry and sheep meat in 35 countries from 2000 to 2019. Beef fell in 15 of the countries.
+- [Drivers of meat consumption](https://doi.org/10.1016/j.appet.2019.06.005) (Milford, Le Mouël, Bodirsky and Rolinski, *Appetite*, 2019). The authors compared the meat supply of 123 countries in 2005 and 137 countries in 2011 with income, prices and other national figures. Their introduction states that meat supply per person rose by three quarters from 1961 to 2011.
+- [Meat consumption, health, and the environment](https://doi.org/10.1126/science.aam5324) (Godfray and others, *Science*, 2018). The authors reviewed research on how much meat people eat, what drives it and what it does to health and the environment. They say that there is little direct evidence on which measures reduce demand.
+
+---
+
+### 174. In the United Kingdom and Finland, people reported eating less red meat over about ten years, but it is less certain that the British eat less meat overall
+
+In some rich countries, people say that they eat less red meat than before. Food diaries
+kept by 15,655 people in the United Kingdom showed that the meat that people reported
+eating fell from 103.7 grams a day in 2008 to 2009 to 86.3 grams a day in 2018 to 2019.
+Red meat and processed meat fell, and white meat rose a little. The share of people who
+ate any meat fell from 96 in 100 to 93 in 100. National health surveys in Finland found
+that the middle amount of red and processed meat fell from 128 grams a day in 2007 to 96
+grams a day in 2017. In yearly surveys in Geneva, by contrast, total meat eaten hardly
+changed from 2005 to 2017, although beef fell and poultry rose.
+
+**When it may not happen:** The British figures rest on what people reported, and they
+probably reported less than they ate. The British authors compared their result with other
+figures. Figures from the meat industry showed a small rise in supply per person, and a
+survey of purchases showed that people bought less meat for the home and more outside it.
+The authors write that this prevents a firm conclusion that people in the United Kingdom
+are eating less meat. The Finnish figure leaves out poultry, and the Finnish surveys
+covered five regions in 2007 and 2012 and the whole country in 2017, which may explain
+part of the change. The Geneva survey describes one city.
+
+**Research:** Three studies of repeated surveys, each asking different people in each
+year.
+
+- [Trends in UK meat consumption: analysis of data from years 1 to 11 (2008-09 to 2018-19) of the National Diet and Nutrition Survey rolling programme](https://doi.org/10.1016/S2542-5196(21)00228-X) (Stewart, Piernas, Cook and Jebb, *Lancet Planetary Health*, 2021). The authors analysed four-day food diaries from 15,655 people in the United Kingdom. Red meat fell by 13.7 grams a day and white meat rose by 3.2 grams a day.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors analysed national health surveys of adults aged 25 to 74 in 2007, 2012 and 2017, with between 4,442 and 4,874 people in each.
+- [Vegetarian, pescatarian and flexitarian diets: sociodemographic determinants and association with cardiovascular risk factors in a Swiss urban population](https://doi.org/10.1017/S0007114520001762) (Wozniak, Larpin, de Mestral, Guessous, Reny and Stringhini, *British Journal of Nutrition*, 2020). The authors analysed yearly surveys of 10,797 adults in Geneva from 2005 to 2017, using a questionnaire about the food eaten in four weeks.
+
+---
+
+### 175. In Geneva and Finland, vegetarians were a small but growing minority, and the number found depends on how people are counted
+
+People who eat no meat remain few, and the number found depends on the method. In Geneva,
+where researchers classified each person's diet from a questionnaire about the food eaten,
+vegetarians were 1.2 in 100 of adults in 2016 and 2017, up from 0.5 in 100 in 2005 to
+2009. In Finland, where a person had to call themselves vegetarian and also report less
+than 100 grams of meat a day, they were 1.8 in 100 in 2017, up from 0.7 in 100 in 2007.
+Vegans were rarer still: 8 people in the Finnish survey of 2017, and fewer than ten in
+thirteen years of the Geneva survey. The number was higher when people were simply asked:
+in the Finnish survey of 2017, 2.3 in 100 called themselves vegetarian, against 1.8 in 100
+after the check on what they ate. Other surveys that simply asked people also found higher
+figures. In Germany in 2018, 5.4 in 100 said that they had deliberately eaten a vegetarian
+or vegan diet for at least two weeks. In the United Kingdom about 5 in 100 described
+themselves as vegetarian or vegan in the latest year of the survey. A larger group eats
+little meat without giving it up: in Geneva, about 16 in 100 ate meat at most once a week,
+and that share did not change. In the German survey, about half of all people agreed that
+vegetarians are made fun of, and about two thirds agreed that vegans are.
+
+**When it may not happen:** The surveys differ in country, year and method, so their
+figures cannot be compared directly. The Geneva and Finnish authors both note that many
+people who call themselves vegetarian eat some meat. The German survey used a lenient
+definition, and fewer than half of the people approached took part. It was made in a
+single year, so it shows no trend. The Geneva and Finnish studies counted few vegetarians,
+which makes their figures imprecise. All four studies describe rich European countries.
+The specialist review in principle 173 quotes a figure that about 35 in 100 people in
+India are vegetarian, which we did not check at its source. We read no study that measures
+how many people who start a vegetarian or vegan diet give it up.
+
+**Research:** Four survey studies, three of them repeated over several years.
+
+- [Vegetarian, pescatarian and flexitarian diets: sociodemographic determinants and association with cardiovascular risk factors in a Swiss urban population](https://doi.org/10.1017/S0007114520001762) (Wozniak, Larpin, de Mestral, Guessous, Reny and Stringhini, *British Journal of Nutrition*, 2020). Only 84 of the 10,797 people surveyed in Geneva were vegetarian.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors counted a person as vegetarian if the person said so and the questionnaire showed less than 100 grams of meat a day.
+- [Prevalence and psychopathology of vegetarians and vegans: results from a representative survey in Germany](https://doi.org/10.1038/s41598-020-63910-y) (Paslakis, Richardson, Nöhre, Brähler, Holzapfel, Hilbert and de Zwaan, *Scientific Reports*, 2020). The authors interviewed 2,449 people in Germany face to face from May to July 2018. About 11 in 100 said that they would consider becoming vegetarian.
+- [Trends in UK meat consumption: analysis of data from years 1 to 11 (2008-09 to 2018-19) of the National Diet and Nutrition Survey rolling programme](https://doi.org/10.1016/S2542-5196(21)00228-X) (Stewart, Piernas, Cook and Jebb, *Lancet Planetary Health*, 2021). Across the eleven years, 2.3 in 100 of the people surveyed described themselves as vegetarian or vegan.
+
+---
+
+### 176. Some people eat mostly animal food or say that plenty of meat matters to them, and we read no study that counts how common a diet of mostly animal food is
+
+While some people give up meat, others eat a great deal of it. An online survey in 2020
+described 2,029 adults who had eaten a diet of mostly animal food for at least six months.
+The middle length of time on the diet was 14 months. About 85 in 100 ate red meat at least
+once a day, and fewer than 10 in 100 ate vegetables, fruit or grains more than once a
+month. Two thirds were men, and about two thirds lived in the United States or Canada.
+Health was a reason for 93 in 100 of them, and ethics was a reason for 9 in 100. In the
+Finnish survey of 2017, 62 in 100 of the people who ate the most red and processed meat
+said that a high meat content was important to them.
+
+**When it may not happen:** The people in the online survey chose to answer after seeing
+it on social media, so the survey cannot show how common the diet is. The survey was
+prepared with people from that community, and a well-known advocate of the diet helped to
+spread it. Nearly all of the participants said that their health had improved, but the
+researchers measured nothing. Among those who reported their level of the harmful kind of
+cholesterol, the middle value was high. One of the authors receives royalties from books
+about diets that change the amount of carbohydrate. The study therefore describes who
+these people are and not what the diet does. We could not rely on any study that looks
+closely at resistance to eating less meat or at hostility towards vegans, apart from the
+single survey question reported in principle 175.
+
+**Research:** One online survey of people who chose to take part, and one finding from a
+national survey.
+
+- [Behavioral Characteristics and Self-Reported Health Status among 2029 Adults Consuming a "Carnivore Diet"](https://doi.org/10.1093/cdn/nzab133) (Lennerz, Mey, Henn and Ludwig, *Current Developments in Nutrition*, 2021). The authors surveyed adults online from March to June 2020 and analysed 2,029 of the 3,883 who responded.
+- [Vegetarians and different types of meat eaters among the Finnish adult population from 2007 to 2017](https://doi.org/10.1017/S0007114521001719) (Lehto, Kaartinen, Sääksjärvi, Männistö and Jallinoja, *British Journal of Nutrition*, 2021). The authors divided meat eaters into groups by how much red and processed meat they ate and compared what each group said mattered in food.
+
+---
+
+### 177. From the 1990s onwards, many countries passed laws that recognise that animals can feel or have worth of their own
+
+The legal standing of animals has changed in many countries within a few decades. A study
+of the national law of 195 countries from 1972 to 2020 found that 53 countries mention
+animals in their constitutions, and most of them added the words from the 1990s onwards.
+It found that 42 countries have laws that recognise that animals can feel, or that they
+have dignity or worth of their own. Austria was the first, in 1988, and about half of
+these laws were passed in the 2000s. Countries that had ratified more human rights
+treaties were more likely to have such laws, and so were countries with more ties to
+organisations for the protection of animals.
+
+**When it may not happen:** The study counts the words of national law. It does not
+measure whether the laws are applied or whether animals are treated better, and the
+authors say that wording reached by compromise may not improve welfare. Most countries
+have no such law. Some of the study's own figures do not agree with each other, so the
+links with treaties and organisations should be read with caution. We read no study that
+measures how public concern for animals has changed over time.
+
+**Research:** One study of national laws over time.
+
+- [Animals in world society: Constitutional and legislative incorporation, 1972 to 2020](https://doi.org/10.1177/00207152221112850) (Zapp, Frank and Marques, *International Journal of Comparative Sociology*, 2022). The authors recorded, for 195 countries, when a constitution first mentioned animals and when a law first recognised that they can feel or that they have dignity or worth.
+
+---
+
+### 178. A smaller share of people hunt in the United States than in the 1970s, and fewer hold hunting licences in Portugal and parts of Spain than in 2005, but this is not true of every country
+
+Hunting has lost participants in some rich countries. A study of the United States quotes
+official figures in which the share of people who hunt fell from 10 in 100 in 1975 to 4 in
+100 in 2015, and the share who fish fell from 27 in 100 to 14 in 100. The same study
+surveyed 43,949 people in all fifty states. It sorted them by their values: some see wild
+animals as there for human use, and others see them as part of their own community. States
+with higher incomes, more education and more city dwellers had a larger share of the
+second kind. Of the people of the first kind, 38 in 100 had hunted at some time, against 9
+in 100 of the second kind. Licence records from Portugal and six regions of Spain show
+793,683 licensed hunters in 2005 and 583,575 in 2020, a fall of 26 in 100. Of these
+hunters, 41 in 100 were over sixty, and fewer than 1 in 100 were twenty or younger.
+
+**When it may not happen:** The American survey was made once, so it does not measure a
+change in values over time. Its pattern holds between states and not between persons:
+within the survey, people with more education or income were slightly less likely to hold
+the second kind of values. Hunting continues in all the places studied, and in the
+American survey many people still approved of killing wolves in the case that they were
+asked about. The Iberian figures before 2005 and after 2020 are estimates, and a licence
+is not the same as a hunter. The Iberian study's account of its methods says that the
+number of new hunters showed no clear trend, which does not fit well with the steep fall
+that it reports. The Iberian authors cite work that finds the number of hunters stable or
+only slightly falling elsewhere in Europe, and stable or rising in Germany, Hungary and
+Poland.
+
+**Research:** One large survey made once, and one study of licence records.
+
+- [The changing sociocultural context of wildlife conservation](https://doi.org/10.1111/cobi.13493) (Manfredo, Teel, Don Carlos, Sullivan, Bright, Dietsch, Bruskotter and Fulton, *Conservation Biology*, 2020). The authors surveyed 43,949 residents of the fifty United States in 2017 and 2018. In one scenario, 53 in 100 of the people who see wildlife as there for human use agreed with killing wolves, against 14 in 100 of the others.
+- [The demographic collapse of hunting in the Iberian Peninsula](https://doi.org/10.1002/pan3.10770) (Gaspar and others, *People and Nature*, 2025). The authors analysed hunting licences by age for 2005, 2010, 2015 and 2020 in continental Portugal and six Spanish regions. They estimate that the number of new hunters each decade fell by 89 in 100 between the 1970s and the 2010s.
+
+---
+
+### 179. Protected areas grew in the 2010s and conservation work usually did better than doing nothing, and wild nature kept declining
+
+People protect more of nature than before, and the protection works only in part. A review
+found that protected areas grew from 14.1 in 100 to 15.3 in 100 of the land and fresh
+water between 2010 and 2019, and from 2.9 in 100 to 7.5 in 100 of the sea. A combined
+analysis of 186 studies compared what happened to living things where people took
+conservation action with what happened where they did not. The action improved the state
+of living things in about 45 in 100 of the 665 comparisons, which the authors call trials,
+and slowed their decline in about 21 in 100. In about 21 in 100 of the trials, living
+things did worse with the action than without it. In about 12 in 100, living things
+improved with the action but improved more without it, and in about 2 in 100 there was no
+difference. The same authors stress that living things are still declining overall. The
+review found that in 2019 about 78 in 100 of the threatened species assessed were not
+adequately covered by protected areas, and that in one sample of protected areas, 47 in
+100 lacked enough staff and money. A German study weighed the flying insects caught in
+traps in 63 protected places from 1989 to 2016. The weight fell by 76 in 100 over 27
+years.
+
+**When it may not happen:** The evidence on protected areas is mixed inside the review
+itself: some of the studies that it cites find more species and more animals inside
+protected areas than outside, and one finds no effect on human pressure. The review
+measures growth only from 2010 to 2019. About half of the 186 studies come from Western
+Europe, North America, Australia and New Zealand, and all were written in English. The
+German study had no unprotected places to compare with, so it cannot show whether
+protection slowed the loss, and it did not test the cause. Most of its places were sampled
+in one year only, and nearly all were surrounded by farmland.
+
+**Research:** One specialist review with a new analysis, one combined analysis of 186
+studies, and one field study. We read the first two as the authors' accepted manuscripts.
+
+- [Area-based conservation in the twenty-first century](https://doi.org/10.1038/s41586-020-2773-z) (Maxwell and others, *Nature*, 2020). The authors reviewed research on protected areas and measured how their coverage changed from 2010 to 2019. They report that 12,056 threatened species were assessed for coverage.
+- [The positive impact of conservation action](https://doi.org/10.1126/science.adj6598) (Langhammer and others, *Science*, 2024). The authors combined 665 trials from 186 studies that compared conservation action with no action. The control of invasive species showed a larger effect than protected areas did.
+- [More than 75 percent decline over 27 years in total flying insect biomass in protected areas](https://doi.org/10.1371/journal.pone.0185809) (Hallmann and others, *PLoS ONE*, 2017). The authors analysed 1,503 trap samples from 63 places in protected areas in Germany. Weather, land use and habitat did not explain the fall.
+
+---
+
+### 180. The illegal killing of African elephants fell after 2011 and did not stop, and it was higher where people were poorer and officials more corrupt
+
+Bans did not end the illegal killing of African elephants. A study used records of 18,007
+elephant carcasses found at 53 sites in 29 African countries from 2002 to 2017. Of these,
+8,860 had been killed illegally. The authors estimate that the share of elephants killed
+illegally each year fell from about 10 in 100 in 2011 to about 4 in 100 in 2017. The
+killing was higher in years when ivory fetched a higher price, at sites surrounded by
+poorer people, and in countries with more corruption and weaker enforcement of the law.
+
+**When it may not happen:** The study shows what went with the killing and not what caused
+it or what caused the fall. The link with enforcement was weaker than the links with
+poverty and corruption. The count of carcasses can be biased, and the sites cover part of
+the elephants' range. The authors used the price of mammoth ivory to stand for the price
+of elephant ivory. Two of the authors worked for the programme that supplied the records.
+The study describes one animal on one continent.
+
+**Research:** One study of field records with a statistical model.
+
+- [African elephant poaching rates correlate with local poverty, national corruption and global ivory price](https://doi.org/10.1038/s41467-019-09993-2) (Hauenstein, Kshatriya, Blanc, Dormann and Beale, *Nature Communications*, 2019). The authors modelled carcass records from 53 sites in 29 African countries from 2002 to 2017. When tested on years that had been kept back from it, their model accounted for about half of the differences in the figures.
 
 ---
 

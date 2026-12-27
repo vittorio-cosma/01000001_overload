@@ -637,6 +637,9 @@ danger.
 - What does the law say when an adult refuses a treatment that would save their life? We
   read no study that sets this out.
 - How many members of a group that refuses blood accept it in an emergency?
+- How many people who start a vegetarian or vegan diet give it up, and how soon?
+- Has public concern for animals risen over time? We read no study that measures it.
+- How do people who eat meat react when they are asked to eat less of it?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -728,4 +731,7 @@ danger.
 - Jehovah's Witnesses maternal mortality; bloodless medicine outcomes; advance directive
   blood refusal; guardians declining transfusion; measles orthodox Protestant; Amish
   retention fertility
+- meat consumption trends by country; vegetarian prevalence survey; carnivore diet survey;
+  animal sentience legislation; hunting participation decline; protected area
+  effectiveness; conservation action counterfactual; poaching rates
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence
