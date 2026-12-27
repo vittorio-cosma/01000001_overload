@@ -40,7 +40,9 @@ mind to health in a fresh body when the flesh fails.
 - **The Earth lifecycle.** Everyone is born biological on Earth and may remain for roughly
   **two centuries** — the first as flesh, the second as a synthetic — before **emigrating
   off-world** to make room for new generations. The body dies mundanely; the mind persists
-  from backup.
+  from backup. The right to live on Earth works as a residence permit does today: it ends
+  after about two centuries, people may visit afterwards, and a few receive an exception
+  for their work. Some people overstay or cheat, and they are sent away when found.
 - **New life begins only by birth.** Human reproduction is the only accepted way to create
   a new person, and the origin of life is still regarded as a mystery. Copying a mind, or
   altering one, is frowned upon.
