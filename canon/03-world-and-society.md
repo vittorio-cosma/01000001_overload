@@ -33,6 +33,12 @@ government funds a public news service, and the law protects its chiefs from dis
 Beside it stand privately owned outlets, many with a political line and rich owners, and
 countless individuals who report alone. Independence is real but never complete.
 
+Because the law follows what most people believe, whoever shapes belief shapes the law.
+Rich people own outlets and pay for persuasion. This shifts opinion at the margin, which
+matters when a question is close, and it cannot move a settled majority. Limits on how
+much one owner may hold, and a duty to say who owns and who pays for each outlet, exist as
+they do today and work imperfectly.
+
 There is no single majority and no single minority: each matter has its own. Most matters
 are decided at the level they concern, which may be a world, a city, or a community that
 is local or virtual. The people decide which level that is, through the Mindframe. If most
