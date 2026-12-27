@@ -96,6 +96,11 @@ else to go.
   city has a **Defence Cabinet** that runs the police, protects places such as Brainfarms
   against hacking and attack, and deals with disasters. Police officers are few, and they
   go where a crime is forecast.
+- **An abandoned body.** Some Synths leave their body unattended while their mind stays in
+  a virtual world. A person who moves into virtual worlds for good can leave written
+  instructions for the body. Where there are none, the police may move the body and
+  connect the person's core to a Brainfarm only with a judge's order. The family is told,
+  and the person can object afterwards. A few people criticise the practice.
 - **A small illegal trade exists, as it does today.** Some people sell goods and services
   unlawfully, mostly in remote and thinly policed places and in hidden parts of the net.
   Sellers ask a high price, because they risk a sentence.
