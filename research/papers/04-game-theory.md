@@ -51,4 +51,4 @@ De Marzo, Castellano & Garcia. *Science Advances*, 2026. Verified ✅
 
 ## Related principles of behaviour
 
-- [Social physics](../social-physics.md): principles 8, 11, 12 and 15 (scores, shared rules, bans and clashing systems).
+- [Social physics](../social-physics.md): principles 8, 11, 12, 15 and 19 (scores, shared rules, bans, clashing systems and the punishing of unfairness).

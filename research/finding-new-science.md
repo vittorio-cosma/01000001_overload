@@ -89,7 +89,9 @@ tests that [`social-physics.md`](social-physics.md) uses.
 
 1. **It is original research, or a review of research by specialists.** A news article, a
    blog, an essay or a press release that repeats somebody else's result does not pass.
-   Follow it back to the original and judge that.
+   Follow it back to the original and judge that. There is one exception. An official
+   finding by a regulator or a court passes when it is itself the original record of what
+   an investigation established, and your note must say that it is not a research paper.
 2. **A respected journal, conference or publisher published it.** A preprint passes only
    if its authors are established researchers in the field and your note says that it is a
    preprint.
@@ -373,9 +375,9 @@ systems develop a will of their own. It is linked to political science (subject 
 - democratic input to AI / collective preference aggregation
 - reward mis-specification, specification gaming, Goodhart's law
 
-**Still open.** We have no paper that we could read in full on Arrow's theorem and the
-limits of combining many people's preferences into one decision. Researchers call this
-subject "social choice theory".
+**Answered.** Arrow's theorem and the limits of combining many people's preferences into
+one decision are covered by principle 116 of [`social-physics.md`](social-physics.md).
+Researchers call this subject "social choice theory".
 
 ## 7. Neuroscience of memory and consciousness
 

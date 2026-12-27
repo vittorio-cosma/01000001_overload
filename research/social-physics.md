@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 115 general principles about human behaviour, each built on published
+It contains 116 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 115 principles
+## The 116 principles
 
 **Power**
 
@@ -187,15 +187,16 @@ Each principle has the same three parts:
 104. [Two American studies could not detect any effect of Russian fake accounts on the political attitudes of Twitter users, and the one that looked at voting detected no effect there either](#104-two-american-studies-could-not-detect-any-effect-of-russian-fake-accounts-on-the-political-attitudes-of-twitter-users-and-the-one-that-looked-at-voting-detected-no-effect-there-either)
 105. [Automated accounts that favoured the Russian government posted more when the opposition was active, and a secret campaign by South Korea's intelligence service wrote only a small part of the Korean posts that were studied](#105-automated-accounts-that-favoured-the-russian-government-posted-more-when-the-opposition-was-active-and-a-secret-campaign-by-south-koreas-intelligence-service-wrote-only-a-small-part-of-the-korean-posts-that-were-studied)
 106. [On Twitter, false stories travelled faster than true ones, and yet a very small share of users received and shared most of the false news](#106-on-twitter-false-stories-travelled-faster-than-true-ones-and-yet-a-very-small-share-of-users-received-and-shared-most-of-the-false-news)
-107. [Studies disagree about how much automated accounts matter, and during a referendum in Spain and street protests in France automated accounts that Twitter had not verified drew much less attention than verified accounts](#107-studies-disagree-about-how-much-automated-accounts-matter-and-during-a-referendum-in-spain-and-street-protests-in-france-automated-accounts-that-twitter-had-not-verified-drew-much-less-attention-than-verified-accounts)
-108. [On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes](#108-on-twitter-members-of-the-american-congress-followed-the-subjects-that-the-public-was-discussing-more-than-they-led-them-and-one-very-famous-presenters-support-was-estimated-to-have-won-a-candidate-about-a-million-votes)
+107. [In one study of Twitter, a small share of accounts, classed as automated, posted many of the links to unreliable websites, but during a referendum in Spain and street protests in France, automated accounts that Twitter had not verified drew much less attention than verified accounts](#107-in-one-study-of-twitter-a-small-share-of-accounts-classed-as-automated-posted-many-of-the-links-to-unreliable-websites-but-during-a-referendum-in-spain-and-street-protests-in-france-automated-accounts-that-twitter-had-not-verified-drew-much-less-attention-than-verified-accounts)
+108. [On Twitter, members of the American Congress followed the subjects that their own party's supporters were discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes](#108-on-twitter-members-of-the-american-congress-followed-the-subjects-that-their-own-partys-supporters-were-discussing-more-than-they-led-them-and-one-very-famous-presenters-support-was-estimated-to-have-won-a-candidate-about-a-million-votes)
 109. [An oil company accepted the science of climate change in its research papers and expressed doubt about it in its newspaper advertisements](#109-an-oil-company-accepted-the-science-of-climate-change-in-its-research-papers-and-expressed-doubt-about-it-in-its-newspaper-advertisements)
 110. [American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them](#110-american-newspapers-reported-a-car-makers-safety-recalls-slightly-less-often-when-that-car-maker-advertised-more-in-them)
 111. [In an American experiment in 2020, changing the order of posts on Facebook and Instagram changed what people saw and did not detectably change their opinions](#111-in-an-american-experiment-in-2020-changing-the-order-of-posts-on-facebook-and-instagram-changed-what-people-saw-and-did-not-detectably-change-their-opinions)
 112. [On Twitter, ranking added more to the reach of posts by legislators of the mainstream right than to that of the mainstream left in six of seven countries, and on Facebook, ranking showed American users fewer posts from newly followed news outlets of the other side than from those of their own side](#112-on-twitter-ranking-added-more-to-the-reach-of-posts-by-legislators-of-the-mainstream-right-than-to-that-of-the-mainstream-left-in-six-of-seven-countries-and-on-facebook-ranking-showed-american-users-fewer-posts-from-newly-followed-news-outlets-of-the-other-side-than-from-those-of-their-own-side)
 113. [Americans who were paid to stay off Facebook for some weeks before an election knew less about the news afterwards, and their turnout did not detectably change](#113-americans-who-were-paid-to-stay-off-facebook-for-some-weeks-before-an-election-knew-less-about-the-news-afterwards-and-their-turnout-did-not-detectably-change)
 114. [On the day of an American election in 2010, a Facebook message that urged people to vote raised turnout detectably only when it showed which of the user's friends had said that they had voted](#114-on-the-day-of-an-american-election-in-2010-a-facebook-message-that-urged-people-to-vote-raised-turnout-detectably-only-when-it-showed-which-of-the-users-friends-had-said-that-they-had-voted)
-115. [Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-a-social-network-to-slightly-fewer-votes-for-one-american-candidate-to-more-protest-in-russian-cities-and-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
+115. [Studies linked Twitter to slightly fewer votes for one American candidate, the Russian network VK to more protest in Russian cities, and Facebook, in weeks of heavy posting against refugees, to more attacks on refugees in German towns](#115-studies-linked-twitter-to-slightly-fewer-votes-for-one-american-candidate-the-russian-network-vk-to-more-protest-in-russian-cities-and-facebook-in-weeks-of-heavy-posting-against-refugees-to-more-attacks-on-refugees-in-german-towns)
+116. [It is mathematically proved that no rule for turning people's rankings of three or more options into one group ranking can meet all of a short list of fair-seeming conditions](#116-it-is-mathematically-proved-that-no-rule-for-turning-peoples-rankings-of-three-or-more-options-into-one-group-ranking-can-meet-all-of-a-short-list-of-fair-seeming-conditions)
 
 ---
 
@@ -1165,8 +1166,8 @@ voters did not, on average, change how they voted.
 **When it may not happen:** The audit study measured the corruption that later auditors
 detected, so officials may have learned to hide it better. The voter study tested
 information given privately to individual voters. Its authors cannot rule out an effect
-from efforts on a much larger scale. In the studies that tested it, good news given in
-public did raise support, although one study drove that result.
+from efforts on a much larger scale. In the three studies that tested it, good news given
+in public did raise support, although one study drove that result.
 
 **Research:** The first source used audits assigned by lottery, which is strong evidence
 for its main result. The second combines six experiments that were planned together in
@@ -1177,7 +1178,7 @@ and not the printed articles. The figures given for the first study are those in
 summary of the printed article.
 
 - [Do Government Audits Reduce Corruption? Estimating the Impacts of Exposing Corrupt Politicians](https://doi.org/10.1086/699209) (Avis, Ferraz and Finan, *Journal of Political Economy*, 2018). Brazil's audit agency chose municipalities by lottery and published its reports, which it also sent to prosecutors, courts and the police. The authors compared municipalities that had been audited before with municipalities audited for the first time. An earlier audit reduced later corruption by 8 per cent. In a separate comparison over many years, an audit made later legal action 20 per cent more likely. The authors estimate that the reduction came mostly from the legal and reputational costs that mayors feared, and less from elections.
-- [Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials](https://doi.org/10.1126/sciadv.aaw2612) (Dunning, Grossman, Humphreys, Hyde, McIntosh, Nellis and others, *Science Advances*, 2019). Six research teams in Benin, Brazil, Burkina Faso, Mexico and Uganda gave voters neutral information about how well their politicians had performed, shortly before an election. The teams agreed their methods in advance, and the combined studies covered 24,007 voters. Good news raised the vote for the politician by 0.62 percentage points and bad news by 0.36 points, and neither figure can be told apart from zero. The studies could have detected a change of about 5 points. On average the information did not change what voters thought of the politician's honesty or effort.
+- [Voter information campaigns and political accountability: Cumulative findings from a preregistered meta-analysis of coordinated trials](https://doi.org/10.1126/sciadv.aaw2612) (Dunning, Grossman, Humphreys, Hyde, McIntosh, Nellis and others, *Science Advances*, 2019). Six research teams in Benin, Brazil, Burkina Faso, Mexico and Uganda gave voters neutral information about how well their politicians had performed, shortly before an election. The teams agreed their methods in advance, and the combined studies covered 24,007 voters. Good news raised the vote for the politician by 0.62 percentage points and bad news by 0.36 points, and neither figure can be told apart from zero. The studies could have detected a change of about 5 points. On average the information did not change what voters thought of the politician's honesty or effort. Three of the studies also gave the information in a public setting. When their results were pooled, good news given in this way raised support considerably, although a large effect in one study drove that result, and bad news showed no such effect.
 - [The Effect of Fact-Checking on Elites: A Field Experiment on U.S. State Legislators](https://doi.org/10.1111/ajps.12162) (Nyhan and Reifler, *American Journal of Political Science*, 2015). The authors studied 1,169 legislators in nine American states that had an active fact-checking organisation. Before the 2012 election they sent some of the legislators, chosen at random, letters that reminded them of the harm to their reputation if they were caught making false statements. Legislators who received the letters were less likely to be given a poor rating by the fact-checkers or to have their accuracy questioned in public. The authors conclude that the threat of being checked can make politicians more careful.
 
 ### 48. A crowd is most reliable when its members have separate sources of information
@@ -1863,8 +1864,8 @@ hostility.
 across countries. The third is a systematic review. We read the first in its authors'
 version of August 2021, and not in the printed text.
 
-- [Cross-Country Trends in Affective Polarization](https://doi.org/10.1162/rest_a_01160) (Boxell, Gentzkow and Shapiro, *The Review of Economics and Statistics*, 2024). In 149 surveys from 12 countries of the OECD, the gap between how warmly Americans felt about their own party and about the other party rose from 27.4 points in 1978 to 56.3 in 2020. Some countries rose and others fell, among them Sweden and West Germany. The second study below finds a rise in Germany, which comes from earlier years that it includes and is not clear from 1980 to 2017. Across the countries, the gap did not grow more where the use of the internet or of online news grew more. It grew more where the positions of the parties' politicians moved further apart.
-- [Affective Polarization in Comparative and Longitudinal Perspective](https://doi.org/10.1093/poq/nfad004) (Garzia, Ferreira da Silva and Maye, *Public Opinion Quarterly*, 2023). The authors used 191 election studies from 18 democracies between 1961 and 2020. Among people who identified with a party, the trend of hostility was reported for 17 countries. It pointed up in 11 and down in 6, and only 7 of these trends were clear enough to be told apart from chance. Among all voters, the authors conclude that rising hostility is, "with some minor exceptions, a genuinely American story". Sweden showed a significant fall.
+- [Cross-Country Trends in Affective Polarization](https://doi.org/10.1162/rest_a_01160) (Boxell, Gentzkow and Shapiro, *The Review of Economics and Statistics*, 2024). In 149 surveys from 12 countries of the OECD, the gap between how warmly Americans felt about their own party and about the other party rose from 27.4 points in 1978 to 56.3 in 2020. Some countries rose and others fell, among them Sweden and West Germany. The second study below finds a rise in Germany among all voters, and its authors say that this comes from elections before 1980 and is not clear from 1980 to 2017. Among people who identify with a party, the group measured here, its German trend points slightly down and cannot be told apart from chance. Across the countries, the gap did not grow more where the use of the internet or of online news grew more. It grew more where the positions of the parties' politicians moved further apart.
+- [Affective Polarization in Comparative and Longitudinal Perspective](https://doi.org/10.1093/poq/nfad004) (Garzia, Ferreira da Silva and Maye, *Public Opinion Quarterly*, 2023). The authors used 191 election studies from 18 democracies between 1961 and 2020. Among people who identified with a party, the trend of hostility was reported for 17 countries. It pointed up in 11 and down in 6, and only 7 of these trends were clear enough to be told apart from chance. Among all voters, the authors conclude that rising hostility is, "with some minor exceptions, a genuinely American story". Among all voters, Sweden showed a clear fall and Germany a clear rise. Among party identifiers, neither the Swedish nor the German trend was clear.
 - [A systematic review of worldwide causal and correlational evidence on digital media and democracy](https://doi.org/10.1038/s41562-022-01460-1) (Lorenz-Spreen, Oswald, Lewandowsky and Hertwig, *Nature Human Behaviour*, 2023). The authors reviewed 496 articles. Most of the reported links between digital media use and polarisation, populism and trust were harmful for democracy, while most of the reported links with participation and information were beneficial. Only 24 articles could show cause, and the authors call that evidence "still limited", although it largely pointed the same way as the rest. One exception was a field experiment of two months, in which news from the opposing side on Facebook reduced hostility between camps.
 
 ### 79. In an American experiment, a short message lowered hostility between political camps, but most of the effect had faded about two weeks later
@@ -2296,11 +2297,12 @@ such as television. Two studies counted how much of people's attention to news e
 holds, across television, radio, print and the internet together, and used these shares to
 ask how much an owner could sway an election. In 36 countries in 2017, the largest news
 organisation held about 12 per cent of attention in the average country, and the five
-largest held about a third. The authors then calculated the most that such an owner could
-move an election if its audience believed everything it reported. That ceiling was large
-in the United States, although the usual index, which gives one score for a market and
-counts large companies far more heavily than small ones, showed no worrying concentration
-there.
+largest held about a third. The American study, written by one of the same two authors,
+calculated the most that an owner could move an election if its audience believed
+everything it reported. That ceiling was large in the United States, although the usual
+index, which gives one score for a market and counts large companies far more heavily than
+small ones, showed no worrying concentration in the separate markets for radio, television
+and daily newspapers there.
 
 **When it may not happen:** The election figures are ceilings for the worst case, in which
 voters make no allowance for bias. Their author states that they do not show that any
@@ -2315,8 +2317,8 @@ source was used, not for how long.
 read the first in a manuscript of March 2015, before the printed article, so its figures
 may differ in print.
 
-- [Media Power](https://doi.org/10.1086/698107) (Prat, *Journal of Political Economy*, 2018). The author defines the power of a media organisation as its ability to make voters choose differently from how they would choose with unbiased news. Using American surveys from 2000 to 2012, he found that the three most powerful groups in 2012 were News Corporation, Comcast and Time Warner. In a cautious version of the calculation, where each voter takes in very little of the news and makes no allowance for bias, News Corporation could have reversed an election that would otherwise have been won by up to 22 percentage points. His worst-case figures are higher still. He advises regulators to be very wary of mergers involving large television organisations.
-- [Where Do People Get Their News?](https://doi.org/10.1093/epolic/eiy016) (Kennedy and Prat, *Economic Policy*, 2019). The authors used an online survey of more than 72,000 people in 36 countries in early 2017. Of the 88 organisations that were among the three largest in some country, 72 worked in television, 12 mainly in print and 4 on the internet, and Facebook was among the three largest in 14 countries. A public broadcaster was among the three largest in 27 countries. Fewer than 800 of the 37,203 users of public broadcasters used them as their only source of news. Public broadcasters that were more independent of politics also tended to hold more attention, which is a link and not a proven cause.
+- [Media Power](https://doi.org/10.1086/698107) (Prat, *Journal of Political Economy*, 2018). The author defines the power of a media organisation as its ability to make voters choose differently from how they would choose with unbiased news. Using American surveys from 2000 to 2012, he found that the three most powerful groups in 2012 were News Corporation, Comcast and Time Warner. He notes that the usual index of market concentration, taken from an earlier study of each market separately, was 545 for radio, 253 for television stations and 191 for daily newspapers, all far below the 1,500 under which the American Department of Justice treats a market as not concentrated. In a cautious version of the calculation, where each voter takes in very little of the news and makes no allowance for bias, News Corporation could have reversed an election that would otherwise have been won by up to 22 percentage points. His worst-case figures are higher still. He advises regulators to be very wary of mergers involving large television organisations.
+- [Where Do People Get Their News?](https://doi.org/10.1093/epolic/eiy016) (Kennedy and Prat, *Economic Policy*, 2019). The authors used an online survey of more than 72,000 people in 36 countries in early 2017. In the average country the largest news organisation held about 12 per cent of attention, and the five largest together held about a third. Of the 88 organisations that were among the three largest in some country, 72 worked in television, 12 mainly in print and 4 on the internet, and Facebook was among the three largest in 14 countries. A public broadcaster was among the three largest in 27 countries. Fewer than 800 of the 37,203 users of public broadcasters used them as their only source of news. Public broadcasters that were more independent of politics also tended to hold more attention, which is a link and not a proven cause.
 
 ### 97. More competing newspapers did not always go with higher turnout or fuller news, and the study of the one ownership rule that we read could not settle what the rule achieved
 
@@ -2593,7 +2595,7 @@ repeated false news may still matter.
 - [Exposure to untrustworthy websites in the 2016 US election](https://doi.org/10.1038/s41562-020-0833-x) (Guess, Nyhan and Reifler, *Nature Human Behaviour*, 2020). We read the authors' accepted version, which may differ slightly from the printed article. The authors recorded the web browsing of 2,525 American adults on computers for five weeks around the election. An estimated 44.3 per cent visited at least one article on an untrustworthy site, and such articles were on average 5.9 per cent of the articles that people read on websites about serious news. The fifth of people whose reading was most conservative made 62 per cent of the visits. Of 111 people who read an article for which a matching fact-check existed, only 3 also saw that fact-check.
 - [Social Media and Fake News in the 2016 Election](https://doi.org/10.1257/jep.31.2.211) (Allcott and Gentzkow, *Journal of Economic Perspectives*, 2017). The authors gathered 156 false election stories and surveyed 1,208 adults online. The 115 false stories that favoured Donald Trump were shared 30.3 million times on Facebook and the 41 that favoured Hillary Clinton 7.6 million times. For each false story that they were shown, about 15 per cent of respondents on average said that they recalled seeing it, and about 14 per cent said the same of invented headlines that had never circulated. The authors estimated that the average adult saw and remembered about 1.14 of the stories. Their calculation of an effect on the vote is a rough illustration and not a measurement.
 
-### 107. Studies disagree about how much automated accounts matter, and during a referendum in Spain and street protests in France automated accounts that Twitter had not verified drew much less attention than verified accounts
+### 107. In one study of Twitter, a small share of accounts, classed as automated, posted many of the links to unreliable websites, but during a referendum in Spain and street protests in France, automated accounts that Twitter had not verified drew much less attention than verified accounts
 
 An automated account is one that a computer program runs without a person writing each
 post. Three studies give different pictures of such accounts. In one, about 6 in 100 of
@@ -2620,7 +2622,7 @@ stories in principle 106.
 - [The spread of low-credibility content by social bots](https://doi.org/10.1038/s41467-018-06930-7) (Shao, Ciampaglia, Varol, Yang, Flammini and Menczer, *Nature Communications*, 2018). The authors collected 13.6 million tweets that linked to articles from 120 unreliable websites between May 2016 and March 2017. Among the most active spreaders, 33 per cent were classed as automated. Accounts that were probably automated often addressed users with many followers, and people passed on their posts almost as much as posts by other people. In a simulation, removing the most influential accounts, which were unlikely to be automated, cut unreliable articles the most, and removing the probably automated accounts was the second best way.
 - [Bots are less central than verified accounts during contentious political events](https://doi.org/10.1073/pnas.2013443118) (González-Bailón and De Domenico, *PNAS*, 2021). The authors studied Twitter during the Catalan independence referendum of 2017, with about 630,000 users, and the Yellow Vests protests in France in 2018, with about 880,000 users. About 4 in 10 accounts were unverified and classed as automated, and about 6 in 10 were classed as human. Verified accounts that also behaved partly like automated ones, mostly news organisations, journalists and public figures, were passed on much more than other accounts. The authors say that automated content could still matter for some groups of users.
 
-### 108. On Twitter, members of the American Congress followed the subjects that the public was discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes
+### 108. On Twitter, members of the American Congress followed the subjects that their own party's supporters were discussing more than they led them, and one very famous presenter's support was estimated to have won a candidate about a million votes
 
 Researchers sorted the tweets of members of the American Congress, of ordinary users and
 of news outlets during 2013 and 2014 into 46 political subjects. They then looked at who
@@ -2667,10 +2669,11 @@ comparison and not an experiment. Its author argues that the money influenced th
 but cannot rule out for certain that the funders chose organisations that already wrote in
 that way.
 
-**Research:** Two studies of the debate on climate change in the United States.
+**Research:** Two studies of the debate on climate change in the United States. We read the
+second in a complete copy of the printed article kept by the Internet Archive.
 
 - [Assessing ExxonMobil's climate change communications (1977-2014)](https://doi.org/10.1088/1748-9326/aa815f) (Supran and Oreskes, *Environmental Research Letters*, 2017). Among the documents that took a position on whether climate change is real and caused by people, 83 per cent of the company's scientific papers and 80 per cent of its internal documents accepted it. Only 12 per cent of the advertisements that took a position accepted it, and 81 per cent expressed doubt. On whether climate change can be solved, 64 per cent of 36 advertisements expressed doubt, against 3 per cent of 72 scientific papers.
-- [Corporate funding and ideological polarization about climate change](https://doi.org/10.1073/pnas.1509433112) (Farrell, *PNAS*, 2016). The author collected 40,785 texts written from 1993 to 2013 by 164 organisations. Funding was recorded only as present or absent. Organisations with the funding were more likely to have written texts meant to divide the debate on climate change. The author argues that the funding influenced what was written, but says that the data cannot show with certainty whether money led organisations to write more or whether organisations that already wrote attracted the money.
+- [Corporate funding and ideological polarization about climate change](https://doi.org/10.1073/pnas.1509433112) (Farrell, *PNAS*, 2016). The author collected 40,785 texts written from 1993 to 2013 by 164 organisations. Funding was recorded only as present or absent. Organisations with the funding were more likely to have written texts meant to divide the debate on climate change. Organisations that had written texts and received the funding were also more likely to hold central places in the network of these organisations. The funded organisations wrote about different themes from the others, chiefly energy production, the effects of carbon dioxide and doubts about long-term climate change. The author argues that the funding influenced what was written, but says that the data cannot show with certainty whether money led organisations to write more or whether organisations that already wrote attracted the money.
 
 ### 110. American newspapers reported a car maker's safety recalls slightly less often when that car maker advertised more in them
 
@@ -2814,7 +2817,7 @@ authors worked for Facebook. We read the authors' manuscript and not the printed
 
 - [A 61-million-person experiment in social influence and political mobilization](https://doi.org/10.1038/nature11421) (Bond, Fariss, Jones, Kramer, Marlow, Settle and Fowler, *Nature*, 2012). On 2 November 2010, 60,055,176 users saw the message with friends' pictures, 611,044 saw the message without them and 613,096 saw no message. Among the users whose voting records were checked, the message with friends raised turnout by 0.39 percentage points and the message without friends by 0.00 points. The authors estimated the total at about 340,000 extra votes, which is about 0.14 per cent of the Americans old enough to vote.
 
-### 115. Studies linked a social network to slightly fewer votes for one American candidate, to more protest in Russian cities, and, in weeks of heavy posting against refugees, to more attacks on refugees in German towns
+### 115. Studies linked Twitter to slightly fewer votes for one American candidate, the Russian network VK to more protest in Russian cities, and Facebook, in weeks of heavy posting against refugees, to more attacks on refugees in German towns
 
 Three studies compared places where a social network had more or fewer users. None could
 decide by lot where people used the network, so the American and Russian studies used
@@ -2842,6 +2845,45 @@ calculation. Each study covers one network, one country and one period.
 - [The Effect of Social Media on Elections: Evidence from the United States](https://doi.org/10.1093/jeea/jvad058) (Fujiwara, Müller and Schwarz, *Journal of the European Economic Association*, 2024). The authors studied 3,065 American counties and used the uneven early spread of Twitter after a festival in 2007. They estimated that 10 per cent more Twitter users in a county lowered Donald Trump's share of the vote by about 0.2 percentage points in 2016 and in 2020. They found no significant effect on presidential elections from 2000 to 2012 or on elections to Congress. Survey data indicated that the change came from voters without a party and from moderates.
 - [Social Media and Protest Participation: Evidence from Russia](https://doi.org/10.3982/ECTA14281) (Enikolopov, Makarin and Petrova, *Econometrica*, 2020). The authors studied 625 Russian cities, without Moscow and Saint Petersburg, and used the fact that VK spread early to the home cities of the university classmates of its founder. They estimated that 10 per cent more VK users in a city raised the chance of a protest by about 4.6 percentage points, from an average of 13.4 per cent. They found that use of VK also raised support for the government, and they found no evidence that it made opinions more divided.
 - [Fanning the Flames of Hate: Social Media and Hate Crime](https://doi.org/10.1093/jeea/jvaa045) (Müller and Schwarz, *Journal of the European Economic Association*, 2021). We read the working paper of May 2018. The authors studied 3,335 incidents against refugees in 4,466 German municipalities from January 2015 to February 2017. The link with the posts on the party's page held for violent crimes such as arson and assault and was not statistically clear for demonstrations. The authors say that local hostility and public attention to immigrants also drive such crimes.
+
+### 116. It is mathematically proved that no rule for turning people's rankings of three or more options into one group ranking can meet all of a short list of fair-seeming conditions
+
+Three people each rank three plans, A, B and C. The first puts them in the order A, B, C,
+the second B, C, A, and the third C, A, B. Two of the three prefer A to B, two prefer B to
+C, and yet two prefer C to A, so majority voting goes round in a circle. The theorem says
+that the trouble is not special to majority voting. Take a group of two or more people, a
+limited number, choosing among at least three options, and ask four things of the rule.
+It must work for every possible set of personal rankings and always give a full group
+ranking, with ties allowed and no circles. If everyone prefers one option to another, the
+group must prefer it too. The group's choice between two options must depend only on how
+people rank those two. And there must be no dictator, meaning one person whose preference
+becomes the group's whatever everyone else wants.
+
+No rule meets all four at once. This does not show that every vote goes wrong, or that
+democracy cannot work. It shows that each such rule gives up at least one of the four for
+some possible set of rankings.
+
+**When it may not happen:** One way out is that people's rankings are not of every
+possible kind. Majority voting can then give consistent results, although Sen reports that
+the exact conditions for this are still demanding and easily broken. He expects majority
+rule to be thoroughly inconsistent when people divide something up and each cares only
+about their own share, and he suggests that it may be quite consistent when a whole nation
+is outraged, for example by a government's failure to prevent a famine. Another way out is
+to let the rule use more than rankings, namely comparisons between people, such as whether
+one person loses more than another gains. Sen reports that even limited comparisons of
+this kind are enough to escape the theorem. Knowing how strongly each person feels,
+without any way to compare one person with another, is not enough.
+
+**Research:** This is a mathematical proof and not an experiment. It holds wherever its
+conditions hold, and it does not say how often circles arise among real people. The
+explanation above follows the four conditions as the second source states them, which are
+those of a later version of the proof. We read the first source as scanned pages of the
+printed article on a site of the Italian National Research Council, and the second in the
+text of the lecture published by the Nobel Foundation, which says that the same text was
+published in the journal.
+
+- [A Difficulty in the Concept of Social Welfare](https://doi.org/10.1086/256963) (Arrow, *Journal of Political Economy*, 1950). The author asked whether any rule can turn individuals' rankings of alternative states of society into a ranking for society that meets five conditions, among them that there is no dictator and that no result is fixed in advance. He proved for two people and three options that no rule meets them all if people may rank the options in any way, and stated that the result holds for any number of people. He noted that a rule may become possible if the rankings that people can hold are restricted.
+- [The Possibility of Social Choice](https://doi.org/10.1257/aer.89.3.349) (Sen, *American Economic Review*, 1999). In this Nobel lecture the author reviews the research that followed the theorem, states it in its later form with four conditions, and argues that it should not lead to despair about democratic decisions. He concludes that using more information, above all comparisons of how well off different people are, can overcome the impossibility.
 
 ---
 
@@ -2953,7 +2995,10 @@ is normal.
   research by specialists. It must have been published by a respected journal, conference
   or publisher. It must directly discuss the principle that it supports. We must also have
   read all of it. An essay that repeats somebody else's idea does not pass: find the
-  original instead.
+  original instead. There is one exception: an official finding by a regulator or a court
+  passes when it is itself the original record of what an investigation established, and
+  the "Research" paragraph then says that it is not a research paper. Principle 99 is the
+  only principle that rests on such a source.
 - **Each "Research" paragraph says how far the evidence goes.** Where no source tests a
   part of a principle, the paragraph says so. Those parts are our own reasoning, and they
   may be wrong.
