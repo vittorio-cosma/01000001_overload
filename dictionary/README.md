@@ -18,7 +18,6 @@ Terms marked **❓** in the glossary still need a definition.
 ### B
 
 - [Baptism](glossary.md#baptism)
-- [Bioborgs](glossary.md#bioborgs)
 - [Biologic Humans](glossary.md#biologic-humans)
 - [Blackmarket](glossary.md#blackmarket)
 - [Bots](glossary.md#bots)

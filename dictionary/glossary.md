@@ -26,19 +26,15 @@ biological body and one who has transitioned to synthetic form.
 ### Biologic Humans
 *Also: Bios, Calves, Kids, Wetpants, Carbs.*
 People still inside their biological body. **Carbs** points both to the carbon
-structure of the body and to the constant need to feed it.
+structure of the body and to the constant need to feed it. A synthetic part replaces
+only a limb or an organ that an accident or an illness has destroyed. Nobody replaces
+a healthy part.
 
 ### Cyborgs
 *Also: Androids, Droids, Borgs, Synths, Rubbers, Dummies.*
 People who have transitioned to an artificial body and chose one identical to a
 human's. Both Borgs and Bios can modify their bodies, but Borgs can go dramatically
 further.
-
-### Bioborgs
-*Also: BBorgs, Half-Dummies.*
-Bios who start replacing limbs and other parts early in life — for fashion,
-curiosity, or after an accident. Somewhere along the way they swap their wetware for
-a synthetic neural system and become fully fledged Borgs.
 
 ### Workbots
 *Also: Robots, Ironmen, Tinmen, Officebot, Buildibot, Warebot, Armybot.*
