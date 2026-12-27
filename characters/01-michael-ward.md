@@ -5,8 +5,8 @@ holes he cannot account for.
 
 - **Age:** 43. Blue eyes.
 - **Lives:** Earth, in New York.
-- **Work:** Architect and maintainer of the hardware-node network that underpins the
-  Mindframe — the kind of mind that holds a whole infrastructure in his head.
+- **Work:** Architect and maintainer of virtual worlds. He has the kind of mind that holds
+  a whole world in his head.
 
 ## Who he is
 

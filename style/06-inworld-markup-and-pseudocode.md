@@ -26,9 +26,9 @@ Each tag names the **channel / layer** the content travels on:
 
 | Tag | Channel — what it carries |
 |------|---------------------------|
-| `<cbu>`   | All apps connected to the **CBU** (the body unit). |
+| `<cbu>`   | All apps connected to the **CBU** (the Central Brain Unit). |
 | `<ads>`   | Ads popping in. |
-| `<lan>`   | The general, always-on connection to the **wider net and the world** — the everyday link a core rides to reach everything around it. Severing it cuts the mind off from the world. |
+| `<lan>`   | The **local network** of the place where the character is: the room, the devices and the people nearby. Cutting it cuts the character off from everything around them. |
 | `<slan>`  | A private, **secured direct connection** between two parties (a *secure* LAN) — the isolated link opened to reach one person alone. |
 | `<net>`   | Queries and visits to other servers on the **net**. |
 | `<alert>` | Intrusive alarms and public communications. The payload is typed in ALL CAPITALS. |
@@ -145,7 +145,7 @@ from context.
 | `data` | `all` |
 | `target` | `highlight` |
 | `list` | `3sec`; `3min`; `3mon`; `3yr` (temporal limitations) |
-| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to the world). Prefix `!override` to force it on another's core (`output="off !override;"`). Several cores at once: `<lan core="ip:self,jack;" output="off !override;">`. |
+| `off` | *(bare)* the whole channel **severed** — no output at all: `output="off;"` cuts the connection (e.g. `<lan output="off;">` closes the link to everything around the character). Prefix `!override` to force it on another's core (`output="off !override;"`). Several cores at once: `<lan core="ip:self,jack;" output="off !override;">`. |
 
 ### `ads` — advertisement output
 A specific kind of output for advertisement: `blbrd` (billboard); `vover` (voice

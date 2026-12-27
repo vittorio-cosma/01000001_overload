@@ -10,7 +10,7 @@ you the person, not the plot.
 
 | # | Character | In one line |
 |---|-----------|-------------|
-| 01 | [Michael Ward](01-michael-ward.md) | A meticulous virtual-worlds engineer whose ordered, solitary life hides gaps he can't explain |
+| 01 | [Michael Ward](01-michael-ward.md) | A meticulous architect of virtual worlds whose ordered, solitary life hides gaps he can't explain |
 | 02 | [Caine](02-caine.md) | The solar system's most dangerous hacker, working from a custom machine body |
 | 03 | [Mina Sarkar](03-mina-sarkar.md) | A centuries-old former journalist, now a quietly disillusioned counsellor on Mars |
 | 04 | [Captain Jack Moses](04-jack-moses.md) | A blunt, brilliant police captain running a case that outpaces him |

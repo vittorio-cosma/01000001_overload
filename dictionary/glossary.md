@@ -16,7 +16,7 @@ choice — but far more varied than before. There are two kinds of people: **Bio
 ### Humans
 Basically identical to the ancestors who walked the Earth hundreds of thousands of
 years before the first pyramids: the same emotions, irrational fears, and thirst for
-answers. Biological bodies have not changed much (lifespan ~130–150 years), but
+answers. Biological bodies have not changed much (they live a little longer than today, about 100 years), but
 synthetic bodies — and synthetic brains in particular — opened up infinite
 possibilities. There is no fundamental difference between a human still in a
 biological body and one who has transitioned to synthetic form.
@@ -269,11 +269,10 @@ signed the right papers, and nobody forces the link on an adult who has signed t
 the physical world.
 
 ### Virtual Room
-*Also: VR.*
 Quickly and easily created spaces (apps mesh templates into infinite combinations).
 Their number is astronomical. Usually privately owned by whoever set one up, who can
 change, lock or unlock it. Rooms can be hosted locally (unlisted on the Mindframe),
-be part of a private network (VLAN), or sit inside a larger virtual world.
+be part of a secure LAN, or sit inside a larger virtual world.
 
 ### Virtual Environment
 Two or more linked Virtual Rooms, regulated as a single room. Modelled as apartments,
@@ -284,9 +283,10 @@ A virtual space where a group interacts freely while also present elsewhere (phy
 world or another virtual room) — sharing media, messages and thoughts in parallel.
 
 ### LAN
-*Also: Local Area Network, VLAN, Virtual Local Area Network, Private Network.*
-Used interchangeably for a private network; the distinction faded with the rise of the
-Mindframe.
+*Also: Local Area Network.*
+The local network of one place, such as a home, an office or a room, as today. It links
+the people and the devices that are there, and through it they reach the wider net. A
+secure LAN (SLAN) is a private, secured connection between chosen parties.
 
 ### Virtual World
 *Also: Virtual Engines.*
