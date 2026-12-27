@@ -31,7 +31,6 @@ Terms marked **❓** in the glossary still need a definition.
 - [Cold Death](glossary.md#cold-death)
 - [Collective Mind](glossary.md#collective-mind)
 - [Consciousness](glossary.md#consciousness)
-- [Containment Facility](glossary.md#containment-facility)
 - [Core](glossary.md#core)
 - [Currency](glossary.md#currency)
 - [Cyborgs](glossary.md#cyborgs)
@@ -77,7 +76,6 @@ Terms marked **❓** in the glossary still need a definition.
 
 - [Malicious Bots](glossary.md#malicious-bots)
 - [Meditation](glossary.md#meditation)
-- [Mental Worlds](glossary.md#mental-worlds)
 - [Mindcoding](glossary.md#mindcoding)
 - [Mindframe](glossary.md#mindframe)
 - [Mods](glossary.md#mods)
@@ -93,6 +91,8 @@ Terms marked **❓** in the glossary still need a definition.
 - [Personal Bots](glossary.md#personal-bots)
 - [Personal Hackers](glossary.md#personal-hackers)
 - [Pre-speech](glossary.md#pre-speech)
+- [Prison](glossary.md#prison)
+- [Psychiatric Hospital](glossary.md#psychiatric-hospital)
 - [Pupp Bots](glossary.md#pupp-bots)
 - [Puppets](glossary.md#puppets)
 

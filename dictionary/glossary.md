@@ -83,7 +83,7 @@ Brain**.
 *Also: Central Brain Unit, CBU.*
 The physical storage of the central brain — the hardware where the central mind is
 held. Normally attached to a synthetic or robotic body, except in special cases such
-as Cold Death or containment facilities (prisons). In Bios the Core **is** the
+as Cold Death or prisons. In Bios the Core **is** the
 biological brain and central nervous system. For Synths the Core also hosts the Apps.
 
 ### Virtual Core
@@ -173,8 +173,9 @@ briefly overlap (see **Permeation Window**).
 ### The Multitude
 The many divergent copies of a single mind that can arise when a forced reconnection goes
 wrong: re-acquiring a long-off-grid mind, the Mindframe preserves each coherent read it
-cannot match, held caged in separate **Mental Worlds**. A consequence of the Mindframe fixing
-identity by **one continuous link** (see **Mindframe**), never by comparing snapshots.
+cannot match, held apart from one another in a **psychiatric hospital**. A consequence of
+the Mindframe fixing identity by **one continuous link** (see **Mindframe**), never by
+comparing snapshots.
 
 ### Subnet
 *Also: Darknet, Darkernet, Darkweb.*
@@ -431,17 +432,18 @@ lifestyle, vanishing from loved ones' lives, sometimes choosing Cold Death to
 ### Alien Life
 No alien life exists in this world.
 
-### Containment Facility
-*Also: Prison, Jail.*
+### Prison
+*Also: Jail.*
 Heavily protected data centres that hold consciousnesses. The virtual world inside is real
 for the minds that inhabit it but virtual for everything else. A judge sets each sentence
 with an end date, and the time is spent preparing the prisoner to return to society.
 
-### Mental Worlds
-A specific kind of Containment Facility, originally for mental patients. Each inhabitant is
-isolated in their own Mental World — real to the mind that lives in it, virtual to everything
-outside — so that even near-identical minds never meet or reach the public (see **The
-Multitude**).
+### Psychiatric Hospital
+A secure hospital for mental patients, held in the same kind of protected data centre as a
+prison. The virtual world inside is real to the minds that live in it and virtual to
+everything outside. Patients live together with other patients who are compatible with
+them. Some patients never get better. They are never released, and the hospital manages
+them for as long as they live (see **The Multitude**).
 
 ### The Temple — a place of disconnection and introspection
 Where individuals go to disconnect from the net, apps and add-ons, left alone with just

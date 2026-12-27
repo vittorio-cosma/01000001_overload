@@ -87,6 +87,9 @@ else to go.
   prisoner spends it on training, on work, on treatment that they agree to and, where both
   agree, on a meeting with the victim. The prisoner leaves when the sentence ends,
   whatever anyone predicts about them. A second offence brings a longer sentence.
+- **A psychiatric hospital treats people whose minds are ill.** Patients live together
+  with other patients who are compatible with them. Some patients never get better. They
+  are never released, and the hospital manages them for as long as they live.
 - **Death is taboo to force.** **Killing a body prematurely is forbidden** — there is no
   "retiring the flesh." Someone who dies *prematurely and by accident* is granted
   **compensation years**: extra time on Earth as recompense.
