@@ -3,7 +3,7 @@
 This page collects general principles about how people, crowds and institutions behave.
 The other research files cover technology and ideas. This file covers people.
 
-It contains 151 general principles about human behaviour, each built on published
+It contains 166 general principles about human behaviour, each built on published
 research. Each principle describes something that people, crowds or institutions usually
 do. People do not obey these principles in the way that objects obey gravity, so each
 principle also says when people often behave differently.
@@ -20,7 +20,7 @@ Each principle has the same three parts:
   which people often behave differently.
 - **Research** lists the sources and says how strong the evidence is.
 
-## The 151 principles
+## The 166 principles
 
 **Power**
 
@@ -250,6 +250,27 @@ Each principle has the same three parts:
 149. [Since 1990, trust in parliaments and governments has fallen on average across democracies, while trust in the police, the civil service and the legal system has risen](#149-since-1990-trust-in-parliaments-and-governments-has-fallen-on-average-across-democracies-while-trust-in-the-police-the-civil-service-and-the-legal-system-has-risen)
 150. [Short videos that warn about tricks of manipulation helped viewers to spot those tricks a little, and two games with the same aim mainly made players call more news fake](#150-short-videos-that-warn-about-tricks-of-manipulation-helped-viewers-to-spot-those-tricks-a-little-and-two-games-with-the-same-aim-mainly-made-players-call-more-news-fake)
 151. [A fake video of a politician was believed no more than the same false story told in text or sound, and people often judged real footage to be fake when it went against their side](#151-a-fake-video-of-a-politician-was-believed-no-more-than-the-same-false-story-told-in-text-or-sound-and-people-often-judged-real-footage-to-be-fake-when-it-went-against-their-side)
+
+**Prison, treatment and release**
+
+152. [Across many studies, people sentenced to prison reoffended slightly more than people sentenced outside it, yet in Norway prison lowered reoffending in borderline cases, mainly among people who had been out of work](#152-across-many-studies-people-sentenced-to-prison-reoffended-slightly-more-than-people-sentenced-outside-it-yet-in-norway-prison-lowered-reoffending-in-borderline-cases-mainly-among-people-who-had-been-out-of-work)
+153. [In randomised trials, psychological programmes in prison did not clearly reduce reoffending once small trials were set aside](#153-in-randomised-trials-psychological-programmes-in-prison-did-not-clearly-reduce-reoffending-once-small-trials-were-set-aside)
+154. [In two natural experiments, harsher prison conditions did not lower reoffending, and in one of them they were followed by more of it](#154-in-two-natural-experiments-harsher-prison-conditions-did-not-lower-reoffending-and-in-one-of-them-they-were-followed-by-more-of-it)
+155. [Among prisoners released early by a pardon in Italy, those who faced a longer sentence if they offended again offended less](#155-among-prisoners-released-early-by-a-pardon-in-italy-those-who-faced-a-longer-sentence-if-they-offended-again-offended-less)
+156. [Of the people whom widely used tools rated as a moderate or high risk of violence, about 41 in 100 went on to offend violently](#156-of-the-people-whom-widely-used-tools-rated-as-a-moderate-or-high-risk-of-violence-about-41-in-100-went-on-to-offend-violently)
+157. [In Norway, almost all the people held in prison without a fixed release date had a mental health diagnosis](#157-in-norway-almost-all-the-people-held-in-prison-without-a-fixed-release-date-had-a-mental-health-diagnosis)
+158. [About 4 or 5 in every 100 patients discharged from secure psychiatric hospitals reoffended in a year, fewer than released prisoners, and we found no study that showed whether longer stays reduce reoffending](#158-about-4-or-5-in-every-100-patients-discharged-from-secure-psychiatric-hospitals-reoffended-in-a-year-fewer-than-released-prisoners-and-we-found-no-study-that-showed-whether-longer-stays-reduce-reoffending)
+159. [Reviews found no overall benefit from drug treatment that people are forced to take, and no clear effect of compulsory psychiatric treatment in the community on readmission or arrest](#159-reviews-found-no-overall-benefit-from-drug-treatment-that-people-are-forced-to-take-and-no-clear-effect-of-compulsory-psychiatric-treatment-in-the-community-on-readmission-or-arrest)
+160. [In trials in Australia and England, a meeting between offender and victim was followed by somewhat less reoffending after violent crime, and studies of victims report less fear and anger](#160-in-trials-in-australia-and-england-a-meeting-between-offender-and-victim-was-followed-by-somewhat-less-reoffending-after-violent-crime-and-studies-of-victims-report-less-fear-and-anger)
+161. [Prisoners who had been held in solitary confinement had more mental health symptoms than other prisoners and died at a higher rate in the year after release](#161-prisoners-who-had-been-held-in-solitary-confinement-had-more-mental-health-symptoms-than-other-prisoners-and-died-at-a-higher-rate-in-the-year-after-release)
+
+**Government records, official figures and journalists**
+
+162. [In twelve American states, a stronger law on access to government records was followed for some years by more corruption convictions of local officials](#162-in-twelve-american-states-a-stronger-law-on-access-to-government-records-was-followed-for-some-years-by-more-corruption-convictions-of-local-officials)
+163. [In experiments with students in the Netherlands and South Korea, showing more government information did not raise trust in government, and in South Korea it lowered ratings of the government's competence](#163-in-experiments-with-students-in-the-netherlands-and-south-korea-showing-more-government-information-did-not-raise-trust-in-government-and-in-south-korea-it-lowered-ratings-of-the-governments-competence)
+164. [Less free countries reported more economic growth for the same growth in night-time light, and Chinese provinces reported growth further ahead of electricity use in years when their leaders changed](#164-less-free-countries-reported-more-economic-growth-for-the-same-growth-in-night-time-light-and-chinese-provinces-reported-growth-further-ahead-of-electricity-use-in-years-when-their-leaders-changed)
+165. [Trade and payment figures from groups of countries under financial pressure showed an unusual pattern of first digits, and in three known scandals governments more often bent the rules of counting than invented numbers](#165-trade-and-payment-figures-from-groups-of-countries-under-financial-pressure-showed-an-unusual-pattern-of-first-digits-and-in-three-known-scandals-governments-more-often-bent-the-rules-of-counting-than-invented-numbers)
+166. [Among democracies, a journalist was more often killed in countries where local governments were elected and where judges were more corrupt](#166-among-democracies-a-journalist-was-more-often-killed-in-countries-where-local-governments-were-elected-and-where-judges-were-more-corrupt)
 
 ---
 
@@ -3017,7 +3038,11 @@ of all deaths, and remained under 0.4 per cent in the years up to 2015. In the p
 which these papers give figures, most people who used the laws were older and had cancer,
 but in Switzerland fewer than half had cancer. In Oregon and Washington, their doctors
 most often recorded that they were concerned about losing control over their own lives, a
-poorer quality of life and the loss of dignity.
+poorer quality of life and the loss of dignity. Taking the reports of the two states
+together, up to 2024 for Oregon and 2023 for Washington, concern about being a burden on
+others, about pain and about money was recorded more often as the years passed, and
+concern about the loss of dignity less often, although in Washington alone the rise for
+money was not clear.
 
 **When it may not happen:** The rise was not steady. In the Netherlands the share rose in
 the 1990s, fell back to 1.7 per cent in 2005 and then rose again, and in Belgium the rise
@@ -3027,14 +3052,17 @@ Dutch figures are estimates from samples of deaths. In Oregon and Washington, do
 wrote down the reasons, which may differ from what the patients felt.
 
 **Research:** One descriptive review by specialists, one series of surveys of Dutch
-doctors, and two analyses of official reports. Apart from the Belgian study's look at
-changes in the population, none of them tests why the numbers rose. We found no study of
-the trend in Canada that we could read in full.
+doctors, and three analyses of official reports. Apart from the Belgian study's look at
+changes in the population, none of them tests why the numbers rose. The study of recorded
+concerns has no comparison place, so it cannot show that the laws caused the change, and
+we did not read its two supplements. We found no study of the trend in Canada that we
+could read in full.
 
 - [Assisted dying around the world: a status quaestionis](https://doi.org/10.21037/apm-20-637) (Mroz, Dierickx, Deliens, Cohen and Chambaere, *Annals of Palliative Medicine*, 2021). This review reported that some form of assisted dying was legal in 18 places with more than 200 million people. The laws usually require a voluntary and repeated request, a serious and incurable condition, a second doctor's opinion and a report to the authorities. In Switzerland the criminal code of 1942 makes helping a suicide an offence only when the helper acts from selfish motives. The share of all deaths that were assisted was about 4.4 per cent in the Netherlands in 2017, 2.4 per cent in Belgium in 2019 and under 0.4 per cent in Oregon and Washington in the years up to 2015.
 - [End-of-Life Decisions in the Netherlands over 25 Years](https://doi.org/10.1056/NEJMc1705630) (van der Heide, van Delden and Onwuteaka-Philipsen, *New England Journal of Medicine*, 2017). Dutch doctors answered questionnaires about samples of deaths roughly every five years from 1990 to 2015. Euthanasia accounted for 1.7 per cent of all deaths in 1990, 1.7 per cent in 2005 and 4.5 per cent in 2015. Cases in which a doctor ended a life without an explicit request fell from 0.8 to 0.3 per cent of deaths. In 2015, 92 per cent of the people helped had a serious physical disease, 14 per cent had an accumulation of the health problems of old age, 3 per cent had early dementia and 3 per cent had a psychiatric condition, and one person could be counted in more than one group.
 - [Incidence and Prevalence of Reported Euthanasia Cases in Belgium, 2002 to 2023](https://doi.org/10.1001/jamanetworkopen.2025.6841) (Wels and Hamarat, *JAMA Network Open*, 2025). The authors analysed 33,580 officially reported cases. The yearly number rose from 236 in 2003 to more than 3,400 in 2023, faster before 2016 than after. Changes in the age and make-up of the population explained about a quarter to a third of the rise. Cancer and other tumours were the reason in 65 per cent of cases, several illnesses together in 15 per cent, psychiatric conditions in 1.3 per cent and dementia in 0.9 per cent.
 - [Trends in Medical Aid in Dying in Oregon and Washington](https://doi.org/10.1001/jamanetworkopen.2019.8648) (Al Rabadi and colleagues, *JAMA Network Open*, 2019). Official reports from Oregon from 1998 to 2017 and from Washington from 2009 to 2017 covered 3,368 prescriptions of lethal drugs and 2,558 deaths from taking them. Most of the people were over 65, and 76 per cent had cancer. Their doctors most often recorded loss of control over their own lives (87 per cent), poorer quality of life (86 per cent) and loss of dignity (69 per cent) as their concerns. Assisted deaths became a larger share of all deaths in both states.
+- [Trends in Reported End-of-Life Concerns after the Legalization of Physician-Assisted Suicide](https://doi.org/10.14423/smj.0000000000001978) (Jones, Paton and Rutaquio, *Southern Medical Journal*, 2026). The authors analysed the concerns that clinicians recorded in the yearly state reports on 6,853 deaths, in Oregon from 1998 to 2024 and in Washington from 2009 to 2023. Loss of autonomy was recorded for about 90 and 88 per cent of the people in the two states, being a burden on others for about 43 and 51 per cent, pain for 26 and 38 per cent and money for 4 and 8 per cent. Over the years, concern about being a burden, about pain and about money was recorded more often, and concern about loss of dignity and about loss of control of bodily functions less often. Concern about autonomy and about enjoying life showed no common trend. In Washington taken alone, concern about autonomy and about enjoying life fell, and there was no clear trend for loss of control of bodily functions or for money.
 
 ### 120. In one large Dutch survey, about 1 in 80 older people had wished for a year or more to die although they did not regard themselves as seriously ill, and few of them wanted help to end their lives
 
@@ -4033,6 +4061,448 @@ whether political deepfakes deceive people and lower their trust in news.
 
 - [Political Deepfakes Are as Credible as Other Fake Media and (Sometimes) Real Media](https://doi.org/10.1086/732990) (Barari, Lucas and Munger, *The Journal of Politics*, 2025). In a survey of 5,724 people in the United States, invented scandals about Elizabeth Warren were found at least somewhat credible by 42 in 100 as a deepfake video, 44 in 100 as fake sound and 42 in 100 as fake text. Sorting eight clips into real and fake, people were right between 52 and 60 times in 100. Real leaked footage of Barack Obama was judged authentic by 50 in 100 Republicans and 21 in 100 Democrats. A briefing about deepfakes and a reminder about accuracy did not improve the sorting.
 - [The (minimal) persuasive advantage of political video over text](https://doi.org/10.1073/pnas.2114388118) (Wittenberg, Tappin, Berinsky and Rand, *Proceedings of the National Academy of Sciences*, 2021). In two survey experiments with 7,609 people in the United States and 72 real clips, video raised the belief that the event had happened by 0.26 and 0.28 of a standard deviation more than a transcript did. It changed attitudes by 0.08 and 0.11 more, and the wish to share by 0.08 more. Jigsaw, a unit of Google, funded the study.
+
+---
+
+## Prison, treatment and release
+
+### 152. Across many studies, people sentenced to prison reoffended slightly more than people sentenced outside it, yet in Norway prison lowered reoffending in borderline cases, mainly among people who had been out of work
+
+Whether prison makes a person less likely to offend again depends on the prison and on the
+person. A pooled review of 116 studies, with most of its results from the United States,
+found that a sentence served in custody was linked with slightly more reoffending than a
+sentence served outside, such as probation. The link stayed in the same direction in the
+stronger studies. A study in Norway used the fact that criminal cases are given to judges
+at random and that some judges send people to prison more often than others. For people
+whose sentence depended on which judge they got, prison lowered the chance of a new charge
+within five years. The fall was found among people who had not worked in the five years
+before, and their employment rose afterwards.
+
+**When it may not happen:** The two results point in opposite directions, and they concern
+different groups and different prison systems. The Norwegian sentences were short, with a
+median of three months, in prisons that stress preparing prisoners for ordinary life and
+give each prisoner a cell, and the result holds only for people whose sentence depended on
+the judge. For people who had been in work before, the study found no clear effect on
+reoffending, and their employment fell. For people whom judges were very unlikely to send
+to prison, the study found signs of more reoffending, but those figures were very
+uncertain. Its authors report that studies in the United States with the same method find
+no effect or harm. In the pooled review, most studies compared people without assigning
+anyone at random, and an earlier review that it describes found no difference in the
+strongest designs.
+
+**Research:** One pooled review and one natural experiment. We read the review in the
+authors' working paper of 2020 and the Norwegian study in a discussion paper of 2018, so
+some figures may differ from the journal texts. We could not read a second review of this
+question or an earlier pooled review of sentences in and outside prison, and we did not
+read the studies from the United States that use random assignment to judges.
+
+- [Custodial Sanctions and Reoffending: A Meta-Analytic Review](https://doi.org/10.1086/715100) (Petrich, Pratt, Jonson and Cullen, *Crime and Justice*, 2021). The authors pooled 116 studies from 16 countries, which gave 959 estimates. Of the estimates, 78 in 100 came from the United States. Custody was linked with slightly more reoffending than a sentence outside it: the average correlation was 0.080, where 0 means no link, and 0.052 in the stronger studies. Only five trials had assigned people to custody at random, mostly for two weeks or less. Most custody spells of known length were short.
+- [Incarceration, Recidivism, and Employment](https://doi.org/10.1086/705330) (Bhuller, Dahl, Løken and Mogstad, *Journal of Political Economy*, 2020). The authors followed 33,548 criminal cases decided in Norway from 2005 to 2009, which were given at random to 500 judges. For people whose sentence depended on the judge, prison lowered the chance of a new charge within five years by 29 percentage points, from 73 in 100. The fall was also seen after almost all had left prison. It was concentrated among people with no job in the five years before, for whom it was 43 percentage points. An ordinary comparison in the same data showed slightly more reoffending after prison.
+
+---
+
+### 153. In randomised trials, psychological programmes in prison did not clearly reduce reoffending once small trials were set aside
+
+Prisons run programmes that aim to change how prisoners think and behave, such as
+cognitive behavioural therapy, a talking therapy that works on thoughts and habits. A
+review of 29 trials that assigned prisoners to a programme at random found less
+reoffending when all the trials were taken together. When only the 14 larger trials were
+counted, there was no clear effect. Cognitive behavioural therapy showed no effect, and
+programmes of an educational kind showed no clear effect. Therapeutic communities, which
+are live-in units where prisoners help to run the treatment, were followed by less
+reoffending.
+
+**When it may not happen:** The result for therapeutic communities comes from two trials
+only, and both gave prisoners further help after release. Trials that compared a programme
+with a waiting list did show an effect. An earlier review, which also counted weaker
+studies and programmes outside prison, reported that cognitive behavioural therapy reduced
+reoffending by between 20 and 30 in 100. All the trials were in rich countries, most in
+the United States, and only 2 of the 29 were judged unlikely to give a slanted result.
+Small trials with weak results seem to be missing from the published record.
+
+**Research:** One specialist review of randomised trials. We did not read its online
+appendix. We could not read three works on education in prison, and we left out two
+studies of prison programmes and prison work that we read only as working papers.
+
+- [Psychological interventions in prison to reduce recidivism after release: a systematic review and meta-analysis of randomised controlled trials](https://doi.org/10.1016/s2215-0366(21)00170-x) (Beaudry, Yu, Perry and Fazel, *The Lancet Psychiatry*, 2021). The authors pooled 29 randomised trials with 9,443 prisoners in seven rich countries. Across all trials the odds of reoffending, which are the number of people who reoffended for each one who did not, were lower in the programme groups, at 0.72 times those of the comparison groups, where 1 means no difference. In the 14 trials with at least 50 people in the programme group the figure was 0.87, which is not clearly different from 1. Cognitive behavioural therapy gave 1.00. Therapeutic communities gave 0.64, from two trials. Compared with the usual care in prison, programmes gave 0.97.
+
+---
+
+### 154. In two natural experiments, harsher prison conditions did not lower reoffending, and in one of them they were followed by more of it
+
+It is often assumed that a harder time in prison makes people less willing to risk going
+back. Two studies that could compare similar prisoners in different conditions do not
+support this. In Italy, prisoners released together by a pardon in 2006 were no less
+likely to be arrested again if their prison had been more crowded or had seen more deaths,
+and those whose prison was further from the main town of its province were arrested again
+slightly more often. In the federal prisons of the United States, a score decides the
+security level of each prisoner. Prisoners just above a cut-off in the score, who were
+therefore held in harsher conditions, had about twice the chance of being arrested again
+on any given day after release as prisoners just below it.
+
+**When it may not happen:** Both studies measure arrest, not conviction, so closer
+attention from the police to some former prisoners could play a part; the authors of the
+study in the United States think this unlikely but cannot rule it out. The Italian authors
+argue that prisoners were sent to the different prisons almost as if by chance, and this
+is not proven. The Italian study followed people for seven months only, and its distance
+measure may stand for things other than isolation. The study in the United States covers
+950 people released in 1987 and one step in security level; at the higher steps there were
+too few cases to show anything. The authors of the Italian study note that studies of
+whole areas find less crime where prisons are harsher, which may mean that harsh prisons
+deter people who have never been inside.
+
+**Research:** Two natural experiments. We read the first in a discussion paper of 2008 and
+the second in the authors' working paper of 2002, so figures may differ from the journal
+texts. We could not read a later study of whether better prisons reduce reoffending.
+
+- [Prison Conditions and Recidivism](https://doi.org/10.1093/aler/ahq024) (Drago, Galbiati and Vertova, *American Law and Economics Review*, 2011). The authors studied more than 11,000 people released by the Italian collective pardon of August 2006 who had been held outside their home province. More crowding and more deaths in the prison did not reduce re-arrest within seven months: the estimates were tiny and not clearly different from zero. Each 10 kilometres between the prison and the main town of the province went with about 0.3 percentage points more re-arrest, on an average of 11 in 100.
+- [Do Harsher Prison Conditions Reduce Recidivism? A Discontinuity-based Approach](https://doi.org/10.1093/aler/ahm006) (Chen and Shapiro, *American Law and Economics Review*, 2007). The authors studied 950 people released from federal prisons in the United States in the first half of 1987 and followed for three years. Being placed in low security in place of minimum security, because of a cut-off in a score, doubled the daily chance of re-arrest. Among the 645 people whose level was set by the score alone, it nearly tripled it. No such pattern appeared among 211 prisoners housed in medical and administrative units.
+
+---
+
+### 155. Among prisoners released early by a pardon in Italy, those who faced a longer sentence if they offended again offended less
+
+The threat of a longer sentence can deter people from offending again. In August 2006
+Italy released more than 25,000 prisoners early. Anyone who offended again would serve the
+part of the old sentence that had been pardoned, on top of the new one. The pardoned part
+differed from person to person, and the authors used these differences to compare people.
+Each extra month of it lowered the chance of being back in prison within seven months.
+
+**When it may not happen:** This result concerns the threat of a longer sentence, not the
+effect of time actually served. The design cannot separate the longer threatened sentence
+from having served one month less, and the authors' main calculation assumes that time
+served has no effect on later offending. People whose original sentence was longer than 69
+months showed a very small and uncertain response. Individuals were followed for seven
+months only, some crimes were excluded from the pardon, and it is not clear that the
+result applies to people who have never been in prison.
+
+**Research:** One natural experiment, read in the published version. It is by the same
+authors and uses the same pardon as the first study under principle 154.
+
+- [The Deterrent Effects of Prison: Evidence from a Natural Experiment](https://doi.org/10.1086/599286) (Drago, Galbiati and Vertova, *Journal of Political Economy*, 2009). The authors analysed 20,950 of the 25,813 people released by the Italian collective pardon of August 2006. Each extra month of sentence that would be added after a new offence lowered the chance of return to prison within seven months by 0.16 percentage points, on an average of 11.5 in 100. The authors calculate that an expected sentence longer by 10 in 100 goes with about 7.4 in 100 less reoffending. Of all those released, 11 in 100 had offended again after 7 months and 22 in 100 after 17 months.
+
+---
+
+### 156. Of the people whom widely used tools rated as a moderate or high risk of violence, about 41 in 100 went on to offend violently
+
+Courts and parole boards use scoring tools to judge whether a person is likely to be
+violent in future. A review of nine widely used tools, tested on about 24,800 people in 13
+countries, found that the tools are much better at saying who is safe than who is
+dangerous. Of the people rated a low risk of violence, 91 in 100 did not offend violently.
+Of the people rated a moderate or high risk, a median of 41 in 100 did, which means that
+about 59 in 100 did not. The authors conclude that such tools should not be the only basis
+for decisions about detention, sentencing or release.
+
+**When it may not happen:** The tools did identify most of the people who later offended
+violently: they had rated 92 in 100 of them as a moderate or high risk. They rank people
+better than unaided clinical opinion does, and about as well as some medical risk scores.
+When the moderate group was left out, the share of people who did not offend and had been
+rated a low risk rose from 36 to 72 in 100. Results differed greatly between studies, few
+studies included women, and the review did not test whether using the tools to manage
+people reduces violence.
+
+**Research:** One specialist review that pools 73 samples, read in the published version.
+We could not read a study by Kuziemko on how prisoners should be released.
+
+- [Use of risk assessment instruments to predict violence and antisocial behaviour in 73 samples involving 24 827 people: systematic review and meta-analysis](https://doi.org/10.1136/bmj.e4692) (Fazel, Singh, Doll and Grann, *BMJ*, 2012). The authors pooled tests of nine tools on 73 samples from 13 countries, followed for about four years on average. Of people rated a moderate or high risk of violence, a median of 41 in 100 offended violently. For sexual offending the figure was 23 in 100, and for any offending 52 in 100. Of people rated a low risk of violence, 91 in 100 did not offend violently. The tools for violence rated as low risk only 36 in 100 of the people who did not offend.
+
+---
+
+### 157. In Norway, almost all the people held in prison without a fixed release date had a mental health diagnosis
+
+Some countries can hold a person in prison with no fixed date of release. Norway calls
+this preventive detention. A study of everyone who was held under it from 2009 to 2022,
+202 people, found that 95 in 100 had at least one mental health diagnosis and about 74 in
+100 had one that the study classed as severe. Among people who served fixed sentences of
+more than three years for serious violent or sexual crimes, about 60 in 100 had a
+diagnosis and about 29 in 100 a severe one.
+
+**When it may not happen:** The study cannot say whether detention without a release date
+makes people ill. The authors think that courts probably choose people with such diagnoses
+for this sentence, that the detention may also worsen their health, and that their data
+cannot separate the two. People in preventive detention may also be watched more closely
+and so be diagnosed more often. The study covers one country and 202 people.
+
+**Research:** One study of national registers, read in the published version without its
+supplement. We found no study that measures what detention without a release date does to
+a person separately from who is given it.
+
+- [Prevalence and patterns of mental health disorders in long-term preventive detention: a 13-year national cohort study](https://doi.org/10.1186/s12888-025-07357-3) (Todd-Kvam, Johnsen, Appleton and others, *BMC Psychiatry*, 2025). The authors compared all 202 people in preventive detention in Norway from 2009 to 2022 with 10,829 people who served fixed sentences of more than three years for serious violent or sexual crimes, and with all 62,834 prisoners. At least one mental health diagnosis was recorded for 95.0 in 100 of those in preventive detention, against 59.8 and 63.2 in 100 in the two other groups. A severe diagnosis was recorded for 73.8 in 100, against 28.7 and 28.3. Personality disorder was recorded for 63.4 in 100, against 13.8 in 100 in a comparison group.
+
+---
+
+### 158. About 4 or 5 in every 100 patients discharged from secure psychiatric hospitals reoffended in a year, fewer than released prisoners, and we found no study that showed whether longer stays reduce reoffending
+
+A secure psychiatric hospital is a locked hospital for mentally ill people, many of whom
+were sent there by a criminal court. A review of 35 studies that followed about 12,000
+discharged patients in ten countries found that roughly 4 or 5 in every 100 reoffended in
+each year after discharge. In the United Kingdom, the United States and Sweden, released
+prisoners reoffended between 1.4 and 7.7 times as often. A second review looked at how
+long patients are held. Average stays ranged from a few months to about 15 years. Stays
+were longer for patients who had killed or tried to kill, for patients under a criminal
+court order with restrictions, and for patients with schizophrenia or related disorders.
+
+**When it may not happen:** The comparison with prisoners does not show that the hospital
+caused the difference. Patients are highly selected and are supervised more closely after
+discharge, and some moved to other hospitals, so their reoffending may be undercounted.
+The patients also died at a high rate, including by suicide. The second review describes
+what goes with a long stay and not what a long stay achieves. It found no factor that
+staff could change, and only 7 of its 28 studies were of good quality. Most of the
+patients in the first review were in England and Wales.
+
+**Research:** Two specialist reviews of studies that observed patients without random
+assignment. We did not read the supplements of either. We found no study that says whether
+a longer stay in a secure hospital reduces reoffending.
+
+- [Patient outcomes following discharge from secure psychiatric hospitals: systematic review and meta-analysis](https://doi.org/10.1192/bjp.bp.114.149997) (Fazel, Fimińska, Cocks and Coid, *The British Journal of Psychiatry*, 2016). The authors pooled 35 studies that followed 12,056 patients discharged in ten countries, of whom 9,684 were in England and Wales. Reoffending was 4,484 for every 100,000 patients followed for a year, readmission 7,208, death from any cause 1,538 and suicide 325. Released prisoners reoffended between 1.4 and 7.7 times as often in comparisons from the United Kingdom, between 1.9 and 4.1 times as often in the United States, and between 2.7 and 5.0 times as often in Sweden. The studies differed enormously from one another.
+- [Factors influencing length of stay in forensic psychiatry: a systematic review](https://doi.org/10.1186/s12913-024-10863-x) (Dima, Wazir, Clark-Castillo and others, *BMC Health Services Research*, 2024). The authors reviewed 28 studies of 10,112 patients, 13 of them from the United Kingdom, and gave no pooled figure. Average stays ranged from 0.32 years in one high security hospital in the United States to 14.95 years in medium and high security in the United Kingdom. Longer stays went with homicide or attempted homicide, a criminal court order with restrictions, disorders of the schizophrenia type and worse daily functioning. Age, sex and ethnicity did not go with longer stays.
+
+---
+
+### 159. Reviews found no overall benefit from drug treatment that people are forced to take, and no clear effect of compulsory psychiatric treatment in the community on readmission or arrest
+
+Treatment can be imposed on a person who has no choice in the matter. A review of nine
+studies of compulsory drug treatment, covering about 10,700 people in several countries,
+found that three showed no difference from other treatment, two showed more reoffending
+afterwards, two were unclear and two showed a benefit, which in one case was small and in
+the other was seen only in the first week after release. A review of three randomised
+trials of compulsory treatment in the community for people with severe mental illness
+found that people under such an order were readmitted to hospital about as often as people
+in the comparison groups, and arrested about as often as people in voluntary care.
+
+**When it may not happen:** Neither review covers drug courts, where the person chooses
+treatment in place of another penalty. The second review concerns people with mental
+illness in the community, and not mainly people who broke the law. One of its trials found
+that people under an order were half as often victims of crime. One study in the drug
+review found more abstinence after a year among people ordered into treatment, with no
+difference after five years, and those people had milder problems to begin with. Eight of
+the nine studies in the drug review dealt poorly with differences between the groups
+compared, and the trials in the second review were small. In its English trial the
+comparison was with a short period of supervised leave from hospital, and about a quarter
+of each group ended up with the other arrangement. It is unclear whether any benefit of an
+order comes from the compulsion or from the closer care that goes with it.
+
+**Research:** Two specialist reviews. We read the main text of the second and not its
+appendices. We could not read one of its three trials, called OCTET, directly.
+
+- [The effectiveness of compulsory drug treatment: A systematic review](https://doi.org/10.1016/j.drugpo.2015.12.005) (Werb, Kamarulzaman, Meacham and others, *International Journal of Drug Policy*, 2016). The authors reviewed nine studies with 10,699 people, from China, the United States, Sweden, Thailand and other places, and gave no pooled figure. Three found no reliable difference from the comparison treatment, two had unclear results, two found more reoffending after compulsory treatment, and two found a benefit. In one Chinese study, 98 in 100 people relapsed within a year after voluntary and after forced detoxification alike. Eight of the nine studies dealt poorly with other differences between the groups.
+- [Compulsory community and involuntary outpatient treatment for people with severe mental disorders](https://doi.org/10.1002/14651858.CD004408.pub5) (Kisely, Campbell and O'Reilly, *Cochrane Database of Systematic Reviews*, 2017). The authors pooled three randomised trials with 749 people, two in the United States and one in England. Readmission to hospital within a year did not differ, at 0.98 times the rate of the comparison group, and arrest did not differ, at 0.97 times. The authors calculate that 142 orders would be needed to prevent one readmission. In one trial, 15.6 in 100 people under an order were victims of crime, against 31.1 in 100 of the others.
+
+---
+
+### 160. In trials in Australia and England, a meeting between offender and victim was followed by somewhat less reoffending after violent crime, and studies of victims report less fear and anger
+
+In a restorative justice conference, an offender meets the victim of the offence, if both
+agree. The researchers who ran twelve randomised trials of such conferences, in Canberra
+and in England, report that offenders who were assigned to a conference offended less
+often afterwards in nine of the ten trials in which there was a personal victim. The fall
+was modest and clear for violent crime, and there was no difference for crimes against
+property only. In Canberra, fewer of the victims who had a conference feared a new attack
+or wanted violent revenge, although some of these figures only compare the same people
+before and after. A separate review of 35 studies of victims reports less fear, anger or
+other negative feelings in 17 of them, and in 21 that the victims' need to be heard or
+informed was met.
+
+**When it may not happen:** The trials were designed, run and reviewed by the same
+researchers, who are advocates of the method, and we could not read any independent pooled
+review. In Canberra there was no overall effect on reoffending after 15 years or more. In
+two of the four Canberra trials, on drink driving and on property crime by young people,
+more of the conference group were convicted again in the first two years. Offenders with a
+medium rate of earlier offending gained little or did worse. These results come from small
+groups and may be due to chance. Offender and victim both had to agree, and in some trials
+few did, so the results describe people who were willing. In the review of victims, most
+studies had no comparison group chosen at random, and its two experiments disagree about
+anxiety.
+
+**Research:** One review of twelve randomised trials by the researchers who ran them, and
+one specialist review of studies of victims. We could not read two further analyses led by
+the same researchers, a review of 2023, a study in the United States of 2024 or a review
+for young offenders.
+
+- [Twelve experiments in restorative justice: the Jerry Lee program of randomized trials of restorative justice conferences](https://doi.org/10.1007/s11292-015-9247-6) (Sherman, Strang, Barnes and others, *Journal of Experimental Criminology*, 2015). The authors review their own twelve trials, four in Canberra and eight in England, run from 1995 to 2004 with more than 2,200 offenders and 1,179 victims. Repeat offending fell in nine of the ten trials with a personal victim. Over the five trials on violent crime the fall was small and statistically reliable, and over the three on property crime there was no difference. In Canberra no overall effect on reoffending remained after 15 years or more. Ten years on, 22 in 100 Canberra victims assigned to a conference were anxious about a new attack, against 44 in 100 of the others.
+- [The Psychological Impact of Restorative Justice Practices on Victims of Crimes: a Systematic Review](https://doi.org/10.1177/15248380221082085) (Nascimento, Andrade and de Castro Rodrigues, *Trauma Violence and Abuse*, 2023). The authors reviewed 35 studies from 11 countries with 4,697 participants, of which four assigned people at random, and gave no pooled figure. Five studies reported fewer symptoms of post-traumatic stress, 17 reported less fear, anger or other negative feelings, and 21 reported that the victims' needs to be heard or informed were met. The studies did not take account of the type of victim, the seriousness of the crime or other psychological care.
+
+---
+
+### 161. Prisoners who had been held in solitary confinement had more mental health symptoms than other prisoners and died at a higher rate in the year after release
+
+Solitary confinement means holding a prisoner alone in a cell for most of the day, apart
+from other prisoners. A review that pooled five studies with about 4,500 prisoners found
+that those who had been in solitary confinement had more symptoms of depression, anxiety,
+psychosis and hostility than other prisoners. The difference was between small and medium
+in size. A study of about 229,000 people released from the prisons of North Carolina found
+that those who had been in solitary confinement were more likely to die in the first year
+after release, including by suicide and by homicide. Those held alone for more than 14
+days were at higher risk of death and of return to prison.
+
+**When it may not happen:** None of these studies assigned prisoners at random, so they
+cannot show that solitary confinement caused the harm. Prisoners who are already unwell or
+violent may be placed alone more often. Several studies in the review found no difference
+in symptoms, and one found that prisoners in solitary confinement improved over two months
+as other prisoners did. When the review pooled two studies of death after release, the
+rise was not statistically reliable. Almost all the prisoners studied were in the United
+States.
+
+**Research:** One pooled review and one study of prison records, which is also one of the
+studies in the review. We did not read the supplementary files of either. The second study
+gives two different figures for return to prison in different places, so we give no figure
+for how much more often prisoners who had been in solitary confinement returned to prison.
+We could not read a study of solitary confinement by Wildeman and Andersen or an earlier
+pooled analysis of segregation in prison.
+
+- [Shedding Light on "the Hole": A Systematic Review and Meta-Analysis on Adverse Psychological Effects and Mortality Following Solitary Confinement in Correctional Settings](https://doi.org/10.3389/fpsyt.2020.00840) (Luigi, Dellazizzo, Giguère and others, *Frontiers in Psychiatry*, 2020). The authors reviewed 13 comparison studies with 382,440 prisoners, 96 in 100 of them in the United States. In the five studies that could be pooled, with 4,517 people, prisoners who had been in solitary confinement had more mental health symptoms. The difference was 0.45 on a scale on which 0.2 is usually called small and 0.5 medium. Self-harm was between 1.56 and 6.89 times as likely in two studies. The pooled rise in deaths after release, from two studies, was not statistically reliable.
+- [Association of Restrictive Housing During Incarceration With Mortality After Release](https://doi.org/10.1001/jamanetworkopen.2019.12516) (Brinkley-Rubinstein, Sivaraman, Rosen and others, *JAMA Network Open*, 2019). The authors followed 229,274 people released from state prisons in North Carolina from 2000 to 2015. Compared with prisoners never placed in solitary confinement, those placed there died at 1.24 times the rate in the first year after release, died by suicide at 1.78 times the rate and by homicide at 1.54 times. More than 14 days in solitary confinement went with 1.34 times the risk of death and 1.72 times the risk of return to prison. Death from an overdose of opioid drugs was 2.27 times as likely in the first two weeks after release, and not clearly higher over the whole first year.
+
+---
+
+## Government records, official figures and journalists
+
+### 162. In twelve American states, a stronger law on access to government records was followed for some years by more corruption convictions of local officials
+
+A freedom of information law gives members of the public the right to ask for the records
+of their government. A study of the 50 American states from 1986 to 2009 followed twelve
+states that moved from a weak law of this kind to a strong one. In the years after the
+change, more officials in those states, mainly local ones, were convicted of corruption in
+federal courts. The authors say that the rate of conviction roughly doubled, although
+their main estimate, set against the average rate in all states, looks more like a rise of
+a half. The rise showed in the first seven years or so and could not be told apart from
+zero later. The authors argue from their model that the laws also reduced the number of
+corrupt acts.
+
+**When it may not happen:** The study counts convictions and never observes corruption
+itself, so the fall in corrupt acts rests on the authors' model. They put it at anywhere
+from about 6 to 22 in 100, if the whole change in convictions is due to how officials
+behaved. The main estimate was statistically reliable only by a loose standard.
+Convictions had started to rise before the laws were passed, so the laws may have followed
+the convictions. Only twelve states changed their law. No effect was found for officials
+of the state governments, as distinct from local ones, or for crimes with low penalties. A
+law on paper is not the same as its use, and officials may learn to hide their acts.
+
+**Research:** One study that observed the states without any random assignment, read in
+the published version. We did not read its online appendix.
+
+- [Sunshine as disinfectant: The effect of state Freedom of Information Act laws on public corruption](https://doi.org/10.1016/j.jpubeco.2014.03.010) (Cordis and Warren, *Journal of Public Economics*, 2014). The authors followed federal corruption convictions of state and local officials in the 50 American states from 1986 to 2009. On average there were 0.12 convictions a year for every 10,000 government employees. After a state moved to a strong records law, there were 0.066 more, an estimate that passes only the loosest usual test of statistical reliability. Convictions of federal officials, whom the state laws do not cover, did not clearly change. The effect came mainly from local officials, from crimes with high penalties and from the parts of the laws that deal with liability.
+
+---
+
+### 163. In experiments with students in the Netherlands and South Korea, showing more government information did not raise trust in government, and in South Korea it lowered ratings of the government's competence
+
+Openness is often expected to make people trust their government more. Researchers ran
+three similar experiments with university students in the Netherlands and in South Korea.
+Some students were shown fuller information about how a decision was made, about a policy,
+or about how well a policy had worked. They then rated the competence, the goodwill and
+the honesty of the government body. In no experiment did more information clearly raise
+any of the three ratings. In South Korea, fuller information about how a decision was made
+or about a policy lowered the rating of competence, and so did news that a policy had
+worked badly. News that it had worked well did not lower it. In the Netherlands, it made
+no clear difference.
+
+**When it may not happen:** The participants were students at leading universities, 381 in
+the Netherlands and 279 in South Korea, and they do not stand for the general public. Only
+effects straight after reading were measured. The two countries were tested on different
+subjects and different levels of government: air pollution and local government in the
+Netherlands, identity theft and central government in South Korea. The study therefore
+cannot show that national culture caused the difference, although the authors argue that
+it did.
+
+**Research:** One set of randomised experiments. We read it as a preprint from the
+repository of Utrecht University, whose summary reports the same main findings as that of
+the journal article. The journal's summary gives no figures, so we could not check them,
+and they may differ from the journal text.
+
+- [The Effect of Transparency on Trust in Government: A Cross-National Comparative Experiment](https://doi.org/10.1111/puar.12047) (Grimmelikhuijsen, Porumbescu, Hong and Im, *Public Administration Review*, 2013). The authors ran three experiments in each country, with 381 Dutch and 279 South Korean university students in total, who rated a government body on scales from 1 to 5. With fuller information on how a decision was made, the rating of competence was 3.28 against 3.38 in the Netherlands, which is no clear difference, and 1.73 against 2.66 in South Korea. Ratings of goodwill and honesty did not clearly change in any experiment. News of a good policy result did not raise the rating of competence, and news of a bad result lowered it in South Korea.
+
+---
+
+### 164. Less free countries reported more economic growth for the same growth in night-time light, and Chinese provinces reported growth further ahead of electricity use in years when their leaders changed
+
+Governments publish their own figures for economic growth, and outsiders can compare them
+with measures that a government does not control. One study compared the growth that 184
+countries reported from 1992 to 2013 with the growth of the light that satellites saw
+there at night. The same growth in light went with more reported growth in countries with
+less political freedom. The author reads this as overstatement of yearly growth by about
+35 in 100 in countries without political freedom, so that a true growth of 2 in 100 would
+be reported as about 2.7. A second study compared the growth that Chinese provinces
+reported with the growth of their electricity use. Reported growth ran about one
+percentage point further ahead of electricity in years when the party secretary or the
+governor of the province changed.
+
+**When it may not happen:** Neither study observes a true figure or shows that any
+particular figure is false. The first assumes that light and output would be linked in the
+same way in free and unfree countries if nobody manipulated the figures. Most other
+measures of democracy gave smaller estimates, of about 10 to 17 in 100, some of them not
+statistically reliable, but one gave 60 in 100, and the estimate fell to about 12 or 13 in
+100 when the capacity of the state was taken into account. In the Chinese study the yearly
+effect was only weakly reliable, electricity is traded between provinces, and a real rise
+in activity around a change of leader could explain the gap.
+
+**Research:** Two studies that observed countries and provinces without random assignment.
+We read the first as a working paper of June 2021, whose headline figure of 35 in 100
+matches the journal's. Its other figures could not be checked and may differ from the
+journal text. We read the second in the published version without its online appendix.
+
+- [How Much Should We Trust the Dictator's GDP Growth Estimates?](https://doi.org/10.1086/720458) (Martínez, *Journal of Political Economy*, 2022). The author compared reported growth of output with growth of night-time light in 184 countries from 1992 to 2013. The main estimate implies that countries under authoritarian rule overstate yearly growth by about 35 in 100. Free countries reported average growth of 3.1 in 100 a year and countries rated not free 4.5 in 100, while their light grew by 5.8 and 6.8 in 100, and that difference in light growth was too uncertain to rule out chance. The overstatement appeared in figures for investment and government spending and not in consumption or trade, and it was larger in years of low growth.
+- [Juking the Stats? Authoritarian Information Problems in China](https://doi.org/10.1017/S0007123414000106) (Wallace, *British Journal of Political Science*, 2016). The author compared reported growth of output with growth of electricity use in Chinese provinces, yearly from 2000 to 2009 and quarterly from 2001 to 2008. In years when the provincial party secretary or governor changed, reported growth was about 0.9 to 1.0 percentage points further ahead of electricity growth in the yearly data, and about 1.2 to 1.6 points in the quarterly data. Three of the four yearly estimates pass only the loosest usual test of statistical reliability.
+
+---
+
+### 165. Trade and payment figures from groups of countries under financial pressure showed an unusual pattern of first digits, and in three known scandals governments more often bent the rules of counting than invented numbers
+
+In many large sets of real figures, the first digit follows a known pattern, called
+Benford's law, in which low digits are more common than high ones. Invented or adjusted
+figures can depart from it, although honest figures sometimes do too. One study tested the
+figures that countries sent to the International Monetary Fund about their trade and
+payments with the rest of the world. The figures as a whole followed the pattern. They
+departed from it in groups of countries that, the authors argue, had most reason to make
+their position look better: countries with a fixed exchange rate, with a deficit in their
+payments, or with large debts abroad. A second study examined three cases in which
+governments were caught: inflation in Argentina, and debt and deficit in Brazil and in
+Greece. Plain invention of numbers was rare. More often the governments made convenient
+guesses, used the room that the methods of counting allow, or used indirect means.
+
+**When it may not happen:** The digit test cannot say which country changed a figure,
+when, or by how much, and it cannot prove that any country falsified anything. Many single
+countries failed the test, among them the United States, France, Switzerland, Japan and
+Canada, while many poorer countries passed. Countries with weak institutions were also
+flagged, and the authors have no explanation for that. When the authors kept only figures
+that change freely over time, the group with large debts abroad was no longer flagged, and
+the evidence against countries with a fixed exchange rate became weaker. The second study
+covers only well-known cases in which a government was caught, so it says nothing about
+how common manipulation is, and Argentina did come close to plain invention.
+
+**Research:** One statistical study and one study of three cases. We read the first in the
+version that its authors submitted to the journal, which they deposited in a French public
+archive, and its summary matches the journal's. We read only part of its additional
+tables. We read the second in the published version.
+
+- [Do Countries Falsify Economic Data Strategically? Some Evidence That They Might](https://doi.org/10.1162/REST_a_00274) (Michalski and Stoltz, *Review of Economics and Statistics*, 2013). The authors tested the first digits of quarterly balance of payments figures from 103 countries from 1989 to 2007, and mainly of 66 countries from 1995 to 2007. The figures as a whole followed the expected pattern. Figures from countries with a fixed exchange rate departed from it, and figures from countries with a floating rate did not. The same was true of countries with a deficit in their current account against those with a surplus. The authors grouped the countries in 13 ways, and in 10 of them their expectation held: the figures of the more exposed group showed unusual first digits.
+- [Many shades of wrong: what governments do when they manipulate statistics](https://doi.org/10.1080/09692290.2020.1769704) (Aragão and Linsi, *Review of International Political Economy*, 2022). The authors studied three scandals from several hundred documents and almost a dozen interviews: inflation in Argentina from 2007 to 2015, debt and deficit in Brazil from 2012 to 2015, and the deficit of Greece in the 2000s. They distinguish outright invention, convenient guessing, opportunistic use of the room in the methods, and indirect means. In 2004 the Greek deficits for 1997 to 2003 were revised from between 1.4 and 4.0 in 100 of yearly output to between 3.4 and 6.6 in 100. In Argentina the official price index parted from the indexes of the provinces from 2007.
+
+---
+
+### 166. Among democracies, a journalist was more often killed in countries where local governments were elected and where judges were more corrupt
+
+Journalists are killed in democracies as well as in dictatorships. A study of 107
+democracies from 2002 to 2015 asked in which of them at least one journalist was killed in
+a year. This happened more often in countries where local governments were elected, and
+more often where the courts were more corrupt. Armed conflict in the country also went
+with more killings by agents of the state as a whole and by local agents of the state, but
+not with more killings by national agents or by people who were never identified.
+
+**When it may not happen:** The study shows a link and cannot show that local elections
+cause killings. The difference linked with local elections was about 2 percentage points
+in the chance of at least one killing in a year. Neither link was clear for killings by
+agents of the national government. When dictatorships were included, local elections no
+longer went with a higher risk. For many killings the person responsible was never
+confirmed, and the authors assume that those cases resemble the ones in which agents of
+the state were responsible. There are no comparable figures on threats or on where
+journalists work.
+
+**Research:** One study that compared countries without random assignment. We read the
+manuscript that the journal accepted, whose summary matches the published one word for
+word. We did not read its online appendix.
+
+- [Understanding Journalist Killings](https://doi.org/10.1086/715172) (Carey and Gohdes, *The Journal of Politics*, 2021). The authors gathered records of killed journalists from three press freedom organisations and studied 107 democracies from 2002 to 2015. A move from no elected local government to fully elected local government went with a chance of at least one killing in a year that was about 2 percentage points higher. A move from low to high corruption among judges went with a chance about 5 percentage points higher for killings by agents of the state and about 10 points higher for killings with no confirmed perpetrator. The links held with three other measures of local government.
 
 ---
 

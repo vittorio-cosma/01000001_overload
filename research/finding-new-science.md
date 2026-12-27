@@ -508,7 +508,13 @@ not, and how many people the Earth can feed. It covers true and false informatio
 public: whether corrections change belief, how long the change lasts, whether it changes
 whom people support, what repetition does, why people share what they do not believe, how
 much false news people take in, and whether trust and belief in conspiracies have changed
-over time.
+over time. It covers what prison and compulsory treatment do to people who broke the law:
+prison compared with other sentences, programmes and conditions in prison, the threat of
+longer sentences, the prediction of danger, detention without a release date, secure
+hospitals, forced treatment, meetings between offender and victim, and solitary
+confinement. It covers what happens when government records are opened to the public,
+whether the figures that governments publish can be trusted, and where journalists are in
+danger.
 
 **Still open.** We have no paper that we could read in full on these questions:
 
@@ -616,6 +622,18 @@ over time.
   they believe?
 - How long does a correction last when it is repeated over months or years?
 - Do deepfakes make people trust real video less?
+- Does a longer stay in a secure hospital reduce reoffending?
+- What does detention without a release date do to a person, separately from who is given
+  it?
+- Do education and work in prison reduce reoffending? We read this only in working papers.
+- Does release on parole reduce reoffending?
+- Do meetings between offender and victim reduce reoffending, according to reviewers who
+  did not run the trials?
+- Does a law on access to government records reduce corruption itself, and not only raise
+  convictions?
+- Does openness of government change trust among the general public, and not only among
+  students?
+- Do laws that protect a journalist's sources change what gets reported?
 - How much money would people give up to prevent the extinction of a species or the loss
   of heritage? Studies exist, but we found no copy that we could read in full.
 - How does each country punish a person who attempts suicide, compared with a person who
@@ -659,6 +677,8 @@ over time.
 - Does fertility rise again in the richest countries?
 - Does a correction ever make a false belief stronger?
 - Do people who trust the news less believe more false claims?
+- Does a prison that stresses training reduce reoffending more than an ordinary one?
+- Can anyone predict which person will be violent?
 - Do people judge someone less favourably after cosmetic surgery or with an artificial
   limb?
 
@@ -695,4 +715,11 @@ over time.
   illusory truth repetition; accuracy prompt sharing; motivated reasoning; fake news
   exposure share; conspiracy belief trend; institutional trust trend; inoculation
   prebunking; deepfake credibility
+- custodial sanction reoffending; judge random assignment incarceration; prison programme
+  randomised trial recidivism; prison conditions recidivism; deterrence sentence length;
+  violence risk assessment accuracy; preventive detention; forensic psychiatric discharge;
+  compulsory treatment; restorative justice conference; solitary confinement
+- freedom of information law corruption; transparency trust in government experiment;
+  night-time lights reported growth; Benford's law official statistics; manipulation of
+  official statistics; journalist killings democracies
 - stereotypes cosmetic surgery; bionic prosthesis stereotype warmth competence
