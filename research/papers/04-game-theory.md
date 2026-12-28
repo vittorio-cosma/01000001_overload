@@ -35,7 +35,7 @@ Centola, Becker, Brackbill & Baronchelli. *Science*, 2018. Verified ✅
 - **What the paper found:** In an online experiment with 194 people in 10 groups of 20 to 30, who were paid for choosing the same name as a partner, a committed minority of about 25% or more, made up of people working for the researchers, overturned the name that the group had agreed on. Smaller minorities failed. The authors stress that 25% is not expected to be the same in every social setting. We read the accepted version of the paper and not the publisher's typeset one.
 - **See also:** [Social consensus through the influence of committed minorities](https://doi.org/10.1103/physreve.84.011130). Xie et al. *Physical Review E*, 2011. Verified ✅ This paper calculated a tipping point in a mathematical model of people who change their opinions by talking to one another. In the model, a group that never changes its mind wins over everyone else quickly once it is larger than about 10% of the population. The result comes from equations and computer simulations, and the authors did not test it on real people. We read the version that the authors posted on arXiv, and not the journal version.
 
-### [Learning to Strategically Acquire Resources in Competition](https://doi.org/10.48550/arxiv.2606.06882)
+### [Learning to Strategically Acquire Resources in Competition](https://openreview.net/forum?id=Z8j6jGVxAZ)
 
 Hossain, Shi, Bennett, Chriss, Kearns, Schneider & Nevmyvaka. *Transactions on Machine Learning Research*, 2026. Verified ✅
 

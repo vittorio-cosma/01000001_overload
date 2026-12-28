@@ -516,12 +516,8 @@ danger.
   reported?
 - What happens to law that follows a continuous measure of opinion? No such system has
   been studied.
-- Does direct democracy change how much a government spends? A study of Swiss cantons
-  exists (Funk and Gathmann, *The Economic Journal*, 2011), but we could read only an early
-  draft.
+- Does direct democracy change how much a government spends?
 - Does telling people the true number of immigrants change their opinion on immigration?
-  A study exists (Hopkins, Sides and Citrin, *The Journal of Politics*, 2019), but we could
-  read only an early draft.
 - Does an arms race between states make an accident with artificial intelligence more
   likely? The published sources are mathematical models and case histories, and no study
   measures it.
@@ -529,9 +525,7 @@ danger.
   hold describe such changes but do not measure how long they took.
 - What happens when the law waits for a fixed time before it follows opinion? No study
   tests such a rule.
-- Does public opinion move against a policy once the policy has gone far enough? The
-  best-known studies are by Wlezien and by Soroka and Wlezien, and we could not read any
-  of them in full.
+- Does public opinion move against a policy once the policy has gone far enough?
 - How quickly does the effect of a political campaign or advertisement fade? We could
   not read a study of this in full.
 - Are the opinions that a person forms when young the ones that last?
@@ -547,42 +541,34 @@ danger.
   believe? Do users from opposed camps agree on corrections under the rule that the
   platform X now uses?
 - Does a broadcaster paid for by the public make people more trusting or less hostile
-  to other camps? Principle 95 covers only what its viewers know. Studies that compare
-  countries exist (Curran and colleagues, 2009; Soroka and colleagues, 2013), but we
-  could not read them in full.
-- Does a law that makes news outlets disclose their owners change anything? A study of
-  such rules in Europe exists (Craufurd Smith and colleagues, 2021), but we could not
-  read it in full.
+  to other camps? Principle 95 covers only what its viewers know.
+- Does a law that makes news outlets disclose their owners change what they report, or how
+  much people trust them? Principle 97 holds a study of such rules in 31 countries, which
+  describes the rules and does not measure their effect.
 - Does a legal limit on how much of the news one owner may hold change what is reported?
   Principle 97 holds the one study we could read, and it could not show an effect.
 - Did the work of Cambridge Analytica change any vote? Principle 99 holds the British
   regulator's letter, which describes what the company did and measures no effect. We did
   not read the regulator's longer report of 2018 or the decision of the American trade
   regulator of 2019.
-- Does a computer judge a person's character better than the person's friends do? A study
-  exists (Youyou, Kosinski and Stillwell, *PNAS*, 2015), but we could not read it in full.
 - How much does any contact from a political campaign persuade voters in a general
-  election? A study that combines many experiments exists (Kalla and Broockman, *American
-  Political Science Review*, 2018), but we could not read it in full.
+  election?
 - Does a government's hidden campaign on social media change what people believe? The
   studies in principles 102, 104 and 105 describe such campaigns and could not measure
   this.
-- Does the mood of the posts that a platform shows a person change that person's mood? A
-  Facebook experiment exists (Kramer, Guillory and Hancock, *PNAS*, 2014), but we could
-  not read it in full.
+- Does the mood of the posts that a platform shows a person change what that person feels?
+  The Facebook experiment of 2012 in principle 111 measured only the words that people
+  wrote.
 - How far apart are the news sources that the political left and right see on Facebook?
-  A study exists (González-Bailón and others, *Science*, 2023), but we could not read it
-  in full.
 - What happens to opinions when the design of a feed changes for everyone at once, or
   for longer than three months? The experiments in principle 111 changed the feed of
-  single users for three months.
+  single users for three months at most.
 - Does a media system split into many partisan sources make political camps more
   hostile to each other? No study we could read tests this directly.
 - Do rules that force political donors to be named change anything? Does public money
   for campaigns change the laws that are passed?
-- Do average citizens influence the law independently of the rich? The best-known study
-  (Gilens and Page, *Perspectives on Politics*, 2014) is one that we could not read in
-  full.
+- Do average citizens influence the law independently of the rich? The studies in
+  principle 80 disagree.
 - How does religion change over generations in groups whose religion is also their
   ancestry, such as Jews, Sikhs, Druze or Armenians? We found no study that we could
   read in full.

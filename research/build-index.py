@@ -49,13 +49,6 @@ def add(title, url, ref, place, read_in_full):
     entry["read"] = entry["read"] or read_in_full
 
 
-# Sources that social-physics.md lists without a link, because the text has no page of
-# its own on the web. The script must know them, or the index would leave them out.
-WITHOUT_A_LINK = {
-    "Effects of group pressure upon the modification and distortion of judgments": (
-        "Asch, *Groups, Leadership and Men, a book edited by Guetzkow*, 1951"),
-}
-
 # Papers listed under the principles in social-physics.md. Every one was read in full.
 principle = None
 for line in (HERE / "social-physics.md").read_text().splitlines():
@@ -70,9 +63,6 @@ for line in (HERE / "social-physics.md").read_text().splitlines():
         if principle is None:
             raise SystemExit(f"Paper outside a principle: {line[:80]}")
         add(cited.group(1), cited.group(2), cited.group(3), principle, True)
-    for title, ref in WITHOUT_A_LINK.items():
-        if line.startswith(f"- {title} ("):
-            add(title, None, ref, principle, True)
 
 # Papers that social-physics.md cites inside a sentence. There the link text is a
 # description and not the title, so the details are written here. They come from Crossref.
