@@ -525,9 +525,7 @@ danger.
   hold describe such changes but do not measure how long they took.
 - What happens when the law waits for a fixed time before it follows opinion? No study
   tests such a rule.
-- Does public opinion move against a policy once the policy has gone far enough? The
-  best-known studies are by Wlezien and by Soroka and Wlezien, and we could not read any
-  of them in full.
+- Does public opinion move against a policy once the policy has gone far enough?
 - How quickly does the effect of a political campaign or advertisement fade? We could
   not read a study of this in full.
 - Are the opinions that a person forms when young the ones that last?
